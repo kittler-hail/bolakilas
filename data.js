@@ -1,7 +1,7 @@
 /* =========================================================
    BOLAKILAS — DATA HARIAN
    File ini di-generate OTOMATIS oleh fetch-schedule.js (sumber data:
-   API-Football v3) pada 2026-11-28T21:57:52.961Z.
+   API-Football v3) pada 2026-11-29T02:49:15.473Z.
 
    Field hasil fetch (matches, standings, history, upcoming) akan
    TERTIMPA tiap kali script dijalankan ulang — jangan diedit manual.
@@ -90,15 +90,15 @@ const siteData = {
             "away": {
                 "results": [
                     "W",
-                    "W",
+                    "D",
                     "D",
                     "D",
                     "D"
                 ],
                 "cleanSheets": 3,
                 "failedToScore": 4,
-                "goalsFor": 14,
-                "goalsAgainst": 17,
+                "goalsFor": 16,
+                "goalsAgainst": 19,
                 "winStreak": 2,
                 "attack": 57,
                 "defense": 63
@@ -328,8 +328,8 @@ const siteData = {
                     "away": 63
                 },
                 "poisson": {
-                    "home": 44,
-                    "away": 56
+                    "home": 45,
+                    "away": 55
                 },
                 "h2h": {
                     "home": 25,
@@ -555,8 +555,8 @@ const siteData = {
                     "away": 60
                 },
                 "poisson": {
-                    "home": 59,
-                    "away": 41
+                    "home": 58,
+                    "away": 42
                 },
                 "h2h": {
                     "home": 50,
@@ -1408,8 +1408,8 @@ const siteData = {
                     "away": 69
                 },
                 "poisson": {
-                    "home": 26,
-                    "away": 74
+                    "home": 27,
+                    "away": 73
                 },
                 "h2h": {
                     "home": 0,
@@ -1773,6 +1773,12 @@ const siteData = {
                     "player": "Jude Bellingham",
                     "team": "home",
                     "type": "red"
+                },
+                {
+                    "minute": "90+6",
+                    "player": "Bernardo Silva",
+                    "team": "home",
+                    "type": "yellow"
                 }
             ]
         },
@@ -1784,8 +1790,8 @@ const siteData = {
             "away": "Estudiantes L.P.",
             "stadium": "Estadio Centenario",
             "round": "Final",
-            "statusCode": "2H",
-            "minuteDisplay": "90+2'",
+            "statusCode": "FT",
+            "minuteDisplay": "FT",
             "homeScore": 1,
             "awayScore": 0,
             "homeLogo": "https://media.api-sports.io/football/teams/121.png",
@@ -1884,6 +1890,12 @@ const siteData = {
                     "player": "Santiago Núñez",
                     "team": "away",
                     "type": "yellow"
+                },
+                {
+                    "minute": "90+2",
+                    "player": "Abel Fernando Moreira Ferreira",
+                    "team": "home",
+                    "type": "yellow"
                 }
             ]
         },
@@ -1965,8 +1977,8 @@ const siteData = {
             "away": "Estrela",
             "stadium": "Estádio D. Afonso Henriques",
             "round": "Pekan 12",
-            "statusCode": "2H",
-            "minuteDisplay": "61'",
+            "statusCode": "FT",
+            "minuteDisplay": "FT",
             "homeScore": 1,
             "awayScore": 1,
             "homeLogo": "https://media.api-sports.io/football/teams/224.png",
@@ -2028,6 +2040,60 @@ const siteData = {
                     "player": "Gustavo Silva",
                     "team": "home",
                     "type": "yellow"
+                },
+                {
+                    "minute": "67",
+                    "player": "Arnel Jakupović",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "75",
+                    "player": "Alisson Souza",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "75",
+                    "player": "Fábio Samuel Amorim Silva",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "84",
+                    "player": "Ahmed Sidibé",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "85",
+                    "player": "Tom Moustier",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "90+3",
+                    "player": "Tomás Ferreira Rodrigues",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "90+3",
+                    "player": "Luan Patrick",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "90+5",
+                    "player": "Beni Souza",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "90+6",
+                    "player": "Beni Souza",
+                    "team": "away",
+                    "type": "red"
                 }
             ]
         },
@@ -2039,9 +2105,9 @@ const siteData = {
             "away": "New England Revolution",
             "stadium": "Talen Energy Stadium",
             "round": "Round of 16",
-            "statusCode": "1H",
-            "minuteDisplay": "18'",
-            "homeScore": 0,
+            "statusCode": "FT",
+            "minuteDisplay": "FT",
+            "homeScore": 1,
             "awayScore": 0,
             "homeLogo": "https://media.api-sports.io/football/teams/1599.png",
             "awayLogo": "https://media.api-sports.io/football/teams/1609.png",
@@ -2077,7 +2143,22 @@ const siteData = {
                     "home": 45,
                     "away": 55
                 }
-            }
+            },
+            "goals": [
+                {
+                    "minute": "86",
+                    "player": "Milan Iloski",
+                    "team": "home"
+                }
+            ],
+            "cards": [
+                {
+                    "minute": "90+3",
+                    "player": "Matt Turner",
+                    "team": "away",
+                    "type": "yellow"
+                }
+            ]
         },
         {
             "league": "MLS",
@@ -2087,7 +2168,10 @@ const siteData = {
             "away": "Nashville SC",
             "stadium": "TQL Stadium",
             "round": "Round of 16",
-            "statusCode": "NS",
+            "statusCode": "FT",
+            "minuteDisplay": "FT",
+            "homeScore": 1,
+            "awayScore": 0,
             "homeLogo": "https://media.api-sports.io/football/teams/2242.png",
             "awayLogo": "https://media.api-sports.io/football/teams/9569.png",
             "prediction": "1 - 2",
@@ -2122,7 +2206,28 @@ const siteData = {
                     "home": 38,
                     "away": 62
                 }
-            }
+            },
+            "goals": [
+                {
+                    "minute": "88",
+                    "player": "Samuel Mawuena Gidi",
+                    "team": "home"
+                }
+            ],
+            "cards": [
+                {
+                    "minute": "41",
+                    "player": "Miles Robinson",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "90+10",
+                    "player": "Julian Malatini",
+                    "team": "home",
+                    "type": "yellow"
+                }
+            ]
         },
         {
             "league": "Liga MX",
@@ -2132,7 +2237,10 @@ const siteData = {
             "away": "Toluca",
             "stadium": "Estadio Jalisco",
             "round": "Quarter-finals",
-            "statusCode": "NS",
+            "statusCode": "2H",
+            "minuteDisplay": "86'",
+            "homeScore": 2,
+            "awayScore": 1,
             "homeLogo": "https://media.api-sports.io/football/teams/2283.png",
             "awayLogo": "https://media.api-sports.io/football/teams/2281.png",
             "prediction": "1 - 2",
@@ -2167,7 +2275,38 @@ const siteData = {
                     "home": 31,
                     "away": 69
                 }
-            }
+            },
+            "goals": [
+                {
+                    "minute": "17",
+                    "player": "Aldo Rocha",
+                    "team": "home"
+                },
+                {
+                    "minute": "45+1",
+                    "player": "Kevin Zenon",
+                    "team": "home"
+                },
+                {
+                    "minute": "77",
+                    "player": "Alexis Vega",
+                    "team": "away"
+                }
+            ],
+            "cards": [
+                {
+                    "minute": "10",
+                    "player": "Manuel Capasso",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "15",
+                    "player": "Diego Barbosa",
+                    "team": "away",
+                    "type": "yellow"
+                }
+            ]
         },
         {
             "league": "MLS",
@@ -2177,7 +2316,10 @@ const siteData = {
             "away": "St. Louis City",
             "stadium": "Banc of California Stadium",
             "round": "Round of 16",
-            "statusCode": "NS",
+            "statusCode": "2H",
+            "minuteDisplay": "49'",
+            "homeScore": 3,
+            "awayScore": 0,
             "homeLogo": "https://media.api-sports.io/football/teams/1616.png",
             "awayLogo": "https://media.api-sports.io/football/teams/20787.png",
             "prediction": "3 - 2",
@@ -2212,7 +2354,38 @@ const siteData = {
                     "home": 59,
                     "away": 41
                 }
-            }
+            },
+            "goals": [
+                {
+                    "minute": "7",
+                    "player": "Son Heung-min",
+                    "team": "home"
+                },
+                {
+                    "minute": "20",
+                    "player": "Denis Bouanga",
+                    "team": "home"
+                },
+                {
+                    "minute": "22",
+                    "player": "Son Heung-min",
+                    "team": "home"
+                }
+            ],
+            "cards": [
+                {
+                    "minute": "30",
+                    "player": "Fallou Fall",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "47",
+                    "player": "Timo Baumgartl",
+                    "team": "away",
+                    "type": "yellow"
+                }
+            ]
         },
         {
             "league": "Liga de Expansion MX",
@@ -2561,8 +2734,8 @@ const siteData = {
                     "away": 48
                 },
                 "poisson": {
-                    "home": 28,
-                    "away": 72
+                    "home": 27,
+                    "away": 73
                 },
                 "h2h": {
                     "home": 50,
@@ -2696,8 +2869,8 @@ const siteData = {
                     "away": 80
                 },
                 "poisson": {
-                    "home": 64,
-                    "away": 36
+                    "home": 65,
+                    "away": 35
                 },
                 "h2h": {
                     "home": 7,
@@ -2741,8 +2914,8 @@ const siteData = {
                     "away": 50
                 },
                 "poisson": {
-                    "home": 32,
-                    "away": 68
+                    "home": 33,
+                    "away": 67
                 },
                 "h2h": {
                     "home": 62,
@@ -3056,8 +3229,8 @@ const siteData = {
                     "away": 44
                 },
                 "poisson": {
-                    "home": 93,
-                    "away": 7
+                    "home": 94,
+                    "away": 6
                 },
                 "h2h": {
                     "home": 71,
@@ -3101,8 +3274,8 @@ const siteData = {
                     "away": 75
                 },
                 "poisson": {
-                    "home": 37,
-                    "away": 63
+                    "home": 38,
+                    "away": 62
                 },
                 "h2h": {
                     "home": 50,
@@ -3146,8 +3319,8 @@ const siteData = {
                     "away": 71
                 },
                 "poisson": {
-                    "home": 38,
-                    "away": 62
+                    "home": 39,
+                    "away": 61
                 },
                 "h2h": {
                     "home": 38,
@@ -3191,8 +3364,8 @@ const siteData = {
                     "away": 40
                 },
                 "poisson": {
-                    "home": 71,
-                    "away": 29
+                    "home": 70,
+                    "away": 30
                 },
                 "h2h": {
                     "home": 29,
@@ -3281,8 +3454,8 @@ const siteData = {
                     "away": 70
                 },
                 "poisson": {
-                    "home": 44,
-                    "away": 56
+                    "home": 45,
+                    "away": 55
                 },
                 "h2h": {
                     "home": 50,
@@ -3865,11 +4038,11 @@ const siteData = {
                 "rank": 3,
                 "team": "Real Madrid",
                 "logo": "https://media.api-sports.io/football/teams/541.png",
-                "played": 13,
+                "played": 14,
                 "win": 11,
                 "draw": 0,
-                "lose": 2,
-                "gd": 22,
+                "lose": 3,
+                "gd": 21,
                 "points": 33
             },
             {
@@ -3918,6 +4091,17 @@ const siteData = {
             },
             {
                 "rank": 8,
+                "team": "Alaves",
+                "logo": "https://media.api-sports.io/football/teams/542.png",
+                "played": 14,
+                "win": 5,
+                "draw": 4,
+                "lose": 5,
+                "gd": 1,
+                "points": 19
+            },
+            {
+                "rank": 9,
                 "team": "Sevilla",
                 "logo": "https://media.api-sports.io/football/teams/536.png",
                 "played": 13,
@@ -3926,17 +4110,6 @@ const siteData = {
                 "lose": 4,
                 "gd": -2,
                 "points": 19
-            },
-            {
-                "rank": 9,
-                "team": "Alaves",
-                "logo": "https://media.api-sports.io/football/teams/542.png",
-                "played": 13,
-                "win": 4,
-                "draw": 4,
-                "lose": 5,
-                "gd": 0,
-                "points": 16
             },
             {
                 "rank": 10,
@@ -4074,6 +4247,17 @@ const siteData = {
             },
             {
                 "rank": 2,
+                "team": "Inter",
+                "logo": "https://media.api-sports.io/football/teams/505.png",
+                "played": 13,
+                "win": 10,
+                "draw": 2,
+                "lose": 1,
+                "gd": 19,
+                "points": 32
+            },
+            {
+                "rank": 3,
                 "team": "AS Roma",
                 "logo": "https://media.api-sports.io/football/teams/497.png",
                 "played": 12,
@@ -4082,17 +4266,6 @@ const siteData = {
                 "lose": 0,
                 "gd": 25,
                 "points": 30
-            },
-            {
-                "rank": 3,
-                "team": "Inter",
-                "logo": "https://media.api-sports.io/football/teams/505.png",
-                "played": 12,
-                "win": 9,
-                "draw": 2,
-                "lose": 1,
-                "gd": 15,
-                "points": 29
             },
             {
                 "rank": 4,
@@ -4164,11 +4337,11 @@ const siteData = {
                 "rank": 10,
                 "team": "Genoa",
                 "logo": "https://media.api-sports.io/football/teams/495.png",
-                "played": 12,
+                "played": 13,
                 "win": 5,
                 "draw": 1,
-                "lose": 6,
-                "gd": -3,
+                "lose": 7,
+                "gd": -7,
                 "points": 16
             },
             {
@@ -4487,12 +4660,12 @@ const siteData = {
                 "rank": 1,
                 "team": "Paris Saint Germain",
                 "logo": "https://media.api-sports.io/football/teams/85.png",
-                "played": 11,
-                "win": 8,
+                "played": 12,
+                "win": 9,
                 "draw": 2,
                 "lose": 1,
-                "gd": 13,
-                "points": 26
+                "gd": 15,
+                "points": 29
             },
             {
                 "rank": 2,
@@ -4520,11 +4693,11 @@ const siteData = {
                 "rank": 4,
                 "team": "Lille",
                 "logo": "https://media.api-sports.io/football/teams/79.png",
-                "played": 11,
+                "played": 12,
                 "win": 6,
                 "draw": 3,
-                "lose": 2,
-                "gd": 6,
+                "lose": 3,
+                "gd": 5,
                 "points": 21
             },
             {
@@ -4540,6 +4713,17 @@ const siteData = {
             },
             {
                 "rank": 6,
+                "team": "Nice",
+                "logo": "https://media.api-sports.io/football/teams/84.png",
+                "played": 12,
+                "win": 6,
+                "draw": 2,
+                "lose": 4,
+                "gd": 5,
+                "points": 20
+            },
+            {
+                "rank": 7,
                 "team": "Marseille",
                 "logo": "https://media.api-sports.io/football/teams/81.png",
                 "played": 11,
@@ -4550,7 +4734,7 @@ const siteData = {
                 "points": 18
             },
             {
-                "rank": 7,
+                "rank": 8,
                 "team": "Lens",
                 "logo": "https://media.api-sports.io/football/teams/116.png",
                 "played": 12,
@@ -4558,17 +4742,6 @@ const siteData = {
                 "draw": 2,
                 "lose": 5,
                 "gd": 5,
-                "points": 17
-            },
-            {
-                "rank": 8,
-                "team": "Nice",
-                "logo": "https://media.api-sports.io/football/teams/84.png",
-                "played": 11,
-                "win": 5,
-                "draw": 2,
-                "lose": 4,
-                "gd": 2,
                 "points": 17
             },
             {
@@ -4597,11 +4770,11 @@ const siteData = {
                 "rank": 11,
                 "team": "Lorient",
                 "logo": "https://media.api-sports.io/football/teams/97.png",
-                "played": 11,
+                "played": 12,
                 "win": 4,
                 "draw": 4,
-                "lose": 3,
-                "gd": 1,
+                "lose": 4,
+                "gd": -1,
                 "points": 16
             },
             {
@@ -4619,23 +4792,23 @@ const siteData = {
                 "rank": 13,
                 "team": "Le Mans",
                 "logo": "https://media.api-sports.io/football/teams/1298.png",
-                "played": 11,
-                "win": 2,
+                "played": 12,
+                "win": 3,
                 "draw": 5,
                 "lose": 4,
-                "gd": -6,
-                "points": 11
+                "gd": -5,
+                "points": 14
             },
             {
                 "rank": 14,
-                "team": "Estac Troyes",
-                "logo": "https://media.api-sports.io/football/teams/110.png",
-                "played": 11,
-                "win": 3,
-                "draw": 2,
-                "lose": 6,
-                "gd": -8,
-                "points": 11
+                "team": "Strasbourg",
+                "logo": "https://media.api-sports.io/football/teams/95.png",
+                "played": 12,
+                "win": 4,
+                "draw": 1,
+                "lose": 7,
+                "gd": -3,
+                "points": 13
             },
             {
                 "rank": 15,
@@ -4650,14 +4823,14 @@ const siteData = {
             },
             {
                 "rank": 16,
-                "team": "Strasbourg",
-                "logo": "https://media.api-sports.io/football/teams/95.png",
-                "played": 11,
+                "team": "Estac Troyes",
+                "logo": "https://media.api-sports.io/football/teams/110.png",
+                "played": 12,
                 "win": 3,
-                "draw": 1,
+                "draw": 2,
                 "lose": 7,
-                "gd": -5,
-                "points": 10
+                "gd": -11,
+                "points": 11
             },
             {
                 "rank": 17,
@@ -4674,11 +4847,11 @@ const siteData = {
                 "rank": 18,
                 "team": "Le Havre",
                 "logo": "https://media.api-sports.io/football/teams/111.png",
-                "played": 11,
+                "played": 12,
                 "win": 0,
                 "draw": 2,
-                "lose": 9,
-                "gd": -15,
+                "lose": 10,
+                "gd": -17,
                 "points": 2
             }
         ],
@@ -4883,7 +5056,7 @@ const siteData = {
             }
         ]
     },
-    "standingsUpdated": "29/11/2026 04:57 WIB",
+    "standingsUpdated": "29/11/2026 09:49 WIB",
     "topScorers": {
         "Premier League": [
             {
