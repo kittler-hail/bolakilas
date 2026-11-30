@@ -1,7 +1,7 @@
 /* =========================================================
    BOLAKILAS — BERITA TRANSFER
    File ini di-generate OTOMATIS oleh fetch-transfers.js (sumber data:
-   API-Football v3) pada 2026-11-23T13:46:59.187Z.
+   API-Football v3) pada 2026-11-30T14:41:09.955Z.
    Jangan diedit manual — akan tertimpa tiap run mingguan.
 
    Berisi transfer 45 hari terakhir (dari tim-tim di liga
@@ -12,6 +12,30 @@
    ========================================================= */
 
 const transferNews = [
+  {
+    "key": "169282|2026-11-22|Gateshead|Sunderland",
+    "tag": "Transfer",
+    "title": "N. Huggins pindah dari Sunderland ke Gateshead",
+    "desc": "Transfer resmi tercatat di API-Football (Transfer).",
+    "time": "22/11/2026",
+    "logo": "https://media.api-sports.io/football/teams/1823.png"
+  },
+  {
+    "key": "417232|2026-11-15|Stjarnan|Afturelding",
+    "tag": "Transfer",
+    "title": "H. O. Brink pindah dari Afturelding ke Stjarnan",
+    "desc": "Transfer resmi tercatat di API-Football (Return from loan).",
+    "time": "15/11/2026",
+    "logo": "https://media.api-sports.io/football/teams/275.png"
+  },
+  {
+    "key": "694256|2026-11-15|Caernarfon Town|Caernarfon Town",
+    "tag": "Transfer",
+    "title": "M. Ellis pindah dari Caernarfon Town ke Caernarfon Town",
+    "desc": "Transfer resmi tercatat di API-Football (-).",
+    "time": "15/11/2026",
+    "logo": "https://media.api-sports.io/football/teams/356.png"
+  },
   {
     "key": "38699|2026-11-05|FK Crvena Zvezda|Oviedo",
     "tag": "Transfer",
@@ -224,30 +248,6 @@ const transferNews = [
     "key": "462209|2026-10-30|Damjanovic Aleksa|Bayer Leverkusen",
     "tag": "Transfer",
     "title": "A. Damjanović pindah dari Bayer Leverkusen ke Damjanovic Aleksa",
-    "desc": "Transfer resmi tercatat di API-Football (Free agent).",
-    "time": "30/10/2026",
-    "logo": ""
-  },
-  {
-    "key": "610921|2026-10-30|Vallana Edoardo|Juventus",
-    "tag": "Transfer",
-    "title": "E. Vallana pindah dari Juventus ke Vallana Edoardo",
-    "desc": "Transfer resmi tercatat di API-Football (Free agent).",
-    "time": "30/10/2026",
-    "logo": ""
-  },
-  {
-    "key": "552905|2026-10-30|Samb Demba|Juventus",
-    "tag": "Transfer",
-    "title": "D. S. Samb pindah dari Juventus ke Samb Demba",
-    "desc": "Transfer resmi tercatat di API-Football (Free agent).",
-    "time": "30/10/2026",
-    "logo": ""
-  },
-  {
-    "key": "580818|2026-10-30|Reynaud Louis|Juventus",
-    "tag": "Transfer",
-    "title": "Louis Reynaud pindah dari Juventus ke Reynaud Louis",
     "desc": "Transfer resmi tercatat di API-Football (Free agent).",
     "time": "30/10/2026",
     "logo": ""
