@@ -1,7 +1,7 @@
 /* =========================================================
    BOLAKILAS — DATA HARIAN
    File ini di-generate OTOMATIS oleh fetch-schedule.js (sumber data:
-   API-Football v3) pada 2026-11-30T01:43:09.089Z.
+   API-Football v3) pada 2026-11-30T10:50:31.474Z.
 
    Field hasil fetch (matches, standings, history, upcoming) akan
    TERTIMPA tiap kali script dijalankan ulang — jangan diedit manual.
@@ -1104,8 +1104,8 @@ const siteData = {
                     "away": 38
                 },
                 "poisson": {
-                    "home": 71,
-                    "away": 29
+                    "home": 70,
+                    "away": 30
                 },
                 "h2h": {
                     "home": 50,
@@ -1156,8 +1156,11 @@ const siteData = {
             "home": "Guadalajara Chivas",
             "away": "CF Pachuca",
             "stadium": "Estadio Akron",
-            "round": "Quarter-finals",
-            "statusCode": "NS",
+            "round": "Apertura - Quarter-finals",
+            "statusCode": "FT",
+            "minuteDisplay": "FT",
+            "homeScore": 4,
+            "awayScore": 1,
             "homeLogo": "https://media.api-sports.io/football/teams/2278.png",
             "awayLogo": "https://media.api-sports.io/football/teams/2292.png",
             "prediction": "1 - 2",
@@ -1192,7 +1195,78 @@ const siteData = {
                     "home": 64,
                     "away": 36
                 }
-            }
+            },
+            "goals": [
+                {
+                    "minute": "28",
+                    "player": "L. Romo",
+                    "team": "home"
+                },
+                {
+                    "minute": "39",
+                    "player": "R. Marin",
+                    "team": "home"
+                },
+                {
+                    "minute": "70",
+                    "player": "S. Rondon",
+                    "team": "away"
+                },
+                {
+                    "minute": "71",
+                    "player": "A. Sepulveda",
+                    "team": "home"
+                },
+                {
+                    "minute": "90",
+                    "player": "J. Hernandez",
+                    "team": "home"
+                }
+            ],
+            "cards": [
+                {
+                    "minute": "34",
+                    "player": "Fernando González",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "34",
+                    "player": "Rodolfo Pizarro",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "65",
+                    "player": "Santiago Sandoval",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "68",
+                    "player": "Daniel Aguirre",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "69",
+                    "player": "Raúl Rangel",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "90+4",
+                    "player": "Richard Ledezma",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "90+4",
+                    "player": "Sergio Barreto",
+                    "team": "away",
+                    "type": "yellow"
+                }
+            ]
         },
         {
             "league": "Liga MX",
@@ -1201,8 +1275,11 @@ const siteData = {
             "home": "Cruz Azul",
             "away": "Leon",
             "stadium": "Estadio Banorte",
-            "round": "Quarter-finals",
-            "statusCode": "NS",
+            "round": "Apertura - Quarter-finals",
+            "statusCode": "FT",
+            "minuteDisplay": "FT",
+            "homeScore": 2,
+            "awayScore": 2,
             "homeLogo": "https://media.api-sports.io/football/teams/2295.png",
             "awayLogo": "https://media.api-sports.io/football/teams/2289.png",
             "prediction": "2 - 1",
@@ -1237,7 +1314,49 @@ const siteData = {
                     "home": 72,
                     "away": 28
                 }
-            }
+            },
+            "goals": [
+                {
+                    "minute": "22",
+                    "player": "D. Cambindo",
+                    "team": "away"
+                },
+                {
+                    "minute": "71",
+                    "player": "D. Cambindo",
+                    "team": "away"
+                },
+                {
+                    "minute": "77",
+                    "player": "G. Fernandez",
+                    "team": "home"
+                },
+                {
+                    "minute": "84",
+                    "player": "G. Piovi",
+                    "team": "home"
+                }
+            ],
+            "cards": [
+                {
+                    "minute": "48",
+                    "player": "Paul Bellón",
+                    "team": "away",
+                    "type": "red"
+                },
+                {
+                    "minute": "54",
+                    "player": "Luis Valadez",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "73",
+                    "player": "Gonzalo Piovi",
+                    "team": "home",
+                    "type": "yellow"
+                }
+            ]
         },
         {
             "league": "Super Lig",
@@ -2603,7 +2722,7 @@ const siteData = {
             }
         ]
     },
-    "standingsUpdated": "30/11/2026 08:43 WIB",
+    "standingsUpdated": "30/11/2026 17:50 WIB",
     "topScorers": {
         "Premier League": [
             {
@@ -2612,7 +2731,7 @@ const siteData = {
                 "photo": "https://media.api-sports.io/football/players/1100.png",
                 "team": "Manchester City",
                 "teamLogo": "https://media.api-sports.io/football/teams/50.png",
-                "value": 9
+                "value": 10
             },
             {
                 "rank": 2,
@@ -2632,14 +2751,6 @@ const siteData = {
             },
             {
                 "rank": 4,
-                "name": "N. Jackson",
-                "photo": "https://media.api-sports.io/football/players/283058.png",
-                "team": "Aston Villa",
-                "teamLogo": "https://media.api-sports.io/football/teams/66.png",
-                "value": 6
-            },
-            {
-                "rank": 5,
                 "name": "T. Barry",
                 "photo": "https://media.api-sports.io/football/players/343684.png",
                 "team": "Everton",
@@ -2647,7 +2758,23 @@ const siteData = {
                 "value": 6
             },
             {
+                "rank": 5,
+                "name": "M. Tavernier",
+                "photo": "https://media.api-sports.io/football/players/19245.png",
+                "team": "Bournemouth",
+                "teamLogo": "https://media.api-sports.io/football/teams/35.png",
+                "value": 6
+            },
+            {
                 "rank": 6,
+                "name": "N. Jackson",
+                "photo": "https://media.api-sports.io/football/players/283058.png",
+                "team": "Aston Villa",
+                "teamLogo": "https://media.api-sports.io/football/teams/66.png",
+                "value": 6
+            },
+            {
+                "rank": 7,
                 "name": "D. Calvert-Lewin",
                 "photo": "https://media.api-sports.io/football/players/18766.png",
                 "team": "Leeds",
@@ -2655,7 +2782,7 @@ const siteData = {
                 "value": 6
             },
             {
-                "rank": 7,
+                "rank": 8,
                 "name": "João Pedro",
                 "photo": "https://media.api-sports.io/football/players/10329.png",
                 "team": "Chelsea",
@@ -2663,7 +2790,7 @@ const siteData = {
                 "value": 5
             },
             {
-                "rank": 8,
+                "rank": 9,
                 "name": "M. Rogers",
                 "photo": "https://media.api-sports.io/football/players/19170.png",
                 "team": "Chelsea",
@@ -2671,19 +2798,11 @@ const siteData = {
                 "value": 5
             },
             {
-                "rank": 9,
+                "rank": 10,
                 "name": "R. Cherki",
                 "photo": "https://media.api-sports.io/football/players/156477.png",
                 "team": "Manchester City",
                 "teamLogo": "https://media.api-sports.io/football/teams/50.png",
-                "value": 5
-            },
-            {
-                "rank": 10,
-                "name": "M. Tavernier",
-                "photo": "https://media.api-sports.io/football/players/19245.png",
-                "team": "Bournemouth",
-                "teamLogo": "https://media.api-sports.io/football/teams/35.png",
                 "value": 5
             }
         ],
@@ -2694,7 +2813,7 @@ const siteData = {
                 "photo": "https://media.api-sports.io/football/players/1496.png",
                 "team": "Barcelona",
                 "teamLogo": "https://media.api-sports.io/football/teams/529.png",
-                "value": 15
+                "value": 18
             },
             {
                 "rank": 2,
@@ -2718,7 +2837,7 @@ const siteData = {
                 "photo": "https://media.api-sports.io/football/players/386828.png",
                 "team": "Barcelona",
                 "teamLogo": "https://media.api-sports.io/football/teams/529.png",
-                "value": 10
+                "value": 11
             },
             {
                 "rank": 5,
@@ -2776,7 +2895,7 @@ const siteData = {
                 "photo": "https://media.api-sports.io/football/players/249.png",
                 "team": "AS Roma",
                 "teamLogo": "https://media.api-sports.io/football/teams/497.png",
-                "value": 12
+                "value": 13
             },
             {
                 "rank": 2,
@@ -2812,6 +2931,14 @@ const siteData = {
             },
             {
                 "rank": 6,
+                "name": "T. Douvikas",
+                "photo": "https://media.api-sports.io/football/players/26845.png",
+                "team": "Como",
+                "teamLogo": "https://media.api-sports.io/football/teams/895.png",
+                "value": 7
+            },
+            {
+                "rank": 7,
                 "name": "T. Noslin",
                 "photo": "https://media.api-sports.io/football/players/133729.png",
                 "team": "Lazio",
@@ -2819,7 +2946,7 @@ const siteData = {
                 "value": 6
             },
             {
-                "rank": 7,
+                "rank": 8,
                 "name": "F. Esposito",
                 "photo": "https://media.api-sports.io/football/players/345808.png",
                 "team": "Inter",
@@ -2827,7 +2954,7 @@ const siteData = {
                 "value": 6
             },
             {
-                "rank": 8,
+                "rank": 9,
                 "name": "M. Osmajić",
                 "photo": "https://media.api-sports.io/football/players/66761.png",
                 "team": "Genoa",
@@ -2835,25 +2962,25 @@ const siteData = {
                 "value": 6
             },
             {
-                "rank": 9,
+                "rank": 10,
                 "name": "A. Cissè",
                 "photo": "https://media.api-sports.io/football/players/359100.png",
                 "team": "AC Milan",
                 "teamLogo": "https://media.api-sports.io/football/teams/489.png",
                 "value": 6
-            },
-            {
-                "rank": 10,
-                "name": "A. Rabiot",
-                "photo": "https://media.api-sports.io/football/players/272.png",
-                "team": "AC Milan",
-                "teamLogo": "https://media.api-sports.io/football/teams/489.png",
-                "value": 5
             }
         ],
         "Ligue 1": [
             {
                 "rank": 1,
+                "name": "A. Gouiri",
+                "photo": "https://media.api-sports.io/football/players/85041.png",
+                "team": "Marseille",
+                "teamLogo": "https://media.api-sports.io/football/teams/81.png",
+                "value": 9
+            },
+            {
+                "rank": 2,
                 "name": "E. Wahi",
                 "photo": "https://media.api-sports.io/football/players/162707.png",
                 "team": "Nice",
@@ -2861,7 +2988,7 @@ const siteData = {
                 "value": 9
             },
             {
-                "rank": 2,
+                "rank": 3,
                 "name": "L. Sinayoko",
                 "photo": "https://media.api-sports.io/football/players/90617.png",
                 "team": "Paris FC",
@@ -2869,20 +2996,12 @@ const siteData = {
                 "value": 9
             },
             {
-                "rank": 3,
-                "name": "A. Gouiri",
-                "photo": "https://media.api-sports.io/football/players/85041.png",
-                "team": "Marseille",
-                "teamLogo": "https://media.api-sports.io/football/teams/81.png",
-                "value": 8
-            },
-            {
                 "rank": 4,
                 "name": "E. Lepaul",
                 "photo": "https://media.api-sports.io/football/players/163004.png",
                 "team": "Rennes",
                 "teamLogo": "https://media.api-sports.io/football/teams/94.png",
-                "value": 7
+                "value": 9
             },
             {
                 "rank": 5,
@@ -2918,18 +3037,18 @@ const siteData = {
             },
             {
                 "rank": 9,
+                "name": "C. Tengstedt",
+                "photo": "https://media.api-sports.io/football/players/162703.png",
+                "team": "Toulouse",
+                "teamLogo": "https://media.api-sports.io/football/teams/96.png",
+                "value": 6
+            },
+            {
+                "rank": 10,
                 "name": "Ferran Torres",
                 "photo": "https://media.api-sports.io/football/players/931.png",
                 "team": "Paris Saint Germain",
                 "teamLogo": "https://media.api-sports.io/football/teams/85.png",
-                "value": 5
-            },
-            {
-                "rank": 10,
-                "name": "L. Ajorque",
-                "photo": "https://media.api-sports.io/football/players/22264.png",
-                "team": "Stade Brestois 29",
-                "teamLogo": "https://media.api-sports.io/football/teams/106.png",
                 "value": 5
             }
         ],
@@ -2948,7 +3067,7 @@ const siteData = {
                 "photo": "https://media.api-sports.io/football/players/794.png",
                 "team": "Bayer Leverkusen",
                 "teamLogo": "https://media.api-sports.io/football/teams/168.png",
-                "value": 9
+                "value": 10
             },
             {
                 "rank": 3,
@@ -2992,27 +3111,27 @@ const siteData = {
             },
             {
                 "rank": 8,
+                "name": "I. Matanović",
+                "photo": "https://media.api-sports.io/football/players/202696.png",
+                "team": "SC Freiburg",
+                "teamLogo": "https://media.api-sports.io/football/teams/160.png",
+                "value": 6
+            },
+            {
+                "rank": 9,
+                "name": "F. Nmecha",
+                "photo": "https://media.api-sports.io/football/players/637.png",
+                "team": "Borussia Dortmund",
+                "teamLogo": "https://media.api-sports.io/football/teams/165.png",
+                "value": 6
+            },
+            {
+                "rank": 10,
                 "name": "Rômulo",
                 "photo": "https://media.api-sports.io/football/players/326102.png",
                 "team": "RB Leipzig",
                 "teamLogo": "https://media.api-sports.io/football/teams/173.png",
                 "value": 6
-            },
-            {
-                "rank": 9,
-                "name": "C. Nkunku",
-                "photo": "https://media.api-sports.io/football/players/269.png",
-                "team": "RB Leipzig",
-                "teamLogo": "https://media.api-sports.io/football/teams/173.png",
-                "value": 5
-            },
-            {
-                "rank": 10,
-                "name": "E. Demirović",
-                "photo": "https://media.api-sports.io/football/players/46930.png",
-                "team": "VfB Stuttgart",
-                "teamLogo": "https://media.api-sports.io/football/teams/172.png",
-                "value": 5
             }
         ],
         "Liga 1 (Indonesia)": [
@@ -3030,6 +3149,22 @@ const siteData = {
         "Premier League": [
             {
                 "rank": 1,
+                "name": "Evanilson",
+                "photo": "https://media.api-sports.io/football/players/152856.png",
+                "team": "Bournemouth",
+                "teamLogo": "https://media.api-sports.io/football/teams/35.png",
+                "value": 5
+            },
+            {
+                "rank": 2,
+                "name": "F. Wirtz",
+                "photo": "https://media.api-sports.io/football/players/203224.png",
+                "team": "Liverpool",
+                "teamLogo": "https://media.api-sports.io/football/teams/40.png",
+                "value": 5
+            },
+            {
+                "rank": 3,
                 "name": "D. Rice",
                 "photo": "https://media.api-sports.io/football/players/2937.png",
                 "team": "Arsenal",
@@ -3037,27 +3172,11 @@ const siteData = {
                 "value": 5
             },
             {
-                "rank": 2,
-                "name": "Evanilson",
-                "photo": "https://media.api-sports.io/football/players/152856.png",
-                "team": "Bournemouth",
-                "teamLogo": "https://media.api-sports.io/football/teams/35.png",
-                "value": 4
-            },
-            {
-                "rank": 3,
+                "rank": 4,
                 "name": "P. Groß",
                 "photo": "https://media.api-sports.io/football/players/18970.png",
                 "team": "Brighton",
                 "teamLogo": "https://media.api-sports.io/football/teams/51.png",
-                "value": 4
-            },
-            {
-                "rank": 4,
-                "name": "F. Wirtz",
-                "photo": "https://media.api-sports.io/football/players/203224.png",
-                "team": "Liverpool",
-                "teamLogo": "https://media.api-sports.io/football/teams/40.png",
                 "value": 4
             },
             {
@@ -3078,6 +3197,14 @@ const siteData = {
             },
             {
                 "rank": 7,
+                "name": "J. Gvardiol",
+                "photo": "https://media.api-sports.io/football/players/129033.png",
+                "team": "Manchester City",
+                "teamLogo": "https://media.api-sports.io/football/teams/50.png",
+                "value": 4
+            },
+            {
+                "rank": 8,
                 "name": "J. Anthony",
                 "photo": "https://media.api-sports.io/football/players/196855.png",
                 "team": "Brentford",
@@ -3085,7 +3212,7 @@ const siteData = {
                 "value": 4
             },
             {
-                "rank": 8,
+                "rank": 9,
                 "name": "B. Barcola",
                 "photo": "https://media.api-sports.io/football/players/161904.png",
                 "team": "Liverpool",
@@ -3093,19 +3220,11 @@ const siteData = {
                 "value": 4
             },
             {
-                "rank": 9,
+                "rank": 10,
                 "name": "João Pedro",
                 "photo": "https://media.api-sports.io/football/players/10329.png",
                 "team": "Chelsea",
                 "teamLogo": "https://media.api-sports.io/football/teams/49.png",
-                "value": 3
-            },
-            {
-                "rank": 10,
-                "name": "M. Belloumi",
-                "photo": "https://media.api-sports.io/football/players/299923.png",
-                "team": "Hull City",
-                "teamLogo": "https://media.api-sports.io/football/teams/64.png",
                 "value": 3
             }
         ],
@@ -3116,7 +3235,7 @@ const siteData = {
                 "photo": "https://media.api-sports.io/football/players/386828.png",
                 "team": "Barcelona",
                 "teamLogo": "https://media.api-sports.io/football/teams/529.png",
-                "value": 9
+                "value": 11
             },
             {
                 "rank": 2,
@@ -3152,6 +3271,14 @@ const siteData = {
             },
             {
                 "rank": 6,
+                "name": "A. Gordon",
+                "photo": "https://media.api-sports.io/football/players/138787.png",
+                "team": "Barcelona",
+                "teamLogo": "https://media.api-sports.io/football/teams/529.png",
+                "value": 5
+            },
+            {
+                "rank": 7,
                 "name": "Álex Baena",
                 "photo": "https://media.api-sports.io/football/players/182219.png",
                 "team": "Atletico Madrid",
@@ -3159,7 +3286,7 @@ const siteData = {
                 "value": 4
             },
             {
-                "rank": 7,
+                "rank": 8,
                 "name": "J. Bellingham",
                 "photo": "https://media.api-sports.io/football/players/129718.png",
                 "team": "Real Madrid",
@@ -3167,7 +3294,7 @@ const siteData = {
                 "value": 4
             },
             {
-                "rank": 8,
+                "rank": 9,
                 "name": "Álex Berenguer",
                 "photo": "https://media.api-sports.io/football/players/30510.png",
                 "team": "Athletic Club",
@@ -3175,19 +3302,11 @@ const siteData = {
                 "value": 4
             },
             {
-                "rank": 9,
+                "rank": 10,
                 "name": "A. Güler",
                 "photo": "https://media.api-sports.io/football/players/291964.png",
                 "team": "Real Madrid",
                 "teamLogo": "https://media.api-sports.io/football/teams/541.png",
-                "value": 4
-            },
-            {
-                "rank": 10,
-                "name": "Angel Pérez",
-                "photo": "https://media.api-sports.io/football/players/331369.png",
-                "team": "Alaves",
-                "teamLogo": "https://media.api-sports.io/football/teams/542.png",
                 "value": 4
             }
         ],
@@ -3242,6 +3361,14 @@ const siteData = {
             },
             {
                 "rank": 7,
+                "name": "N. Paz",
+                "photo": "https://media.api-sports.io/football/players/350037.png",
+                "team": "Como",
+                "teamLogo": "https://media.api-sports.io/football/teams/895.png",
+                "value": 4
+            },
+            {
+                "rank": 8,
                 "name": "Diego Moreira",
                 "photo": "https://media.api-sports.io/football/players/335056.png",
                 "team": "AC Milan",
@@ -3249,7 +3376,7 @@ const siteData = {
                 "value": 4
             },
             {
-                "rank": 8,
+                "rank": 9,
                 "name": "G. Kvernadze",
                 "photo": "https://media.api-sports.io/football/players/311251.png",
                 "team": "Frosinone",
@@ -3257,17 +3384,9 @@ const siteData = {
                 "value": 4
             },
             {
-                "rank": 9,
+                "rank": 10,
                 "name": "R. Schmid",
                 "photo": "https://media.api-sports.io/football/players/7562.png",
-                "team": "Frosinone",
-                "teamLogo": "https://media.api-sports.io/football/teams/512.png",
-                "value": 4
-            },
-            {
-                "rank": 10,
-                "name": "F. Ghedjemis",
-                "photo": "https://media.api-sports.io/football/players/334915.png",
                 "team": "Frosinone",
                 "teamLogo": "https://media.api-sports.io/football/teams/512.png",
                 "value": 4
@@ -3374,19 +3493,19 @@ const siteData = {
             },
             {
                 "rank": 3,
+                "name": "F. Rieder",
+                "photo": "https://media.api-sports.io/football/players/163032.png",
+                "team": "FC Augsburg",
+                "teamLogo": "https://media.api-sports.io/football/teams/170.png",
+                "value": 6
+            },
+            {
+                "rank": 4,
                 "name": "M. Grüll",
                 "photo": "https://media.api-sports.io/football/players/7073.png",
                 "team": "Werder Bremen",
                 "teamLogo": "https://media.api-sports.io/football/teams/162.png",
                 "value": 6
-            },
-            {
-                "rank": 4,
-                "name": "F. Rieder",
-                "photo": "https://media.api-sports.io/football/players/163032.png",
-                "team": "FC Augsburg",
-                "teamLogo": "https://media.api-sports.io/football/teams/170.png",
-                "value": 5
             },
             {
                 "rank": 5,
@@ -3398,6 +3517,14 @@ const siteData = {
             },
             {
                 "rank": 6,
+                "name": "T. Gomis",
+                "photo": "https://media.api-sports.io/football/players/383665.png",
+                "team": "RB Leipzig",
+                "teamLogo": "https://media.api-sports.io/football/teams/173.png",
+                "value": 4
+            },
+            {
+                "rank": 7,
                 "name": "S. Becker",
                 "photo": "https://media.api-sports.io/football/players/37938.png",
                 "team": "FSV Mainz 05",
@@ -3405,15 +3532,15 @@ const siteData = {
                 "value": 4
             },
             {
-                "rank": 7,
-                "name": "A. Grønbæk",
-                "photo": "https://media.api-sports.io/football/players/263177.png",
-                "team": "Hamburger SV",
-                "teamLogo": "https://media.api-sports.io/football/teams/175.png",
+                "rank": 8,
+                "name": "D. Scherhant",
+                "photo": "https://media.api-sports.io/football/players/286710.png",
+                "team": "SC Freiburg",
+                "teamLogo": "https://media.api-sports.io/football/teams/160.png",
                 "value": 4
             },
             {
-                "rank": 8,
+                "rank": 9,
                 "name": "Miguel Gutiérrez",
                 "photo": "https://media.api-sports.io/football/players/162032.png",
                 "team": "Bayer Leverkusen",
@@ -3421,20 +3548,12 @@ const siteData = {
                 "value": 4
             },
             {
-                "rank": 9,
-                "name": "M. Olise",
-                "photo": "https://media.api-sports.io/football/players/19617.png",
-                "team": "Bayern München",
-                "teamLogo": "https://media.api-sports.io/football/teams/157.png",
-                "value": 3
-            },
-            {
                 "rank": 10,
-                "name": "C. Nkunku",
-                "photo": "https://media.api-sports.io/football/players/269.png",
-                "team": "RB Leipzig",
-                "teamLogo": "https://media.api-sports.io/football/teams/173.png",
-                "value": 3
+                "name": "A. Grønbæk",
+                "photo": "https://media.api-sports.io/football/players/263177.png",
+                "team": "Hamburger SV",
+                "teamLogo": "https://media.api-sports.io/football/teams/175.png",
+                "value": 4
             }
         ]
     },
@@ -7328,12 +7447,6 @@ const siteData = {
                 "player": "J. Liteta",
                 "photo": "https://media.api-sports.io/football/players/417892.png",
                 "reason": "Knee Injury",
-                "since": "2026-11-30"
-            },
-            {
-                "player": "M. Adopo",
-                "photo": "https://media.api-sports.io/football/players/30505.png",
-                "reason": "Muscle Injury",
                 "since": "2026-11-30"
             }
         ],
