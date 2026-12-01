@@ -1,7 +1,7 @@
 /* =========================================================
    BOLAKILAS — DATA HARIAN
    File ini di-generate OTOMATIS oleh fetch-schedule.js (sumber data:
-   API-Football v3) pada 2026-11-30T23:49:58.461Z.
+   API-Football v3) pada 2026-12-01T13:17:47.561Z.
 
    Field hasil fetch (matches, standings, history, upcoming) akan
    TERTIMPA tiap kali script dijalankan ulang — jangan diedit manual.
@@ -74,13 +74,13 @@ const siteData = {
             "home": {
                 "results": [
                     "L",
-                    "L",
                     "W",
                     "D",
-                    "W"
+                    "W",
+                    "D"
                 ],
-                "cleanSheets": 5,
-                "failedToScore": 2,
+                "cleanSheets": 6,
+                "failedToScore": 3,
                 "goalsFor": 14,
                 "goalsAgainst": 14,
                 "winStreak": 1,
@@ -1939,7 +1939,7 @@ const siteData = {
             }
         ]
     },
-    "standingsUpdated": "01/12/2026 06:49 WIB",
+    "standingsUpdated": "01/12/2026 20:17 WIB",
     "topScorers": {
         "Premier League": [
             {
@@ -2132,19 +2132,19 @@ const siteData = {
             },
             {
                 "rank": 4,
+                "name": "N. Krstović",
+                "photo": "https://media.api-sports.io/football/players/66817.png",
+                "team": "Atalanta",
+                "teamLogo": "https://media.api-sports.io/football/teams/499.png",
+                "value": 8
+            },
+            {
+                "rank": 5,
                 "name": "A. Raimondo",
                 "photo": "https://media.api-sports.io/football/players/314254.png",
                 "team": "Frosinone",
                 "teamLogo": "https://media.api-sports.io/football/teams/512.png",
                 "value": 8
-            },
-            {
-                "rank": 5,
-                "name": "N. Krstović",
-                "photo": "https://media.api-sports.io/football/players/66817.png",
-                "team": "Atalanta",
-                "teamLogo": "https://media.api-sports.io/football/teams/499.png",
-                "value": 7
             },
             {
                 "rank": 6,
@@ -2156,6 +2156,14 @@ const siteData = {
             },
             {
                 "rank": 7,
+                "name": "A. Rabiot",
+                "photo": "https://media.api-sports.io/football/players/272.png",
+                "team": "AC Milan",
+                "teamLogo": "https://media.api-sports.io/football/teams/489.png",
+                "value": 6
+            },
+            {
+                "rank": 8,
                 "name": "T. Noslin",
                 "photo": "https://media.api-sports.io/football/players/133729.png",
                 "team": "Lazio",
@@ -2163,7 +2171,7 @@ const siteData = {
                 "value": 6
             },
             {
-                "rank": 8,
+                "rank": 9,
                 "name": "F. Esposito",
                 "photo": "https://media.api-sports.io/football/players/345808.png",
                 "team": "Inter",
@@ -2171,19 +2179,11 @@ const siteData = {
                 "value": 6
             },
             {
-                "rank": 9,
+                "rank": 10,
                 "name": "M. Osmajić",
                 "photo": "https://media.api-sports.io/football/players/66761.png",
                 "team": "Genoa",
                 "teamLogo": "https://media.api-sports.io/football/teams/495.png",
-                "value": 6
-            },
-            {
-                "rank": 10,
-                "name": "A. Cissè",
-                "photo": "https://media.api-sports.io/football/players/359100.png",
-                "team": "AC Milan",
-                "teamLogo": "https://media.api-sports.io/football/teams/489.png",
                 "value": 6
             }
         ],
@@ -2538,19 +2538,19 @@ const siteData = {
             },
             {
                 "rank": 2,
+                "name": "N. Zalewski",
+                "photo": "https://media.api-sports.io/football/players/203474.png",
+                "team": "Atalanta",
+                "teamLogo": "https://media.api-sports.io/football/teams/499.png",
+                "value": 7
+            },
+            {
+                "rank": 3,
                 "name": "A. Rabiot",
                 "photo": "https://media.api-sports.io/football/players/272.png",
                 "team": "AC Milan",
                 "teamLogo": "https://media.api-sports.io/football/teams/489.png",
                 "value": 6
-            },
-            {
-                "rank": 3,
-                "name": "N. Zalewski",
-                "photo": "https://media.api-sports.io/football/players/203474.png",
-                "team": "Atalanta",
-                "teamLogo": "https://media.api-sports.io/football/teams/499.png",
-                "value": 5
             },
             {
                 "rank": 4,
@@ -3017,8 +3017,8 @@ const siteData = {
             {
                 "player": "N. Mazraoui",
                 "photo": "https://media.api-sports.io/football/players/545.png",
-                "reason": "Injury",
-                "since": "2026-10-10"
+                "reason": "Illness",
+                "since": "2026-12-02"
             },
             {
                 "player": "A. Heaven",
@@ -3405,7 +3405,7 @@ const siteData = {
             {
                 "player": "M. Wieffer",
                 "photo": "https://media.api-sports.io/football/players/92993.png",
-                "reason": "Injury",
+                "reason": "Ankle Injury",
                 "since": "2026-12-02"
             },
             {
@@ -3714,7 +3714,7 @@ const siteData = {
                 "player": "Savio",
                 "photo": "https://media.api-sports.io/football/players/266657.png",
                 "reason": "Muscle Injury",
-                "since": "2026-11-29"
+                "since": "2026-12-03"
             },
             {
                 "player": "M. Kudus",
@@ -3768,19 +3768,19 @@ const siteData = {
                 "player": "T. Adarabioyo",
                 "photo": "https://media.api-sports.io/football/players/19145.png",
                 "reason": "Calf Injury",
-                "since": "2026-11-29"
+                "since": "2026-12-03"
             },
             {
                 "player": "X. Simons",
                 "photo": "https://media.api-sports.io/football/players/162016.png",
-                "reason": "Knee Injury",
-                "since": "2026-11-29"
+                "reason": "Knee Injury - ACL",
+                "since": "2026-12-03"
             },
             {
                 "player": "L. Bergvall",
                 "photo": "https://media.api-sports.io/football/players/347316.png",
                 "reason": "Illness",
-                "since": "2026-11-29"
+                "since": "2026-12-03"
             },
             {
                 "player": "W. Odobert",
@@ -3792,13 +3792,13 @@ const siteData = {
                 "player": "M. Mudryk",
                 "photo": "https://media.api-sports.io/football/players/63577.png",
                 "reason": "Ankle Injury",
-                "since": "2026-11-29"
+                "since": "2026-12-03"
             },
             {
                 "player": "M. Tel",
                 "photo": "https://media.api-sports.io/football/players/270510.png",
                 "reason": "Achilles Tendon Injury",
-                "since": "2026-11-29"
+                "since": "2026-12-03"
             },
             {
                 "player": "M. Dubravka",
@@ -3879,8 +3879,8 @@ const siteData = {
             {
                 "player": "A. Milambo",
                 "photo": "https://media.api-sports.io/football/players/319517.png",
-                "reason": "Knee Injury",
-                "since": "2026-12-02"
+                "reason": "Contusion",
+                "since": "2026-11-08"
             },
             {
                 "player": "S. van den Berg",
@@ -4243,8 +4243,8 @@ const siteData = {
             {
                 "player": "J. Andersen",
                 "photo": "https://media.api-sports.io/football/players/2729.png",
-                "reason": "Inactive",
-                "since": "2026-11-29"
+                "reason": "Injury",
+                "since": "2026-12-03"
             },
             {
                 "player": "T. Cairney",
@@ -4286,19 +4286,19 @@ const siteData = {
                 "player": "B. Lecomte",
                 "photo": "https://media.api-sports.io/football/players/21566.png",
                 "reason": "Achilles Tendon Injury",
-                "since": "2026-11-29"
+                "since": "2026-12-03"
             },
             {
                 "player": "E. Smith Rowe",
                 "photo": "https://media.api-sports.io/football/players/1161.png",
                 "reason": "Injury",
-                "since": "2026-11-29"
+                "since": "2026-12-03"
             },
             {
                 "player": "O. Bobb",
                 "photo": "https://media.api-sports.io/football/players/278133.png",
-                "reason": "Injury",
-                "since": "2026-11-29"
+                "reason": "Groin Injury",
+                "since": "2026-12-03"
             }
         ],
         "crystal-palace": [
@@ -4317,8 +4317,8 @@ const siteData = {
             {
                 "player": "A. Disasi",
                 "photo": "https://media.api-sports.io/football/players/21998.png",
-                "reason": "Red Card",
-                "since": "2026-10-18"
+                "reason": "Loan Agreement",
+                "since": "2026-12-02"
             },
             {
                 "player": "D. Henderson",
@@ -4440,7 +4440,7 @@ const siteData = {
                 "player": "C. Yirenkyi",
                 "photo": "https://media.api-sports.io/football/players/475575.png",
                 "reason": "Injury",
-                "since": "2026-12-01"
+                "since": "2026-11-21"
             }
         ],
         "valencia": [
@@ -29272,102 +29272,12 @@ const siteData = {
                 }
             },
             {
-                "league": "Liga MX",
-                "date": "2026-12-03",
-                "time": "04:00",
-                "home": "Toluca",
-                "away": "Cruz Azul",
-                "stadium": "",
-                "round": "Apertura - Semi-finals",
-                "statusCode": "NS",
-                "homeLogo": "https://media.api-sports.io/football/teams/2281.png",
-                "awayLogo": "https://media.api-sports.io/football/teams/2295.png",
-                "prediction": "2 - 3",
-                "odds": {
-                    "home": 10,
-                    "draw": 45,
-                    "away": 45
-                },
-                "advice": "Double chance : draw or Cruz Azul",
-                "comparison": {
-                    "form": {
-                        "home": 44,
-                        "away": 56
-                    },
-                    "att": {
-                        "home": 48,
-                        "away": 52
-                    },
-                    "def": {
-                        "home": 50,
-                        "away": 50
-                    },
-                    "poisson": {
-                        "home": 56,
-                        "away": 44
-                    },
-                    "h2h": {
-                        "home": 25,
-                        "away": 75
-                    },
-                    "goals": {
-                        "home": 41,
-                        "away": 59
-                    }
-                }
-            },
-            {
-                "league": "Liga MX",
-                "date": "2026-12-03",
-                "time": "04:00",
-                "home": "Monterrey",
-                "away": "Guadalajara Chivas",
-                "stadium": "Estadio BBVA",
-                "round": "Apertura - Semi-finals",
-                "statusCode": "NS",
-                "homeLogo": "https://media.api-sports.io/football/teams/2282.png",
-                "awayLogo": "https://media.api-sports.io/football/teams/2278.png",
-                "prediction": "1 - 2",
-                "odds": {
-                    "home": 10,
-                    "draw": 45,
-                    "away": 45
-                },
-                "advice": "Double chance : draw or Guadalajara Chivas",
-                "comparison": {
-                    "form": {
-                        "home": 50,
-                        "away": 50
-                    },
-                    "att": {
-                        "home": 31,
-                        "away": 69
-                    },
-                    "def": {
-                        "home": 60,
-                        "away": 40
-                    },
-                    "poisson": {
-                        "home": 47,
-                        "away": 53
-                    },
-                    "h2h": {
-                        "home": 29,
-                        "away": 71
-                    },
-                    "goals": {
-                        "home": 44,
-                        "away": 56
-                    }
-                }
-            },
-            {
                 "league": "MLS",
                 "date": "2026-12-03",
                 "time": "07:00",
                 "home": "New England Revolution",
                 "away": "Philadelphia Union",
-                "stadium": "Gillette Stadium",
+                "stadium": "Boston Stadium",
                 "round": "Round of 16",
                 "statusCode": "NS",
                 "homeLogo": "https://media.api-sports.io/football/teams/1609.png",
@@ -29412,7 +29322,7 @@ const siteData = {
                 "time": "08:30",
                 "home": "St. Louis City",
                 "away": "Los Angeles FC",
-                "stadium": "CITYPARK",
+                "stadium": "Citypark",
                 "round": "Round of 16",
                 "statusCode": "NS",
                 "homeLogo": "https://media.api-sports.io/football/teams/20787.png",
@@ -29452,12 +29362,57 @@ const siteData = {
                 }
             },
             {
+                "league": "Liga MX",
+                "date": "2026-12-03",
+                "time": "09:00",
+                "home": "Toluca",
+                "away": "Cruz Azul",
+                "stadium": "Estadio Nemesio Diez",
+                "round": "Apertura - Semi-finals",
+                "statusCode": "NS",
+                "homeLogo": "https://media.api-sports.io/football/teams/2281.png",
+                "awayLogo": "https://media.api-sports.io/football/teams/2295.png",
+                "prediction": "2 - 3",
+                "odds": {
+                    "home": 10,
+                    "draw": 45,
+                    "away": 45
+                },
+                "advice": "Double chance : draw or Cruz Azul",
+                "comparison": {
+                    "form": {
+                        "home": 44,
+                        "away": 56
+                    },
+                    "att": {
+                        "home": 48,
+                        "away": 52
+                    },
+                    "def": {
+                        "home": 50,
+                        "away": 50
+                    },
+                    "poisson": {
+                        "home": 56,
+                        "away": 44
+                    },
+                    "h2h": {
+                        "home": 25,
+                        "away": 75
+                    },
+                    "goals": {
+                        "home": 41,
+                        "away": 59
+                    }
+                }
+            },
+            {
                 "league": "MLS",
                 "date": "2026-12-03",
                 "time": "10:00",
                 "home": "San Jose Earthquakes",
                 "away": "Houston Dynamo",
-                "stadium": "PayPal Park",
+                "stadium": "Avaya Stadium",
                 "round": "Round of 16",
                 "statusCode": "NS",
                 "homeLogo": "https://media.api-sports.io/football/teams/1596.png",
