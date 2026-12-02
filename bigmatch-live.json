@@ -3,7 +3,7 @@
   "home": "Espanyol",
   "away": "Getafe",
   "statusCode": "FT",
-  "updatedAt": "01/12/2026 17:08 WIB",
+  "updatedAt": "02/12/2026 14:58 WIB",
   "statistics": {
     "home": {
       "possession": 70,
@@ -45,13 +45,13 @@
           "number": 1,
           "name": "Ángel Fortuño",
           "position": "Kiper",
-          "rating": "7.0"
+          "rating": "7.1"
         },
         {
           "number": 36,
           "name": "Alejandro Santiago Vargas",
           "position": "Bek",
-          "rating": "6.3"
+          "rating": "6.1"
         },
         {
           "number": 23,
@@ -63,7 +63,7 @@
           "number": 6,
           "name": "L. Cabrera",
           "position": "Bek",
-          "rating": "6.7"
+          "rating": "6.6"
         },
         {
           "number": 3,
@@ -75,37 +75,37 @@
           "number": 15,
           "name": "Bryan Zaragoza",
           "position": "Bek",
-          "rating": "6.4"
+          "rating": "6.2"
         },
         {
           "number": 26,
           "name": "Rafel Bauzà",
           "position": "Gelandang",
-          "rating": "6.6"
+          "rating": "7.0"
         },
         {
           "number": 10,
           "name": "Pol Lozano",
           "position": "Gelandang",
-          "rating": "7.1"
+          "rating": "6.7"
         },
         {
           "number": 21,
           "name": "Roger Hinojo",
           "position": "Gelandang",
-          "rating": "6.4"
+          "rating": "6.8"
         },
         {
           "number": 9,
           "name": "Roberto Fernández",
           "position": "Penyerang",
-          "rating": "6.2"
+          "rating": "6.3"
         },
         {
           "number": 7,
           "name": "Javi Puado",
           "position": "Penyerang",
-          "rating": "6.1"
+          "rating": "6.4"
         }
       ],
       "substitutes": [
@@ -191,7 +191,7 @@
           "number": 13,
           "name": "David Soria",
           "position": "Kiper",
-          "rating": "7.3"
+          "rating": "7.2"
         },
         {
           "number": 21,
@@ -215,7 +215,7 @@
           "number": 24,
           "name": "Z. Romero",
           "position": "Bek",
-          "rating": "6.5"
+          "rating": "6.3"
         },
         {
           "number": 22,
@@ -233,13 +233,13 @@
           "number": 23,
           "name": "O. Mangala",
           "position": "Gelandang",
-          "rating": "6.3"
+          "rating": "5.9"
         },
         {
           "number": 6,
           "name": "Mario Martín",
           "position": "Gelandang",
-          "rating": "6.1"
+          "rating": "6.5"
         },
         {
           "number": 19,
