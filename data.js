@@ -1,7 +1,7 @@
 /* =========================================================
    BOLAKILAS — DATA HARIAN
    File ini di-generate OTOMATIS oleh fetch-schedule.js (sumber data:
-   API-Football v3) pada 2026-12-05T00:24:36.492Z.
+   API-Football v3) pada 2026-12-05T08:39:04.314Z.
 
    Field hasil fetch (matches, standings, history, upcoming) akan
    TERTIMPA tiap kali script dijalankan ulang — jangan diedit manual.
@@ -797,7 +797,10 @@ const siteData = {
             "away": "Arema FC",
             "stadium": "Gelora Bumi Kartini Stadium",
             "round": "Pekan 12",
-            "statusCode": "NS",
+            "statusCode": "1H",
+            "minuteDisplay": "9'",
+            "homeScore": 1,
+            "awayScore": 0,
             "homeLogo": "https://media.api-sports.io/football/teams/11132.png",
             "awayLogo": "https://media.api-sports.io/football/teams/2438.png",
             "prediction": "1 - 2",
@@ -832,7 +835,14 @@ const siteData = {
                     "home": 0,
                     "away": 100
                 }
-            }
+            },
+            "goals": [
+                {
+                    "minute": "4",
+                    "player": "V. Kalezic",
+                    "team": "home"
+                }
+            ]
         },
         {
             "league": "Super Lig",
@@ -1780,51 +1790,6 @@ const siteData = {
             }
         },
         {
-            "league": "Eredivisie",
-            "date": "2026-12-05",
-            "time": "22:30",
-            "home": "Willem II",
-            "away": "Feyenoord",
-            "stadium": "Koning Willem II Stadion",
-            "round": "Pekan 15",
-            "statusCode": "NS",
-            "homeLogo": "https://media.api-sports.io/football/teams/195.png",
-            "awayLogo": "https://media.api-sports.io/football/teams/209.png",
-            "prediction": "2 - 3",
-            "odds": {
-                "home": 34,
-                "draw": 50,
-                "away": 50
-            },
-            "advice": "Combo Winner : Feyenoord and +1.5 goals",
-            "comparison": {
-                "form": {
-                    "home": 40,
-                    "away": 60
-                },
-                "att": {
-                    "home": 33,
-                    "away": 67
-                },
-                "def": {
-                    "home": 39,
-                    "away": 61
-                },
-                "poisson": {
-                    "home": 14,
-                    "away": 86
-                },
-                "h2h": {
-                    "home": 15,
-                    "away": 85
-                },
-                "goals": {
-                    "home": 13,
-                    "away": 87
-                }
-            }
-        },
-        {
             "league": "Primeira Liga",
             "date": "2026-12-05",
             "time": "22:30",
@@ -1866,6 +1831,51 @@ const siteData = {
                 "goals": {
                     "home": 14,
                     "away": 86
+                }
+            }
+        },
+        {
+            "league": "Eredivisie",
+            "date": "2026-12-05",
+            "time": "22:30",
+            "home": "Willem II",
+            "away": "Feyenoord",
+            "stadium": "Koning Willem II Stadion",
+            "round": "Pekan 15",
+            "statusCode": "NS",
+            "homeLogo": "https://media.api-sports.io/football/teams/195.png",
+            "awayLogo": "https://media.api-sports.io/football/teams/209.png",
+            "prediction": "2 - 3",
+            "odds": {
+                "home": 34,
+                "draw": 50,
+                "away": 50
+            },
+            "advice": "Combo Winner : Feyenoord and +1.5 goals",
+            "comparison": {
+                "form": {
+                    "home": 40,
+                    "away": 60
+                },
+                "att": {
+                    "home": 33,
+                    "away": 67
+                },
+                "def": {
+                    "home": 39,
+                    "away": 61
+                },
+                "poisson": {
+                    "home": 14,
+                    "away": 86
+                },
+                "h2h": {
+                    "home": 15,
+                    "away": 85
+                },
+                "goals": {
+                    "home": 13,
+                    "away": 87
                 }
             }
         },
@@ -3278,7 +3288,7 @@ const siteData = {
             }
         ]
     },
-    "standingsUpdated": "05/12/2026 07:24 WIB",
+    "standingsUpdated": "05/12/2026 15:39 WIB",
     "topScorers": {
         "Premier League": [
             {
@@ -3413,6 +3423,14 @@ const siteData = {
             },
             {
                 "rank": 7,
+                "name": "Roberto Fernández",
+                "photo": "https://media.api-sports.io/football/players/312990.png",
+                "team": "Espanyol",
+                "teamLogo": "https://media.api-sports.io/football/teams/540.png",
+                "value": 8
+            },
+            {
+                "rank": 8,
                 "name": "Sergio Camello",
                 "photo": "https://media.api-sports.io/football/players/52.png",
                 "team": "Rayo Vallecano",
@@ -3420,7 +3438,7 @@ const siteData = {
                 "value": 7
             },
             {
-                "rank": 8,
+                "rank": 9,
                 "name": "Adrián Niño Heredia",
                 "photo": "https://media.api-sports.io/football/players/386850.png",
                 "team": "Malaga",
@@ -3428,20 +3446,12 @@ const siteData = {
                 "value": 7
             },
             {
-                "rank": 9,
-                "name": "Roberto Fernández",
-                "photo": "https://media.api-sports.io/football/players/312990.png",
-                "team": "Espanyol",
-                "teamLogo": "https://media.api-sports.io/football/teams/540.png",
-                "value": 7
-            },
-            {
                 "rank": 10,
-                "name": "Álex Baena",
-                "photo": "https://media.api-sports.io/football/players/182219.png",
-                "team": "Atletico Madrid",
-                "teamLogo": "https://media.api-sports.io/football/teams/530.png",
-                "value": 6
+                "name": "L. Boyé",
+                "photo": "https://media.api-sports.io/football/players/608.png",
+                "team": "Alaves",
+                "teamLogo": "https://media.api-sports.io/football/teams/542.png",
+                "value": 7
             }
         ],
         "Serie A": [
@@ -3561,6 +3571,14 @@ const siteData = {
             },
             {
                 "rank": 5,
+                "name": "Ferran Torres",
+                "photo": "https://media.api-sports.io/football/players/931.png",
+                "team": "Paris Saint Germain",
+                "teamLogo": "https://media.api-sports.io/football/teams/85.png",
+                "value": 6
+            },
+            {
+                "rank": 6,
                 "name": "A. Sima",
                 "photo": "https://media.api-sports.io/football/players/277191.png",
                 "team": "Lens",
@@ -3568,7 +3586,7 @@ const siteData = {
                 "value": 6
             },
             {
-                "rank": 6,
+                "rank": 7,
                 "name": "C. Archer",
                 "photo": "https://media.api-sports.io/football/players/137302.png",
                 "team": "Auxerre",
@@ -3576,7 +3594,7 @@ const siteData = {
                 "value": 6
             },
             {
-                "rank": 7,
+                "rank": 8,
                 "name": "L. Mafouta",
                 "photo": "https://media.api-sports.io/football/players/85558.png",
                 "team": "Le Mans",
@@ -3584,7 +3602,7 @@ const siteData = {
                 "value": 6
             },
             {
-                "rank": 8,
+                "rank": 9,
                 "name": "B. Dia",
                 "photo": "https://media.api-sports.io/football/players/22015.png",
                 "team": "Rennes",
@@ -3592,20 +3610,12 @@ const siteData = {
                 "value": 6
             },
             {
-                "rank": 9,
+                "rank": 10,
                 "name": "C. Tengstedt",
                 "photo": "https://media.api-sports.io/football/players/162703.png",
                 "team": "Toulouse",
                 "teamLogo": "https://media.api-sports.io/football/teams/96.png",
                 "value": 6
-            },
-            {
-                "rank": 10,
-                "name": "Ferran Torres",
-                "photo": "https://media.api-sports.io/football/players/931.png",
-                "team": "Paris Saint Germain",
-                "teamLogo": "https://media.api-sports.io/football/teams/85.png",
-                "value": 5
             }
         ],
         "Bundesliga": [
@@ -3627,6 +3637,14 @@ const siteData = {
             },
             {
                 "rank": 3,
+                "name": "M. Olise",
+                "photo": "https://media.api-sports.io/football/players/19617.png",
+                "team": "Bayern München",
+                "teamLogo": "https://media.api-sports.io/football/teams/157.png",
+                "value": 7
+            },
+            {
+                "rank": 4,
                 "name": "Y. Ebnoutalib",
                 "photo": "https://media.api-sports.io/football/players/409190.png",
                 "team": "Eintracht Frankfurt",
@@ -3634,7 +3652,7 @@ const siteData = {
                 "value": 7
             },
             {
-                "rank": 4,
+                "rank": 5,
                 "name": "P. Tietz",
                 "photo": "https://media.api-sports.io/football/players/26171.png",
                 "team": "FSV Mainz 05",
@@ -3642,20 +3660,12 @@ const siteData = {
                 "value": 7
             },
             {
-                "rank": 5,
+                "rank": 6,
                 "name": "M. Gregoritsch",
                 "photo": "https://media.api-sports.io/football/players/25297.png",
                 "team": "FC Augsburg",
                 "teamLogo": "https://media.api-sports.io/football/teams/170.png",
                 "value": 7
-            },
-            {
-                "rank": 6,
-                "name": "M. Olise",
-                "photo": "https://media.api-sports.io/football/players/19617.png",
-                "team": "Bayern München",
-                "teamLogo": "https://media.api-sports.io/football/teams/157.png",
-                "value": 6
             },
             {
                 "rank": 7,
@@ -3795,18 +3805,18 @@ const siteData = {
             },
             {
                 "rank": 2,
-                "name": "A. Güler",
-                "photo": "https://media.api-sports.io/football/players/291964.png",
-                "team": "Real Madrid",
-                "teamLogo": "https://media.api-sports.io/football/teams/541.png",
-                "value": 6
-            },
-            {
-                "rank": 3,
                 "name": "Javier Hernandez",
                 "photo": "https://media.api-sports.io/football/players/388495.png",
                 "team": "Espanyol",
                 "teamLogo": "https://media.api-sports.io/football/teams/540.png",
+                "value": 7
+            },
+            {
+                "rank": 3,
+                "name": "A. Güler",
+                "photo": "https://media.api-sports.io/football/players/291964.png",
+                "team": "Real Madrid",
+                "teamLogo": "https://media.api-sports.io/football/teams/541.png",
                 "value": 6
             },
             {
@@ -4023,10 +4033,10 @@ const siteData = {
             },
             {
                 "rank": 10,
-                "name": "S. Diop",
-                "photo": "https://media.api-sports.io/football/players/107.png",
-                "team": "Nice",
-                "teamLogo": "https://media.api-sports.io/football/teams/84.png",
+                "name": "M. Godts",
+                "photo": "https://media.api-sports.io/football/players/340153.png",
+                "team": "Paris Saint Germain",
+                "teamLogo": "https://media.api-sports.io/football/teams/85.png",
                 "value": 3
             }
         ],
@@ -4460,8 +4470,8 @@ const siteData = {
             {
                 "player": "N. Milenkovic",
                 "photo": "https://media.api-sports.io/football/players/2817.png",
-                "reason": "Illness",
-                "since": "2026-12-05"
+                "reason": "Knee Injury",
+                "since": "2026-10-11"
             },
             {
                 "player": "Igor Jesus",
@@ -4633,7 +4643,7 @@ const siteData = {
                 "player": "M. Fernandez-Pardo",
                 "photo": "https://media.api-sports.io/football/players/340077.png",
                 "reason": "Heel Injury",
-                "since": "2026-12-06"
+                "since": "2026-12-02"
             },
             {
                 "player": "L. Miley",
@@ -4958,12 +4968,6 @@ const siteData = {
                 "photo": "https://media.api-sports.io/football/players/162012.png",
                 "reason": "Muscle Injury",
                 "since": "2026-12-05"
-            },
-            {
-                "player": "B. Kamara",
-                "photo": "https://media.api-sports.io/football/players/1904.png",
-                "reason": "Knee Injury",
-                "since": "2026-12-05"
             }
         ],
         "chelsea": [
@@ -4977,7 +4981,7 @@ const siteData = {
                 "player": "A. Anselmino",
                 "photo": "https://media.api-sports.io/football/players/422780.png",
                 "reason": "Injury",
-                "since": "2026-10-31"
+                "since": "2026-12-05"
             },
             {
                 "player": "M. Caicedo",
@@ -5055,7 +5059,7 @@ const siteData = {
                 "player": "J. Gittens",
                 "photo": "https://media.api-sports.io/football/players/286894.png",
                 "reason": "Ankle Injury",
-                "since": "2026-12-05"
+                "since": "2026-12-02"
             }
         ],
         "manchester-city": [
@@ -5406,7 +5410,7 @@ const siteData = {
             {
                 "player": "J. Cabal",
                 "photo": "https://media.api-sports.io/football/players/125674.png",
-                "reason": "Groin Injury",
+                "reason": "Thigh Injury",
                 "since": "2026-12-06"
             },
             {
@@ -5544,6 +5548,18 @@ const siteData = {
                 "photo": "https://media.api-sports.io/football/players/2823.png",
                 "reason": "Groin Injury",
                 "since": "2026-10-31"
+            },
+            {
+                "player": "E. Palacios",
+                "photo": "https://media.api-sports.io/football/players/6002.png",
+                "reason": "Hamstring Injury",
+                "since": "2026-12-05"
+            },
+            {
+                "player": "D. Furlong",
+                "photo": "https://media.api-sports.io/football/players/19577.png",
+                "reason": "Knee Injury",
+                "since": "2026-12-05"
             }
         ],
         "sunderland": [
@@ -5954,7 +5970,7 @@ const siteData = {
             {
                 "player": "A. Dieng",
                 "photo": "https://media.api-sports.io/football/players/4458.png",
-                "reason": "Muscle Injury",
+                "reason": "Hamstring Injury",
                 "since": "2026-12-06"
             }
         ],
@@ -6122,14 +6138,14 @@ const siteData = {
             {
                 "player": "A. Gonzalez",
                 "photo": "https://media.api-sports.io/football/players/119213.png",
-                "reason": "Knee Injury",
-                "since": "2026-11-29"
+                "reason": "Knee Injury - ACL",
+                "since": "2026-12-07"
             },
             {
                 "player": "Marcao",
                 "photo": "https://media.api-sports.io/football/players/433.png",
                 "reason": "Muscle Injury",
-                "since": "2026-11-29"
+                "since": "2026-12-07"
             },
             {
                 "player": "K. Salas",
@@ -6189,7 +6205,7 @@ const siteData = {
                 "player": "M. Sierra",
                 "photo": "https://media.api-sports.io/football/players/438263.png",
                 "reason": "Shoulder Injury",
-                "since": "2026-11-29"
+                "since": "2026-12-07"
             },
             {
                 "player": "M. Bueno",
@@ -6207,7 +6223,7 @@ const siteData = {
                 "player": "J. A. Carmona",
                 "photo": "https://media.api-sports.io/football/players/195923.png",
                 "reason": "Broken Leg",
-                "since": "2026-11-29"
+                "since": "2026-12-07"
             }
         ],
         "rayo-vallecano": [
@@ -6356,12 +6372,6 @@ const siteData = {
                 "photo": "https://media.api-sports.io/football/players/443163.png",
                 "reason": "Muscle Injury",
                 "since": "2026-12-05"
-            },
-            {
-                "player": "Y. Zabiri",
-                "photo": "https://media.api-sports.io/football/players/457101.png",
-                "reason": "Ankle Injury",
-                "since": "2026-12-05"
             }
         ],
         "deportivo-la-coruna": [
@@ -6431,7 +6441,7 @@ const siteData = {
                 "player": "A. Boayar",
                 "photo": "https://media.api-sports.io/football/players/439293.png",
                 "reason": "Injury",
-                "since": "2026-12-06"
+                "since": "2026-11-28"
             },
             {
                 "player": "G. Diangana",
@@ -6449,7 +6459,7 @@ const siteData = {
                 "player": "Y. Santiago",
                 "photo": "https://media.api-sports.io/football/players/284415.png",
                 "reason": "Injury",
-                "since": "2026-12-06"
+                "since": "2026-11-28"
             },
             {
                 "player": "T. Lemar",
@@ -6591,7 +6601,7 @@ const siteData = {
                 "player": "P. Ratkov",
                 "photo": "https://media.api-sports.io/football/players/301763.png",
                 "reason": "Muscle Injury",
-                "since": "2026-12-05"
+                "since": "2026-11-27"
             },
             {
                 "player": "M. Sanchez",
@@ -6715,13 +6725,13 @@ const siteData = {
                 "player": "A. Ochoa",
                 "photo": "https://media.api-sports.io/football/players/444451.png",
                 "reason": "Knee Injury",
-                "since": "2026-11-28"
+                "since": "2026-12-07"
             },
             {
                 "player": "J. Lobete",
                 "photo": "https://media.api-sports.io/football/players/182602.png",
-                "reason": "Knee Injury",
-                "since": "2026-11-28"
+                "reason": "Knee Injury - ACL",
+                "since": "2026-12-07"
             },
             {
                 "player": "A. Aznou",
@@ -6732,8 +6742,8 @@ const siteData = {
             {
                 "player": "C. Dotor",
                 "photo": "https://media.api-sports.io/football/players/162034.png",
-                "reason": "Illness",
-                "since": "2026-09-13"
+                "reason": "Muscle Injury",
+                "since": "2026-12-07"
             },
             {
                 "player": "A. Pastor",
@@ -6787,7 +6797,7 @@ const siteData = {
                 "player": "R. Garrido Hierro",
                 "photo": "https://media.api-sports.io/football/players/551403.png",
                 "reason": "Hamstring Injury",
-                "since": "2026-11-28"
+                "since": "2026-12-07"
             },
             {
                 "player": "Juani",
@@ -7014,8 +7024,8 @@ const siteData = {
             {
                 "player": "O. Oskarsson",
                 "photo": "https://media.api-sports.io/football/players/61774.png",
-                "reason": "Injury",
-                "since": "2026-12-05"
+                "reason": "Red Card",
+                "since": "2026-10-11"
             },
             {
                 "player": "L. Beitia",
@@ -7156,8 +7166,8 @@ const siteData = {
             {
                 "player": "B. Iglesias",
                 "photo": "https://media.api-sports.io/football/players/47348.png",
-                "reason": "Injury",
-                "since": "2026-12-05"
+                "reason": "Calf Injury",
+                "since": "2026-11-21"
             },
             {
                 "player": "A. Febas",
@@ -7186,8 +7196,8 @@ const siteData = {
             {
                 "player": "I. Aspas",
                 "photo": "https://media.api-sports.io/football/players/47445.png",
-                "reason": "Injury",
-                "since": "2026-12-05"
+                "reason": "Muscle Injury",
+                "since": "2026-09-19"
             },
             {
                 "player": "M. Roman",
@@ -7229,7 +7239,7 @@ const siteData = {
                 "player": "H. Gonzalez",
                 "photo": "https://media.api-sports.io/football/players/161875.png",
                 "reason": "Muscle Injury",
-                "since": "2026-11-29"
+                "since": "2026-12-05"
             },
             {
                 "player": "Y. Lago",
@@ -7518,7 +7528,7 @@ const siteData = {
             {
                 "player": "A. Zanoli",
                 "photo": "https://media.api-sports.io/football/players/162907.png",
-                "reason": "Muscle Injury",
+                "reason": "Thigh Injury",
                 "since": "2026-12-06"
             },
             {
@@ -7626,15 +7636,9 @@ const siteData = {
                 "since": "2026-12-05"
             },
             {
-                "player": "M. Baturina",
-                "photo": "https://media.api-sports.io/football/players/295026.png",
-                "reason": "Injury",
-                "since": "2026-12-05"
-            },
-            {
                 "player": "L. Milla",
                 "photo": "https://media.api-sports.io/football/players/47085.png",
-                "reason": "Injury",
+                "reason": "Thigh Injury",
                 "since": "2026-12-05"
             }
         ],
@@ -7728,8 +7732,8 @@ const siteData = {
             {
                 "player": "E. Akinsanmiro",
                 "photo": "https://media.api-sports.io/football/players/408635.png",
-                "reason": "Muscle Injury",
-                "since": "2026-08-22"
+                "reason": "Injury",
+                "since": "2026-12-05"
             },
             {
                 "player": "L. Colombo",
@@ -7759,7 +7763,7 @@ const siteData = {
                 "player": "M. Folorunsho",
                 "photo": "https://media.api-sports.io/football/players/56851.png",
                 "reason": "Calf Injury",
-                "since": "2026-12-05"
+                "since": "2026-11-29"
             },
             {
                 "player": "G. Varela",
@@ -7801,7 +7805,7 @@ const siteData = {
                 "player": "Y. Maye",
                 "photo": "https://media.api-sports.io/football/players/436239.png",
                 "reason": "Muscle Injury",
-                "since": "2026-12-05"
+                "since": "2026-11-29"
             },
             {
                 "player": "E. Zeballos",
@@ -8916,8 +8920,8 @@ const siteData = {
             {
                 "player": "F. Anguissa",
                 "photo": "https://media.api-sports.io/football/players/3406.png",
-                "reason": "Injury",
-                "since": "2026-12-05"
+                "reason": "Groin Injury",
+                "since": "2026-10-10"
             },
             {
                 "player": "A. Meret",
@@ -9791,7 +9795,7 @@ const siteData = {
                 "player": "L. Seifert",
                 "photo": "https://media.api-sports.io/football/players/583807.png",
                 "reason": "Ankle Injury",
-                "since": "2026-12-06"
+                "since": "2026-11-28"
             },
             {
                 "player": "T. Zimmerschied",
@@ -10190,8 +10194,8 @@ const siteData = {
             {
                 "player": "N. Capaldo",
                 "photo": "https://media.api-sports.io/football/players/5973.png",
-                "reason": "Personal Reasons",
-                "since": "2026-12-05"
+                "reason": "Muscle Injury",
+                "since": "2026-11-06"
             },
             {
                 "player": "B. Nadir",
@@ -10406,8 +10410,8 @@ const siteData = {
             {
                 "player": "S. Baidoo",
                 "photo": "https://media.api-sports.io/football/players/322984.png",
-                "reason": "Knee Injury",
-                "since": "2026-09-18"
+                "reason": "Illness",
+                "since": "2026-12-05"
             },
             {
                 "player": "N. Celik",
@@ -10504,12 +10508,6 @@ const siteData = {
                 "photo": "https://media.api-sports.io/football/players/21568.png",
                 "reason": "Muscle Injury",
                 "since": "2026-11-28"
-            },
-            {
-                "player": "M. Mesloub",
-                "photo": "https://media.api-sports.io/football/players/660571.png",
-                "reason": "Injury",
-                "since": "2026-12-05"
             }
         ],
         "auxerre": [
@@ -11224,8 +11222,8 @@ const siteData = {
             {
                 "player": "T. Eyoum",
                 "photo": "https://media.api-sports.io/football/players/270515.png",
-                "reason": "Coach's decision",
-                "since": "2026-10-16"
+                "reason": "Coach's Decision",
+                "since": "2026-12-05"
             },
             {
                 "player": "W. Harhouz",
@@ -11242,8 +11240,8 @@ const siteData = {
             {
                 "player": "E. Quarshie",
                 "photo": "https://media.api-sports.io/football/players/24259.png",
-                "reason": "Coach's decision",
-                "since": "2026-10-16"
+                "reason": "Coach's Decision",
+                "since": "2026-12-05"
             },
             {
                 "player": "D. Sidibe",
@@ -11267,6 +11265,18 @@ const siteData = {
                 "player": "A. Bourabaa",
                 "photo": "https://media.api-sports.io/football/players/608142.png",
                 "reason": "Ankle Injury",
+                "since": "2026-12-05"
+            },
+            {
+                "player": "B. Brahimi",
+                "photo": "https://media.api-sports.io/football/players/19250.png",
+                "reason": "Coach's Decision",
+                "since": "2026-12-05"
+            },
+            {
+                "player": "H. Diallo",
+                "photo": "https://media.api-sports.io/football/players/20535.png",
+                "reason": "Coach's Decision",
                 "since": "2026-12-05"
             }
         ],
@@ -34194,51 +34204,6 @@ const siteData = {
                 }
             },
             {
-                "league": "MLS",
-                "date": "2026-12-07",
-                "time": "03:30",
-                "home": "FC Dallas",
-                "away": "St. Louis City",
-                "stadium": "Toyota Stadium(Texas)",
-                "round": "Quarter-finals",
-                "statusCode": "NS",
-                "homeLogo": "https://media.api-sports.io/football/teams/1597.png",
-                "awayLogo": "https://media.api-sports.io/football/teams/20787.png",
-                "prediction": "2 - 1",
-                "odds": {
-                    "home": 45,
-                    "draw": 45,
-                    "away": 10
-                },
-                "advice": "Double chance : FC Dallas or draw",
-                "comparison": {
-                    "form": {
-                        "home": 53,
-                        "away": 47
-                    },
-                    "att": {
-                        "home": 63,
-                        "away": 38
-                    },
-                    "def": {
-                        "home": 54,
-                        "away": 46
-                    },
-                    "poisson": {
-                        "home": 58,
-                        "away": 42
-                    },
-                    "h2h": {
-                        "home": 50,
-                        "away": 50
-                    },
-                    "goals": {
-                        "home": 56,
-                        "away": 44
-                    }
-                }
-            },
-            {
                 "league": "Primeira Liga",
                 "date": "2026-12-07",
                 "time": "03:30",
@@ -34276,6 +34241,51 @@ const siteData = {
                     "h2h": {
                         "home": 71,
                         "away": 29
+                    },
+                    "goals": {
+                        "home": 56,
+                        "away": 44
+                    }
+                }
+            },
+            {
+                "league": "MLS",
+                "date": "2026-12-07",
+                "time": "03:45",
+                "home": "FC Dallas",
+                "away": "St. Louis City",
+                "stadium": "Toyota Stadium(Texas)",
+                "round": "Quarter-finals",
+                "statusCode": "NS",
+                "homeLogo": "https://media.api-sports.io/football/teams/1597.png",
+                "awayLogo": "https://media.api-sports.io/football/teams/20787.png",
+                "prediction": "2 - 1",
+                "odds": {
+                    "home": 45,
+                    "draw": 45,
+                    "away": 10
+                },
+                "advice": "Double chance : FC Dallas or draw",
+                "comparison": {
+                    "form": {
+                        "home": 53,
+                        "away": 47
+                    },
+                    "att": {
+                        "home": 63,
+                        "away": 38
+                    },
+                    "def": {
+                        "home": 54,
+                        "away": 46
+                    },
+                    "poisson": {
+                        "home": 58,
+                        "away": 42
+                    },
+                    "h2h": {
+                        "home": 50,
+                        "away": 50
                     },
                     "goals": {
                         "home": 56,
