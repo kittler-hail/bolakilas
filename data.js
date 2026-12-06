@@ -1,7 +1,7 @@
 /* =========================================================
    BOLAKILAS — DATA HARIAN
    File ini di-generate OTOMATIS oleh fetch-schedule.js (sumber data:
-   API-Football v3) pada 2026-12-05T23:39:07.277Z.
+   API-Football v3) pada 2026-12-06T05:00:33.686Z.
 
    Field hasil fetch (matches, standings, history, upcoming) akan
    TERTIMPA tiap kali script dijalankan ulang — jangan diedit manual.
@@ -73,14 +73,14 @@ const siteData = {
         "form": {
             "home": {
                 "results": [
-                    "L",
                     "W",
                     "L",
                     "W",
+                    "D",
                     "D"
                 ],
-                "cleanSheets": 1,
-                "failedToScore": 6,
+                "cleanSheets": 2,
+                "failedToScore": 7,
                 "goalsFor": 13,
                 "goalsAgainst": 18,
                 "winStreak": 1,
@@ -911,6 +911,69 @@ const siteData = {
             ]
         },
         {
+            "league": "Serie A",
+            "date": "2026-12-06",
+            "time": "02:45",
+            "home": "Napoli",
+            "away": "Lecce",
+            "stadium": "Maradona Stadium",
+            "round": "Pekan 14",
+            "statusCode": "FT",
+            "minuteDisplay": "FT",
+            "homeScore": 0,
+            "awayScore": 1,
+            "homeLogo": "https://media.api-sports.io/football/teams/492.png",
+            "awayLogo": "https://media.api-sports.io/football/teams/867.png",
+            "prediction": "2 - 1",
+            "odds": {
+                "home": 50,
+                "draw": 50,
+                "away": 33
+            },
+            "advice": "Double chance : Napoli or draw",
+            "comparison": {
+                "form": {
+                    "home": 89,
+                    "away": 11
+                },
+                "att": {
+                    "home": 60,
+                    "away": 40
+                },
+                "def": {
+                    "home": 76,
+                    "away": 24
+                },
+                "poisson": {
+                    "home": 72,
+                    "away": 28
+                },
+                "h2h": {
+                    "home": 93,
+                    "away": 7
+                },
+                "goals": {
+                    "home": 83,
+                    "away": 17
+                }
+            },
+            "goals": [
+                {
+                    "minute": "10",
+                    "player": "Willem Geubbels",
+                    "team": "away"
+                }
+            ],
+            "cards": [
+                {
+                    "minute": "8",
+                    "player": "Kialonda Gaspar",
+                    "team": "away",
+                    "type": "yellow"
+                }
+            ]
+        },
+        {
             "league": "Ligue 1",
             "date": "2026-12-06",
             "time": "02:45",
@@ -1232,69 +1295,6 @@ const siteData = {
                     "minute": "56",
                     "player": "Florian Thauvin",
                     "team": "home",
-                    "type": "yellow"
-                }
-            ]
-        },
-        {
-            "league": "Serie A",
-            "date": "2026-12-06",
-            "time": "02:45",
-            "home": "Napoli",
-            "away": "Lecce",
-            "stadium": "Maradona Stadium",
-            "round": "Pekan 14",
-            "statusCode": "FT",
-            "minuteDisplay": "FT",
-            "homeScore": 0,
-            "awayScore": 1,
-            "homeLogo": "https://media.api-sports.io/football/teams/492.png",
-            "awayLogo": "https://media.api-sports.io/football/teams/867.png",
-            "prediction": "2 - 1",
-            "odds": {
-                "home": 50,
-                "draw": 50,
-                "away": 33
-            },
-            "advice": "Double chance : Napoli or draw",
-            "comparison": {
-                "form": {
-                    "home": 89,
-                    "away": 11
-                },
-                "att": {
-                    "home": 60,
-                    "away": 40
-                },
-                "def": {
-                    "home": 76,
-                    "away": 24
-                },
-                "poisson": {
-                    "home": 72,
-                    "away": 28
-                },
-                "h2h": {
-                    "home": 93,
-                    "away": 7
-                },
-                "goals": {
-                    "home": 83,
-                    "away": 17
-                }
-            },
-            "goals": [
-                {
-                    "minute": "10",
-                    "player": "Willem Geubbels",
-                    "team": "away"
-                }
-            ],
-            "cards": [
-                {
-                    "minute": "8",
-                    "player": "Kialonda Gaspar",
-                    "team": "away",
                     "type": "yellow"
                 }
             ]
@@ -1687,7 +1687,10 @@ const siteData = {
             "away": "Columbus Crew",
             "stadium": "Boston Stadium",
             "round": "Quarter-finals",
-            "statusCode": "NS",
+            "statusCode": "FT",
+            "minuteDisplay": "FT",
+            "homeScore": 2,
+            "awayScore": 1,
             "homeLogo": "https://media.api-sports.io/football/teams/1609.png",
             "awayLogo": "https://media.api-sports.io/football/teams/1613.png",
             "prediction": "1 - 2",
@@ -1722,7 +1725,62 @@ const siteData = {
                     "home": 47,
                     "away": 53
                 }
-            }
+            },
+            "goals": [
+                {
+                    "minute": "8",
+                    "player": "Jack Harrison",
+                    "team": "home"
+                },
+                {
+                    "minute": "40",
+                    "player": "Gonzalo Tapia",
+                    "team": "away"
+                },
+                {
+                    "minute": "89",
+                    "player": "Carles Gil",
+                    "team": "home"
+                }
+            ],
+            "cards": [
+                {
+                    "minute": "26",
+                    "player": "Ilay Feingold",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "61",
+                    "player": "Joshua Wynder",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "64",
+                    "player": "Jack Harrison",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "65",
+                    "player": "Taha Habroune",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "76",
+                    "player": "Dániel Gazdag",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "90+6",
+                    "player": "Brooklyn Raines",
+                    "team": "home",
+                    "type": "yellow"
+                }
+            ]
         },
         {
             "league": "Liga MX",
@@ -1732,7 +1790,10 @@ const siteData = {
             "away": "Toluca",
             "stadium": "Estadio Banorte",
             "round": "Apertura - Semi-finals",
-            "statusCode": "NS",
+            "statusCode": "FT",
+            "minuteDisplay": "FT",
+            "homeScore": 2,
+            "awayScore": 0,
             "homeLogo": "https://media.api-sports.io/football/teams/2295.png",
             "awayLogo": "https://media.api-sports.io/football/teams/2281.png",
             "prediction": "2 - 2",
@@ -1767,7 +1828,51 @@ const siteData = {
                     "home": 56,
                     "away": 44
                 }
-            }
+            },
+            "goals": [
+                {
+                    "minute": "56",
+                    "player": "Gabriel Fernández",
+                    "team": "home"
+                },
+                {
+                    "minute": "68",
+                    "player": "José Paradela",
+                    "team": "home"
+                }
+            ],
+            "cards": [
+                {
+                    "minute": "35",
+                    "player": "Gabriel Fernández",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "38",
+                    "player": "Víctor Guzmán",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "71",
+                    "player": "Willer Ditta",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "83",
+                    "player": "Erik Lira",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "90+1",
+                    "player": "Bruno Méndez",
+                    "team": "away",
+                    "type": "yellow"
+                }
+            ]
         },
         {
             "league": "Liga 1 (Indonesia)",
@@ -2310,51 +2415,6 @@ const siteData = {
             }
         },
         {
-            "league": "Ligue 1",
-            "date": "2026-12-06",
-            "time": "21:00",
-            "home": "Estac Troyes",
-            "away": "Lyon",
-            "stadium": "Stade de l'Aube",
-            "round": "Pekan 13",
-            "statusCode": "NS",
-            "homeLogo": "https://media.api-sports.io/football/teams/110.png",
-            "awayLogo": "https://media.api-sports.io/football/teams/80.png",
-            "prediction": "1 - 2",
-            "odds": {
-                "home": 10,
-                "draw": 45,
-                "away": 45
-            },
-            "advice": "Double chance : draw or Lyon",
-            "comparison": {
-                "form": {
-                    "home": 54,
-                    "away": 46
-                },
-                "att": {
-                    "home": 60,
-                    "away": 40
-                },
-                "def": {
-                    "home": 54,
-                    "away": 46
-                },
-                "poisson": {
-                    "home": 46,
-                    "away": 54
-                },
-                "h2h": {
-                    "home": 0,
-                    "away": 100
-                },
-                "goals": {
-                    "home": 18,
-                    "away": 82
-                }
-            }
-        },
-        {
             "league": "Serie A",
             "date": "2026-12-06",
             "time": "21:00",
@@ -2396,6 +2456,51 @@ const siteData = {
                 "goals": {
                     "home": 50,
                     "away": 50
+                }
+            }
+        },
+        {
+            "league": "Ligue 1",
+            "date": "2026-12-06",
+            "time": "21:00",
+            "home": "Estac Troyes",
+            "away": "Lyon",
+            "stadium": "Stade de l'Aube",
+            "round": "Pekan 13",
+            "statusCode": "NS",
+            "homeLogo": "https://media.api-sports.io/football/teams/110.png",
+            "awayLogo": "https://media.api-sports.io/football/teams/80.png",
+            "prediction": "1 - 2",
+            "odds": {
+                "home": 10,
+                "draw": 45,
+                "away": 45
+            },
+            "advice": "Double chance : draw or Lyon",
+            "comparison": {
+                "form": {
+                    "home": 54,
+                    "away": 46
+                },
+                "att": {
+                    "home": 60,
+                    "away": 40
+                },
+                "def": {
+                    "home": 54,
+                    "away": 46
+                },
+                "poisson": {
+                    "home": 46,
+                    "away": 54
+                },
+                "h2h": {
+                    "home": 0,
+                    "away": 100
+                },
+                "goals": {
+                    "home": 18,
+                    "away": 82
                 }
             }
         },
@@ -4123,7 +4228,7 @@ const siteData = {
             }
         ]
     },
-    "standingsUpdated": "06/12/2026 06:39 WIB",
+    "standingsUpdated": "06/12/2026 12:00 WIB",
     "topScorers": {
         "Premier League": [
             {
@@ -9096,13 +9201,13 @@ const siteData = {
                 "player": "R. Belghali",
                 "photo": "https://media.api-sports.io/football/players/303362.png",
                 "reason": "Knee Injury",
-                "since": "2026-12-06"
+                "since": "2026-11-28"
             },
             {
                 "player": "A. Ismajli",
                 "photo": "https://media.api-sports.io/football/players/14329.png",
                 "reason": "Thigh Injury",
-                "since": "2026-12-06"
+                "since": "2026-11-28"
             }
         ],
         "ac-milan": [
@@ -9355,8 +9460,8 @@ const siteData = {
             {
                 "player": "D. Berardi",
                 "photo": "https://media.api-sports.io/football/players/30537.png",
-                "reason": "Illness",
-                "since": "2026-12-07"
+                "reason": "Ankle Injury",
+                "since": "2026-08-23"
             },
             {
                 "player": "A. Pinamonti",
@@ -32861,51 +32966,6 @@ const siteData = {
                 }
             },
             {
-                "league": "Ligue 1",
-                "date": "2026-12-07",
-                "time": "02:45",
-                "home": "Marseille",
-                "away": "Nice",
-                "stadium": "Orange Vélodrome",
-                "round": "Pekan 13",
-                "statusCode": "NS",
-                "homeLogo": "https://media.api-sports.io/football/teams/81.png",
-                "awayLogo": "https://media.api-sports.io/football/teams/84.png",
-                "prediction": "3 - 2",
-                "odds": {
-                    "home": 45,
-                    "draw": 45,
-                    "away": 10
-                },
-                "advice": "Combo Double chance : Marseille or draw and +1.5 goals",
-                "comparison": {
-                    "form": {
-                        "home": 50,
-                        "away": 50
-                    },
-                    "att": {
-                        "home": 44,
-                        "away": 56
-                    },
-                    "def": {
-                        "home": 50,
-                        "away": 50
-                    },
-                    "poisson": {
-                        "home": 62,
-                        "away": 38
-                    },
-                    "h2h": {
-                        "home": 50,
-                        "away": 50
-                    },
-                    "goals": {
-                        "home": 53,
-                        "away": 47
-                    }
-                }
-            },
-            {
                 "league": "Serie A",
                 "date": "2026-12-07",
                 "time": "02:45",
@@ -32939,6 +32999,51 @@ const siteData = {
                     "poisson": {
                         "home": 82,
                         "away": 18
+                    },
+                    "h2h": {
+                        "home": 50,
+                        "away": 50
+                    },
+                    "goals": {
+                        "home": 53,
+                        "away": 47
+                    }
+                }
+            },
+            {
+                "league": "Ligue 1",
+                "date": "2026-12-07",
+                "time": "02:45",
+                "home": "Marseille",
+                "away": "Nice",
+                "stadium": "Orange Vélodrome",
+                "round": "Pekan 13",
+                "statusCode": "NS",
+                "homeLogo": "https://media.api-sports.io/football/teams/81.png",
+                "awayLogo": "https://media.api-sports.io/football/teams/84.png",
+                "prediction": "3 - 2",
+                "odds": {
+                    "home": 45,
+                    "draw": 45,
+                    "away": 10
+                },
+                "advice": "Combo Double chance : Marseille or draw and +1.5 goals",
+                "comparison": {
+                    "form": {
+                        "home": 50,
+                        "away": 50
+                    },
+                    "att": {
+                        "home": 44,
+                        "away": 56
+                    },
+                    "def": {
+                        "home": 50,
+                        "away": 50
+                    },
+                    "poisson": {
+                        "home": 62,
+                        "away": 38
                     },
                     "h2h": {
                         "home": 50,
