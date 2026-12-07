@@ -1,7 +1,7 @@
 /* =========================================================
    BOLAKILAS — DATA HARIAN
    File ini di-generate OTOMATIS oleh fetch-schedule.js (sumber data:
-   API-Football v3) pada 2026-12-06T22:12:37.758Z.
+   API-Football v3) pada 2026-12-07T03:54:22.791Z.
 
    Field hasil fetch (matches, standings, history, upcoming) akan
    TERTIMPA tiap kali script dijalankan ulang — jangan diedit manual.
@@ -73,16 +73,16 @@ const siteData = {
         "form": {
             "home": {
                 "results": [
-                    "L",
                     "W",
                     "L",
                     "L",
-                    "D"
+                    "D",
+                    "L"
                 ],
                 "cleanSheets": 3,
-                "failedToScore": 8,
+                "failedToScore": 9,
                 "goalsFor": 8,
-                "goalsAgainst": 21,
+                "goalsAgainst": 24,
                 "winStreak": 1,
                 "attack": 43,
                 "defense": 38
@@ -758,9 +758,9 @@ const siteData = {
             "away": "Academico Viseu",
             "stadium": "Estadio Municipal 22 de Junho",
             "round": "Pekan 13",
-            "statusCode": "2H",
-            "minuteDisplay": "83'",
-            "homeScore": 2,
+            "statusCode": "FT",
+            "minuteDisplay": "FT",
+            "homeScore": 3,
             "awayScore": 1,
             "homeLogo": "https://media.api-sports.io/football/teams/242.png",
             "awayLogo": "https://media.api-sports.io/football/teams/238.png",
@@ -812,6 +812,11 @@ const siteData = {
                     "minute": "79",
                     "player": "Paulo Rafael Pereira Araujo",
                     "team": "away"
+                },
+                {
+                    "minute": "90+4",
+                    "player": "Tamás Szűcs",
+                    "team": "home"
                 }
             ],
             "cards": [
@@ -832,6 +837,12 @@ const siteData = {
                     "player": "Lorougnon Gohi",
                     "team": "away",
                     "type": "yellow"
+                },
+                {
+                    "minute": "87",
+                    "player": "Alejandro Mestanza",
+                    "team": "away",
+                    "type": "yellow"
                 }
             ]
         },
@@ -843,10 +854,10 @@ const siteData = {
             "away": "St. Louis City",
             "stadium": "Toyota Stadium(Texas)",
             "round": "Quarter-finals",
-            "statusCode": "2H",
-            "minuteDisplay": "58'",
+            "statusCode": "FT",
+            "minuteDisplay": "FT",
             "homeScore": 0,
-            "awayScore": 0,
+            "awayScore": 2,
             "homeLogo": "https://media.api-sports.io/football/teams/1597.png",
             "awayLogo": "https://media.api-sports.io/football/teams/20787.png",
             "prediction": "2 - 1",
@@ -882,6 +893,18 @@ const siteData = {
                     "away": 44
                 }
             },
+            "goals": [
+                {
+                    "minute": "68",
+                    "player": "Dante Polvara",
+                    "team": "away"
+                },
+                {
+                    "minute": "77",
+                    "player": "Simon Becher",
+                    "team": "away"
+                }
+            ],
             "cards": [
                 {
                     "minute": "11",
@@ -906,6 +929,24 @@ const siteData = {
                     "player": "Ran Binyamin",
                     "team": "home",
                     "type": "yellow"
+                },
+                {
+                    "minute": "65",
+                    "player": "Osaze Urhoghide",
+                    "team": "home",
+                    "type": "red"
+                },
+                {
+                    "minute": "89",
+                    "player": "Timo Baumgartl",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "90+2",
+                    "player": "Christian Cappis",
+                    "team": "home",
+                    "type": "yellow"
                 }
             ]
         },
@@ -917,7 +958,10 @@ const siteData = {
             "away": "San Jose Earthquakes",
             "stadium": "BC Place",
             "round": "Quarter-finals",
-            "statusCode": "NS",
+            "statusCode": "FT",
+            "minuteDisplay": "FT",
+            "homeScore": 4,
+            "awayScore": 2,
             "homeLogo": "https://media.api-sports.io/football/teams/1603.png",
             "awayLogo": "https://media.api-sports.io/football/teams/1596.png",
             "prediction": "2 - 1",
@@ -952,7 +996,77 @@ const siteData = {
                     "home": 62,
                     "away": 38
                 }
-            }
+            },
+            "goals": [
+                {
+                    "minute": "12",
+                    "player": "Thomas Müller",
+                    "team": "home"
+                },
+                {
+                    "minute": "18",
+                    "player": "Preston Judd",
+                    "team": "away"
+                },
+                {
+                    "minute": "39",
+                    "player": "Beau Leroux",
+                    "team": "away"
+                },
+                {
+                    "minute": "50",
+                    "player": "Thomas Müller",
+                    "team": "home"
+                },
+                {
+                    "minute": "51",
+                    "player": "Ryan Gauld",
+                    "team": "home"
+                },
+                {
+                    "minute": "79",
+                    "player": "Brian White",
+                    "team": "home"
+                }
+            ],
+            "cards": [
+                {
+                    "minute": "2",
+                    "player": "Ronaldo Vieira",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "72",
+                    "player": "Ousseni Bouda",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "75",
+                    "player": "Preston Judd",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "77",
+                    "player": "Aleksa Cvetkovic",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "89",
+                    "player": "Nick Fernandez",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "90+4",
+                    "player": "Yohei Takaoka",
+                    "team": "home",
+                    "type": "yellow"
+                }
+            ]
         },
         {
             "league": "Liga MX",
@@ -962,7 +1076,10 @@ const siteData = {
             "away": "Monterrey",
             "stadium": "Estadio Akron",
             "round": "Apertura - Semi-finals",
-            "statusCode": "NS",
+            "statusCode": "2H",
+            "minuteDisplay": "78'",
+            "homeScore": 1,
+            "awayScore": 1,
             "homeLogo": "https://media.api-sports.io/football/teams/2278.png",
             "awayLogo": "https://media.api-sports.io/football/teams/2282.png",
             "prediction": "2 - 1",
@@ -997,7 +1114,45 @@ const siteData = {
                     "home": 56,
                     "away": 44
                 }
-            }
+            },
+            "goals": [
+                {
+                    "minute": "17",
+                    "player": "Stefan Medina",
+                    "team": "away"
+                },
+                {
+                    "minute": "45+5",
+                    "player": "Jose Castillo",
+                    "team": "home"
+                }
+            ],
+            "cards": [
+                {
+                    "minute": "6",
+                    "player": "Fidel Ambriz",
+                    "team": "away",
+                    "type": "red"
+                },
+                {
+                    "minute": "45+1",
+                    "player": "Jose Castillo",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "52",
+                    "player": "Lucas Ocampos",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "52",
+                    "player": "Stefan Medina",
+                    "team": "away",
+                    "type": "yellow"
+                }
+            ]
         }
     ],
     "news": [
@@ -1300,23 +1455,23 @@ const siteData = {
                 "rank": 3,
                 "team": "Atletico Madrid",
                 "logo": "https://media.api-sports.io/football/teams/530.png",
-                "played": 15,
+                "played": 16,
                 "win": 11,
                 "draw": 1,
-                "lose": 3,
-                "gd": 16,
+                "lose": 4,
+                "gd": 15,
                 "points": 34
             },
             {
                 "rank": 4,
                 "team": "Real Betis",
                 "logo": "https://media.api-sports.io/football/teams/543.png",
-                "played": 14,
-                "win": 8,
+                "played": 15,
+                "win": 9,
                 "draw": 3,
                 "lose": 3,
-                "gd": 4,
-                "points": 27
+                "gd": 5,
+                "points": 30
             },
             {
                 "rank": 5,
@@ -1931,6 +2086,17 @@ const siteData = {
             },
             {
                 "rank": 2,
+                "team": "Marseille",
+                "logo": "https://media.api-sports.io/football/teams/81.png",
+                "played": 13,
+                "win": 8,
+                "draw": 0,
+                "lose": 5,
+                "gd": 10,
+                "points": 24
+            },
+            {
+                "rank": 3,
                 "team": "Paris FC",
                 "logo": "https://media.api-sports.io/football/teams/114.png",
                 "played": 13,
@@ -1941,7 +2107,7 @@ const siteData = {
                 "points": 24
             },
             {
-                "rank": 3,
+                "rank": 4,
                 "team": "Lyon",
                 "logo": "https://media.api-sports.io/football/teams/80.png",
                 "played": 13,
@@ -1952,7 +2118,7 @@ const siteData = {
                 "points": 23
             },
             {
-                "rank": 4,
+                "rank": 5,
                 "team": "Monaco",
                 "logo": "https://media.api-sports.io/football/teams/91.png",
                 "played": 13,
@@ -1963,7 +2129,7 @@ const siteData = {
                 "points": 23
             },
             {
-                "rank": 5,
+                "rank": 6,
                 "team": "Lille",
                 "logo": "https://media.api-sports.io/football/teams/79.png",
                 "played": 13,
@@ -1972,17 +2138,6 @@ const siteData = {
                 "lose": 3,
                 "gd": 5,
                 "points": 22
-            },
-            {
-                "rank": 6,
-                "team": "Marseille",
-                "logo": "https://media.api-sports.io/football/teams/81.png",
-                "played": 12,
-                "win": 7,
-                "draw": 0,
-                "lose": 5,
-                "gd": 9,
-                "points": 21
             },
             {
                 "rank": 7,
@@ -1999,11 +2154,11 @@ const siteData = {
                 "rank": 8,
                 "team": "Nice",
                 "logo": "https://media.api-sports.io/football/teams/84.png",
-                "played": 12,
+                "played": 13,
                 "win": 6,
                 "draw": 2,
-                "lose": 4,
-                "gd": 5,
+                "lose": 5,
+                "gd": 4,
                 "points": 20
             },
             {
@@ -2318,7 +2473,7 @@ const siteData = {
             }
         ]
     },
-    "standingsUpdated": "07/12/2026 05:12 WIB",
+    "standingsUpdated": "07/12/2026 10:54 WIB",
     "topScorers": {
         "Premier League": [
             {
@@ -31416,7 +31571,7 @@ const siteData = {
                 "time": "00:45",
                 "home": "Villarreal",
                 "away": "Sabah FA",
-                "stadium": "Estadio de la Ceramica",
+                "stadium": "Estadio de la Cerámica",
                 "round": "League Stage - 6",
                 "statusCode": "NS",
                 "homeLogo": "https://media.api-sports.io/football/teams/533.png",
@@ -31461,7 +31616,7 @@ const siteData = {
                 "time": "00:45",
                 "home": "Viking",
                 "away": "Feyenoord",
-                "stadium": "Lyse Arena",
+                "stadium": "SR-Bank Arena",
                 "round": "League Stage - 6",
                 "statusCode": "NS",
                 "homeLogo": "https://media.api-sports.io/football/teams/759.png",
@@ -31641,7 +31796,7 @@ const siteData = {
                 "time": "03:00",
                 "home": "Napoli",
                 "away": "Club Brugge KV",
-                "stadium": "Stadio Diego Armando Maradona",
+                "stadium": "Maradona Stadium",
                 "round": "League Stage - 6",
                 "statusCode": "NS",
                 "homeLogo": "https://media.api-sports.io/football/teams/492.png",
@@ -31731,7 +31886,7 @@ const siteData = {
                 "time": "03:00",
                 "home": "Barcelona",
                 "away": "Manchester City",
-                "stadium": "Camp Nou",
+                "stadium": "Spotify Camp Nou",
                 "round": "League Stage - 6",
                 "statusCode": "NS",
                 "homeLogo": "https://media.api-sports.io/football/teams/529.png",
