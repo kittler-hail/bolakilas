@@ -1,7 +1,7 @@
 /* =========================================================
    BOLAKILAS — BERITA TRANSFER
    File ini di-generate OTOMATIS oleh fetch-transfers.js (sumber data:
-   API-Football v3) pada 2026-11-30T14:41:09.955Z.
+   API-Football v3) pada 2026-12-07T14:23:32.490Z.
    Jangan diedit manual — akan tertimpa tiap run mingguan.
 
    Berisi transfer 45 hari terakhir (dari tim-tim di liga
@@ -13,6 +13,30 @@
 
 const transferNews = [
   {
+    "key": "695325|2026-11-24|OFI|OFI",
+    "tag": "Transfer",
+    "title": "Georgios Kozyrakis pindah dari OFI ke OFI",
+    "desc": "Transfer resmi tercatat di API-Football (-).",
+    "time": "24/11/2026",
+    "logo": "https://media.api-sports.io/football/teams/1124.png"
+  },
+  {
+    "key": "2850|2026-11-22|Lech Poznan|Strasbourg",
+    "tag": "Transfer",
+    "title": "K. Johnsson pindah dari Strasbourg ke Lech Poznan",
+    "desc": "Transfer resmi tercatat di API-Football (Free agent).",
+    "time": "22/11/2026",
+    "logo": "https://media.api-sports.io/football/teams/347.png"
+  },
+  {
+    "key": "47446|2026-11-22|Mor Emre|NEC Nijmegen",
+    "tag": "Transfer",
+    "title": "E. Mor pindah dari NEC Nijmegen ke Mor Emre",
+    "desc": "Transfer resmi tercatat di API-Football (Free agent).",
+    "time": "22/11/2026",
+    "logo": ""
+  },
+  {
     "key": "169282|2026-11-22|Gateshead|Sunderland",
     "tag": "Transfer",
     "title": "N. Huggins pindah dari Sunderland ke Gateshead",
@@ -21,12 +45,28 @@ const transferNews = [
     "logo": "https://media.api-sports.io/football/teams/1823.png"
   },
   {
-    "key": "417232|2026-11-15|Stjarnan|Afturelding",
+    "key": "555576|2026-11-21|Csorba Noel|Gyori ETO FC",
     "tag": "Transfer",
-    "title": "H. O. Brink pindah dari Afturelding ke Stjarnan",
+    "title": "N. Csorba pindah dari Gyori ETO FC ke Csorba Noel",
+    "desc": "Transfer resmi tercatat di API-Football (Free agent).",
+    "time": "21/11/2026",
+    "logo": ""
+  },
+  {
+    "key": "669464|2026-11-20|Motherwell|Spartans",
+    "tag": "Transfer",
+    "title": "Jack McConnell pindah dari Spartans ke Motherwell",
     "desc": "Transfer resmi tercatat di API-Football (Return from loan).",
-    "time": "15/11/2026",
-    "logo": "https://media.api-sports.io/football/teams/275.png"
+    "time": "20/11/2026",
+    "logo": "https://media.api-sports.io/football/teams/256.png"
+  },
+  {
+    "key": "384578|2026-11-19|Sutton Utd|Rangers",
+    "tag": "Transfer",
+    "title": "A. Stevens pindah dari Rangers ke Sutton Utd",
+    "desc": "Transfer resmi tercatat di API-Football (Loan).",
+    "time": "19/11/2026",
+    "logo": "https://media.api-sports.io/football/teams/1835.png"
   },
   {
     "key": "694256|2026-11-15|Caernarfon Town|Caernarfon Town",
@@ -37,12 +77,60 @@ const transferNews = [
     "logo": "https://media.api-sports.io/football/teams/356.png"
   },
   {
+    "key": "417232|2026-11-15|Stjarnan|Afturelding",
+    "tag": "Transfer",
+    "title": "H. O. Brink pindah dari Afturelding ke Stjarnan",
+    "desc": "Transfer resmi tercatat di API-Football (Return from loan).",
+    "time": "15/11/2026",
+    "logo": "https://media.api-sports.io/football/teams/275.png"
+  },
+  {
+    "key": "669464|2026-11-13|Spartans|Motherwell",
+    "tag": "Transfer",
+    "title": "Jack McConnell pindah dari Motherwell ke Spartans",
+    "desc": "Transfer resmi tercatat di API-Football (Loan).",
+    "time": "13/11/2026",
+    "logo": "https://media.api-sports.io/football/teams/6781.png"
+  },
+  {
+    "key": "548788|2026-11-10|Real Betis|Real Madrid III",
+    "tag": "Transfer",
+    "title": "B. Alonso pindah dari Real Madrid III ke Real Betis",
+    "desc": "Transfer resmi tercatat di API-Football (-).",
+    "time": "10/11/2026",
+    "logo": "https://media.api-sports.io/football/teams/543.png"
+  },
+  {
+    "key": "521249|2026-11-08|Rapperswil|FC ST. Gallen",
+    "tag": "Transfer",
+    "title": "C. May pindah dari FC ST. Gallen ke Rapperswil",
+    "desc": "Transfer resmi tercatat di API-Football (Loan).",
+    "time": "08/11/2026",
+    "logo": "https://media.api-sports.io/football/teams/2185.png"
+  },
+  {
     "key": "38699|2026-11-05|FK Crvena Zvezda|Oviedo",
     "tag": "Transfer",
     "title": "L. Ilić pindah dari Oviedo ke FK Crvena Zvezda",
     "desc": "Transfer resmi tercatat di API-Football (Free agent).",
     "time": "05/11/2026",
     "logo": "https://media.api-sports.io/football/teams/598.png"
+  },
+  {
+    "key": "138415|2026-11-04|Heart Of Midlothian|Airdrie United",
+    "tag": "Transfer",
+    "title": "K. Wright pindah dari Airdrie United ke Heart Of Midlothian",
+    "desc": "Transfer resmi tercatat di API-Football (Return from loan).",
+    "time": "04/11/2026",
+    "logo": "https://media.api-sports.io/football/teams/254.png"
+  },
+  {
+    "key": "679914|2026-11-03|Sparta Praha|Sparta Praha",
+    "tag": "Transfer",
+    "title": "Stepan Dyntar pindah dari Sparta Praha ke Sparta Praha",
+    "desc": "Transfer resmi tercatat di API-Football (-).",
+    "time": "03/11/2026",
+    "logo": "https://media.api-sports.io/football/teams/628.png"
   },
   {
     "key": "671921|2026-10-30|Kebe Hamadi|Lille",
@@ -160,94 +248,6 @@ const transferNews = [
     "key": "158053|2026-10-30|Azhil Ayman|Borussia Dortmund",
     "tag": "Transfer",
     "title": "A. Azhil pindah dari Borussia Dortmund ke Azhil Ayman",
-    "desc": "Transfer resmi tercatat di API-Football (Free agent).",
-    "time": "30/10/2026",
-    "logo": ""
-  },
-  {
-    "key": "601134|2026-10-30|Ngana Warren|RB Leipzig",
-    "tag": "Transfer",
-    "title": "W. Ngana pindah dari RB Leipzig ke Ngana Warren",
-    "desc": "Transfer resmi tercatat di API-Football (Free agent).",
-    "time": "30/10/2026",
-    "logo": ""
-  },
-  {
-    "key": "610910|2026-10-30|Napoli|Napoli",
-    "tag": "Transfer",
-    "title": "A. Chiummariello pindah dari Napoli ke Napoli",
-    "desc": "Transfer resmi tercatat di API-Football (Raise).",
-    "time": "30/10/2026",
-    "logo": "https://media.api-sports.io/football/teams/492.png"
-  },
-  {
-    "key": "576939|2026-10-30|Viking|Viking U19",
-    "tag": "Transfer",
-    "title": "S. Escobar pindah dari Viking U19 ke Viking",
-    "desc": "Transfer resmi tercatat di API-Football (-).",
-    "time": "30/10/2026",
-    "logo": "https://media.api-sports.io/football/teams/759.png"
-  },
-  {
-    "key": "568247|2026-10-30|Ouro Bang Na Rayan|Marseille",
-    "tag": "Transfer",
-    "title": "R. Ouro Bang Na pindah dari Marseille ke Ouro Bang Na Rayan",
-    "desc": "Transfer resmi tercatat di API-Football (Free agent).",
-    "time": "30/10/2026",
-    "logo": ""
-  },
-  {
-    "key": "535446|2026-10-30|Traore Soumaila|Marseille",
-    "tag": "Transfer",
-    "title": "S. Traore pindah dari Marseille ke Traore Soumaila",
-    "desc": "Transfer resmi tercatat di API-Football (Free agent).",
-    "time": "30/10/2026",
-    "logo": ""
-  },
-  {
-    "key": "340089|2026-10-30|Micheler Florian|1899 Hoffenheim",
-    "tag": "Transfer",
-    "title": "Florian Micheler pindah dari 1899 Hoffenheim ke Micheler Florian",
-    "desc": "Transfer resmi tercatat di API-Football (Free agent).",
-    "time": "30/10/2026",
-    "logo": ""
-  },
-  {
-    "key": "460151|2026-10-30|Aleksa Konstantin|1899 Hoffenheim",
-    "tag": "Transfer",
-    "title": "Konstantin Aleksa pindah dari 1899 Hoffenheim ke Aleksa Konstantin",
-    "desc": "Transfer resmi tercatat di API-Football (Free agent).",
-    "time": "30/10/2026",
-    "logo": ""
-  },
-  {
-    "key": "650520|2026-10-30|Skender Alexandros|1899 Hoffenheim",
-    "tag": "Transfer",
-    "title": "A. Skender pindah dari 1899 Hoffenheim ke Skender Alexandros",
-    "desc": "Transfer resmi tercatat di API-Football (Free agent).",
-    "time": "30/10/2026",
-    "logo": ""
-  },
-  {
-    "key": "380522|2026-10-30|Strobl Lars|1899 Hoffenheim",
-    "tag": "Transfer",
-    "title": "Lars Strobl pindah dari 1899 Hoffenheim ke Strobl Lars",
-    "desc": "Transfer resmi tercatat di API-Football (Free agent).",
-    "time": "30/10/2026",
-    "logo": ""
-  },
-  {
-    "key": "380604|2026-10-30|Philipp Tim|1899 Hoffenheim",
-    "tag": "Transfer",
-    "title": "Tim Philipp pindah dari 1899 Hoffenheim ke Philipp Tim",
-    "desc": "Transfer resmi tercatat di API-Football (Free agent).",
-    "time": "30/10/2026",
-    "logo": ""
-  },
-  {
-    "key": "462209|2026-10-30|Damjanovic Aleksa|Bayer Leverkusen",
-    "tag": "Transfer",
-    "title": "A. Damjanović pindah dari Bayer Leverkusen ke Damjanovic Aleksa",
     "desc": "Transfer resmi tercatat di API-Football (Free agent).",
     "time": "30/10/2026",
     "logo": ""
