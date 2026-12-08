@@ -1,7 +1,7 @@
 /* =========================================================
    BOLAKILAS — DATA HARIAN
    File ini di-generate OTOMATIS oleh fetch-schedule.js (sumber data:
-   API-Football v3) pada 2026-12-08T03:54:08.054Z.
+   API-Football v3) pada 2026-12-08T15:02:31.539Z.
 
    Field hasil fetch (matches, standings, history, upcoming) akan
    TERTIMPA tiap kali script dijalankan ulang — jangan diedit manual.
@@ -73,23 +73,23 @@ const siteData = {
         "form": {
             "home": {
                 "results": [
-                    "W",
                     "L",
                     "D",
                     "D",
+                    "W",
                     "W"
                 ],
                 "cleanSheets": 4,
                 "failedToScore": 1,
-                "goalsFor": 22,
-                "goalsAgainst": 22,
+                "goalsFor": 28,
+                "goalsAgainst": 23,
                 "winStreak": 2,
                 "attack": 57,
                 "defense": 63
             },
             "away": {
                 "results": [
-                    "D",
+                    "L",
                     "L",
                     "L",
                     "L",
@@ -97,8 +97,8 @@ const siteData = {
                 ],
                 "cleanSheets": 1,
                 "failedToScore": 5,
-                "goalsFor": 12,
-                "goalsAgainst": 28,
+                "goalsFor": 13,
+                "goalsAgainst": 34,
                 "winStreak": 0,
                 "attack": 43,
                 "defense": 38
@@ -156,12 +156,12 @@ const siteData = {
             "goals": [
                 {
                     "minute": "55",
-                    "player": "Thiemoko Diarra",
+                    "player": "T. Diarra",
                     "team": "home"
                 },
                 {
                     "minute": "88",
-                    "player": "André Henrique",
+                    "player": "Andre Henrique",
                     "team": "away"
                 }
             ],
@@ -174,7 +174,13 @@ const siteData = {
                 },
                 {
                     "minute": "71",
-                    "player": "Claudio Winck",
+                    "player": "Cláudio Winck",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "88",
+                    "player": "Andreas Gianniotis",
                     "team": "home",
                     "type": "yellow"
                 },
@@ -182,12 +188,6 @@ const siteData = {
                     "minute": "88",
                     "player": "Sinclair Armstrong",
                     "team": "away",
-                    "type": "yellow"
-                },
-                {
-                    "minute": "88",
-                    "player": "Andreas Gianniotis",
-                    "team": "home",
                     "type": "yellow"
                 }
             ]
@@ -242,17 +242,17 @@ const siteData = {
             "goals": [
                 {
                     "minute": "11",
-                    "player": "Kieron Bowie",
+                    "player": "K. Bowie",
                     "team": "away"
                 },
                 {
                     "minute": "48",
-                    "player": "Andrea Adorante",
+                    "player": "A. Adorante",
                     "team": "home"
                 },
                 {
                     "minute": "73",
-                    "player": "Andrea Adorante",
+                    "player": "A. Adorante",
                     "team": "home"
                 }
             ],
@@ -357,22 +357,22 @@ const siteData = {
             "goals": [
                 {
                     "minute": "14",
-                    "player": "Michel Adopo",
+                    "player": "M. Adopo",
                     "team": "away"
                 },
                 {
                     "minute": "39",
-                    "player": "Mateo Pellegrino",
+                    "player": "M. Pellegrino",
                     "team": "home"
                 },
                 {
                     "minute": "44",
-                    "player": "Mateo Pellegrino",
+                    "player": "M. Pellegrino",
                     "team": "home"
                 },
                 {
-                    "minute": "90+2",
-                    "player": "Christ Inao Oulaï",
+                    "minute": "90",
+                    "player": "C. Inao Oulai",
                     "team": "home"
                 }
             ],
@@ -398,109 +398,6 @@ const siteData = {
                 {
                     "minute": "87",
                     "player": "Paul Mendy",
-                    "team": "away",
-                    "type": "red"
-                }
-            ]
-        },
-        {
-            "league": "Scottish Premiership",
-            "date": "2026-12-08",
-            "time": "03:00",
-            "home": "Hibernian",
-            "away": "Rangers",
-            "stadium": "Easter Road",
-            "round": "Pekan 17",
-            "statusCode": "FT",
-            "minuteDisplay": "FT",
-            "homeScore": 1,
-            "awayScore": 2,
-            "homeLogo": "https://media.api-sports.io/football/teams/249.png",
-            "awayLogo": "https://media.api-sports.io/football/teams/257.png",
-            "prediction": "1 - 2",
-            "odds": {
-                "home": 10,
-                "draw": 45,
-                "away": 45
-            },
-            "advice": "Double chance : draw or Rangers",
-            "comparison": {
-                "form": {
-                    "home": 38,
-                    "away": 63
-                },
-                "att": {
-                    "home": 40,
-                    "away": 60
-                },
-                "def": {
-                    "home": 31,
-                    "away": 69
-                },
-                "poisson": {
-                    "home": 19,
-                    "away": 81
-                },
-                "h2h": {
-                    "home": 50,
-                    "away": 50
-                },
-                "goals": {
-                    "home": 50,
-                    "away": 50
-                }
-            },
-            "goals": [
-                {
-                    "minute": "35",
-                    "player": "Ryan Naderi",
-                    "team": "away"
-                },
-                {
-                    "minute": "66",
-                    "player": "Ryan Naderi",
-                    "team": "away"
-                },
-                {
-                    "minute": "90+6",
-                    "player": "Owen Elding",
-                    "team": "home"
-                }
-            ],
-            "cards": [
-                {
-                    "minute": "13",
-                    "player": "Josh Mulligan",
-                    "team": "home",
-                    "type": "yellow"
-                },
-                {
-                    "minute": "15",
-                    "player": "James Penrice",
-                    "team": "away",
-                    "type": "yellow"
-                },
-                {
-                    "minute": "45",
-                    "player": "Callum·Wright",
-                    "team": "home",
-                    "type": "yellow"
-                },
-                {
-                    "minute": "58",
-                    "player": "Jacob Devaney",
-                    "team": "home",
-                    "type": "yellow"
-                },
-                {
-                    "minute": "69",
-                    "player": "Raphael Sallinger",
-                    "team": "home",
-                    "type": "yellow"
-                },
-                {
-                    "minute": "77",
-                    "player": "James Penrice",
                     "team": "away",
                     "type": "red"
                 }
@@ -556,37 +453,37 @@ const siteData = {
             "goals": [
                 {
                     "minute": "8",
-                    "player": "Rubén Vargas",
+                    "player": "R. Vargas",
                     "team": "home"
                 },
                 {
                     "minute": "13",
-                    "player": "Kike Salas",
+                    "player": "K. Salas",
                     "team": "home"
                 },
                 {
                     "minute": "30",
-                    "player": "Gabriel Suazo",
+                    "player": "G. Suazo",
                     "team": "home"
                 },
                 {
                     "minute": "50",
-                    "player": "Youssouf Fofana",
+                    "player": "Y. Fofana",
                     "team": "home"
                 },
                 {
                     "minute": "68",
-                    "player": "Rubén Vargas",
+                    "player": "R. Vargas",
                     "team": "home"
                 },
                 {
                     "minute": "81",
-                    "player": "Peque Fernández",
+                    "player": "P. Fernandez",
                     "team": "home"
                 },
                 {
                     "minute": "85",
-                    "player": "Isaac Romero",
+                    "player": "I. Romero",
                     "team": "home"
                 }
             ],
@@ -620,6 +517,115 @@ const siteData = {
                     "player": "Giorgi Kochorashvili",
                     "team": "home",
                     "type": "yellow"
+                }
+            ]
+        },
+        {
+            "league": "Scottish Premiership",
+            "date": "2026-12-08",
+            "time": "03:00",
+            "home": "Hibernian",
+            "away": "Rangers",
+            "stadium": "Easter Road",
+            "round": "Pekan 17",
+            "statusCode": "FT",
+            "minuteDisplay": "FT",
+            "homeScore": 1,
+            "awayScore": 2,
+            "homeLogo": "https://media.api-sports.io/football/teams/249.png",
+            "awayLogo": "https://media.api-sports.io/football/teams/257.png",
+            "prediction": "1 - 2",
+            "odds": {
+                "home": 10,
+                "draw": 45,
+                "away": 45
+            },
+            "advice": "Double chance : draw or Rangers",
+            "comparison": {
+                "form": {
+                    "home": 38,
+                    "away": 63
+                },
+                "att": {
+                    "home": 40,
+                    "away": 60
+                },
+                "def": {
+                    "home": 31,
+                    "away": 69
+                },
+                "poisson": {
+                    "home": 19,
+                    "away": 81
+                },
+                "h2h": {
+                    "home": 50,
+                    "away": 50
+                },
+                "goals": {
+                    "home": 50,
+                    "away": 50
+                }
+            },
+            "goals": [
+                {
+                    "minute": "35",
+                    "player": "R. Naderi",
+                    "team": "away"
+                },
+                {
+                    "minute": "66",
+                    "player": "R. Naderi",
+                    "team": "away"
+                },
+                {
+                    "minute": "90",
+                    "player": "O. Elding",
+                    "team": "home"
+                }
+            ],
+            "cards": [
+                {
+                    "minute": "13",
+                    "player": "Josh Mulligan",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "15",
+                    "player": "James Penrice",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "45",
+                    "player": "Callum Wright",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "58",
+                    "player": "Jacob Devaney",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "69",
+                    "player": "Raphael Sallinger",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "77",
+                    "player": "James Penrice",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "77",
+                    "player": "James Penrice",
+                    "team": "away",
+                    "type": "red"
                 }
             ]
         },
@@ -673,27 +679,27 @@ const siteData = {
             "goals": [
                 {
                     "minute": "28",
-                    "player": "André Vidigal",
+                    "player": "A. Vidigal",
                     "team": "home"
                 },
                 {
                     "minute": "36",
-                    "player": "Dawda Camara Sankharé",
+                    "player": "D. Camara",
                     "team": "home"
                 },
                 {
                     "minute": "46",
-                    "player": "Lucas Figueiredo dos Santos",
+                    "player": "Figueiredo",
                     "team": "home"
                 },
                 {
                     "minute": "54",
-                    "player": "Tiago Andrade",
+                    "player": "T. Andrade",
                     "team": "away"
                 },
                 {
                     "minute": "74",
-                    "player": "Leonardo Vonić",
+                    "player": "L. Vonic",
                     "team": "away"
                 },
                 {
@@ -711,7 +717,7 @@ const siteData = {
                 },
                 {
                     "minute": "20",
-                    "player": "Jóbson de Brito Gonzaga",
+                    "player": "Maracás",
                     "team": "away",
                     "type": "yellow"
                 },
@@ -723,13 +729,13 @@ const siteData = {
                 },
                 {
                     "minute": "52",
-                    "player": "Julián Martínez",
+                    "player": "Julián Jose Martinez",
                     "team": "home",
                     "type": "yellow"
                 },
                 {
                     "minute": "81",
-                    "player": "Vivaldo Semedo",
+                    "player": "Vivaldo",
                     "team": "home",
                     "type": "yellow"
                 },
@@ -749,7 +755,10 @@ const siteData = {
             "away": "Persik Kediri",
             "stadium": "Gelora BJ Habibie",
             "round": "Pekan 13",
-            "statusCode": "NS",
+            "statusCode": "FT",
+            "minuteDisplay": "FT",
+            "homeScore": 2,
+            "awayScore": 1,
             "homeLogo": "https://media.api-sports.io/football/teams/2441.png",
             "awayLogo": "https://media.api-sports.io/football/teams/4241.png",
             "prediction": "3 - 2",
@@ -784,52 +793,56 @@ const siteData = {
                     "home": 57,
                     "away": 43
                 }
-            }
-        },
-        {
-            "league": "Liga 1 (Indonesia)",
-            "date": "2026-12-08",
-            "time": "19:00",
-            "home": "Persepam Madura Utd",
-            "away": "Bali United",
-            "stadium": "Gelora Ratu Pamelingan Stadium",
-            "round": "Pekan 13",
-            "statusCode": "NS",
-            "homeLogo": "https://media.api-sports.io/football/teams/2444.png",
-            "awayLogo": "https://media.api-sports.io/football/teams/2448.png",
-            "prediction": "1 - 2",
-            "odds": {
-                "home": 45,
-                "draw": 45,
-                "away": 10
             },
-            "advice": "Double chance : Persepam Madura Utd or draw",
-            "comparison": {
-                "form": {
-                    "home": 44,
-                    "away": 56
+            "goals": [
+                {
+                    "minute": "68",
+                    "player": "D. Pamungkas",
+                    "team": "away"
                 },
-                "att": {
-                    "home": 37,
-                    "away": 63
+                {
+                    "minute": "75",
+                    "player": "K. Tanaka",
+                    "team": "home"
                 },
-                "def": {
-                    "home": 50,
-                    "away": 50
-                },
-                "poisson": {
-                    "home": 63,
-                    "away": 37
-                },
-                "h2h": {
-                    "home": 80,
-                    "away": 20
-                },
-                "goals": {
-                    "home": 69,
-                    "away": 31
+                {
+                    "minute": "79",
+                    "player": "A. Rahaman",
+                    "team": "home"
                 }
-            }
+            ],
+            "cards": [
+                {
+                    "minute": "33",
+                    "player": "A. Tanjung",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "43",
+                    "player": "Bayu Otto",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "44",
+                    "player": "N. Lalic",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "45",
+                    "player": "E. Gomez",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "79",
+                    "player": "A. Rahaman",
+                    "team": "home",
+                    "type": "yellow"
+                }
+            ]
         },
         {
             "league": "Liga 1 (Indonesia)",
@@ -839,7 +852,10 @@ const siteData = {
             "away": "Persija",
             "stadium": "Stadion Sriwedari",
             "round": "Pekan 13",
-            "statusCode": "NS",
+            "statusCode": "2H",
+            "minuteDisplay": "77'",
+            "homeScore": 0,
+            "awayScore": 0,
             "homeLogo": "https://media.api-sports.io/football/teams/24993.png",
             "awayLogo": "https://media.api-sports.io/football/teams/10134.png",
             "prediction": "1 - 2",
@@ -874,7 +890,95 @@ const siteData = {
                     "home": 0,
                     "away": 0
                 }
-            }
+            },
+            "cards": [
+                {
+                    "minute": "20",
+                    "player": "R. Ridho",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "44",
+                    "player": "A. Silva",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "64",
+                    "player": "R. Pankov",
+                    "team": "away",
+                    "type": "yellow"
+                }
+            ]
+        },
+        {
+            "league": "Liga 1 (Indonesia)",
+            "date": "2026-12-08",
+            "time": "19:00",
+            "home": "Persepam Madura Utd",
+            "away": "Bali United",
+            "stadium": "Gelora Ratu Pamelingan Stadium",
+            "round": "Pekan 13",
+            "statusCode": "FT",
+            "minuteDisplay": "FT",
+            "homeScore": 2,
+            "awayScore": 0,
+            "homeLogo": "https://media.api-sports.io/football/teams/2444.png",
+            "awayLogo": "https://media.api-sports.io/football/teams/2448.png",
+            "prediction": "1 - 2",
+            "odds": {
+                "home": 45,
+                "draw": 45,
+                "away": 10
+            },
+            "advice": "Double chance : Persepam Madura Utd or draw",
+            "comparison": {
+                "form": {
+                    "home": 44,
+                    "away": 56
+                },
+                "att": {
+                    "home": 37,
+                    "away": 63
+                },
+                "def": {
+                    "home": 50,
+                    "away": 50
+                },
+                "poisson": {
+                    "home": 63,
+                    "away": 37
+                },
+                "h2h": {
+                    "home": 80,
+                    "away": 20
+                },
+                "goals": {
+                    "home": 69,
+                    "away": 31
+                }
+            },
+            "goals": [
+                {
+                    "minute": "19",
+                    "player": "Freitas Gali",
+                    "team": "home"
+                },
+                {
+                    "minute": "55",
+                    "player": "Lulinha",
+                    "team": "home"
+                }
+            ],
+            "cards": [
+                {
+                    "minute": "86",
+                    "player": "Ilhamsyah",
+                    "team": "home",
+                    "type": "yellow"
+                }
+            ]
         }
     ],
     "news": [
@@ -2019,6 +2123,17 @@ const siteData = {
             },
             {
                 "rank": 3,
+                "team": "Persepam Madura Utd",
+                "logo": "https://media.api-sports.io/football/teams/2444.png",
+                "played": 13,
+                "win": 7,
+                "draw": 3,
+                "lose": 3,
+                "gd": 7,
+                "points": 24
+            },
+            {
+                "rank": 4,
                 "team": "Dewa United",
                 "logo": "https://media.api-sports.io/football/teams/17902.png",
                 "played": 12,
@@ -2029,18 +2144,18 @@ const siteData = {
                 "points": 24
             },
             {
-                "rank": 4,
+                "rank": 5,
                 "team": "Bali United",
                 "logo": "https://media.api-sports.io/football/teams/2448.png",
-                "played": 12,
+                "played": 13,
                 "win": 7,
                 "draw": 2,
-                "lose": 3,
-                "gd": 20,
+                "lose": 4,
+                "gd": 18,
                 "points": 23
             },
             {
-                "rank": 5,
+                "rank": 6,
                 "team": "Persib Bandung",
                 "logo": "https://media.api-sports.io/football/teams/2445.png",
                 "played": 12,
@@ -2049,17 +2164,6 @@ const siteData = {
                 "lose": 4,
                 "gd": 8,
                 "points": 22
-            },
-            {
-                "rank": 6,
-                "team": "Persepam Madura Utd",
-                "logo": "https://media.api-sports.io/football/teams/2444.png",
-                "played": 12,
-                "win": 6,
-                "draw": 3,
-                "lose": 3,
-                "gd": 5,
-                "points": 21
             },
             {
                 "rank": 7,
@@ -2107,17 +2211,28 @@ const siteData = {
             },
             {
                 "rank": 11,
-                "team": "Persik Kediri",
-                "logo": "https://media.api-sports.io/football/teams/4241.png",
-                "played": 12,
-                "win": 4,
-                "draw": 2,
-                "lose": 6,
-                "gd": -4,
-                "points": 14
+                "team": "PSM Makassar",
+                "logo": "https://media.api-sports.io/football/teams/2441.png",
+                "played": 13,
+                "win": 3,
+                "draw": 6,
+                "lose": 4,
+                "gd": -6,
+                "points": 15
             },
             {
                 "rank": 12,
+                "team": "Persik Kediri",
+                "logo": "https://media.api-sports.io/football/teams/4241.png",
+                "played": 13,
+                "win": 4,
+                "draw": 2,
+                "lose": 7,
+                "gd": -5,
+                "points": 14
+            },
+            {
+                "rank": 13,
                 "team": "Persebaya Surabaya",
                 "logo": "https://media.api-sports.io/football/teams/2446.png",
                 "played": 12,
@@ -2128,7 +2243,7 @@ const siteData = {
                 "points": 14
             },
             {
-                "rank": 13,
+                "rank": 14,
                 "team": "Garudayaksa",
                 "logo": "https://media.api-sports.io/football/teams/26645.png",
                 "played": 12,
@@ -2137,17 +2252,6 @@ const siteData = {
                 "lose": 6,
                 "gd": -9,
                 "points": 14
-            },
-            {
-                "rank": 14,
-                "team": "PSM Makassar",
-                "logo": "https://media.api-sports.io/football/teams/2441.png",
-                "played": 12,
-                "win": 2,
-                "draw": 6,
-                "lose": 4,
-                "gd": -7,
-                "points": 12
             },
             {
                 "rank": 15,
@@ -2195,7 +2299,7 @@ const siteData = {
             }
         ]
     },
-    "standingsUpdated": "08/12/2026 10:54 WIB",
+    "standingsUpdated": "08/12/2026 22:02 WIB",
     "topScorers": {
         "Premier League": [
             {
