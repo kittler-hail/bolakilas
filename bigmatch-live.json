@@ -1,316 +1,340 @@
 {
-  "fixtureId": 1570477,
-  "home": "Getafe",
-  "away": "Valencia",
+  "fixtureId": 1570481,
+  "home": "Sevilla",
+  "away": "Malaga",
   "statusCode": "FT",
-  "updatedAt": "08/12/2026 06:44 WIB",
+  "updatedAt": "08/12/2026 15:40 WIB",
   "statistics": {
     "home": {
-      "possession": 60,
-      "shotsTotal": 19,
-      "shotsOnTarget": 4,
-      "corners": 6,
-      "fouls": 14,
-      "offsides": 5,
-      "yellowCards": 1,
-      "redCards": 1,
-      "shotsInsidebox": 8,
-      "shotsOutsidebox": 11,
-      "passesTotal": 402,
-      "passesAccurate": 316,
+      "possession": 52,
+      "shotsTotal": 17,
+      "shotsOnTarget": 9,
+      "corners": 5,
+      "fouls": 18,
+      "offsides": 3,
+      "yellowCards": 2,
+      "redCards": 0,
+      "shotsInsidebox": 14,
+      "shotsOutsidebox": 3,
+      "passesTotal": 406,
+      "passesAccurate": 301,
       "passesPct": null
     },
     "away": {
-      "possession": 40,
-      "shotsTotal": 5,
-      "shotsOnTarget": 3,
-      "corners": 1,
-      "fouls": 15,
-      "offsides": 4,
-      "yellowCards": 1,
+      "possession": 48,
+      "shotsTotal": 9,
+      "shotsOnTarget": 1,
+      "corners": 4,
+      "fouls": 11,
+      "offsides": 1,
+      "yellowCards": 3,
       "redCards": 0,
-      "shotsInsidebox": 3,
-      "shotsOutsidebox": 2,
-      "passesTotal": 288,
-      "passesAccurate": 198,
+      "shotsInsidebox": 4,
+      "shotsOutsidebox": 5,
+      "passesTotal": 394,
+      "passesAccurate": 309,
       "passesPct": null
     }
   },
   "lineups": {
     "home": {
-      "formation": "3-5-2",
-      "coach": "Pepe Bordalás",
+      "formation": "4-2-3-1",
+      "coach": "Luis García",
       "startXI": [
         {
-          "number": 13,
-          "name": "David Soria",
-          "position": "Kiper",
-          "rating": "5.5"
-        },
-        {
-          "number": 15,
-          "name": "S. Boselli",
-          "position": "Bek",
-          "rating": "4.9"
-        },
-        {
-          "number": 8,
-          "name": "N. Gudelj",
-          "position": "Bek",
-          "rating": "6.2"
-        },
-        {
-          "number": 24,
-          "name": "Z. Romero",
-          "position": "Bek",
-          "rating": "6.8"
-        },
-        {
-          "number": 21,
-          "name": "Andrés García",
-          "position": "Gelandang",
-          "rating": "6.3"
-        },
-        {
-          "number": 11,
-          "name": "Ramón Terrats",
-          "position": "Gelandang",
-          "rating": "6.5"
-        },
-        {
-          "number": 23,
-          "name": "O. Mangala",
-          "position": "Gelandang",
-          "rating": "5.7"
-        },
-        {
-          "number": 6,
-          "name": "Mario Martín",
-          "position": "Gelandang",
-          "rating": "6.1"
-        },
-        {
-          "number": 22,
-          "name": "J. Mojica",
-          "position": "Gelandang",
-          "rating": "5.7"
-        },
-        {
-          "number": 19,
-          "name": "E. Ünal",
-          "position": "Penyerang",
-          "rating": "6.1"
-        },
-        {
-          "number": 10,
-          "name": "M. Satriano",
-          "position": "Penyerang",
-          "rating": "6.3"
-        }
-      ],
-      "substitutes": [
-        {
-          "number": 4,
-          "name": "S. Sazonov",
-          "position": "Bek",
-          "rating": "0.0"
-        },
-        {
-          "number": 28,
-          "name": "Alberto Risco",
-          "position": "Gelandang",
-          "rating": "0.0"
-        },
-        {
-          "number": 9,
-          "name": "Borja Mayoral",
-          "position": "Penyerang",
-          "rating": "0.0"
-        },
-        {
           "number": 1,
-          "name": "J. Letáček",
+          "name": "O. Vlachodimos",
           "position": "Kiper",
-          "rating": "0.0"
-        },
-        {
-          "number": 16,
-          "name": "Francho Serrano",
-          "position": "Gelandang",
-          "rating": "5.8"
-        },
-        {
-          "number": 35,
-          "name": "Diego Ferrer",
-          "position": "Kiper",
-          "rating": "0.0"
-        },
-        {
-          "number": 3,
-          "name": "Davinchi",
-          "position": "Bek",
           "rating": "6.0"
         },
         {
-          "number": 20,
-          "name": "Iván Azón",
-          "position": "Penyerang",
-          "rating": "6.4"
-        }
-      ]
-    },
-    "away": {
-      "formation": "4-4-2",
-      "coach": "J. Aguirre",
-      "startXI": [
-        {
-          "number": 1,
-          "name": "S. Dimitrievski",
-          "position": "Kiper",
-          "rating": "7.0"
-        },
-        {
-          "number": 22,
-          "name": "Arnau Martínez",
+          "number": 2,
+          "name": "Juan Iglesias",
           "position": "Bek",
-          "rating": "6.2"
+          "rating": "6.6"
         },
         {
           "number": 5,
-          "name": "César Tárrega",
+          "name": "Andrés Castrín",
           "position": "Bek",
-          "rating": "6.8"
-        },
-        {
-          "number": 3,
-          "name": "Copete",
-          "position": "Bek",
-          "rating": "6.6"
-        },
-        {
-          "number": 14,
-          "name": "José Gayà",
-          "position": "Bek",
-          "rating": "6.6"
-        },
-        {
-          "number": 24,
-          "name": "Pablo Maffeo",
-          "position": "Gelandang",
-          "rating": "6.3"
-        },
-        {
-          "number": 23,
-          "name": "F. Ugrinic",
-          "position": "Gelandang",
-          "rating": "6.5"
-        },
-        {
-          "number": 18,
-          "name": "Pepelu",
-          "position": "Gelandang",
-          "rating": "6.8"
-        },
-        {
-          "number": 8,
-          "name": "Javi Guerra",
-          "position": "Gelandang",
-          "rating": "8.6"
-        },
-        {
-          "number": 6,
-          "name": "U. Sadiq",
-          "position": "Penyerang",
-          "rating": "6.1"
-        },
-        {
-          "number": 7,
-          "name": "A. Danjuma",
-          "position": "Penyerang",
-          "rating": "9.2"
-        }
-      ],
-      "substitutes": [
-        {
-          "number": 10,
-          "name": "H. Elliott",
-          "position": "Gelandang",
-          "rating": "0.0"
-        },
-        {
-          "number": 37,
-          "name": "Aimar Blázquez",
-          "position": "Penyerang",
-          "rating": "0.0"
-        },
-        {
-          "number": 12,
-          "name": "J. de Haas",
-          "position": "Bek",
-          "rating": "0.0"
+          "rating": "6.7"
         },
         {
           "number": 4,
-          "name": "M. Diakhaby",
+          "name": "Kike Salas",
           "position": "Bek",
-          "rating": "0.0"
-        },
-        {
-          "number": 9,
-          "name": "Hugo Duro",
-          "position": "Penyerang",
           "rating": "6.3"
         },
         {
-          "number": 20,
-          "name": "D. Foulquier",
+          "number": 17,
+          "name": "G. Suazo",
           "position": "Bek",
-          "rating": "6.5"
+          "rating": "7.0"
         },
         {
-          "number": 33,
-          "name": "Aaron Mayol",
+          "number": 8,
+          "name": "G. Kochorashvili",
+          "position": "Gelandang",
+          "rating": "7.2"
+        },
+        {
+          "number": 6,
+          "name": "L. Agoumé",
+          "position": "Gelandang",
+          "rating": "6.4"
+        },
+        {
+          "number": 11,
+          "name": "R. Vargas",
+          "position": "Gelandang",
+          "rating": "8.8"
+        },
+        {
+          "number": 24,
+          "name": "Y. Fofana",
+          "position": "Gelandang",
+          "rating": "7.0"
+        },
+        {
+          "number": 20,
+          "name": "Félix Correia",
           "position": "Gelandang",
           "rating": "6.7"
         },
         {
-          "number": 27,
-          "name": "David Otorbi",
-          "position": "Penyerang",
-          "rating": "0.0"
-        },
-        {
           "number": 19,
-          "name": "Dani Raba",
+          "name": "L. Stassin",
+          "position": "Penyerang",
+          "rating": "6.8"
+        }
+      ],
+      "substitutes": [
+        {
+          "number": 12,
+          "name": "A. Sangante",
+          "position": "Bek",
+          "rating": "6.3"
+        },
+        {
+          "number": 46,
+          "name": "Marc Scuri Martí",
           "position": "Penyerang",
           "rating": "0.0"
         },
         {
-          "number": 11,
-          "name": "Luis Rioja",
+          "number": 16,
+          "name": "Isaac",
           "position": "Penyerang",
-          "rating": "6.9"
+          "rating": "7.4"
         },
         {
-          "number": 39,
-          "name": "R. Sato",
+          "number": 9,
+          "name": "R. Ure",
+          "position": "Penyerang",
+          "rating": "6.5"
+        },
+        {
+          "number": 14,
+          "name": "Manu Bueno",
           "position": "Gelandang",
           "rating": "0.0"
         },
         {
-          "number": 25,
-          "name": "K. van Oevelen",
+          "number": 15,
+          "name": "Fábio Cardoso",
+          "position": "Bek",
+          "rating": "0.0"
+        },
+        {
+          "number": 3,
+          "name": "Julio Díaz del Romo",
+          "position": "Bek",
+          "rating": "0.0"
+        },
+        {
+          "number": 21,
+          "name": "C. Ejuke",
+          "position": "Penyerang",
+          "rating": "7.5"
+        },
+        {
+          "number": 10,
+          "name": "Peque Fernández",
+          "position": "Penyerang",
+          "rating": "7.4"
+        },
+        {
+          "number": 13,
+          "name": "Fran González",
           "position": "Kiper",
           "rating": "0.0"
+        },
+        {
+          "number": 48,
+          "name": "Adrián Francisco Pérez Monreal",
+          "position": "Penyerang",
+          "rating": "0.0"
+        },
+        {
+          "number": 27,
+          "name": "N. Guillen",
+          "position": "Gelandang",
+          "rating": "0.0"
+        }
+      ]
+    },
+    "away": {
+      "formation": "3-5-2",
+      "coach": "Funes",
+      "startXI": [
+        {
+          "number": 1,
+          "name": "Alfonso Herrero",
+          "position": "Kiper",
+          "rating": "5.8"
+        },
+        {
+          "number": 3,
+          "name": "Puga",
+          "position": "Bek",
+          "rating": "5.1"
+        },
+        {
+          "number": 16,
+          "name": "Diego Murillo",
+          "position": "Bek",
+          "rating": "5.0"
+        },
+        {
+          "number": 15,
+          "name": "Ángel Recio",
+          "position": "Bek",
+          "rating": "5.0"
+        },
+        {
+          "number": 10,
+          "name": "David Larrubia",
+          "position": "Gelandang",
+          "rating": "6.3"
+        },
+        {
+          "number": 2,
+          "name": "J. Cajuste",
+          "position": "Gelandang",
+          "rating": "5.4"
+        },
+        {
+          "number": 23,
+          "name": "Izan Merino",
+          "position": "Gelandang",
+          "rating": "6.2"
+        },
+        {
+          "number": 18,
+          "name": "Pablo Martínez",
+          "position": "Gelandang",
+          "rating": "6.3"
+        },
+        {
+          "number": 11,
+          "name": "Joaquín Muñoz",
+          "position": "Gelandang",
+          "rating": "5.8"
+        },
+        {
+          "number": 9,
+          "name": "Chupe",
+          "position": "Penyerang",
+          "rating": "6.4"
+        },
+        {
+          "number": 21,
+          "name": "Adrián Niño Heredia",
+          "position": "Penyerang",
+          "rating": "6.4"
+        }
+      ],
+      "substitutes": [
+        {
+          "number": 20,
+          "name": "Fernando Calero",
+          "position": "Bek",
+          "rating": "0.0"
+        },
+        {
+          "number": 25,
+          "name": "Juan Berrocal",
+          "position": "Bek",
+          "rating": "5.5"
+        },
+        {
+          "number": 19,
+          "name": "Juan Cruz",
+          "position": "Gelandang",
+          "rating": "6.0"
+        },
+        {
+          "number": 6,
+          "name": "Ramón Enríquez",
+          "position": "Gelandang",
+          "rating": "5.6"
+        },
+        {
+          "number": 4,
+          "name": "Einar Galilea",
+          "position": "Bek",
+          "rating": "0.0"
+        },
+        {
+          "number": 26,
+          "name": "O. Gonzalez",
+          "position": "Bek",
+          "rating": "0.0"
+        },
+        {
+          "number": 17,
+          "name": "Eneko Jauregi",
+          "position": "Penyerang",
+          "rating": "0.0"
+        },
+        {
+          "number": 32,
+          "name": "J. Fernandez",
+          "position": "Penyerang",
+          "rating": "0.0"
+        },
+        {
+          "number": 13,
+          "name": "Carlos López",
+          "position": "Kiper",
+          "rating": "0.0"
+        },
+        {
+          "number": 22,
+          "name": "Dani Lorenzo",
+          "position": "Gelandang",
+          "rating": "5.7"
+        },
+        {
+          "number": 14,
+          "name": "Rafa Rodríguez",
+          "position": "Gelandang",
+          "rating": "0.0"
+        },
+        {
+          "number": 12,
+          "name": "José Salinas",
+          "position": "Bek",
+          "rating": "5.5"
         }
       ]
     }
   },
   "venue": {
-    "name": "Estadio Coliseum",
-    "city": "Getafe",
-    "capacity": 17393,
-    "image": "https://media.api-sports.io/football/venues/20422.png"
+    "name": "Estadio Ramón Sánchez Pizjuán",
+    "city": "Sevilla",
+    "capacity": 48649,
+    "image": "https://media.api-sports.io/football/venues/1494.png"
   },
   "odds": null,
   "liveOdds": null
