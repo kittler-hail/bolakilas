@@ -3,7 +3,7 @@
   "home": "Sevilla",
   "away": "Malaga",
   "statusCode": "FT",
-  "updatedAt": "08/12/2026 15:40 WIB",
+  "updatedAt": "09/12/2026 03:54 WIB",
   "statistics": {
     "home": {
       "possession": 52,
@@ -16,7 +16,7 @@
       "redCards": 0,
       "shotsInsidebox": 14,
       "shotsOutsidebox": 3,
-      "passesTotal": 406,
+      "passesTotal": 405,
       "passesAccurate": 301,
       "passesPct": null
     },
@@ -69,7 +69,7 @@
           "number": 17,
           "name": "G. Suazo",
           "position": "Bek",
-          "rating": "7.0"
+          "rating": "7.2"
         },
         {
           "number": 8,
@@ -271,13 +271,13 @@
           "number": 19,
           "name": "Juan Cruz",
           "position": "Gelandang",
-          "rating": "6.0"
+          "rating": "5.6"
         },
         {
           "number": 6,
           "name": "Ramón Enríquez",
           "position": "Gelandang",
-          "rating": "5.6"
+          "rating": "6.0"
         },
         {
           "number": 4,
