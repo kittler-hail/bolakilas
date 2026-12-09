@@ -3,7 +3,7 @@
   "home": "Villarreal",
   "away": "Sabah FA",
   "statusCode": "FT",
-  "updatedAt": "09/12/2026 12:23 WIB",
+  "updatedAt": "10/12/2026 02:16 WIB",
   "statistics": {
     "home": {
       "possession": 60,
@@ -16,9 +16,9 @@
       "redCards": 1,
       "shotsInsidebox": 19,
       "shotsOutsidebox": 6,
-      "passesTotal": 577,
+      "passesTotal": 578,
       "passesAccurate": 518,
-      "passesPct": null
+      "passesPct": 90
     },
     "away": {
       "possession": 40,
@@ -32,8 +32,8 @@
       "shotsInsidebox": 8,
       "shotsOutsidebox": 6,
       "passesTotal": 373,
-      "passesAccurate": 308,
-      "passesPct": null
+      "passesAccurate": 307,
+      "passesPct": 82
     }
   },
   "lineups": {
@@ -44,142 +44,126 @@
         {
           "number": 1,
           "name": "Luíz Júnior",
-          "position": "Kiper",
-          "rating": "6.9"
+          "position": "Kiper"
         },
         {
           "number": 3,
           "name": "A. Freeman",
-          "position": "Bek",
-          "rating": "6.7"
+          "position": "Bek"
         },
         {
           "number": 6,
           "name": "Pau Navarro",
           "position": "Bek",
-          "rating": "6.5"
+          "rating": "6.3"
         },
         {
           "number": 2,
           "name": "Logan Costa",
           "position": "Bek",
-          "rating": "6.6"
+          "rating": "6.2"
         },
         {
           "number": 23,
           "name": "Sergi Cardona",
           "position": "Bek",
-          "rating": "6.0"
+          "rating": "6.5"
         },
         {
           "number": 19,
           "name": "N. Pépé",
-          "position": "Gelandang",
-          "rating": "7.7"
+          "position": "Gelandang"
         },
         {
           "number": 18,
           "name": "P. Gueye",
-          "position": "Gelandang",
-          "rating": "8.2"
+          "position": "Gelandang"
         },
         {
           "number": 14,
           "name": "Santi Comesaña",
           "position": "Gelandang",
-          "rating": "6.8"
+          "rating": "7.2"
         },
         {
           "number": 17,
           "name": "T. Buchanan",
-          "position": "Gelandang",
-          "rating": "6.3"
+          "position": "Gelandang"
         },
         {
           "number": 7,
           "name": "Gerard Moreno",
           "position": "Penyerang",
-          "rating": "8.0"
+          "rating": "8.2"
         },
         {
           "number": 22,
           "name": "Ayoze Pérez",
           "position": "Penyerang",
-          "rating": "9.7"
+          "rating": "8.3"
         }
       ],
       "substitutes": [
         {
           "number": 21,
           "name": "T. Oluwaseyi",
-          "position": "Penyerang",
-          "rating": "6.5"
+          "position": "Penyerang"
         },
         {
           "number": 9,
           "name": "G. Mikautadze",
-          "position": "Penyerang",
-          "rating": "7.7"
+          "position": "Penyerang"
         },
         {
           "number": 10,
           "name": "Alberto Moleiro",
-          "position": "Gelandang",
-          "rating": "0.0"
+          "position": "Gelandang"
         },
         {
           "number": 20,
           "name": "Carlos Romero",
           "position": "Bek",
-          "rating": "4.9"
+          "rating": "6.2"
         },
         {
           "number": 30,
           "name": "C. Tidiane Thiam",
-          "position": "Gelandang",
-          "rating": "0.0"
+          "position": "Gelandang"
         },
         {
           "number": 11,
           "name": "Ilias Akhomach",
-          "position": "Penyerang",
-          "rating": "0.0"
+          "position": "Penyerang"
         },
         {
           "number": 27,
           "name": "N. El Jmili",
-          "position": "Penyerang",
-          "rating": "0.0"
+          "position": "Penyerang"
         },
         {
           "number": 8,
           "name": "J. Foyth",
-          "position": "Bek",
-          "rating": "0.0"
+          "position": "Bek"
         },
         {
           "number": 28,
           "name": "Joselillo Gaitán",
-          "position": "Penyerang",
-          "rating": "0.0"
+          "position": "Penyerang"
         },
         {
           "number": 25,
           "name": "P. Gulácsi",
-          "position": "Kiper",
-          "rating": "0.0"
+          "position": "Kiper"
         },
         {
           "number": 16,
           "name": "C. Macia",
-          "position": "Gelandang",
-          "rating": "6.0"
+          "position": "Gelandang"
         },
         {
           "number": 15,
           "name": "S. Mouriño",
-          "position": "Bek",
-          "rating": "6.1"
+          "position": "Bek"
         }
       ]
     },
@@ -190,142 +174,120 @@
         {
           "number": 92,
           "name": "S. Pokatilov",
-          "position": "Kiper",
-          "rating": "6.5"
+          "position": "Kiper"
         },
         {
           "number": 80,
           "name": "A. Zedadka",
-          "position": "Bek",
-          "rating": "5.7"
+          "position": "Bek"
         },
         {
           "number": 3,
           "name": "S. Solvet",
-          "position": "Bek",
-          "rating": "7.1"
+          "position": "Bek"
         },
         {
           "number": 33,
           "name": "Erivaldo Almeida",
-          "position": "Bek",
-          "rating": "4.8"
+          "position": "Bek"
         },
         {
           "number": 27,
           "name": "T. Puchacz",
-          "position": "Bek",
-          "rating": "6.4"
+          "position": "Bek"
         },
         {
           "number": 7,
           "name": "U. Rahmonaliyev",
-          "position": "Gelandang",
-          "rating": "6.2"
+          "position": "Gelandang"
         },
         {
           "number": 13,
           "name": "I. Lepinjica",
-          "position": "Gelandang",
-          "rating": "6.5"
+          "position": "Gelandang"
         },
         {
           "number": 34,
           "name": "X. Severina",
-          "position": "Gelandang",
-          "rating": "5.9"
+          "position": "Gelandang"
         },
         {
           "number": 21,
           "name": "V. Simić",
-          "position": "Gelandang",
-          "rating": "7.3"
+          "position": "Gelandang"
         },
         {
           "number": 8,
           "name": "C. Nwachukwu",
-          "position": "Gelandang",
-          "rating": "6.0"
+          "position": "Gelandang"
         },
         {
           "number": 20,
           "name": "J. Mickels",
-          "position": "Penyerang",
-          "rating": "6.3"
+          "position": "Penyerang"
         }
       ],
       "substitutes": [
         {
           "number": 94,
           "name": "R. Mirzəmmədov",
-          "position": "Kiper",
-          "rating": "0.0"
+          "position": "Kiper"
         },
         {
           "number": 17,
           "name": "T. Mütəllimov",
-          "position": "Bek",
-          "rating": "0.0"
+          "position": "Bek"
         },
         {
           "number": 11,
           "name": "K. Parris",
-          "position": "Gelandang",
-          "rating": "5.7"
+          "position": "Gelandang"
         },
         {
           "number": 88,
           "name": "Rodrigo Fernandes",
-          "position": "Gelandang",
-          "rating": "0.0"
+          "position": "Gelandang"
         },
         {
           "number": 1,
           "name": "A. Ramazanov",
-          "position": "Kiper",
-          "rating": "0.0"
+          "position": "Kiper"
         },
         {
           "number": 16,
           "name": "R. Rüstəmli",
-          "position": "Gelandang",
-          "rating": "0.0"
+          "position": "Gelandang"
         },
         {
           "number": 37,
           "name": "Du Queiroz",
           "position": "Gelandang",
-          "rating": "5.8"
+          "rating": "6.2"
         },
         {
           "number": 6,
           "name": "A. Xaybulayev",
-          "position": "Gelandang",
-          "rating": "0.0"
+          "position": "Gelandang"
         },
         {
           "number": 10,
           "name": "A. Isaev",
-          "position": "Gelandang",
-          "rating": "0.0"
+          "position": "Gelandang"
         },
         {
           "number": 9,
           "name": "K. Aliyev",
-          "position": "Gelandang",
-          "rating": "5.9"
+          "position": "Gelandang"
         },
         {
           "number": 99,
           "name": "P. Mbina",
-          "position": "Penyerang",
-          "rating": "6.3"
+          "position": "Penyerang"
         },
         {
           "number": 5,
           "name": "R. Daşdəmirov",
-          "position": "Bek",
-          "rating": "0.0"
+          "position": "Bek"
         }
       ]
     }
