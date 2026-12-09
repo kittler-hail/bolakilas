@@ -1,7 +1,7 @@
 /* =========================================================
    BOLAKILAS — DATA HARIAN
    File ini di-generate OTOMATIS oleh fetch-schedule.js (sumber data:
-   API-Football v3) pada 2026-12-09T01:32:08.620Z.
+   API-Football v3) pada 2026-12-09T13:58:35.455Z.
 
    Field hasil fetch (matches, standings, history, upcoming) akan
    TERTIMPA tiap kali script dijalankan ulang — jangan diedit manual.
@@ -53,16 +53,16 @@ const siteData = {
         "form": {
             "home": {
                 "results": [
-                    "L",
                     "W",
                     "L",
                     "L",
+                    "W",
                     "W"
                 ],
                 "cleanSheets": 1,
                 "failedToScore": 1,
-                "goalsFor": 9,
-                "goalsAgainst": 14,
+                "goalsFor": 13,
+                "goalsAgainst": 16,
                 "winStreak": 1,
                 "attack": 64,
                 "defense": 50
@@ -136,39 +136,39 @@ const siteData = {
             "goals": [
                 {
                     "minute": "10",
-                    "player": "Ayoze Pérez",
+                    "player": "A. Perez",
                     "team": "home"
                 },
                 {
                     "minute": "12",
-                    "player": "Ayoze Pérez",
+                    "player": "A. Perez",
                     "team": "home"
                 },
                 {
                     "minute": "27",
-                    "player": "Veljko Simić",
+                    "player": "V. Simic",
                     "team": "away"
                 },
                 {
                     "minute": "65",
-                    "player": "Steve Solvet",
+                    "player": "S. Solvet",
                     "team": "away"
                 },
                 {
                     "minute": "71",
-                    "player": "Pape Gueye",
+                    "player": "P. Gueye",
                     "team": "home"
                 },
                 {
-                    "minute": "90+5",
-                    "player": "Georges Mikautadze",
+                    "minute": "90",
+                    "player": "G. Mikautadze",
                     "team": "home"
                 }
             ],
             "cards": [
                 {
                     "minute": "11",
-                    "player": "Sergi Cardona Bermúdez",
+                    "player": "Sergi Cardona",
                     "team": "home",
                     "type": "yellow"
                 },
@@ -188,11 +188,17 @@ const siteData = {
                     "minute": "87",
                     "player": "Carlos Romero",
                     "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "87",
+                    "player": "Carlos Romero",
+                    "team": "home",
                     "type": "red"
                 },
                 {
                     "minute": "90+5",
-                    "player": "Diogo Almeida",
+                    "player": "Júnior Almeida",
                     "team": "away",
                     "type": "red"
                 }
@@ -248,27 +254,27 @@ const siteData = {
             "goals": [
                 {
                     "minute": "13",
-                    "player": "Kristoffer Askildsen",
+                    "player": "K. Askildsen",
                     "team": "home"
                 },
                 {
                     "minute": "19",
-                    "player": "Peter Christiansen",
+                    "player": "P. Christiansen",
                     "team": "home"
                 },
                 {
                     "minute": "25",
-                    "player": "Givairo Read",
+                    "player": "G. Read",
                     "team": "away"
                 },
                 {
                     "minute": "77",
-                    "player": "Gianni Stensness",
+                    "player": "G. Stensness",
                     "team": "home"
                 },
                 {
                     "minute": "87",
-                    "player": "Luciano Valente",
+                    "player": "L. Valente",
                     "team": "away"
                 }
             ],
@@ -349,12 +355,12 @@ const siteData = {
             "goals": [
                 {
                     "minute": "33",
-                    "player": "Mason Mount",
+                    "player": "M. Mount",
                     "team": "home"
                 },
                 {
                     "minute": "63",
-                    "player": "Ridle Baku",
+                    "player": "R. Baku",
                     "team": "away"
                 }
             ],
@@ -441,12 +447,12 @@ const siteData = {
             "goals": [
                 {
                     "minute": "35",
-                    "player": "Leon Goretzka",
+                    "player": "L. Goretzka",
                     "team": "home"
                 },
                 {
                     "minute": "88",
-                    "player": "Willian Pacho",
+                    "player": "W. Pacho",
                     "team": "away"
                 }
             ],
@@ -527,42 +533,42 @@ const siteData = {
             "goals": [
                 {
                     "minute": "5",
-                    "player": "Hiroki Ito",
+                    "player": "H. Ito",
                     "team": "home"
                 },
                 {
                     "minute": "19",
-                    "player": "David Jurasek",
+                    "player": "D. Jurasek",
                     "team": "away"
                 },
                 {
                     "minute": "40",
-                    "player": "Oskar Kubiak",
+                    "player": "O. Kubiak",
                     "team": "away"
                 },
                 {
-                    "minute": "45+1",
-                    "player": "David Jurasek",
+                    "minute": "45",
+                    "player": "D. Jurasek",
                     "team": "away"
                 },
                 {
                     "minute": "49",
-                    "player": "Lennart Karl",
+                    "player": "L. Karl",
                     "team": "home"
                 },
                 {
                     "minute": "64",
-                    "player": "Oskar Kubiak",
+                    "player": "O. Kubiak",
                     "team": "away"
                 },
                 {
                     "minute": "76",
-                    "player": "Michael Olise",
+                    "player": "M. Olise",
                     "team": "home"
                 },
                 {
                     "minute": "78",
-                    "player": "Mubarak Suleiman",
+                    "player": "M. Suleiman",
                     "team": "away"
                 }
             ]
@@ -617,17 +623,17 @@ const siteData = {
             "goals": [
                 {
                     "minute": "10",
-                    "player": "Rasmus Hojlund",
+                    "player": "R. Hojlund",
                     "team": "home"
                 },
                 {
                     "minute": "36",
-                    "player": "Nicolo Tresoldi",
+                    "player": "N. Tresoldi",
                     "team": "away"
                 },
                 {
                     "minute": "81",
-                    "player": "Kevin De Bruyne",
+                    "player": "K. De Bruyne",
                     "team": "home"
                 }
             ],
@@ -824,17 +830,17 @@ const siteData = {
             "goals": [
                 {
                     "minute": "34",
-                    "player": "Fermín López",
+                    "player": "Fermin",
                     "team": "home"
                 },
                 {
                     "minute": "73",
-                    "player": "Erling Haaland",
+                    "player": "E. Haaland",
                     "team": "away"
                 },
                 {
                     "minute": "78",
-                    "player": "Raphael Dias Belloli",
+                    "player": "Raphinha",
                     "team": "home"
                 }
             ],
@@ -995,9 +1001,12 @@ const siteData = {
             "time": "15:30",
             "home": "Arema FC",
             "away": "Java United",
-            "stadium": "Kanjuruhan Stadium",
+            "stadium": "Kanjuruhan",
             "round": "Pekan 13",
-            "statusCode": "NS",
+            "statusCode": "FT",
+            "minuteDisplay": "FT",
+            "homeScore": 0,
+            "awayScore": 3,
             "homeLogo": "https://media.api-sports.io/football/teams/2438.png",
             "awayLogo": "https://media.api-sports.io/football/teams/22409.png",
             "prediction": "1 - 2",
@@ -1032,7 +1041,44 @@ const siteData = {
                     "home": 55,
                     "away": 45
                 }
-            }
+            },
+            "goals": [
+                {
+                    "minute": "54",
+                    "player": "Gustavo",
+                    "team": "away"
+                },
+                {
+                    "minute": "62",
+                    "player": "Gustavo",
+                    "team": "away"
+                },
+                {
+                    "minute": "87",
+                    "player": "Gustavo",
+                    "team": "away"
+                }
+            ],
+            "cards": [
+                {
+                    "minute": "5",
+                    "player": "Vander",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "81",
+                    "player": "Diego Landis",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "86",
+                    "player": "K. Hirose",
+                    "team": "away",
+                    "type": "yellow"
+                }
+            ]
         },
         {
             "league": "Liga 1 (Indonesia)",
@@ -1042,7 +1088,10 @@ const siteData = {
             "away": "PSS Sleman",
             "stadium": "Mandala Krida Stadium",
             "round": "Pekan 13",
-            "statusCode": "NS",
+            "statusCode": "FT",
+            "minuteDisplay": "FT",
+            "homeScore": 2,
+            "awayScore": 1,
             "homeLogo": "https://media.api-sports.io/football/teams/4235.png",
             "awayLogo": "https://media.api-sports.io/football/teams/3882.png",
             "prediction": "2 - 1",
@@ -1077,7 +1126,44 @@ const siteData = {
                     "home": 0,
                     "away": 0
                 }
-            }
+            },
+            "goals": [
+                {
+                    "minute": "25",
+                    "player": "E. Vidal",
+                    "team": "home"
+                },
+                {
+                    "minute": "65",
+                    "player": "E. Vidal",
+                    "team": "home"
+                },
+                {
+                    "minute": "90+4",
+                    "player": "C. Nduwarugira",
+                    "team": "away"
+                }
+            ],
+            "cards": [
+                {
+                    "minute": "82",
+                    "player": "C. Nduwarugira",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "90+8",
+                    "player": "C. Supriadi",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "90+10",
+                    "player": "Gustavo Tocantins",
+                    "team": "away",
+                    "type": "yellow"
+                }
+            ]
         },
         {
             "league": "Liga 1 (Indonesia)",
@@ -1085,9 +1171,12 @@ const siteData = {
             "time": "19:00",
             "home": "Bhayangkara FC",
             "away": "Garudayaksa",
-            "stadium": "Sumpah Pemuda",
+            "stadium": "PTIK Stadium",
             "round": "Pekan 13",
-            "statusCode": "NS",
+            "statusCode": "FT",
+            "minuteDisplay": "FT",
+            "homeScore": 2,
+            "awayScore": 0,
             "homeLogo": "https://media.api-sports.io/football/teams/2443.png",
             "awayLogo": "https://media.api-sports.io/football/teams/26645.png",
             "prediction": "1 - 2",
@@ -1122,7 +1211,33 @@ const siteData = {
                     "home": 0,
                     "away": 0
                 }
-            }
+            },
+            "goals": [
+                {
+                    "minute": "18",
+                    "player": "Allano",
+                    "team": "home"
+                },
+                {
+                    "minute": "38",
+                    "player": "M. Ristovski",
+                    "team": "home"
+                }
+            ],
+            "cards": [
+                {
+                    "minute": "27",
+                    "player": "M. Ferarri",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "84",
+                    "player": "Allano",
+                    "team": "home",
+                    "type": "yellow"
+                }
+            ]
         },
         {
             "league": "Liga 1 (Indonesia)",
@@ -1130,9 +1245,12 @@ const siteData = {
             "time": "19:00",
             "home": "Persebaya Surabaya",
             "away": "Dewa United",
-            "stadium": "Gelora Bung Tomo Stadium",
+            "stadium": "Gelora Bung Tomo",
             "round": "Pekan 13",
-            "statusCode": "NS",
+            "statusCode": "FT",
+            "minuteDisplay": "FT",
+            "homeScore": 0,
+            "awayScore": 3,
             "homeLogo": "https://media.api-sports.io/football/teams/2446.png",
             "awayLogo": "https://media.api-sports.io/football/teams/17902.png",
             "prediction": "1 - 2",
@@ -1167,7 +1285,56 @@ const siteData = {
                     "home": 22,
                     "away": 78
                 }
-            }
+            },
+            "goals": [
+                {
+                    "minute": "14",
+                    "player": "Deni Junior",
+                    "team": "away"
+                },
+                {
+                    "minute": "50",
+                    "player": "Deni Junior",
+                    "team": "away"
+                },
+                {
+                    "minute": "58",
+                    "player": "A. Messidoro",
+                    "team": "away"
+                }
+            ],
+            "cards": [
+                {
+                    "minute": "10",
+                    "player": "R. Irianto",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "26",
+                    "player": "R. Struick",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "35",
+                    "player": "A. Maulana",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "41",
+                    "player": "Jean Mangabeira",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "60",
+                    "player": "Y. Meilana",
+                    "team": "home",
+                    "type": "yellow"
+                }
+            ]
         }
     ],
     "news": [
@@ -2358,22 +2525,22 @@ const siteData = {
                 "rank": 7,
                 "team": "Java United",
                 "logo": "https://media.api-sports.io/football/teams/22409.png",
-                "played": 12,
-                "win": 5,
+                "played": 13,
+                "win": 6,
                 "draw": 5,
                 "lose": 2,
-                "gd": 4,
-                "points": 18
+                "gd": 7,
+                "points": 21
             },
             {
                 "rank": 8,
                 "team": "Arema FC",
                 "logo": "https://media.api-sports.io/football/teams/2438.png",
-                "played": 12,
+                "played": 13,
                 "win": 5,
                 "draw": 3,
-                "lose": 4,
-                "gd": 3,
+                "lose": 5,
+                "gd": 0,
                 "points": 18
             },
             {
@@ -2457,22 +2624,22 @@ const siteData = {
                 "rank": 16,
                 "team": "PSIM Yogyakarta",
                 "logo": "https://media.api-sports.io/football/teams/4235.png",
-                "played": 12,
-                "win": 2,
+                "played": 13,
+                "win": 3,
                 "draw": 3,
                 "lose": 7,
-                "gd": -8,
-                "points": 9
+                "gd": -7,
+                "points": 12
             },
             {
                 "rank": 17,
                 "team": "PSS Sleman",
                 "logo": "https://media.api-sports.io/football/teams/3882.png",
-                "played": 12,
+                "played": 13,
                 "win": 2,
                 "draw": 2,
-                "lose": 8,
-                "gd": -9,
+                "lose": 9,
+                "gd": -10,
                 "points": 8
             },
             {
@@ -2488,7 +2655,7 @@ const siteData = {
             }
         ]
     },
-    "standingsUpdated": "09/12/2026 08:32 WIB",
+    "standingsUpdated": "09/12/2026 20:58 WIB",
     "topScorers": {
         "Premier League": [
             {
@@ -5333,13 +5500,13 @@ const siteData = {
                 "player": "A. Gonzalez",
                 "photo": "https://media.api-sports.io/football/players/119213.png",
                 "reason": "Knee Injury - ACL",
-                "since": "2026-12-07"
+                "since": "2026-12-11"
             },
             {
                 "player": "Marcao",
                 "photo": "https://media.api-sports.io/football/players/433.png",
                 "reason": "Muscle Injury",
-                "since": "2026-12-07"
+                "since": "2026-12-11"
             },
             {
                 "player": "K. Salas",
@@ -5380,8 +5547,8 @@ const siteData = {
             {
                 "player": "J. Guridi",
                 "photo": "https://media.api-sports.io/football/players/104821.png",
-                "reason": "Muscle Injury",
-                "since": "2026-10-18"
+                "reason": "Calf Injury",
+                "since": "2026-12-11"
             },
             {
                 "player": "G. Kochorashvili",
@@ -5399,7 +5566,7 @@ const siteData = {
                 "player": "M. Sierra",
                 "photo": "https://media.api-sports.io/football/players/438263.png",
                 "reason": "Shoulder Injury",
-                "since": "2026-12-07"
+                "since": "2026-12-11"
             },
             {
                 "player": "M. Bueno",
@@ -5414,10 +5581,10 @@ const siteData = {
                 "since": "2026-11-06"
             },
             {
-                "player": "J. A. Carmona",
+                "player": "J. Carmona",
                 "photo": "https://media.api-sports.io/football/players/195923.png",
                 "reason": "Broken Leg",
-                "since": "2026-12-07"
+                "since": "2026-12-11"
             }
         ],
         "rayo-vallecano": [
@@ -5635,7 +5802,7 @@ const siteData = {
                 "player": "A. Boayar",
                 "photo": "https://media.api-sports.io/football/players/439293.png",
                 "reason": "Injury",
-                "since": "2026-11-28"
+                "since": "2026-12-11"
             },
             {
                 "player": "G. Diangana",
@@ -5653,7 +5820,7 @@ const siteData = {
                 "player": "Y. Santiago",
                 "photo": "https://media.api-sports.io/football/players/284415.png",
                 "reason": "Injury",
-                "since": "2026-11-28"
+                "since": "2026-12-11"
             },
             {
                 "player": "T. Lemar",
@@ -5677,13 +5844,13 @@ const siteData = {
                 "player": "R. Sanchez",
                 "photo": "https://media.api-sports.io/football/players/199824.png",
                 "reason": "Groin Injury",
-                "since": "2026-12-06"
+                "since": "2026-12-11"
             },
             {
                 "player": "F. Buonanotte",
                 "photo": "https://media.api-sports.io/football/players/311334.png",
                 "reason": "Suspended",
-                "since": "2026-12-06"
+                "since": "2026-12-11"
             }
         ],
         "espanyol": [
