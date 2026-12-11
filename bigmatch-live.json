@@ -3,7 +3,7 @@
   "home": "Marseille",
   "away": "Celta Vigo",
   "statusCode": "FT",
-  "updatedAt": "11/12/2026 08:49 WIB",
+  "updatedAt": "12/12/2026 00:21 WIB",
   "statistics": {
     "home": {
       "possession": 56,
@@ -27,7 +27,7 @@
       "corners": 3,
       "fouls": 13,
       "offsides": null,
-      "yellowCards": 0,
+      "yellowCards": 1,
       "redCards": 0,
       "shotsInsidebox": 7,
       "shotsOutsidebox": 2,
@@ -173,7 +173,7 @@
           "number": 84,
           "name": "U. Lamare El Kadmiri",
           "position": "Penyerang",
-          "rating": "6.9"
+          "rating": "6.1"
         },
         {
           "number": 46,
@@ -277,13 +277,12 @@
           "number": 17,
           "name": "Javi Rueda",
           "position": "Bek",
-          "rating": "6.4"
+          "rating": "6.0"
         },
         {
           "number": 21,
           "name": "S. Cáceres",
-          "position": "Bek",
-          "rating": "0.0"
+          "position": "Bek"
         },
         {
           "number": 9,
