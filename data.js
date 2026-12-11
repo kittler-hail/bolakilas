@@ -1,7 +1,7 @@
 /* =========================================================
    BOLAKILAS — DATA HARIAN
    File ini di-generate OTOMATIS oleh fetch-schedule.js (sumber data:
-   API-Football v3) pada 2026-12-10T20:27:50.083Z.
+   API-Football v3) pada 2026-12-11T10:43:59.887Z.
 
    Field hasil fetch (matches, standings, history, upcoming) akan
    TERTIMPA tiap kali script dijalankan ulang — jangan diedit manual.
@@ -52,34 +52,10 @@ const siteData = {
         ],
         "form": {
             "home": {
-                "results": [
-                    "L",
-                    "L",
-                    "L",
-                    "W",
-                    "W"
-                ],
-                "cleanSheets": 2,
-                "failedToScore": 2,
-                "goalsFor": 3,
-                "goalsAgainst": 6,
-                "winStreak": 0,
                 "attack": 38,
                 "defense": 57
             },
             "away": {
-                "results": [
-                    "L",
-                    "L",
-                    "W",
-                    "L",
-                    "L"
-                ],
-                "cleanSheets": 0,
-                "failedToScore": 1,
-                "goalsFor": 5,
-                "goalsAgainst": 8,
-                "winStreak": 1,
                 "attack": 63,
                 "defense": 43
             }
@@ -319,12 +295,6 @@ const siteData = {
             ],
             "cards": [
                 {
-                    "minute": "-5",
-                    "player": "Mattia Croci-Torti",
-                    "team": "away",
-                    "type": "yellow"
-                },
-                {
                     "minute": "34",
                     "player": "Yanis Cimignani",
                     "team": "away",
@@ -382,7 +352,7 @@ const siteData = {
             "goals": [
                 {
                     "minute": "22",
-                    "player": "Faysal Chouaib Hassany",
+                    "player": "Faysal Chouaib",
                     "team": "away"
                 },
                 {
@@ -409,13 +379,13 @@ const siteData = {
             "cards": [
                 {
                     "minute": "33",
-                    "player": "Mamadou Lamine Diaby",
+                    "player": "Lamine Diaby",
                     "team": "away",
                     "type": "yellow"
                 },
                 {
                     "minute": "80",
-                    "player": "Francho Serrano Gracia",
+                    "player": "Francho Serrano",
                     "team": "home",
                     "type": "yellow"
                 }
@@ -476,7 +446,7 @@ const siteData = {
                 },
                 {
                     "minute": "60",
-                    "player": "Mileta Rajovic",
+                    "player": "Mileta Rajović",
                     "team": "away"
                 },
                 {
@@ -944,7 +914,7 @@ const siteData = {
             "goals": [
                 {
                     "minute": "70",
-                    "player": "Hugo Alvarez Antunez",
+                    "player": "Hugo Álvarez",
                     "team": "away"
                 },
                 {
@@ -1065,14 +1035,14 @@ const siteData = {
                 },
                 {
                     "minute": "90+5",
-                    "player": "Moris Valinčić",
-                    "team": "away",
+                    "player": "Ludovic Blas",
+                    "team": "home",
                     "type": "yellow"
                 },
                 {
                     "minute": "90+5",
-                    "player": "Ludovic Blas",
-                    "team": "home",
+                    "player": "Moris Valinčić",
+                    "team": "away",
                     "type": "yellow"
                 }
             ]
@@ -1134,13 +1104,13 @@ const siteData = {
             "cards": [
                 {
                     "minute": "26",
-                    "player": "Ro Zangelo Daal",
+                    "player": "Ro-Zangelo Daal",
                     "team": "home",
                     "type": "yellow"
                 },
                 {
                     "minute": "29",
-                    "player": "Valdemar Byskov Andreasen",
+                    "player": "Valdemar Byskov",
                     "team": "home",
                     "type": "yellow"
                 },
@@ -1158,7 +1128,13 @@ const siteData = {
                 },
                 {
                     "minute": "51",
-                    "player": "Ro Zangelo Daal",
+                    "player": "Ro-Zangelo Daal",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "51",
+                    "player": "Ro-Zangelo Daal",
                     "team": "home",
                     "type": "red"
                 },
@@ -1170,7 +1146,7 @@ const siteData = {
                 },
                 {
                     "minute": "88",
-                    "player": "Filip Rozga Kucharczyk",
+                    "player": "Filip Rózga",
                     "team": "away",
                     "type": "yellow"
                 }
@@ -1398,7 +1374,7 @@ const siteData = {
                 },
                 {
                     "minute": "7",
-                    "player": "Nicolás Iván Gonzalez",
+                    "player": "Nicolás González",
                     "team": "away"
                 },
                 {
@@ -1425,7 +1401,7 @@ const siteData = {
             "cards": [
                 {
                     "minute": "57",
-                    "player": "Miguel Vitor",
+                    "player": "Miguel Vítor",
                     "team": "home",
                     "type": "yellow"
                 }
@@ -1570,17 +1546,17 @@ const siteData = {
             "goals": [
                 {
                     "minute": "6",
-                    "player": "Carlos Henrique França Freires",
+                    "player": "Carlos França",
                     "team": "home"
                 },
                 {
                     "minute": "32",
-                    "player": "Noe Lebreton",
+                    "player": "Noé Lebreton",
                     "team": "away"
                 },
                 {
                     "minute": "35",
-                    "player": "Carlos Henrique França Freires",
+                    "player": "Carlos França",
                     "team": "home"
                 },
                 {
@@ -1609,7 +1585,7 @@ const siteData = {
                 },
                 {
                     "minute": "85",
-                    "player": "Noe Lebreton",
+                    "player": "Noé Lebreton",
                     "team": "away",
                     "type": "yellow"
                 },
@@ -1721,10 +1697,10 @@ const siteData = {
             "away": "Monaco",
             "stadium": "American Express Stadium",
             "round": "League Stage - 5",
-            "statusCode": "1H",
-            "minuteDisplay": "28'",
-            "homeScore": 1,
-            "awayScore": 0,
+            "statusCode": "FT",
+            "minuteDisplay": "FT",
+            "homeScore": 2,
+            "awayScore": 2,
             "homeLogo": "https://media.api-sports.io/football/teams/51.png",
             "awayLogo": "https://media.api-sports.io/football/teams/91.png",
             "prediction": "2 - 1",
@@ -1765,6 +1741,35 @@ const siteData = {
                     "minute": "6",
                     "player": "Ibrahim Osman",
                     "team": "home"
+                },
+                {
+                    "minute": "54",
+                    "player": "Yasin Ayari",
+                    "team": "home"
+                },
+                {
+                    "minute": "73",
+                    "player": "Edan Diop",
+                    "team": "away"
+                },
+                {
+                    "minute": "75",
+                    "player": "Edan Diop",
+                    "team": "away"
+                }
+            ],
+            "cards": [
+                {
+                    "minute": "67",
+                    "player": "Olivier Boscagli",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "90+4",
+                    "player": "Mamadou Coulibaly",
+                    "team": "away",
+                    "type": "yellow"
                 }
             ]
         },
@@ -1776,9 +1781,9 @@ const siteData = {
             "away": "Borac Banja Luka",
             "stadium": "Tynecastle Park",
             "round": "League Stage - 5",
-            "statusCode": "1H",
-            "minuteDisplay": "28'",
-            "homeScore": 0,
+            "statusCode": "FT",
+            "minuteDisplay": "FT",
+            "homeScore": 1,
             "awayScore": 0,
             "homeLogo": "https://media.api-sports.io/football/teams/254.png",
             "awayLogo": "https://media.api-sports.io/football/teams/3364.png",
@@ -1803,8 +1808,8 @@ const siteData = {
                     "away": 58
                 },
                 "poisson": {
-                    "home": 41,
-                    "away": 59
+                    "home": 42,
+                    "away": 58
                 },
                 "h2h": {
                     "home": 0,
@@ -1814,7 +1819,46 @@ const siteData = {
                     "home": 0,
                     "away": 0
                 }
-            }
+            },
+            "goals": [
+                {
+                    "minute": "90+3",
+                    "player": "Josh McPake",
+                    "team": "home"
+                }
+            ],
+            "cards": [
+                {
+                    "minute": "42",
+                    "player": "Josh McPake",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "42",
+                    "player": "Bart Meijers",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "72",
+                    "player": "David Vuković",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "78",
+                    "player": "Stuart Findlay",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "88",
+                    "player": "Oisin McEntee",
+                    "team": "home",
+                    "type": "yellow"
+                }
+            ]
         },
         {
             "league": "UEFA Europa Conference League",
@@ -1824,9 +1868,9 @@ const siteData = {
             "away": "Twente",
             "stadium": "Vejlby Stadion",
             "round": "League Stage - 5",
-            "statusCode": "1H",
-            "minuteDisplay": "27'",
-            "homeScore": 0,
+            "statusCode": "FT",
+            "minuteDisplay": "FT",
+            "homeScore": 1,
             "awayScore": 0,
             "homeLogo": "https://media.api-sports.io/football/teams/406.png",
             "awayLogo": "https://media.api-sports.io/football/teams/415.png",
@@ -1863,10 +1907,41 @@ const siteData = {
                     "away": 0
                 }
             },
+            "goals": [
+                {
+                    "minute": "71",
+                    "player": "Frederik Emmery",
+                    "team": "home"
+                }
+            ],
             "cards": [
                 {
                     "minute": "7",
-                    "player": "Robin Propper",
+                    "player": "Robin Pröpper",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "50",
+                    "player": "Eric Kahl",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "59",
+                    "player": "James Bogere",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "90",
+                    "player": "Daníel Grétarsson",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "90+1",
+                    "player": "Michał Rosiak",
                     "team": "away",
                     "type": "yellow"
                 }
@@ -1880,10 +1955,10 @@ const siteData = {
             "away": "FC Nordsjaelland",
             "stadium": "Stadion Poljud",
             "round": "League Stage - 5",
-            "statusCode": "1H",
-            "minuteDisplay": "28'",
+            "statusCode": "FT",
+            "minuteDisplay": "FT",
             "homeScore": 0,
-            "awayScore": 0,
+            "awayScore": 4,
             "homeLogo": "https://media.api-sports.io/football/teams/608.png",
             "awayLogo": "https://media.api-sports.io/football/teams/398.png",
             "prediction": "2 - 2",
@@ -1919,6 +1994,28 @@ const siteData = {
                     "away": 0
                 }
             },
+            "goals": [
+                {
+                    "minute": "34",
+                    "player": "Mark Brink",
+                    "team": "away"
+                },
+                {
+                    "minute": "45+4",
+                    "player": "Ibrahim Adel",
+                    "team": "away"
+                },
+                {
+                    "minute": "68",
+                    "player": "Hjalte Rasmussen",
+                    "team": "away"
+                },
+                {
+                    "minute": "75",
+                    "player": "Runar Robinsonn Norheim",
+                    "team": "away"
+                }
+            ],
             "cards": [
                 {
                     "minute": "15",
@@ -1931,6 +2028,30 @@ const siteData = {
                     "player": "Noah Markmann",
                     "team": "away",
                     "type": "yellow"
+                },
+                {
+                    "minute": "29",
+                    "player": "Ibrahim Adel",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "45+1",
+                    "player": "Michele Šego",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "45+2",
+                    "player": "Dennis Hadzikadunić",
+                    "team": "home",
+                    "type": "red"
+                },
+                {
+                    "minute": "45+3",
+                    "player": "Dario Marešić",
+                    "team": "home",
+                    "type": "yellow"
                 }
             ]
         },
@@ -1942,9 +2063,9 @@ const siteData = {
             "away": "Ajax",
             "stadium": "Stayen",
             "round": "League Stage - 5",
-            "statusCode": "1H",
-            "minuteDisplay": "28'",
-            "homeScore": 0,
+            "statusCode": "FT",
+            "minuteDisplay": "FT",
+            "homeScore": 2,
             "awayScore": 0,
             "homeLogo": "https://media.api-sports.io/football/teams/735.png",
             "awayLogo": "https://media.api-sports.io/football/teams/194.png",
@@ -1980,7 +2101,57 @@ const siteData = {
                     "home": 0,
                     "away": 100
                 }
-            }
+            },
+            "goals": [
+                {
+                    "minute": "52",
+                    "player": "Samed Baždar",
+                    "team": "home"
+                },
+                {
+                    "minute": "82",
+                    "player": "Samed Baždar",
+                    "team": "home"
+                }
+            ],
+            "cards": [
+                {
+                    "minute": "27",
+                    "player": "Ilias Sebaoui",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "40",
+                    "player": "Robert-Jan Vanwesemael",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "54",
+                    "player": "Davy Klaassen",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "65",
+                    "player": "Abdellah Ouazane",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "90+3",
+                    "player": "Joedrick Pupe",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "90+4",
+                    "player": "Anton Gaaei",
+                    "team": "away",
+                    "type": "yellow"
+                }
+            ]
         },
         {
             "league": "UEFA Europa Conference League",
@@ -1990,10 +2161,10 @@ const siteData = {
             "away": "Gent",
             "stadium": "Visana Stadion",
             "round": "League Stage - 5",
-            "statusCode": "1H",
-            "minuteDisplay": "28'",
+            "statusCode": "FT",
+            "minuteDisplay": "FT",
             "homeScore": 2,
-            "awayScore": 0,
+            "awayScore": 3,
             "homeLogo": "https://media.api-sports.io/football/teams/1012.png",
             "awayLogo": "https://media.api-sports.io/football/teams/631.png",
             "prediction": "1 - 2",
@@ -2017,8 +2188,8 @@ const siteData = {
                     "away": 58
                 },
                 "poisson": {
-                    "home": 53,
-                    "away": 47
+                    "home": 54,
+                    "away": 46
                 },
                 "h2h": {
                     "home": 0,
@@ -2032,14 +2203,34 @@ const siteData = {
             "goals": [
                 {
                     "minute": "21",
-                    "player": "Nils·Reichmuth",
+                    "player": "Nils Reichmuth",
                     "team": "home"
+                },
+                {
+                    "minute": "30",
+                    "player": "Nils Reichmuth",
+                    "team": "home"
+                },
+                {
+                    "minute": "34",
+                    "player": "Ibrahima Cisse",
+                    "team": "away"
+                },
+                {
+                    "minute": "36",
+                    "player": "Tiago Araújo",
+                    "team": "away"
+                },
+                {
+                    "minute": "74",
+                    "player": "Siebe Van der Heyden",
+                    "team": "away"
                 }
             ],
             "cards": [
                 {
                     "minute": "16",
-                    "player": "Siebe Van Der Heyden",
+                    "player": "Siebe Van der Heyden",
                     "team": "away",
                     "type": "yellow"
                 }
@@ -2053,8 +2244,8 @@ const siteData = {
             "away": "Pafos",
             "stadium": "Strandvallen",
             "round": "League Stage - 5",
-            "statusCode": "1H",
-            "minuteDisplay": "27'",
+            "statusCode": "FT",
+            "minuteDisplay": "FT",
             "homeScore": 0,
             "awayScore": 1,
             "homeLogo": "https://media.api-sports.io/football/teams/2240.png",
@@ -2105,6 +2296,42 @@ const siteData = {
                     "player": "David Luiz",
                     "team": "away",
                     "type": "yellow"
+                },
+                {
+                    "minute": "30",
+                    "player": "Jeppe Kjaer Jensen",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "50",
+                    "player": "Alexandre Brito",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "57",
+                    "player": "Martin Agnarsson",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "75",
+                    "player": "Gabriel Teixeira Aragao",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "86",
+                    "player": "David Goldar",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "90+1",
+                    "player": "Radosław Majecki",
+                    "team": "away",
+                    "type": "yellow"
                 }
             ]
         },
@@ -2116,10 +2343,10 @@ const siteData = {
             "away": "Kauno Žalgiris",
             "stadium": "Egnatia Stadium",
             "round": "League Stage - 5",
-            "statusCode": "1H",
-            "minuteDisplay": "28'",
-            "homeScore": 1,
-            "awayScore": 0,
+            "statusCode": "FT",
+            "minuteDisplay": "FT",
+            "homeScore": 3,
+            "awayScore": 1,
             "homeLogo": "https://media.api-sports.io/football/teams/3327.png",
             "awayLogo": "https://media.api-sports.io/football/teams/3872.png",
             "prediction": "2 - 1",
@@ -2154,22 +2381,7 @@ const siteData = {
                     "home": 0,
                     "away": 0
                 }
-            },
-            "goals": [
-                {
-                    "minute": "23",
-                    "player": "Daniel Claude Junior Adjessa",
-                    "team": "home"
-                }
-            ],
-            "cards": [
-                {
-                    "minute": "7",
-                    "player": "Lirim Kastrati",
-                    "team": "away",
-                    "type": "red"
-                }
-            ]
+            }
         },
         {
             "league": "UEFA Europa League",
@@ -2179,10 +2391,10 @@ const siteData = {
             "away": "Plzen",
             "stadium": "Vitality Stadium",
             "round": "League Stage - 6",
-            "statusCode": "1H",
-            "minuteDisplay": "28'",
-            "homeScore": 1,
-            "awayScore": 1,
+            "statusCode": "FT",
+            "minuteDisplay": "FT",
+            "homeScore": 2,
+            "awayScore": 3,
             "homeLogo": "https://media.api-sports.io/football/teams/35.png",
             "awayLogo": "https://media.api-sports.io/football/teams/567.png",
             "prediction": "2 - 1",
@@ -2217,19 +2429,7 @@ const siteData = {
                     "home": 0,
                     "away": 0
                 }
-            },
-            "goals": [
-                {
-                    "minute": "7",
-                    "player": "Eli Kroupi",
-                    "team": "home"
-                },
-                {
-                    "minute": "17",
-                    "player": "Christopher Kabongo",
-                    "team": "away"
-                }
-            ]
+            }
         },
         {
             "league": "UEFA Europa League",
@@ -2239,10 +2439,10 @@ const siteData = {
             "away": "Union St. Gilloise",
             "stadium": "Groupama Stadium",
             "round": "League Stage - 6",
-            "statusCode": "1H",
-            "minuteDisplay": "27'",
-            "homeScore": 0,
-            "awayScore": 1,
+            "statusCode": "FT",
+            "minuteDisplay": "FT",
+            "homeScore": 2,
+            "awayScore": 2,
             "homeLogo": "https://media.api-sports.io/football/teams/80.png",
             "awayLogo": "https://media.api-sports.io/football/teams/1393.png",
             "prediction": "1 - 2",
@@ -2283,6 +2483,21 @@ const siteData = {
                     "minute": "22",
                     "player": "Guilherme Smith",
                     "team": "away"
+                },
+                {
+                    "minute": "33",
+                    "player": "Kail Boudache",
+                    "team": "home"
+                },
+                {
+                    "minute": "62",
+                    "player": "Corentin Tolisso",
+                    "team": "home"
+                },
+                {
+                    "minute": "83",
+                    "player": "Massire Sylla",
+                    "team": "away"
                 }
             ],
             "cards": [
@@ -2297,6 +2512,36 @@ const siteData = {
                     "player": "Noah Teye Nartey",
                     "team": "home",
                     "type": "yellow"
+                },
+                {
+                    "minute": "43",
+                    "player": "Guilherme Smith",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "45+2",
+                    "player": "Corentin Tolisso",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "65",
+                    "player": "Kevin Rodriguez",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "65",
+                    "player": "Moussa Niakhaté",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "79",
+                    "player": "Nohim Chibani",
+                    "team": "away",
+                    "type": "yellow"
                 }
             ]
         },
@@ -2308,9 +2553,9 @@ const siteData = {
             "away": "Beşiktaş",
             "stadium": "BayArena",
             "round": "League Stage - 6",
-            "statusCode": "1H",
-            "minuteDisplay": "13'",
-            "homeScore": 0,
+            "statusCode": "FT",
+            "minuteDisplay": "FT",
+            "homeScore": 4,
             "awayScore": 0,
             "homeLogo": "https://media.api-sports.io/football/teams/168.png",
             "awayLogo": "https://media.api-sports.io/football/teams/549.png",
@@ -2356,10 +2601,10 @@ const siteData = {
             "away": "OFI",
             "stadium": "Estádio da Luz",
             "round": "League Stage - 6",
-            "statusCode": "1H",
-            "minuteDisplay": "27'",
-            "homeScore": 2,
-            "awayScore": 0,
+            "statusCode": "FT",
+            "minuteDisplay": "FT",
+            "homeScore": 6,
+            "awayScore": 1,
             "homeLogo": "https://media.api-sports.io/football/teams/211.png",
             "awayLogo": "https://media.api-sports.io/football/teams/1124.png",
             "prediction": "2 - 1",
@@ -2383,8 +2628,8 @@ const siteData = {
                     "away": 50
                 },
                 "poisson": {
-                    "home": 63,
-                    "away": 37
+                    "home": 64,
+                    "away": 36
                 },
                 "h2h": {
                     "home": 0,
@@ -2394,19 +2639,7 @@ const siteData = {
                     "home": 0,
                     "away": 0
                 }
-            },
-            "goals": [
-                {
-                    "minute": "6",
-                    "player": "Vangelis Pavlidis",
-                    "team": "home"
-                },
-                {
-                    "minute": "12",
-                    "player": "Claudio Echeverri",
-                    "team": "home"
-                }
-            ]
+            }
         },
         {
             "league": "UEFA Europa League",
@@ -2416,10 +2649,10 @@ const siteData = {
             "away": "Ferencvarosi TC",
             "stadium": "Stadion Miejski",
             "round": "League Stage - 6",
-            "statusCode": "1H",
-            "minuteDisplay": "28'",
-            "homeScore": 1,
-            "awayScore": 0,
+            "statusCode": "FT",
+            "minuteDisplay": "FT",
+            "homeScore": 2,
+            "awayScore": 1,
             "homeLogo": "https://media.api-sports.io/football/teams/347.png",
             "awayLogo": "https://media.api-sports.io/football/teams/651.png",
             "prediction": "1 - 3",
@@ -2443,8 +2676,8 @@ const siteData = {
                     "away": 82
                 },
                 "poisson": {
-                    "home": 34,
-                    "away": 66
+                    "home": 35,
+                    "away": 65
                 },
                 "h2h": {
                     "home": 0,
@@ -2454,22 +2687,7 @@ const siteData = {
                     "home": 0,
                     "away": 0
                 }
-            },
-            "goals": [
-                {
-                    "minute": "5",
-                    "player": "Y. Agnero",
-                    "team": "home"
-                }
-            ],
-            "cards": [
-                {
-                    "minute": "15",
-                    "player": "Nathan Zohore",
-                    "team": "away",
-                    "type": "yellow"
-                }
-            ]
+            }
         },
         {
             "league": "UEFA Europa League",
@@ -2479,9 +2697,9 @@ const siteData = {
             "away": "Sunderland",
             "stadium": "San Siro/Giuseppe Meazza",
             "round": "League Stage - 6",
-            "statusCode": "1H",
-            "minuteDisplay": "26'",
-            "homeScore": 1,
+            "statusCode": "FT",
+            "minuteDisplay": "FT",
+            "homeScore": 3,
             "awayScore": 0,
             "homeLogo": "https://media.api-sports.io/football/teams/489.png",
             "awayLogo": "https://media.api-sports.io/football/teams/746.png",
@@ -2517,14 +2735,7 @@ const siteData = {
                     "home": 0,
                     "away": 0
                 }
-            },
-            "goals": [
-                {
-                    "minute": "12",
-                    "player": "Gonçalo Ramos",
-                    "team": "home"
-                }
-            ]
+            }
         },
         {
             "league": "UEFA Europa League",
@@ -2534,10 +2745,10 @@ const siteData = {
             "away": "Torreense",
             "stadium": "Anoeta Stadium",
             "round": "League Stage - 6",
-            "statusCode": "1H",
-            "minuteDisplay": "27'",
-            "homeScore": 0,
-            "awayScore": 0,
+            "statusCode": "FT",
+            "minuteDisplay": "FT",
+            "homeScore": 3,
+            "awayScore": 2,
             "homeLogo": "https://media.api-sports.io/football/teams/548.png",
             "awayLogo": "https://media.api-sports.io/football/teams/4799.png",
             "prediction": "2 - 1",
@@ -2561,8 +2772,8 @@ const siteData = {
                     "away": 35
                 },
                 "poisson": {
-                    "home": 47,
-                    "away": 53
+                    "home": 48,
+                    "away": 52
                 },
                 "h2h": {
                     "home": 0,
@@ -2572,14 +2783,7 @@ const siteData = {
                     "home": 0,
                     "away": 0
                 }
-            },
-            "goals": [
-                {
-                    "minute": "26",
-                    "player": "",
-                    "team": "home"
-                }
-            ]
+            }
         },
         {
             "league": "UEFA Europa League",
@@ -2589,9 +2793,9 @@ const siteData = {
             "away": "Sparta Praha",
             "stadium": "Red Bull Arena",
             "round": "League Stage - 6",
-            "statusCode": "1H",
-            "minuteDisplay": "27'",
-            "homeScore": 0,
+            "statusCode": "FT",
+            "minuteDisplay": "FT",
+            "homeScore": 1,
             "awayScore": 0,
             "homeLogo": "https://media.api-sports.io/football/teams/571.png",
             "awayLogo": "https://media.api-sports.io/football/teams/628.png",
@@ -2616,8 +2820,8 @@ const siteData = {
                     "away": 44
                 },
                 "poisson": {
-                    "home": 38,
-                    "away": 62
+                    "home": 39,
+                    "away": 61
                 },
                 "h2h": {
                     "home": 50,
@@ -2627,15 +2831,7 @@ const siteData = {
                     "home": 40,
                     "away": 60
                 }
-            },
-            "cards": [
-                {
-                    "minute": "20",
-                    "player": "Tobias Kvalvagnes Guddal",
-                    "team": "away",
-                    "type": "yellow"
-                }
-            ]
+            }
         },
         {
             "league": "UEFA Europa League",
@@ -2645,10 +2841,10 @@ const siteData = {
             "away": "Lillestrom",
             "stadium": "Vasil Levski National Stadium",
             "round": "League Stage - 6",
-            "statusCode": "1H",
-            "minuteDisplay": "27'",
-            "homeScore": 1,
-            "awayScore": 1,
+            "statusCode": "FT",
+            "minuteDisplay": "FT",
+            "homeScore": 3,
+            "awayScore": 3,
             "homeLogo": "https://media.api-sports.io/football/teams/646.png",
             "awayLogo": "https://media.api-sports.io/football/teams/321.png",
             "prediction": "2 - 1",
@@ -2672,8 +2868,8 @@ const siteData = {
                     "away": 29
                 },
                 "poisson": {
-                    "home": 44,
-                    "away": 56
+                    "home": 46,
+                    "away": 54
                 },
                 "h2h": {
                     "home": 0,
@@ -2683,19 +2879,7 @@ const siteData = {
                     "home": 0,
                     "away": 0
                 }
-            },
-            "goals": [
-                {
-                    "minute": "7",
-                    "player": "Sergio Miguel Lobo Araujo",
-                    "team": "home"
-                },
-                {
-                    "minute": "21",
-                    "player": "Thomas Lehne Olsen",
-                    "team": "away"
-                }
-            ]
+            }
         },
         {
             "league": "Liga MX",
@@ -2705,7 +2889,10 @@ const siteData = {
             "away": "Guadalajara Chivas",
             "stadium": "Estadio Banorte",
             "round": "Apertura - Final",
-            "statusCode": "NS",
+            "statusCode": "FT",
+            "minuteDisplay": "FT",
+            "homeScore": 2,
+            "awayScore": 1,
             "homeLogo": "https://media.api-sports.io/football/teams/2295.png",
             "awayLogo": "https://media.api-sports.io/football/teams/2278.png",
             "prediction": "2 - 1",
@@ -33531,51 +33718,6 @@ const siteData = {
                 }
             },
             {
-                "league": "Serie A",
-                "date": "2026-12-12",
-                "time": "02:45",
-                "home": "Udinese",
-                "away": "Frosinone",
-                "stadium": "Bluenergy Stadium",
-                "round": "Pekan 15",
-                "statusCode": "NS",
-                "homeLogo": "https://media.api-sports.io/football/teams/494.png",
-                "awayLogo": "https://media.api-sports.io/football/teams/512.png",
-                "prediction": "2 - 3",
-                "odds": {
-                    "home": 10,
-                    "draw": 45,
-                    "away": 45
-                },
-                "advice": "Winner : Frosinone",
-                "comparison": {
-                    "form": {
-                        "home": 36,
-                        "away": 64
-                    },
-                    "att": {
-                        "home": 33,
-                        "away": 67
-                    },
-                    "def": {
-                        "home": 45,
-                        "away": 55
-                    },
-                    "poisson": {
-                        "home": 31,
-                        "away": 69
-                    },
-                    "h2h": {
-                        "home": 85,
-                        "away": 15
-                    },
-                    "goals": {
-                        "home": 67,
-                        "away": 33
-                    }
-                }
-            },
-            {
                 "league": "Ligue 1",
                 "date": "2026-12-12",
                 "time": "02:45",
@@ -33617,6 +33759,51 @@ const siteData = {
                     "goals": {
                         "home": 44,
                         "away": 56
+                    }
+                }
+            },
+            {
+                "league": "Serie A",
+                "date": "2026-12-12",
+                "time": "02:45",
+                "home": "Udinese",
+                "away": "Frosinone",
+                "stadium": "Bluenergy Stadium",
+                "round": "Pekan 15",
+                "statusCode": "NS",
+                "homeLogo": "https://media.api-sports.io/football/teams/494.png",
+                "awayLogo": "https://media.api-sports.io/football/teams/512.png",
+                "prediction": "2 - 3",
+                "odds": {
+                    "home": 10,
+                    "draw": 45,
+                    "away": 45
+                },
+                "advice": "Winner : Frosinone",
+                "comparison": {
+                    "form": {
+                        "home": 36,
+                        "away": 64
+                    },
+                    "att": {
+                        "home": 33,
+                        "away": 67
+                    },
+                    "def": {
+                        "home": 45,
+                        "away": 55
+                    },
+                    "poisson": {
+                        "home": 31,
+                        "away": 69
+                    },
+                    "h2h": {
+                        "home": 85,
+                        "away": 15
+                    },
+                    "goals": {
+                        "home": 67,
+                        "away": 33
                     }
                 }
             },
@@ -34341,51 +34528,6 @@ const siteData = {
                 }
             },
             {
-                "league": "Jupiler Pro League",
-                "date": "2026-12-12",
-                "time": "22:00",
-                "home": "Kortrijk",
-                "away": "Lommel United",
-                "stadium": "Guldensporen Stadion",
-                "round": "Pekan 14",
-                "statusCode": "NS",
-                "homeLogo": "https://media.api-sports.io/football/teams/734.png",
-                "awayLogo": "https://media.api-sports.io/football/teams/259.png",
-                "prediction": "1 - 2",
-                "odds": {
-                    "home": 10,
-                    "draw": 45,
-                    "away": 45
-                },
-                "advice": "Double chance : draw or Lommel United",
-                "comparison": {
-                    "form": {
-                        "home": 29,
-                        "away": 71
-                    },
-                    "att": {
-                        "home": 36,
-                        "away": 64
-                    },
-                    "def": {
-                        "home": 47,
-                        "away": 53
-                    },
-                    "poisson": {
-                        "home": 18,
-                        "away": 82
-                    },
-                    "h2h": {
-                        "home": 93,
-                        "away": 7
-                    },
-                    "goals": {
-                        "home": 68,
-                        "away": 32
-                    }
-                }
-            },
-            {
                 "league": "Scottish Premiership",
                 "date": "2026-12-12",
                 "time": "22:00",
@@ -34517,6 +34659,51 @@ const siteData = {
                     "goals": {
                         "home": 80,
                         "away": 20
+                    }
+                }
+            },
+            {
+                "league": "Jupiler Pro League",
+                "date": "2026-12-12",
+                "time": "22:00",
+                "home": "Kortrijk",
+                "away": "Lommel United",
+                "stadium": "Guldensporen Stadion",
+                "round": "Pekan 14",
+                "statusCode": "NS",
+                "homeLogo": "https://media.api-sports.io/football/teams/734.png",
+                "awayLogo": "https://media.api-sports.io/football/teams/259.png",
+                "prediction": "1 - 2",
+                "odds": {
+                    "home": 10,
+                    "draw": 45,
+                    "away": 45
+                },
+                "advice": "Double chance : draw or Lommel United",
+                "comparison": {
+                    "form": {
+                        "home": 29,
+                        "away": 71
+                    },
+                    "att": {
+                        "home": 36,
+                        "away": 64
+                    },
+                    "def": {
+                        "home": 47,
+                        "away": 53
+                    },
+                    "poisson": {
+                        "home": 18,
+                        "away": 82
+                    },
+                    "h2h": {
+                        "home": 93,
+                        "away": 7
+                    },
+                    "goals": {
+                        "home": 68,
+                        "away": 32
                     }
                 }
             },
@@ -35063,51 +35250,6 @@ const siteData = {
                 }
             },
             {
-                "league": "Serie A",
-                "date": "2026-12-13",
-                "time": "02:45",
-                "home": "Como",
-                "away": "Bologna",
-                "stadium": "Stadio Giuseppe Sinigaglia",
-                "round": "Pekan 15",
-                "statusCode": "NS",
-                "homeLogo": "https://media.api-sports.io/football/teams/895.png",
-                "awayLogo": "https://media.api-sports.io/football/teams/500.png",
-                "prediction": "1 - 2",
-                "odds": {
-                    "home": 10,
-                    "draw": 45,
-                    "away": 45
-                },
-                "advice": "Combo Double chance : draw or Bologna and -3.5 goals",
-                "comparison": {
-                    "form": {
-                        "home": 45,
-                        "away": 55
-                    },
-                    "att": {
-                        "home": 50,
-                        "away": 50
-                    },
-                    "def": {
-                        "home": 43,
-                        "away": 57
-                    },
-                    "poisson": {
-                        "home": 83,
-                        "away": 17
-                    },
-                    "h2h": {
-                        "home": 20,
-                        "away": 80
-                    },
-                    "goals": {
-                        "home": 33,
-                        "away": 67
-                    }
-                }
-            },
-            {
                 "league": "Ligue 1",
                 "date": "2026-12-13",
                 "time": "02:45",
@@ -35284,6 +35426,51 @@ const siteData = {
                     "goals": {
                         "home": 88,
                         "away": 13
+                    }
+                }
+            },
+            {
+                "league": "Serie A",
+                "date": "2026-12-13",
+                "time": "02:45",
+                "home": "Como",
+                "away": "Bologna",
+                "stadium": "Stadio Giuseppe Sinigaglia",
+                "round": "Pekan 15",
+                "statusCode": "NS",
+                "homeLogo": "https://media.api-sports.io/football/teams/895.png",
+                "awayLogo": "https://media.api-sports.io/football/teams/500.png",
+                "prediction": "1 - 2",
+                "odds": {
+                    "home": 10,
+                    "draw": 45,
+                    "away": 45
+                },
+                "advice": "Combo Double chance : draw or Bologna and -3.5 goals",
+                "comparison": {
+                    "form": {
+                        "home": 45,
+                        "away": 55
+                    },
+                    "att": {
+                        "home": 50,
+                        "away": 50
+                    },
+                    "def": {
+                        "home": 43,
+                        "away": 57
+                    },
+                    "poisson": {
+                        "home": 83,
+                        "away": 17
+                    },
+                    "h2h": {
+                        "home": 20,
+                        "away": 80
+                    },
+                    "goals": {
+                        "home": 33,
+                        "away": 67
                     }
                 }
             },
@@ -35653,7 +35840,7 @@ const siteData = {
                 "time": "17:30",
                 "home": "Kocaelispor",
                 "away": "Gençlerbirliği S.K.",
-                "stadium": "Turka Arac Muayene Kocaeli Stadyumu",
+                "stadium": "Yildiz Entegre Kocaeli Stadyumu",
                 "round": "Pekan 15",
                 "statusCode": "NS",
                 "homeLogo": "https://media.api-sports.io/football/teams/7411.png",
@@ -35859,8 +36046,8 @@ const siteData = {
                         "away": 40
                     },
                     "poisson": {
-                        "home": 53,
-                        "away": 47
+                        "home": 54,
+                        "away": 46
                     },
                     "h2h": {
                         "home": 62,
@@ -35968,7 +36155,7 @@ const siteData = {
                 "time": "20:00",
                 "home": "Atletico Madrid",
                 "away": "Valencia",
-                "stadium": "Metropolitano Stadium",
+                "stadium": "Riyadh Air Metropolitano",
                 "round": "Pekan 16",
                 "statusCode": "NS",
                 "homeLogo": "https://media.api-sports.io/football/teams/530.png",
@@ -36013,7 +36200,7 @@ const siteData = {
                 "time": "20:00",
                 "home": "Göztepe",
                 "away": "Konyaspor",
-                "stadium": "",
+                "stadium": "Gürsel Aksel Stadium",
                 "round": "Pekan 15",
                 "statusCode": "NS",
                 "homeLogo": "https://media.api-sports.io/football/teams/994.png",
@@ -36058,7 +36245,7 @@ const siteData = {
                 "time": "20:00",
                 "home": "Rizespor",
                 "away": "Başakşehir",
-                "stadium": "",
+                "stadium": "Çaykur Didi Stadyumu",
                 "round": "Pekan 15",
                 "statusCode": "NS",
                 "homeLogo": "https://media.api-sports.io/football/teams/1007.png",
@@ -36148,7 +36335,7 @@ const siteData = {
                 "time": "20:30",
                 "home": "Groningen",
                 "away": "Feyenoord",
-                "stadium": "Euroborg",
+                "stadium": "Hitachi Capital Mobility Stadion",
                 "round": "Pekan 16",
                 "statusCode": "NS",
                 "homeLogo": "https://media.api-sports.io/football/teams/202.png",
@@ -36238,7 +36425,7 @@ const siteData = {
                 "time": "21:00",
                 "home": "Brighton",
                 "away": "Everton",
-                "stadium": "Amex Stadium",
+                "stadium": "American Express Stadium",
                 "round": "Pekan 15",
                 "statusCode": "NS",
                 "homeLogo": "https://media.api-sports.io/football/teams/51.png",
@@ -36323,51 +36510,6 @@ const siteData = {
                 }
             },
             {
-                "league": "Serie A",
-                "date": "2026-12-13",
-                "time": "21:00",
-                "home": "Inter",
-                "away": "Torino",
-                "stadium": "",
-                "round": "Pekan 15",
-                "statusCode": "NS",
-                "homeLogo": "https://media.api-sports.io/football/teams/505.png",
-                "awayLogo": "https://media.api-sports.io/football/teams/503.png",
-                "prediction": "3 - 2",
-                "odds": {
-                    "home": 45,
-                    "draw": 45,
-                    "away": 10
-                },
-                "advice": "Winner : Inter",
-                "comparison": {
-                    "form": {
-                        "home": 80,
-                        "away": 20
-                    },
-                    "att": {
-                        "home": 79,
-                        "away": 21
-                    },
-                    "def": {
-                        "home": 42,
-                        "away": 58
-                    },
-                    "poisson": {
-                        "home": 73,
-                        "away": 27
-                    },
-                    "h2h": {
-                        "home": 93,
-                        "away": 7
-                    },
-                    "goals": {
-                        "home": 74,
-                        "away": 26
-                    }
-                }
-            },
-            {
                 "league": "Ligue 1",
                 "date": "2026-12-13",
                 "time": "21:00",
@@ -36413,12 +36555,57 @@ const siteData = {
                 }
             },
             {
+                "league": "Serie A",
+                "date": "2026-12-13",
+                "time": "21:00",
+                "home": "Inter",
+                "away": "Torino",
+                "stadium": "San Siro/Giuseppe Meazza",
+                "round": "Pekan 15",
+                "statusCode": "NS",
+                "homeLogo": "https://media.api-sports.io/football/teams/505.png",
+                "awayLogo": "https://media.api-sports.io/football/teams/503.png",
+                "prediction": "3 - 2",
+                "odds": {
+                    "home": 45,
+                    "draw": 45,
+                    "away": 10
+                },
+                "advice": "Winner : Inter",
+                "comparison": {
+                    "form": {
+                        "home": 80,
+                        "away": 20
+                    },
+                    "att": {
+                        "home": 79,
+                        "away": 21
+                    },
+                    "def": {
+                        "home": 42,
+                        "away": 58
+                    },
+                    "poisson": {
+                        "home": 73,
+                        "away": 27
+                    },
+                    "h2h": {
+                        "home": 93,
+                        "away": 7
+                    },
+                    "goals": {
+                        "home": 74,
+                        "away": 26
+                    }
+                }
+            },
+            {
                 "league": "Bundesliga",
                 "date": "2026-12-13",
                 "time": "21:30",
                 "home": "FSV Mainz 05",
                 "away": "SC Freiburg",
-                "stadium": "Mewa Arena",
+                "stadium": "MEWA Arena",
                 "round": "Pekan 13",
                 "statusCode": "NS",
                 "homeLogo": "https://media.api-sports.io/football/teams/164.png",
@@ -36454,51 +36641,6 @@ const siteData = {
                     "goals": {
                         "home": 27,
                         "away": 73
-                    }
-                }
-            },
-            {
-                "league": "Jupiler Pro League",
-                "date": "2026-12-13",
-                "time": "22:00",
-                "home": "Club Brugge KV",
-                "away": "KVC Westerlo",
-                "stadium": "Jan Breydel Stadion",
-                "round": "Pekan 14",
-                "statusCode": "NS",
-                "homeLogo": "https://media.api-sports.io/football/teams/569.png",
-                "awayLogo": "https://media.api-sports.io/football/teams/261.png",
-                "prediction": "3 - 2",
-                "odds": {
-                    "home": 50,
-                    "draw": 50,
-                    "away": 33
-                },
-                "advice": "Combo Winner : Club Brugge KV and +1.5 goals",
-                "comparison": {
-                    "form": {
-                        "home": 91,
-                        "away": 9
-                    },
-                    "att": {
-                        "home": 70,
-                        "away": 30
-                    },
-                    "def": {
-                        "home": 64,
-                        "away": 36
-                    },
-                    "poisson": {
-                        "home": 78,
-                        "away": 22
-                    },
-                    "h2h": {
-                        "home": 93,
-                        "away": 7
-                    },
-                    "goals": {
-                        "home": 62,
-                        "away": 38
                     }
                 }
             },
@@ -36593,12 +36735,57 @@ const siteData = {
                 }
             },
             {
+                "league": "Jupiler Pro League",
+                "date": "2026-12-13",
+                "time": "22:00",
+                "home": "Club Brugge KV",
+                "away": "KVC Westerlo",
+                "stadium": "Jan Breydel Stadium",
+                "round": "Pekan 14",
+                "statusCode": "NS",
+                "homeLogo": "https://media.api-sports.io/football/teams/569.png",
+                "awayLogo": "https://media.api-sports.io/football/teams/261.png",
+                "prediction": "3 - 2",
+                "odds": {
+                    "home": 50,
+                    "draw": 50,
+                    "away": 33
+                },
+                "advice": "Combo Winner : Club Brugge KV and +1.5 goals",
+                "comparison": {
+                    "form": {
+                        "home": 91,
+                        "away": 9
+                    },
+                    "att": {
+                        "home": 70,
+                        "away": 30
+                    },
+                    "def": {
+                        "home": 64,
+                        "away": 36
+                    },
+                    "poisson": {
+                        "home": 78,
+                        "away": 22
+                    },
+                    "h2h": {
+                        "home": 93,
+                        "away": 7
+                    },
+                    "goals": {
+                        "home": 62,
+                        "away": 38
+                    }
+                }
+            },
+            {
                 "league": "LaLiga",
                 "date": "2026-12-13",
                 "time": "22:15",
                 "home": "Deportivo La Coruna",
                 "away": "Athletic Club",
-                "stadium": "Estadio Municipal de Riazor",
+                "stadium": "Estadio de Riazor",
                 "round": "Pekan 16",
                 "statusCode": "NS",
                 "homeLogo": "https://media.api-sports.io/football/teams/544.png",
@@ -36643,7 +36830,7 @@ const siteData = {
                 "time": "22:30",
                 "home": "Moreirense",
                 "away": "Famalicao",
-                "stadium": "Parque Joaquim de Almeida Freitas",
+                "stadium": "Parque Joaquim Almeida Freitas",
                 "round": "Pekan 14",
                 "statusCode": "NS",
                 "homeLogo": "https://media.api-sports.io/football/teams/215.png",
@@ -36688,7 +36875,7 @@ const siteData = {
                 "time": "22:30",
                 "home": "Casa Pia",
                 "away": "Nacional",
-                "stadium": "",
+                "stadium": "Estadio Municipal de Rio Maior",
                 "round": "Pekan 14",
                 "statusCode": "NS",
                 "homeLogo": "https://media.api-sports.io/football/teams/4716.png",
@@ -36733,7 +36920,7 @@ const siteData = {
                 "time": "22:45",
                 "home": "AZ Alkmaar",
                 "away": "NEC Nijmegen",
-                "stadium": "AFAS Stadion",
+                "stadium": "AFAS Stadion（Alkmaar）",
                 "round": "Pekan 16",
                 "statusCode": "NS",
                 "homeLogo": "https://media.api-sports.io/football/teams/201.png",
@@ -36823,7 +37010,7 @@ const siteData = {
                 "time": "23:00",
                 "home": "Fenerbahçe",
                 "away": "Trabzonspor",
-                "stadium": "Chobani Stadium Fenerbahce Sukru Saracoglu",
+                "stadium": "Chobani Stadium",
                 "round": "Pekan 15",
                 "statusCode": "NS",
                 "homeLogo": "https://media.api-sports.io/football/teams/611.png",
@@ -36958,7 +37145,7 @@ const siteData = {
                 "time": "23:30",
                 "home": "1899 Hoffenheim",
                 "away": "Bayern München",
-                "stadium": "SNP Arena",
+                "stadium": "Prezero Arena",
                 "round": "Pekan 13",
                 "statusCode": "NS",
                 "homeLogo": "https://media.api-sports.io/football/teams/167.png",
