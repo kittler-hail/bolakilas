@@ -1,7 +1,7 @@
 /* =========================================================
    BOLAKILAS — DATA HARIAN
    File ini di-generate OTOMATIS oleh fetch-schedule.js (sumber data:
-   API-Football v3) pada 2026-12-12T03:53:03.296Z.
+   API-Football v3) pada 2026-12-12T19:08:22.332Z.
 
    Field hasil fetch (matches, standings, history, upcoming) akan
    TERTIMPA tiap kali script dijalankan ulang — jangan diedit manual.
@@ -14,511 +14,186 @@
    ========================================================= */
 
 const siteData = {
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "bigMatch": {
         "league": "Premier League",
-        "date": "2026-12-12",
-        "time": "22:00",
-        "home": "Fulham",
-        "away": "Brentford",
-        "stadium": "Craven Cottage",
-        "prediction": "1 - 2",
-        "analysis": "Fulham bertemu Brentford dalam laga Premier League. Analisis API-Football: Double chance : draw or Brentford.",
-        "statusCode": "NS",
+        "date": "2026-12-13",
+        "time": "00:30",
+        "home": "Manchester City",
+        "away": "Chelsea",
+        "stadium": "Etihad Stadium",
+        "prediction": "3 - 2",
+        "analysis": "Manchester City bertemu Chelsea dalam laga Premier League. Analisis API-Football: Double chance : Manchester City or draw.",
+        "statusCode": "2H",
+        "minuteDisplay": "76'",
+        "homeScore": 2,
+        "awayScore": 2,
         "odds": {
-            "home": 10,
+            "home": 45,
             "draw": 45,
-            "away": 45
+            "away": 10
         },
         "probability": {
-            "home": 10,
+            "home": 45,
             "draw": 45,
-            "away": 45
+            "away": 10
         },
-        "apiFixtureId": 1557511,
-        "homeTeamId": 36,
-        "awayTeamId": 55,
-        "homeLogo": "https://media.api-sports.io/football/teams/36.png",
-        "awayLogo": "https://media.api-sports.io/football/teams/55.png",
+        "apiFixtureId": 1557515,
+        "homeTeamId": 50,
+        "awayTeamId": 49,
+        "homeLogo": "https://media.api-sports.io/football/teams/50.png",
+        "awayLogo": "https://media.api-sports.io/football/teams/49.png",
         "h2h": [
             {
-                "home": "Brentford",
-                "away": "Fulham",
-                "score": "0-0"
+                "home": "Manchester City",
+                "away": "Chelsea",
+                "score": "2-2"
             },
             {
-                "home": "Fulham",
-                "away": "Brentford",
+                "home": "Chelsea",
+                "away": "Manchester City",
+                "score": "0-1"
+            },
+            {
+                "home": "Chelsea",
+                "away": "Manchester City",
+                "score": "0-3"
+            },
+            {
+                "home": "Manchester City",
+                "away": "Chelsea",
+                "score": "1-1"
+            },
+            {
+                "home": "Manchester City",
+                "away": "Chelsea",
                 "score": "3-1"
-            },
-            {
-                "home": "Brentford",
-                "away": "Fulham",
-                "score": "2-3"
-            },
-            {
-                "home": "Fulham",
-                "away": "Brentford",
-                "score": "2-1"
-            },
-            {
-                "home": "Brentford",
-                "away": "Fulham",
-                "score": "0-0"
             }
         ],
         "form": {
             "home": {
                 "results": [
-                    "D",
-                    "D",
                     "L",
                     "D",
+                    "D",
+                    "W",
                     "D"
                 ],
-                "cleanSheets": 3,
-                "failedToScore": 2,
-                "goalsFor": 15,
-                "goalsAgainst": 18,
-                "winStreak": 2,
-                "attack": 38,
-                "defense": 36
+                "cleanSheets": 4,
+                "failedToScore": 1,
+                "goalsFor": 27,
+                "goalsAgainst": 17,
+                "winStreak": 7,
+                "attack": 47,
+                "defense": 56
             },
             "away": {
                 "results": [
                     "L",
+                    "L",
+                    "L",
                     "W",
-                    "W",
-                    "D",
-                    "D"
+                    "W"
                 ],
-                "cleanSheets": 5,
-                "failedToScore": 1,
-                "goalsFor": 26,
-                "goalsAgainst": 13,
+                "cleanSheets": 3,
+                "failedToScore": 3,
+                "goalsFor": 27,
+                "goalsAgainst": 24,
                 "winStreak": 2,
-                "attack": 63,
-                "defense": 64
+                "attack": 53,
+                "defense": 44
             }
         }
     },
     "matches": [
         {
-            "league": "Super Lig",
-            "date": "2026-12-12",
+            "league": "Serie A",
+            "date": "2026-12-13",
             "time": "00:00",
-            "home": "Çorum FK",
-            "away": "Amed",
-            "stadium": "Corum City Stadium",
+            "home": "Lecce",
+            "away": "Sassuolo",
+            "stadium": "Stadio Via del Mare",
             "round": "Pekan 15",
             "statusCode": "FT",
             "minuteDisplay": "FT",
             "homeScore": 0,
-            "awayScore": 4,
-            "homeLogo": "https://media.api-sports.io/football/teams/6343.png",
-            "awayLogo": "https://media.api-sports.io/football/teams/3579.png",
-            "prediction": "1 - 3",
-            "odds": {
-                "home": 10,
-                "draw": 45,
-                "away": 45
-            },
-            "advice": "Combo Double chance : draw or Amed and +1.5 goals",
-            "comparison": {
-                "form": {
-                    "home": 30,
-                    "away": 70
-                },
-                "att": {
-                    "home": 31,
-                    "away": 69
-                },
-                "def": {
-                    "home": 39,
-                    "away": 61
-                },
-                "poisson": {
-                    "home": 34,
-                    "away": 66
-                },
-                "h2h": {
-                    "home": 50,
-                    "away": 50
-                },
-                "goals": {
-                    "home": 63,
-                    "away": 38
-                }
-            },
-            "goals": [
-                {
-                    "minute": "18",
-                    "player": "Çağlar Söyüncü",
-                    "team": "home"
-                },
-                {
-                    "minute": "39",
-                    "player": "Gift Orban",
-                    "team": "away"
-                },
-                {
-                    "minute": "51",
-                    "player": "Gift Orban",
-                    "team": "away"
-                },
-                {
-                    "minute": "63",
-                    "player": "Samuel Ballet",
-                    "team": "away"
-                }
-            ],
-            "cards": [
-                {
-                    "minute": "-5",
-                    "player": "Burak Yılmaz",
-                    "team": "home",
-                    "type": "yellow"
-                },
-                {
-                    "minute": "32",
-                    "player": "Ylber Ramadani",
-                    "team": "home",
-                    "type": "yellow"
-                },
-                {
-                    "minute": "45+3",
-                    "player": "Jesús Ramírez",
-                    "team": "home",
-                    "type": "red"
-                },
-                {
-                    "minute": "49",
-                    "player": "Yira Sor",
-                    "team": "away",
-                    "type": "yellow"
-                },
-                {
-                    "minute": "55",
-                    "player": "Ahmed İldiz",
-                    "team": "home",
-                    "type": "yellow"
-                },
-                {
-                    "minute": "56",
-                    "player": "Samuel Ballet",
-                    "team": "away",
-                    "type": "yellow"
-                }
-            ]
-        },
-        {
-            "league": "Bundesliga",
-            "date": "2026-12-12",
-            "time": "02:30",
-            "home": "Hamburger SV",
-            "away": "FC Schalke 04",
-            "stadium": "Volksparkstadion",
-            "round": "Pekan 13",
-            "statusCode": "FT",
-            "minuteDisplay": "FT",
-            "homeScore": 1,
-            "awayScore": 3,
-            "homeLogo": "https://media.api-sports.io/football/teams/175.png",
-            "awayLogo": "https://media.api-sports.io/football/teams/174.png",
+            "awayScore": 1,
+            "homeLogo": "https://media.api-sports.io/football/teams/867.png",
+            "awayLogo": "https://media.api-sports.io/football/teams/488.png",
             "prediction": "2 - 1",
             "odds": {
-                "home": 50,
-                "draw": 50,
-                "away": 33
-            },
-            "advice": "Double chance : Hamburger SV or draw",
-            "comparison": {
-                "form": {
-                    "home": 88,
-                    "away": 13
-                },
-                "att": {
-                    "home": 75,
-                    "away": 25
-                },
-                "def": {
-                    "home": 59,
-                    "away": 41
-                },
-                "poisson": {
-                    "home": 60,
-                    "away": 40
-                },
-                "h2h": {
-                    "home": 75,
-                    "away": 25
-                },
-                "goals": {
-                    "home": 60,
-                    "away": 40
-                }
-            },
-            "goals": [
-                {
-                    "minute": "10",
-                    "player": "Kenan Karaman",
-                    "team": "away"
-                },
-                {
-                    "minute": "11",
-                    "player": "Moussa Sylla",
-                    "team": "away"
-                },
-                {
-                    "minute": "45+4",
-                    "player": "Hwang Hee-Chan",
-                    "team": "away"
-                },
-                {
-                    "minute": "83",
-                    "player": "Sebastiaan Bornauw",
-                    "team": "home"
-                }
-            ],
-            "cards": [
-                {
-                    "minute": "31",
-                    "player": "Martin Adeline",
-                    "team": "home",
-                    "type": "yellow"
-                },
-                {
-                    "minute": "31",
-                    "player": "Nicolás Capaldo",
-                    "team": "home",
-                    "type": "yellow"
-                },
-                {
-                    "minute": "62",
-                    "player": "Dejan Ljubičić",
-                    "team": "away",
-                    "type": "yellow"
-                },
-                {
-                    "minute": "69",
-                    "player": "Zakaria El Ouahdi",
-                    "team": "home",
-                    "type": "yellow"
-                },
-                {
-                    "minute": "85",
-                    "player": "Edin Džeko",
-                    "team": "away",
-                    "type": "yellow"
-                }
-            ]
-        },
-        {
-            "league": "Serie A",
-            "date": "2026-12-12",
-            "time": "02:45",
-            "home": "Udinese",
-            "away": "Frosinone",
-            "stadium": "Bluenergy Stadium",
-            "round": "Pekan 15",
-            "statusCode": "FT",
-            "minuteDisplay": "FT",
-            "homeScore": 2,
-            "awayScore": 3,
-            "homeLogo": "https://media.api-sports.io/football/teams/494.png",
-            "awayLogo": "https://media.api-sports.io/football/teams/512.png",
-            "prediction": "2 - 3",
-            "odds": {
-                "home": 10,
+                "home": 45,
                 "draw": 45,
-                "away": 45
+                "away": 10
             },
-            "advice": "Winner : Frosinone",
+            "advice": "Double chance : Lecce or draw",
             "comparison": {
                 "form": {
-                    "home": 36,
-                    "away": 64
+                    "home": 80,
+                    "away": 20
                 },
                 "att": {
-                    "home": 33,
-                    "away": 67
+                    "home": 57,
+                    "away": 43
                 },
                 "def": {
-                    "home": 45,
-                    "away": 55
+                    "home": 58,
+                    "away": 42
                 },
                 "poisson": {
-                    "home": 31,
-                    "away": 69
+                    "home": 46,
+                    "away": 54
                 },
                 "h2h": {
-                    "home": 85,
-                    "away": 15
+                    "home": 62,
+                    "away": 38
                 },
                 "goals": {
-                    "home": 67,
-                    "away": 33
+                    "home": 58,
+                    "away": 42
                 }
             },
             "goals": [
                 {
-                    "minute": "3",
-                    "player": "Farès Ghedjemis",
-                    "team": "away"
-                },
-                {
-                    "minute": "10",
-                    "player": "Romano Schmid",
-                    "team": "away"
-                },
-                {
-                    "minute": "32",
-                    "player": "James Abankwah",
-                    "team": "home"
-                },
-                {
-                    "minute": "75",
-                    "player": "Nicolo Zaniolo",
-                    "team": "home"
-                },
-                {
-                    "minute": "90+3",
-                    "player": "Ilario Monterisi",
+                    "minute": "34",
+                    "player": "Kristian Thorstvedt",
                     "team": "away"
                 }
             ],
             "cards": [
                 {
-                    "minute": "-5",
-                    "player": "Paolo Zanetti",
+                    "minute": "10",
+                    "player": "Konan N'Dri",
                     "team": "home",
                     "type": "yellow"
                 },
                 {
-                    "minute": "42",
-                    "player": "Ilario Monterisi",
-                    "team": "away",
+                    "minute": "19",
+                    "player": "Joel Almada Monteiro",
+                    "team": "home",
                     "type": "yellow"
                 },
                 {
-                    "minute": "50",
-                    "player": "Gabriele Bracaglia",
-                    "team": "away",
+                    "minute": "30",
+                    "player": "Danilo Veiga",
+                    "team": "home",
                     "type": "yellow"
                 },
                 {
-                    "minute": "56",
-                    "player": "Giorgio Cittadini",
+                    "minute": "40",
+                    "player": "Ignace Van der Brempt",
                     "team": "away",
                     "type": "yellow"
                 },
                 {
                     "minute": "66",
-                    "player": "Omar Fayed",
+                    "player": "Rafael Obrador",
                     "team": "away",
                     "type": "yellow"
                 },
                 {
-                    "minute": "81",
-                    "player": "James Abankwah",
-                    "team": "home",
-                    "type": "yellow"
-                },
-                {
-                    "minute": "85",
-                    "player": "Nicolo Zaniolo",
-                    "team": "home",
-                    "type": "yellow"
-                },
-                {
-                    "minute": "90+7",
-                    "player": "Patrizio Masini",
-                    "team": "away",
-                    "type": "yellow"
-                }
-            ]
-        },
-        {
-            "league": "Ligue 1",
-            "date": "2026-12-12",
-            "time": "02:45",
-            "home": "Auxerre",
-            "away": "Toulouse",
-            "stadium": "Stade de l'Abbé-Deschamps",
-            "round": "Pekan 14",
-            "statusCode": "FT",
-            "minuteDisplay": "FT",
-            "homeScore": 1,
-            "awayScore": 1,
-            "homeLogo": "https://media.api-sports.io/football/teams/108.png",
-            "awayLogo": "https://media.api-sports.io/football/teams/96.png",
-            "prediction": "1 - 2",
-            "odds": {
-                "home": 10,
-                "draw": 45,
-                "away": 45
-            },
-            "advice": "Double chance : draw or Toulouse",
-            "comparison": {
-                "form": {
-                    "home": 22,
-                    "away": 78
-                },
-                "att": {
-                    "home": 30,
-                    "away": 70
-                },
-                "def": {
-                    "home": 44,
-                    "away": 56
-                },
-                "poisson": {
-                    "home": 33,
-                    "away": 67
-                },
-                "h2h": {
-                    "home": 50,
-                    "away": 50
-                },
-                "goals": {
-                    "home": 44,
-                    "away": 56
-                }
-            },
-            "goals": [
-                {
-                    "minute": "49",
-                    "player": "Ismaïl Diallo",
-                    "team": "away"
-                },
-                {
-                    "minute": "79",
-                    "player": "Christ Tape",
-                    "team": "away"
-                }
-            ],
-            "cards": [
-                {
-                    "minute": "42",
-                    "player": "Mamoudou Cissokho",
-                    "team": "home",
-                    "type": "yellow"
-                },
-                {
-                    "minute": "64",
-                    "player": "Thomas Jorgensen",
-                    "team": "away",
-                    "type": "yellow"
-                },
-                {
-                    "minute": "83",
-                    "player": "Ilyas Azizi",
-                    "team": "away",
-                    "type": "yellow"
-                },
-                {
-                    "minute": "87",
-                    "player": "Cristian Casseres",
+                    "minute": "75",
+                    "player": "Benjamin Dominguez",
                     "team": "away",
                     "type": "yellow"
                 }
@@ -526,79 +201,203 @@ const siteData = {
         },
         {
             "league": "Jupiler Pro League",
-            "date": "2026-12-12",
-            "time": "02:45",
-            "home": "Genk",
-            "away": "OH Leuven",
-            "stadium": "Cegeka Arena",
+            "date": "2026-12-13",
+            "time": "00:15",
+            "home": "RAAL La Louvière",
+            "away": "Antwerp",
+            "stadium": "Stade Communal du Tivoli",
             "round": "Pekan 14",
-            "statusCode": "FT",
-            "minuteDisplay": "FT",
-            "homeScore": 0,
+            "statusCode": "2H",
+            "minuteDisplay": "90+4'",
+            "homeScore": 2,
             "awayScore": 2,
-            "homeLogo": "https://media.api-sports.io/football/teams/742.png",
-            "awayLogo": "https://media.api-sports.io/football/teams/260.png",
-            "prediction": "2 - 1",
+            "homeLogo": "https://media.api-sports.io/football/teams/5902.png",
+            "awayLogo": "https://media.api-sports.io/football/teams/740.png",
+            "prediction": "1 - 2",
+            "odds": {
+                "home": 10,
+                "draw": 45,
+                "away": 45
+            },
+            "advice": "Double chance : draw or Antwerp",
+            "comparison": {
+                "form": {
+                    "home": 55,
+                    "away": 45
+                },
+                "att": {
+                    "home": 47,
+                    "away": 53
+                },
+                "def": {
+                    "home": 44,
+                    "away": 56
+                },
+                "poisson": {
+                    "home": 58,
+                    "away": 42
+                },
+                "h2h": {
+                    "home": 9,
+                    "away": 91
+                },
+                "goals": {
+                    "home": 30,
+                    "away": 70
+                }
+            },
+            "goals": [
+                {
+                    "minute": "18",
+                    "player": "Léandro Rousseau",
+                    "team": "home"
+                },
+                {
+                    "minute": "65",
+                    "player": "Yllan Okou",
+                    "team": "home"
+                },
+                {
+                    "minute": "80",
+                    "player": "Ibrahim Salah",
+                    "team": "away"
+                },
+                {
+                    "minute": "88",
+                    "player": "Michael Frey",
+                    "team": "away"
+                }
+            ],
+            "cards": [
+                {
+                    "minute": "22",
+                    "player": "Rein Van Helden",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "44",
+                    "player": "Michael Frey",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "63",
+                    "player": "Modibo Fofana",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "70",
+                    "player": "Yuto Tsunashima",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "76",
+                    "player": "Christopher Scott",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "87",
+                    "player": "Nolan Gillot",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "90",
+                    "player": "Arthur Vermeeren",
+                    "team": "away",
+                    "type": "yellow"
+                }
+            ]
+        },
+        {
+            "league": "Premier League",
+            "date": "2026-12-13",
+            "time": "00:30",
+            "home": "Manchester City",
+            "away": "Chelsea",
+            "stadium": "Etihad Stadium",
+            "round": "Pekan 15",
+            "statusCode": "2H",
+            "minuteDisplay": "76'",
+            "homeScore": 2,
+            "awayScore": 2,
+            "homeLogo": "https://media.api-sports.io/football/teams/50.png",
+            "awayLogo": "https://media.api-sports.io/football/teams/49.png",
+            "prediction": "3 - 2",
             "odds": {
                 "home": 45,
                 "draw": 45,
                 "away": 10
             },
-            "advice": "Winner : Genk",
+            "advice": "Double chance : Manchester City or draw",
             "comparison": {
                 "form": {
+                    "home": 50,
+                    "away": 50
+                },
+                "att": {
                     "home": 47,
                     "away": 53
                 },
-                "att": {
-                    "home": 50,
-                    "away": 50
-                },
                 "def": {
-                    "home": 50,
-                    "away": 50
+                    "home": 56,
+                    "away": 44
                 },
                 "poisson": {
-                    "home": 88,
-                    "away": 12
+                    "home": 65,
+                    "away": 35
                 },
                 "h2h": {
                     "home": 93,
                     "away": 7
                 },
                 "goals": {
-                    "home": 80,
-                    "away": 20
+                    "home": 83,
+                    "away": 17
                 }
             },
             "goals": [
                 {
-                    "minute": "79",
-                    "player": "Kyan Vaesen",
+                    "minute": "20",
+                    "player": "Levi Colwill",
                     "team": "away"
                 },
                 {
-                    "minute": "90+3",
-                    "player": "Abdoul Karim Traoré",
+                    "minute": "52",
+                    "player": "Erling Haaland",
+                    "team": "home"
+                },
+                {
+                    "minute": "62",
+                    "player": "Iliman Ndiaye",
+                    "team": "home"
+                },
+                {
+                    "minute": "75",
+                    "player": "Morgan Rogers",
                     "team": "away"
                 }
             ],
             "cards": [
                 {
-                    "minute": "52",
-                    "player": "Christiaan Ravych",
-                    "team": "home",
-                    "type": "yellow"
-                },
-                {
-                    "minute": "76",
-                    "player": "Noë Dussenne",
+                    "minute": "21",
+                    "player": "Levi Colwill",
                     "team": "away",
                     "type": "yellow"
                 },
                 {
-                    "minute": "84",
-                    "player": "Josue Kongolo",
+                    "minute": "31",
+                    "player": "Moises Caicedo",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "72",
+                    "player": "Rúben Dias",
                     "team": "home",
                     "type": "yellow"
                 }
@@ -606,67 +405,244 @@ const siteData = {
         },
         {
             "league": "LaLiga",
-            "date": "2026-12-12",
-            "time": "03:00",
-            "home": "Elche",
-            "away": "Sevilla",
-            "stadium": "Estadio Manuel Martínez Valero",
+            "date": "2026-12-13",
+            "time": "00:30",
+            "home": "Malaga",
+            "away": "Barcelona",
+            "stadium": "La Rosaleda",
             "round": "Pekan 16",
-            "statusCode": "FT",
-            "minuteDisplay": "FT",
+            "statusCode": "2H",
+            "minuteDisplay": "76'",
             "homeScore": 0,
-            "awayScore": 0,
-            "homeLogo": "https://media.api-sports.io/football/teams/797.png",
-            "awayLogo": "https://media.api-sports.io/football/teams/536.png",
-            "prediction": "1 - 2",
+            "awayScore": 3,
+            "homeLogo": "https://media.api-sports.io/football/teams/535.png",
+            "awayLogo": "https://media.api-sports.io/football/teams/529.png",
+            "prediction": "1 - 3",
             "odds": {
-                "home": 10,
-                "draw": 45,
-                "away": 45
+                "home": 34,
+                "draw": 50,
+                "away": 50
             },
-            "advice": "Winner : Sevilla",
+            "advice": "Combo Winner : Barcelona and +2.5 goals",
             "comparison": {
                 "form": {
+                    "home": 0,
+                    "away": 100
+                },
+                "att": {
+                    "home": 27,
+                    "away": 73
+                },
+                "def": {
+                    "home": 29,
+                    "away": 71
+                },
+                "poisson": {
                     "home": 11,
                     "away": 89
                 },
-                "att": {
-                    "home": 20,
-                    "away": 80
-                },
-                "def": {
-                    "home": 44,
-                    "away": 56
-                },
-                "poisson": {
-                    "home": 24,
-                    "away": 76
-                },
                 "h2h": {
-                    "home": 25,
-                    "away": 75
+                    "home": 29,
+                    "away": 71
                 },
                 "goals": {
                     "home": 33,
                     "away": 67
                 }
             },
-            "cards": [
+            "goals": [
                 {
-                    "minute": "42",
-                    "player": "Gabriel Suazo",
-                    "team": "away",
-                    "type": "yellow"
+                    "minute": "15",
+                    "player": "Fermín López",
+                    "team": "away"
                 },
                 {
-                    "minute": "54",
-                    "player": "Marc Aguado",
+                    "minute": "33",
+                    "player": "Fermín López",
+                    "team": "away"
+                },
+                {
+                    "minute": "45+4",
+                    "player": "Raphael Dias Belloli",
+                    "team": "away"
+                }
+            ],
+            "cards": [
+                {
+                    "minute": "45",
+                    "player": "Rafael Rodríguez Ruiz",
                     "team": "home",
                     "type": "yellow"
                 },
                 {
-                    "minute": "65",
-                    "player": "Federico Redondo Solari",
+                    "minute": "45+2",
+                    "player": "Alfonso Herrero",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "57",
+                    "player": "Carlos Puga",
+                    "team": "home",
+                    "type": "yellow"
+                }
+            ]
+        },
+        {
+            "league": "Bundesliga",
+            "date": "2026-12-13",
+            "time": "00:30",
+            "home": "Borussia Mönchengladbach",
+            "away": "Eintracht Frankfurt",
+            "stadium": "Borussia-Park",
+            "round": "Pekan 13",
+            "statusCode": "2H",
+            "minuteDisplay": "79'",
+            "homeScore": 2,
+            "awayScore": 1,
+            "homeLogo": "https://media.api-sports.io/football/teams/163.png",
+            "awayLogo": "https://media.api-sports.io/football/teams/169.png",
+            "prediction": "1 - 2",
+            "odds": {
+                "home": 34,
+                "draw": 50,
+                "away": 50
+            },
+            "advice": "Double chance : draw or Eintracht Frankfurt",
+            "comparison": {
+                "form": {
+                    "home": 15,
+                    "away": 85
+                },
+                "att": {
+                    "home": 33,
+                    "away": 67
+                },
+                "def": {
+                    "home": 38,
+                    "away": 63
+                },
+                "poisson": {
+                    "home": 39,
+                    "away": 61
+                },
+                "h2h": {
+                    "home": 7,
+                    "away": 93
+                },
+                "goals": {
+                    "home": 30,
+                    "away": 70
+                }
+            },
+            "goals": [
+                {
+                    "minute": "6",
+                    "player": "Florian Neuhaus",
+                    "team": "home"
+                },
+                {
+                    "minute": "36",
+                    "player": "Younes Ebnoutalib",
+                    "team": "away"
+                },
+                {
+                    "minute": "67",
+                    "player": "Wael Mohya",
+                    "team": "home"
+                }
+            ],
+            "cards": [
+                {
+                    "minute": "41",
+                    "player": "Farès Chaïbi",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "43",
+                    "player": "Younes Ebnoutalib",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "43",
+                    "player": "Fabio Cristian Chiarodia",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "50",
+                    "player": "Jens Castrop",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "78",
+                    "player": "Lilian Brassier",
+                    "team": "away",
+                    "type": "yellow"
+                }
+            ]
+        },
+        {
+            "league": "Eredivisie",
+            "date": "2026-12-13",
+            "time": "00:45",
+            "home": "Heerenveen",
+            "away": "GO Ahead Eagles",
+            "stadium": "Abe Lenstra Stadion",
+            "round": "Pekan 16",
+            "statusCode": "2H",
+            "minuteDisplay": "61'",
+            "homeScore": 1,
+            "awayScore": 0,
+            "homeLogo": "https://media.api-sports.io/football/teams/210.png",
+            "awayLogo": "https://media.api-sports.io/football/teams/410.png",
+            "prediction": "2 - 1",
+            "odds": {
+                "home": 45,
+                "draw": 45,
+                "away": 10
+            },
+            "advice": "Winner : Heerenveen",
+            "comparison": {
+                "form": {
+                    "home": 71,
+                    "away": 29
+                },
+                "att": {
+                    "home": 76,
+                    "away": 24
+                },
+                "def": {
+                    "home": 65,
+                    "away": 35
+                },
+                "poisson": {
+                    "home": 81,
+                    "away": 19
+                },
+                "h2h": {
+                    "home": 50,
+                    "away": 50
+                },
+                "goals": {
+                    "home": 50,
+                    "away": 50
+                }
+            },
+            "goals": [
+                {
+                    "minute": "56",
+                    "player": "Dylan Vente",
+                    "team": "home"
+                }
+            ],
+            "cards": [
+                {
+                    "minute": "47",
+                    "player": "Nolhan courtens",
                     "team": "home",
                     "type": "yellow"
                 }
@@ -674,580 +650,203 @@ const siteData = {
         },
         {
             "league": "Primeira Liga",
-            "date": "2026-12-12",
-            "time": "03:15",
-            "home": "Academico Viseu",
-            "away": "Arouca",
-            "stadium": "Estadio do Fontelo",
+            "date": "2026-12-13",
+            "time": "01:00",
+            "home": "Maritimo",
+            "away": "Rio Ave",
+            "stadium": "Estádio do Marítimo",
             "round": "Pekan 14",
-            "statusCode": "FT",
-            "minuteDisplay": "FT",
-            "homeScore": 1,
+            "statusCode": "2H",
+            "minuteDisplay": "50'",
+            "homeScore": 0,
             "awayScore": 1,
-            "homeLogo": "https://media.api-sports.io/football/teams/238.png",
-            "awayLogo": "https://media.api-sports.io/football/teams/240.png",
+            "homeLogo": "https://media.api-sports.io/football/teams/214.png",
+            "awayLogo": "https://media.api-sports.io/football/teams/226.png",
             "prediction": "1 - 2",
             "odds": {
                 "home": 10,
                 "draw": 45,
                 "away": 45
             },
-            "advice": "Double chance : draw or Arouca",
+            "advice": "Double chance : draw or Rio Ave",
             "comparison": {
                 "form": {
-                    "home": 46,
-                    "away": 54
-                },
-                "att": {
-                    "home": 60,
-                    "away": 40
-                },
-                "def": {
-                    "home": 33,
-                    "away": 67
-                },
-                "poisson": {
-                    "home": 51,
-                    "away": 49
-                },
-                "h2h": {
-                    "home": 29,
-                    "away": 71
-                },
-                "goals": {
-                    "home": 25,
-                    "away": 75
-                }
-            },
-            "goals": [
-                {
-                    "minute": "20",
-                    "player": "Iván Barbero",
-                    "team": "away"
-                },
-                {
-                    "minute": "81",
-                    "player": "João Guilherme",
-                    "team": "home"
-                }
-            ],
-            "cards": [
-                {
-                    "minute": "17",
-                    "player": "Luis Silva",
-                    "team": "home",
-                    "type": "yellow"
-                },
-                {
-                    "minute": "20",
-                    "player": "Bruno Miguel Nogueira Pinheiro",
-                    "team": "home",
-                    "type": "yellow"
-                },
-                {
-                    "minute": "21",
-                    "player": "Tiago Esgaio",
-                    "team": "away",
-                    "type": "yellow"
-                },
-                {
-                    "minute": "33",
-                    "player": "Gustavo Costa",
-                    "team": "home",
-                    "type": "yellow"
-                },
-                {
-                    "minute": "57",
-                    "player": "João Guilherme",
-                    "team": "home",
-                    "type": "yellow"
-                }
-            ]
-        },
-        {
-            "league": "Liga 1 (Indonesia)",
-            "date": "2026-12-12",
-            "time": "15:30",
-            "home": "Persepam Madura Utd",
-            "away": "Isenmulang Kalteng",
-            "stadium": "Gelora Ratu Pamelingan Stadium",
-            "round": "Pekan 14",
-            "statusCode": "NS",
-            "homeLogo": "https://media.api-sports.io/football/teams/2444.png",
-            "awayLogo": "https://media.api-sports.io/football/teams/24993.png",
-            "prediction": "2 - 1",
-            "odds": {
-                "home": 45,
-                "draw": 45,
-                "away": 10
-            },
-            "advice": "Double chance : Persepam Madura Utd or draw",
-            "comparison": {
-                "form": {
-                    "home": 44,
-                    "away": 56
-                },
-                "att": {
-                    "home": 50,
-                    "away": 50
-                },
-                "def": {
-                    "home": 60,
-                    "away": 40
-                },
-                "poisson": {
-                    "home": 87,
-                    "away": 13
-                },
-                "h2h": {
                     "home": 0,
-                    "away": 0
-                },
-                "goals": {
-                    "home": 0,
-                    "away": 0
-                }
-            }
-        },
-        {
-            "league": "Super Lig",
-            "date": "2026-12-12",
-            "time": "17:30",
-            "home": "Erzurumspor FK",
-            "away": "Kasımpaşa",
-            "stadium": "Kazım Karabekir Stadyumu",
-            "round": "Pekan 15",
-            "statusCode": "NS",
-            "homeLogo": "https://media.api-sports.io/football/teams/1009.png",
-            "awayLogo": "https://media.api-sports.io/football/teams/1004.png",
-            "prediction": "1 - 2",
-            "odds": {
-                "home": 10,
-                "draw": 45,
-                "away": 45
-            },
-            "advice": "Double chance : draw or Kasımpaşa",
-            "comparison": {
-                "form": {
-                    "home": 11,
-                    "away": 89
+                    "away": 100
                 },
                 "att": {
-                    "home": 31,
-                    "away": 69
+                    "home": 57,
+                    "away": 43
                 },
                 "def": {
                     "home": 39,
                     "away": 61
                 },
                 "poisson": {
-                    "home": 31,
-                    "away": 69
+                    "home": 55,
+                    "away": 45
                 },
                 "h2h": {
-                    "home": 36,
-                    "away": 64
-                },
-                "goals": {
-                    "home": 44,
-                    "away": 56
-                }
-            }
-        },
-        {
-            "league": "Liga 1 (Indonesia)",
-            "date": "2026-12-12",
-            "time": "19:00",
-            "home": "Persija",
-            "away": "Bali United",
-            "stadium": "Bung Karno Stadium",
-            "round": "Pekan 14",
-            "statusCode": "NS",
-            "homeLogo": "https://media.api-sports.io/football/teams/10134.png",
-            "awayLogo": "https://media.api-sports.io/football/teams/2448.png",
-            "prediction": "2 - 1",
-            "odds": {
-                "home": 45,
-                "draw": 45,
-                "away": 10
-            },
-            "advice": "Double chance : Persija or draw",
-            "comparison": {
-                "form": {
-                    "home": 53,
-                    "away": 47
-                },
-                "att": {
-                    "home": 44,
-                    "away": 56
-                },
-                "def": {
-                    "home": 63,
+                    "home": 62,
                     "away": 38
                 },
-                "poisson": {
-                    "home": 80,
-                    "away": 20
-                },
-                "h2h": {
-                    "home": 80,
-                    "away": 20
-                },
                 "goals": {
-                    "home": 67,
-                    "away": 33
+                    "home": 58,
+                    "away": 42
                 }
-            }
+            },
+            "goals": [
+                {
+                    "minute": "19",
+                    "player": "Tamble Ulisses Folgado Monteiro",
+                    "team": "away"
+                }
+            ],
+            "cards": [
+                {
+                    "minute": "27",
+                    "player": "Rodri Andrade",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "31",
+                    "player": "Nelson Abbey",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "41",
+                    "player": "Paulo Henrique",
+                    "team": "home",
+                    "type": "yellow"
+                }
+            ]
         },
         {
-            "league": "LaLiga",
-            "date": "2026-12-12",
-            "time": "20:00",
-            "home": "Levante",
-            "away": "Alaves",
-            "stadium": "Estadio Ciudad de Valencia",
-            "round": "Pekan 16",
+            "league": "Ligue 1",
+            "date": "2026-12-13",
+            "time": "02:45",
+            "home": "Angers",
+            "away": "Strasbourg",
+            "stadium": "Stade Raymond Kopa",
+            "round": "Pekan 14",
             "statusCode": "NS",
-            "homeLogo": "https://media.api-sports.io/football/teams/539.png",
-            "awayLogo": "https://media.api-sports.io/football/teams/542.png",
+            "homeLogo": "https://media.api-sports.io/football/teams/77.png",
+            "awayLogo": "https://media.api-sports.io/football/teams/95.png",
             "prediction": "1 - 2",
             "odds": {
                 "home": 10,
                 "draw": 45,
                 "away": 45
             },
-            "advice": "Double chance : draw or Alaves",
+            "advice": "Combo Double chance : draw or Strasbourg and +1.5 goals",
             "comparison": {
                 "form": {
-                    "home": 20,
-                    "away": 80
-                },
-                "att": {
-                    "home": 27,
-                    "away": 73
-                },
-                "def": {
-                    "home": 56,
-                    "away": 44
-                },
-                "poisson": {
-                    "home": 62,
-                    "away": 38
-                },
-                "h2h": {
-                    "home": 38,
-                    "away": 62
-                },
-                "goals": {
-                    "home": 50,
-                    "away": 50
-                }
-            }
-        },
-        {
-            "league": "Super Lig",
-            "date": "2026-12-12",
-            "time": "20:00",
-            "home": "Alanyaspor",
-            "away": "Samsunspor",
-            "stadium": "Alanya Oba Stadyumu",
-            "round": "Pekan 15",
-            "statusCode": "NS",
-            "homeLogo": "https://media.api-sports.io/football/teams/996.png",
-            "awayLogo": "https://media.api-sports.io/football/teams/3603.png",
-            "prediction": "2 - 3",
-            "odds": {
-                "home": 10,
-                "draw": 45,
-                "away": 45
-            },
-            "advice": "Double chance : draw or Samsunspor",
-            "comparison": {
-                "form": {
-                    "home": 14,
-                    "away": 86
+                    "home": 0,
+                    "away": 100
                 },
                 "att": {
                     "home": 25,
                     "away": 75
                 },
                 "def": {
-                    "home": 54,
-                    "away": 46
+                    "home": 35,
+                    "away": 65
                 },
                 "poisson": {
-                    "home": 54,
-                    "away": 46
+                    "home": 35,
+                    "away": 65
                 },
                 "h2h": {
-                    "home": 50,
-                    "away": 50
+                    "home": 62,
+                    "away": 38
                 },
                 "goals": {
-                    "home": 50,
-                    "away": 50
+                    "home": 44,
+                    "away": 56
                 }
             }
         },
         {
-            "league": "Serie A",
-            "date": "2026-12-12",
-            "time": "21:00",
-            "home": "Cagliari",
-            "away": "Venezia",
-            "stadium": "Unipol Domus",
-            "round": "Pekan 15",
+            "league": "Ligue 1",
+            "date": "2026-12-13",
+            "time": "02:45",
+            "home": "Nice",
+            "away": "Lens",
+            "stadium": "Allianz Riviera",
+            "round": "Pekan 14",
             "statusCode": "NS",
-            "homeLogo": "https://media.api-sports.io/football/teams/490.png",
-            "awayLogo": "https://media.api-sports.io/football/teams/517.png",
-            "prediction": "1 - 1",
+            "homeLogo": "https://media.api-sports.io/football/teams/84.png",
+            "awayLogo": "https://media.api-sports.io/football/teams/116.png",
+            "prediction": "2 - 1",
             "odds": {
                 "home": 35,
                 "draw": 35,
                 "away": 30
             },
-            "advice": "Combo Double chance : Cagliari or draw and -3.5 goals",
+            "advice": "Double chance : Nice or draw",
             "comparison": {
                 "form": {
-                    "home": 30,
-                    "away": 70
+                    "home": 69,
+                    "away": 31
                 },
                 "att": {
-                    "home": 43,
-                    "away": 57
+                    "home": 65,
+                    "away": 35
                 },
                 "def": {
-                    "home": 47,
-                    "away": 53
-                },
-                "poisson": {
-                    "home": 70,
-                    "away": 30
-                },
-                "h2h": {
                     "home": 50,
                     "away": 50
-                },
-                "goals": {
-                    "home": 50,
-                    "away": 50
-                }
-            }
-        },
-        {
-            "league": "Bundesliga",
-            "date": "2026-12-12",
-            "time": "21:30",
-            "home": "Borussia Dortmund",
-            "away": "FC Augsburg",
-            "stadium": "Signal Iduna Park",
-            "round": "Pekan 13",
-            "statusCode": "NS",
-            "homeLogo": "https://media.api-sports.io/football/teams/165.png",
-            "awayLogo": "https://media.api-sports.io/football/teams/170.png",
-            "prediction": "3 - 2",
-            "odds": {
-                "home": 45,
-                "draw": 45,
-                "away": 10
-            },
-            "advice": "Double chance : Borussia Dortmund or draw",
-            "comparison": {
-                "form": {
-                    "home": 53,
-                    "away": 47
-                },
-                "att": {
-                    "home": 37,
-                    "away": 63
-                },
-                "def": {
-                    "home": 62,
-                    "away": 38
                 },
                 "poisson": {
                     "home": 56,
                     "away": 44
                 },
                 "h2h": {
-                    "home": 60,
-                    "away": 40
+                    "home": 38,
+                    "away": 62
                 },
                 "goals": {
-                    "home": 69,
-                    "away": 31
+                    "home": 40,
+                    "away": 60
                 }
             }
         },
         {
-            "league": "Bundesliga",
-            "date": "2026-12-12",
-            "time": "21:30",
-            "home": "VfB Stuttgart",
-            "away": "Union Berlin",
-            "stadium": "MHP Arena",
-            "round": "Pekan 13",
+            "league": "Ligue 1",
+            "date": "2026-12-13",
+            "time": "02:45",
+            "home": "Stade Brestois 29",
+            "away": "Estac Troyes",
+            "stadium": "Stade Francis-Le-Blé",
+            "round": "Pekan 14",
             "statusCode": "NS",
-            "homeLogo": "https://media.api-sports.io/football/teams/172.png",
-            "awayLogo": "https://media.api-sports.io/football/teams/182.png",
+            "homeLogo": "https://media.api-sports.io/football/teams/106.png",
+            "awayLogo": "https://media.api-sports.io/football/teams/110.png",
             "prediction": "2 - 1",
             "odds": {
                 "home": 45,
                 "draw": 45,
                 "away": 10
             },
-            "advice": "Winner : VfB Stuttgart",
+            "advice": "Double chance : Stade Brestois 29 or draw",
             "comparison": {
                 "form": {
-                    "home": 89,
-                    "away": 11
+                    "home": 67,
+                    "away": 33
                 },
                 "att": {
-                    "home": 69,
-                    "away": 31
+                    "home": 56,
+                    "away": 44
                 },
                 "def": {
-                    "home": 57,
-                    "away": 43
+                    "home": 67,
+                    "away": 33
                 },
                 "poisson": {
-                    "home": 87,
-                    "away": 13
-                },
-                "h2h": {
-                    "home": 62,
-                    "away": 38
-                },
-                "goals": {
-                    "home": 55,
-                    "away": 45
-                }
-            }
-        },
-        {
-            "league": "Bundesliga",
-            "date": "2026-12-12",
-            "time": "21:30",
-            "home": "SC Paderborn 07",
-            "away": "SV Elversberg",
-            "stadium": "Home Deluxe Arena",
-            "round": "Pekan 13",
-            "statusCode": "NS",
-            "homeLogo": "https://media.api-sports.io/football/teams/185.png",
-            "awayLogo": "https://media.api-sports.io/football/teams/1660.png",
-            "prediction": "3 - 2",
-            "odds": {
-                "home": 45,
-                "draw": 45,
-                "away": 10
-            },
-            "advice": "Combo Double chance : SC Paderborn 07 or draw and +1.5 goals",
-            "comparison": {
-                "form": {
-                    "home": 45,
-                    "away": 55
-                },
-                "att": {
-                    "home": 50,
-                    "away": 50
-                },
-                "def": {
-                    "home": 58,
-                    "away": 42
-                },
-                "poisson": {
-                    "home": 80,
-                    "away": 20
-                },
-                "h2h": {
-                    "home": 50,
-                    "away": 50
-                },
-                "goals": {
-                    "home": 47,
-                    "away": 53
-                }
-            }
-        },
-        {
-            "league": "Bundesliga",
-            "date": "2026-12-12",
-            "time": "21:30",
-            "home": "1. FC Köln",
-            "away": "RB Leipzig",
-            "stadium": "RheinEnergieStadion",
-            "round": "Pekan 13",
-            "statusCode": "NS",
-            "homeLogo": "https://media.api-sports.io/football/teams/192.png",
-            "awayLogo": "https://media.api-sports.io/football/teams/173.png",
-            "prediction": "2 - 3",
-            "odds": {
-                "home": 10,
-                "draw": 45,
-                "away": 45
-            },
-            "advice": "Double chance : draw or RB Leipzig",
-            "comparison": {
-                "form": {
-                    "home": 33,
-                    "away": 67
-                },
-                "att": {
-                    "home": 35,
-                    "away": 65
-                },
-                "def": {
-                    "home": 57,
-                    "away": 43
-                },
-                "poisson": {
-                    "home": 62,
-                    "away": 38
-                },
-                "h2h": {
-                    "home": 7,
-                    "away": 93
-                },
-                "goals": {
-                    "home": 16,
-                    "away": 84
-                }
-            }
-        },
-        {
-            "league": "Premier League",
-            "date": "2026-12-12",
-            "time": "22:00",
-            "home": "Fulham",
-            "away": "Brentford",
-            "stadium": "Craven Cottage",
-            "round": "Pekan 15",
-            "statusCode": "NS",
-            "homeLogo": "https://media.api-sports.io/football/teams/36.png",
-            "awayLogo": "https://media.api-sports.io/football/teams/55.png",
-            "prediction": "1 - 2",
-            "odds": {
-                "home": 10,
-                "draw": 45,
-                "away": 45
-            },
-            "advice": "Double chance : draw or Brentford",
-            "comparison": {
-                "form": {
-                    "home": 33,
-                    "away": 67
-                },
-                "att": {
-                    "home": 38,
-                    "away": 63
-                },
-                "def": {
-                    "home": 36,
-                    "away": 64
-                },
-                "poisson": {
-                    "home": 33,
-                    "away": 67
+                    "home": 84,
+                    "away": 16
                 },
                 "h2h": {
                     "home": 85,
@@ -1260,23 +859,68 @@ const siteData = {
             }
         },
         {
-            "league": "Premier League",
-            "date": "2026-12-12",
-            "time": "22:00",
-            "home": "Liverpool",
-            "away": "Leeds",
-            "stadium": "Anfield",
-            "round": "Pekan 15",
+            "league": "Ligue 1",
+            "date": "2026-12-13",
+            "time": "02:45",
+            "home": "Le Havre",
+            "away": "Le Mans",
+            "stadium": "Stade Océane",
+            "round": "Pekan 14",
             "statusCode": "NS",
-            "homeLogo": "https://media.api-sports.io/football/teams/40.png",
-            "awayLogo": "https://media.api-sports.io/football/teams/63.png",
+            "homeLogo": "https://media.api-sports.io/football/teams/111.png",
+            "awayLogo": "https://media.api-sports.io/football/teams/1298.png",
             "prediction": "1 - 2",
             "odds": {
                 "home": 10,
                 "draw": 45,
                 "away": 45
             },
-            "advice": "Double chance : draw or Leeds",
+            "advice": "Double chance : draw or Le Mans",
+            "comparison": {
+                "form": {
+                    "home": 27,
+                    "away": 73
+                },
+                "att": {
+                    "home": 40,
+                    "away": 60
+                },
+                "def": {
+                    "home": 32,
+                    "away": 68
+                },
+                "poisson": {
+                    "home": 24,
+                    "away": 76
+                },
+                "h2h": {
+                    "home": 71,
+                    "away": 29
+                },
+                "goals": {
+                    "home": 88,
+                    "away": 13
+                }
+            }
+        },
+        {
+            "league": "Serie A",
+            "date": "2026-12-13",
+            "time": "02:45",
+            "home": "Como",
+            "away": "Bologna",
+            "stadium": "Stadio Giuseppe Sinigaglia",
+            "round": "Pekan 15",
+            "statusCode": "NS",
+            "homeLogo": "https://media.api-sports.io/football/teams/895.png",
+            "awayLogo": "https://media.api-sports.io/football/teams/500.png",
+            "prediction": "1 - 2",
+            "odds": {
+                "home": 10,
+                "draw": 45,
+                "away": 45
+            },
+            "advice": "Combo Double chance : draw or Bologna and -3.5 goals",
             "comparison": {
                 "form": {
                     "home": 45,
@@ -1287,286 +931,151 @@ const siteData = {
                     "away": 50
                 },
                 "def": {
-                    "home": 40,
-                    "away": 60
+                    "home": 43,
+                    "away": 57
                 },
                 "poisson": {
-                    "home": 56,
-                    "away": 44
+                    "home": 83,
+                    "away": 17
+                },
+                "h2h": {
+                    "home": 20,
+                    "away": 80
+                },
+                "goals": {
+                    "home": 33,
+                    "away": 67
+                }
+            }
+        },
+        {
+            "league": "Jupiler Pro League",
+            "date": "2026-12-13",
+            "time": "02:45",
+            "home": "Zulte Waregem",
+            "away": "Standard Liege",
+            "stadium": "Elindus Arena",
+            "round": "Pekan 14",
+            "statusCode": "NS",
+            "homeLogo": "https://media.api-sports.io/football/teams/600.png",
+            "awayLogo": "https://media.api-sports.io/football/teams/733.png",
+            "prediction": "1 - 2",
+            "odds": {
+                "home": 10,
+                "draw": 45,
+                "away": 45
+            },
+            "advice": "Double chance : draw or Standard Liege",
+            "comparison": {
+                "form": {
+                    "home": 29,
+                    "away": 71
+                },
+                "att": {
+                    "home": 38,
+                    "away": 63
+                },
+                "def": {
+                    "home": 28,
+                    "away": 72
+                },
+                "poisson": {
+                    "home": 47,
+                    "away": 53
                 },
                 "h2h": {
                     "home": 38,
                     "away": 62
                 },
                 "goals": {
-                    "home": 55,
-                    "away": 45
+                    "home": 33,
+                    "away": 67
                 }
             }
         },
         {
-            "league": "Premier League",
-            "date": "2026-12-12",
-            "time": "22:00",
-            "home": "Ipswich",
-            "away": "Newcastle",
-            "stadium": "Portman Road Stadium",
-            "round": "Pekan 15",
+            "league": "Jupiler Pro League",
+            "date": "2026-12-13",
+            "time": "02:45",
+            "home": "SK Beveren",
+            "away": "Cercle Brugge",
+            "stadium": "Freethiel Stadion",
+            "round": "Pekan 14",
             "statusCode": "NS",
-            "homeLogo": "https://media.api-sports.io/football/teams/57.png",
-            "awayLogo": "https://media.api-sports.io/football/teams/34.png",
+            "homeLogo": "https://media.api-sports.io/football/teams/738.png",
+            "awayLogo": "https://media.api-sports.io/football/teams/741.png",
             "prediction": "1 - 2",
             "odds": {
                 "home": 10,
                 "draw": 45,
                 "away": 45
             },
-            "advice": "Double chance : draw or Newcastle",
+            "advice": "Double chance : draw or Cercle Brugge",
             "comparison": {
                 "form": {
-                    "home": 11,
-                    "away": 89
+                    "home": 29,
+                    "away": 71
                 },
                 "att": {
                     "home": 40,
                     "away": 60
                 },
                 "def": {
-                    "home": 33,
-                    "away": 67
+                    "home": 44,
+                    "away": 56
                 },
                 "poisson": {
-                    "home": 43,
-                    "away": 57
-                },
-                "h2h": {
-                    "home": 25,
-                    "away": 75
-                },
-                "goals": {
-                    "home": 21,
-                    "away": 79
-                }
-            }
-        },
-        {
-            "league": "Jupiler Pro League",
-            "date": "2026-12-12",
-            "time": "22:00",
-            "home": "Kortrijk",
-            "away": "Lommel United",
-            "stadium": "Guldensporen Stadion",
-            "round": "Pekan 14",
-            "statusCode": "NS",
-            "homeLogo": "https://media.api-sports.io/football/teams/734.png",
-            "awayLogo": "https://media.api-sports.io/football/teams/259.png",
-            "prediction": "1 - 2",
-            "odds": {
-                "home": 10,
-                "draw": 45,
-                "away": 45
-            },
-            "advice": "Double chance : draw or Lommel United",
-            "comparison": {
-                "form": {
-                    "home": 29,
-                    "away": 71
-                },
-                "att": {
-                    "home": 36,
-                    "away": 64
-                },
-                "def": {
-                    "home": 47,
-                    "away": 53
-                },
-                "poisson": {
-                    "home": 18,
-                    "away": 82
-                },
-                "h2h": {
-                    "home": 93,
-                    "away": 7
-                },
-                "goals": {
-                    "home": 68,
-                    "away": 32
-                }
-            }
-        },
-        {
-            "league": "Scottish Premiership",
-            "date": "2026-12-12",
-            "time": "22:00",
-            "home": "Kilmarnock",
-            "away": "Dundee",
-            "stadium": "The BBSP Stadium Rugby Park",
-            "round": "Pekan 18",
-            "statusCode": "NS",
-            "homeLogo": "https://media.api-sports.io/football/teams/250.png",
-            "awayLogo": "https://media.api-sports.io/football/teams/253.png",
-            "prediction": "2 - 1",
-            "odds": {
-                "home": 45,
-                "draw": 45,
-                "away": 10
-            },
-            "advice": "Double chance : Kilmarnock or draw",
-            "comparison": {
-                "form": {
                     "home": 67,
                     "away": 33
                 },
-                "att": {
-                    "home": 73,
-                    "away": 27
-                },
-                "def": {
-                    "home": 65,
-                    "away": 35
-                },
-                "poisson": {
-                    "home": 42,
-                    "away": 58
-                },
                 "h2h": {
                     "home": 29,
                     "away": 71
                 },
                 "goals": {
-                    "home": 44,
-                    "away": 56
-                }
-            }
-        },
-        {
-            "league": "Scottish Premiership",
-            "date": "2026-12-12",
-            "time": "22:00",
-            "home": "Dundee Utd",
-            "away": "ST Mirren",
-            "stadium": "CalForth Construction Arena",
-            "round": "Pekan 18",
-            "statusCode": "NS",
-            "homeLogo": "https://media.api-sports.io/football/teams/1386.png",
-            "awayLogo": "https://media.api-sports.io/football/teams/251.png",
-            "prediction": "3 - 2",
-            "odds": {
-                "home": 45,
-                "draw": 45,
-                "away": 10
-            },
-            "advice": "Combo Double chance : Dundee Utd or draw and +1.5 goals",
-            "comparison": {
-                "form": {
-                    "home": 70,
-                    "away": 30
-                },
-                "att": {
-                    "home": 60,
-                    "away": 40
-                },
-                "def": {
-                    "home": 57,
-                    "away": 43
-                },
-                "poisson": {
-                    "home": 52,
-                    "away": 48
-                },
-                "h2h": {
-                    "home": 71,
-                    "away": 29
-                },
-                "goals": {
-                    "home": 64,
-                    "away": 36
-                }
-            }
-        },
-        {
-            "league": "Scottish Premiership",
-            "date": "2026-12-12",
-            "time": "22:00",
-            "home": "Falkirk",
-            "away": "Aberdeen",
-            "stadium": "Falkirk Stadium",
-            "round": "Pekan 18",
-            "statusCode": "NS",
-            "homeLogo": "https://media.api-sports.io/football/teams/1389.png",
-            "awayLogo": "https://media.api-sports.io/football/teams/252.png",
-            "prediction": "3 - 2",
-            "odds": {
-                "home": 45,
-                "draw": 45,
-                "away": 10
-            },
-            "advice": "Double chance : Falkirk or draw",
-            "comparison": {
-                "form": {
-                    "home": 54,
-                    "away": 46
-                },
-                "att": {
-                    "home": 47,
-                    "away": 53
-                },
-                "def": {
-                    "home": 61,
-                    "away": 39
-                },
-                "poisson": {
-                    "home": 64,
-                    "away": 36
-                },
-                "h2h": {
-                    "home": 91,
-                    "away": 9
-                },
-                "goals": {
-                    "home": 80,
-                    "away": 20
+                    "home": 30,
+                    "away": 70
                 }
             }
         },
         {
             "league": "LaLiga",
-            "date": "2026-12-12",
-            "time": "22:15",
-            "home": "Villarreal",
-            "away": "Rayo Vallecano",
-            "stadium": "Estadio de la Cerámica",
+            "date": "2026-12-13",
+            "time": "03:00",
+            "home": "Real Betis",
+            "away": "Racing Santander",
+            "stadium": "Estadio de la Cartuja",
             "round": "Pekan 16",
             "statusCode": "NS",
-            "homeLogo": "https://media.api-sports.io/football/teams/533.png",
-            "awayLogo": "https://media.api-sports.io/football/teams/728.png",
-            "prediction": "2 - 1",
+            "homeLogo": "https://media.api-sports.io/football/teams/543.png",
+            "awayLogo": "https://media.api-sports.io/football/teams/4665.png",
+            "prediction": "3 - 2",
             "odds": {
                 "home": 45,
                 "draw": 45,
                 "away": 10
             },
-            "advice": "Double chance : Villarreal or draw",
+            "advice": "Combo Double chance : Real Betis or draw and +1.5 goals",
             "comparison": {
                 "form": {
-                    "home": 60,
-                    "away": 40
+                    "home": 53,
+                    "away": 47
                 },
                 "att": {
-                    "home": 75,
-                    "away": 25
+                    "home": 55,
+                    "away": 45
                 },
                 "def": {
-                    "home": 57,
-                    "away": 43
+                    "home": 53,
+                    "away": 47
                 },
                 "poisson": {
-                    "home": 71,
-                    "away": 29
+                    "home": 72,
+                    "away": 28
                 },
                 "h2h": {
-                    "home": 71,
-                    "away": 29
+                    "home": 64,
+                    "away": 36
                 },
                 "goals": {
                     "home": 75,
@@ -1576,128 +1085,83 @@ const siteData = {
         },
         {
             "league": "Eredivisie",
-            "date": "2026-12-12",
-            "time": "22:30",
-            "home": "Utrecht",
-            "away": "Fortuna Sittard",
-            "stadium": "Stadion Galgenwaard",
+            "date": "2026-12-13",
+            "time": "03:00",
+            "home": "PEC Zwolle",
+            "away": "Excelsior",
+            "stadium": "MAC³PARK Stadion",
             "round": "Pekan 16",
             "statusCode": "NS",
-            "homeLogo": "https://media.api-sports.io/football/teams/207.png",
-            "awayLogo": "https://media.api-sports.io/football/teams/205.png",
-            "prediction": "2 - 3",
+            "homeLogo": "https://media.api-sports.io/football/teams/193.png",
+            "awayLogo": "https://media.api-sports.io/football/teams/196.png",
+            "prediction": "2 - 1",
             "odds": {
-                "home": 10,
+                "home": 45,
                 "draw": 45,
-                "away": 45
+                "away": 10
             },
-            "advice": "Combo Double chance : draw or Fortuna Sittard and +1.5 goals",
+            "advice": "Double chance : PEC Zwolle or draw",
             "comparison": {
                 "form": {
-                    "home": 33,
-                    "away": 67
+                    "home": 60,
+                    "away": 40
                 },
                 "att": {
-                    "home": 67,
-                    "away": 33
+                    "home": 60,
+                    "away": 40
                 },
                 "def": {
-                    "home": 23,
-                    "away": 77
+                    "home": 81,
+                    "away": 19
                 },
                 "poisson": {
-                    "home": 32,
-                    "away": 68
+                    "home": 29,
+                    "away": 71
                 },
                 "h2h": {
                     "home": 50,
                     "away": 50
                 },
                 "goals": {
-                    "home": 57,
-                    "away": 43
+                    "home": 50,
+                    "away": 50
                 }
             }
         },
         {
             "league": "Primeira Liga",
-            "date": "2026-12-12",
-            "time": "22:30",
-            "home": "Estoril",
-            "away": "Santa Clara",
-            "stadium": "Estádio António Coimbra da Mota",
+            "date": "2026-12-13",
+            "time": "03:30",
+            "home": "GIL Vicente",
+            "away": "Sporting CP",
+            "stadium": "Estadio Cidade de Barcelos",
             "round": "Pekan 14",
             "statusCode": "NS",
-            "homeLogo": "https://media.api-sports.io/football/teams/230.png",
-            "awayLogo": "https://media.api-sports.io/football/teams/227.png",
+            "homeLogo": "https://media.api-sports.io/football/teams/762.png",
+            "awayLogo": "https://media.api-sports.io/football/teams/228.png",
             "prediction": "1 - 2",
             "odds": {
                 "home": 10,
                 "draw": 45,
                 "away": 45
             },
-            "advice": "Double chance : draw or Santa Clara",
+            "advice": "Double chance : draw or Sporting CP",
             "comparison": {
                 "form": {
-                    "home": 13,
-                    "away": 88
+                    "home": 44,
+                    "away": 56
                 },
                 "att": {
-                    "home": 27,
-                    "away": 73
+                    "home": 46,
+                    "away": 54
                 },
                 "def": {
-                    "home": 32,
-                    "away": 68
-                },
-                "poisson": {
-                    "home": 8,
-                    "away": 92
-                },
-                "h2h": {
                     "home": 60,
                     "away": 40
                 },
-                "goals": {
-                    "home": 55,
-                    "away": 45
-                }
-            }
-        },
-        {
-            "league": "Super Lig",
-            "date": "2026-12-12",
-            "time": "23:00",
-            "home": "Eyüpspor",
-            "away": "Galatasaray",
-            "stadium": "Recep Tayyip Erdoğan Stadı",
-            "round": "Pekan 15",
-            "statusCode": "NS",
-            "homeLogo": "https://media.api-sports.io/football/teams/3588.png",
-            "awayLogo": "https://media.api-sports.io/football/teams/645.png",
-            "prediction": "1 - 3",
-            "odds": {
-                "home": 34,
-                "draw": 50,
-                "away": 50
-            },
-            "advice": "Winner : Galatasaray",
-            "comparison": {
-                "form": {
-                    "home": 7,
-                    "away": 93
-                },
-                "att": {
-                    "home": 13,
-                    "away": 88
-                },
-                "def": {
-                    "home": 35,
-                    "away": 65
-                },
                 "poisson": {
-                    "home": 8,
-                    "away": 92
+                    "home": 50,
+                    "away": 50
                 },
                 "h2h": {
                     "home": 15,
@@ -1710,39 +1174,129 @@ const siteData = {
             }
         },
         {
-            "league": "Ligue 1",
-            "date": "2026-12-12",
-            "time": "23:15",
-            "home": "Paris Saint Germain",
-            "away": "Paris FC",
-            "stadium": "Parc des Princes",
-            "round": "Pekan 14",
+            "league": "MLS",
+            "date": "2026-12-13",
+            "time": "06:30",
+            "home": "New England Revolution",
+            "away": "Charlotte",
+            "stadium": "Boston Stadium",
+            "round": "Semi-finals",
             "statusCode": "NS",
-            "homeLogo": "https://media.api-sports.io/football/teams/85.png",
-            "awayLogo": "https://media.api-sports.io/football/teams/114.png",
+            "homeLogo": "https://media.api-sports.io/football/teams/1609.png",
+            "awayLogo": "https://media.api-sports.io/football/teams/18310.png",
+            "prediction": "1 - 2",
+            "odds": {
+                "home": 10,
+                "draw": 45,
+                "away": 45
+            },
+            "advice": "Double chance : draw or Charlotte",
+            "comparison": {
+                "form": {
+                    "home": 41,
+                    "away": 59
+                },
+                "att": {
+                    "home": 30,
+                    "away": 70
+                },
+                "def": {
+                    "home": 60,
+                    "away": 40
+                },
+                "poisson": {
+                    "home": 60,
+                    "away": 40
+                },
+                "h2h": {
+                    "home": 40,
+                    "away": 60
+                },
+                "goals": {
+                    "home": 30,
+                    "away": 70
+                }
+            }
+        },
+        {
+            "league": "MLS",
+            "date": "2026-12-13",
+            "time": "09:00",
+            "home": "Vancouver Whitecaps",
+            "away": "St. Louis City",
+            "stadium": "BC Place",
+            "round": "Semi-finals",
+            "statusCode": "NS",
+            "homeLogo": "https://media.api-sports.io/football/teams/1603.png",
+            "awayLogo": "https://media.api-sports.io/football/teams/20787.png",
             "prediction": "2 - 1",
             "odds": {
                 "home": 45,
                 "draw": 45,
                 "away": 10
             },
-            "advice": "Double chance : Paris Saint Germain or draw",
+            "advice": "Double chance : Vancouver Whitecaps or draw",
             "comparison": {
                 "form": {
-                    "home": 60,
-                    "away": 40
+                    "home": 56,
+                    "away": 44
                 },
                 "att": {
+                    "home": 64,
+                    "away": 36
+                },
+                "def": {
+                    "home": 67,
+                    "away": 33
+                },
+                "poisson": {
+                    "home": 70,
+                    "away": 30
+                },
+                "h2h": {
                     "home": 62,
                     "away": 38
                 },
+                "goals": {
+                    "home": 57,
+                    "away": 43
+                }
+            }
+        },
+        {
+            "league": "Liga 1 (Indonesia)",
+            "date": "2026-12-13",
+            "time": "15:30",
+            "home": "Java United",
+            "away": "PSM Makassar",
+            "stadium": "Gelora Kie Raha Stadium",
+            "round": "Pekan 14",
+            "statusCode": "NS",
+            "homeLogo": "https://media.api-sports.io/football/teams/22409.png",
+            "awayLogo": "https://media.api-sports.io/football/teams/2441.png",
+            "prediction": "2 - 1",
+            "odds": {
+                "home": 45,
+                "draw": 45,
+                "away": 10
+            },
+            "advice": "Double chance : Java United or draw",
+            "comparison": {
+                "form": {
+                    "home": 65,
+                    "away": 35
+                },
+                "att": {
+                    "home": 64,
+                    "away": 36
+                },
                 "def": {
-                    "home": 40,
-                    "away": 60
+                    "home": 64,
+                    "away": 36
                 },
                 "poisson": {
-                    "home": 76,
-                    "away": 24
+                    "home": 74,
+                    "away": 26
                 },
                 "h2h": {
                     "home": 50,
@@ -1751,6 +1305,1356 @@ const siteData = {
                 "goals": {
                     "home": 50,
                     "away": 50
+                }
+            }
+        },
+        {
+            "league": "Super Lig",
+            "date": "2026-12-13",
+            "time": "17:30",
+            "home": "Kocaelispor",
+            "away": "Gençlerbirliği S.K.",
+            "stadium": "Yildiz Entegre Kocaeli Stadyumu",
+            "round": "Pekan 15",
+            "statusCode": "NS",
+            "homeLogo": "https://media.api-sports.io/football/teams/7411.png",
+            "awayLogo": "https://media.api-sports.io/football/teams/997.png",
+            "prediction": "1 - 1",
+            "odds": {
+                "home": 35,
+                "draw": 35,
+                "away": 30
+            },
+            "advice": "Double chance : Kocaelispor or draw",
+            "comparison": {
+                "form": {
+                    "home": 56,
+                    "away": 44
+                },
+                "att": {
+                    "home": 50,
+                    "away": 50
+                },
+                "def": {
+                    "home": 60,
+                    "away": 40
+                },
+                "poisson": {
+                    "home": 93,
+                    "away": 7
+                },
+                "h2h": {
+                    "home": 40,
+                    "away": 60
+                },
+                "goals": {
+                    "home": 38,
+                    "away": 63
+                }
+            }
+        },
+        {
+            "league": "Eredivisie",
+            "date": "2026-12-13",
+            "time": "18:15",
+            "home": "PSV Eindhoven",
+            "away": "Telstar",
+            "stadium": "Philips Stadion",
+            "round": "Pekan 16",
+            "statusCode": "NS",
+            "homeLogo": "https://media.api-sports.io/football/teams/197.png",
+            "awayLogo": "https://media.api-sports.io/football/teams/427.png",
+            "prediction": "3 - 1",
+            "odds": {
+                "home": 45,
+                "draw": 45,
+                "away": 10
+            },
+            "advice": "Combo Winner : PSV Eindhoven and +1.5 goals",
+            "comparison": {
+                "form": {
+                    "home": 75,
+                    "away": 25
+                },
+                "att": {
+                    "home": 73,
+                    "away": 27
+                },
+                "def": {
+                    "home": 69,
+                    "away": 31
+                },
+                "poisson": {
+                    "home": 89,
+                    "away": 11
+                },
+                "h2h": {
+                    "home": 33,
+                    "away": 67
+                },
+                "goals": {
+                    "home": 33,
+                    "away": 67
+                }
+            }
+        },
+        {
+            "league": "Serie A",
+            "date": "2026-12-13",
+            "time": "18:30",
+            "home": "Lazio",
+            "away": "AS Roma",
+            "stadium": "Stadio Olimpico",
+            "round": "Pekan 15",
+            "statusCode": "NS",
+            "homeLogo": "https://media.api-sports.io/football/teams/487.png",
+            "awayLogo": "https://media.api-sports.io/football/teams/497.png",
+            "prediction": "1 - 2",
+            "odds": {
+                "home": 10,
+                "draw": 45,
+                "away": 45
+            },
+            "advice": "Double chance : draw or AS Roma",
+            "comparison": {
+                "form": {
+                    "home": 48,
+                    "away": 52
+                },
+                "att": {
+                    "home": 37,
+                    "away": 63
+                },
+                "def": {
+                    "home": 44,
+                    "away": 56
+                },
+                "poisson": {
+                    "home": 39,
+                    "away": 61
+                },
+                "h2h": {
+                    "home": 7,
+                    "away": 93
+                },
+                "goals": {
+                    "home": 13,
+                    "away": 88
+                }
+            }
+        },
+        {
+            "league": "Scottish Premiership",
+            "date": "2026-12-13",
+            "time": "19:00",
+            "home": "ST Johnstone",
+            "away": "Rangers",
+            "stadium": "McDiarmid Park",
+            "round": "Pekan 18",
+            "statusCode": "NS",
+            "homeLogo": "https://media.api-sports.io/football/teams/258.png",
+            "awayLogo": "https://media.api-sports.io/football/teams/257.png",
+            "prediction": "2 - 3",
+            "odds": {
+                "home": 10,
+                "draw": 45,
+                "away": 45
+            },
+            "advice": "Combo Double chance : draw or Rangers and +1.5 goals",
+            "comparison": {
+                "form": {
+                    "home": 29,
+                    "away": 71
+                },
+                "att": {
+                    "home": 50,
+                    "away": 50
+                },
+                "def": {
+                    "home": 26,
+                    "away": 74
+                },
+                "poisson": {
+                    "home": 34,
+                    "away": 66
+                },
+                "h2h": {
+                    "home": 0,
+                    "away": 100
+                },
+                "goals": {
+                    "home": 8,
+                    "away": 92
+                }
+            }
+        },
+        {
+            "league": "Liga 1 (Indonesia)",
+            "date": "2026-12-13",
+            "time": "19:00",
+            "home": "Pusamania Borneo",
+            "away": "Persebaya Surabaya",
+            "stadium": "Stadion Batakan",
+            "round": "Pekan 14",
+            "statusCode": "NS",
+            "homeLogo": "https://media.api-sports.io/football/teams/2442.png",
+            "awayLogo": "https://media.api-sports.io/football/teams/2446.png",
+            "prediction": "2 - 1",
+            "odds": {
+                "home": 45,
+                "draw": 45,
+                "away": 10
+            },
+            "advice": "Double chance : Pusamania Borneo or draw",
+            "comparison": {
+                "form": {
+                    "home": 89,
+                    "away": 11
+                },
+                "att": {
+                    "home": 80,
+                    "away": 20
+                },
+                "def": {
+                    "home": 60,
+                    "away": 40
+                },
+                "poisson": {
+                    "home": 54,
+                    "away": 46
+                },
+                "h2h": {
+                    "home": 62,
+                    "away": 38
+                },
+                "goals": {
+                    "home": 61,
+                    "away": 39
+                }
+            }
+        },
+        {
+            "league": "Liga 1 (Indonesia)",
+            "date": "2026-12-13",
+            "time": "19:00",
+            "home": "Garudayaksa",
+            "away": "Dewa United",
+            "stadium": "Pakansari Stadium",
+            "round": "Pekan 14",
+            "statusCode": "NS",
+            "homeLogo": "https://media.api-sports.io/football/teams/26645.png",
+            "awayLogo": "https://media.api-sports.io/football/teams/17902.png",
+            "prediction": "1 - 2",
+            "odds": {
+                "home": 34,
+                "draw": 50,
+                "away": 50
+            },
+            "advice": "Winner : Dewa United",
+            "comparison": {
+                "form": {
+                    "home": 38,
+                    "away": 63
+                },
+                "att": {
+                    "home": 31,
+                    "away": 69
+                },
+                "def": {
+                    "home": 23,
+                    "away": 77
+                },
+                "poisson": {
+                    "home": 29,
+                    "away": 71
+                },
+                "h2h": {
+                    "home": 0,
+                    "away": 0
+                },
+                "goals": {
+                    "home": 0,
+                    "away": 0
+                }
+            }
+        },
+        {
+            "league": "Jupiler Pro League",
+            "date": "2026-12-13",
+            "time": "19:30",
+            "home": "Anderlecht",
+            "away": "Charleroi",
+            "stadium": "Lotto Park",
+            "round": "Pekan 14",
+            "statusCode": "NS",
+            "homeLogo": "https://media.api-sports.io/football/teams/554.png",
+            "awayLogo": "https://media.api-sports.io/football/teams/736.png",
+            "prediction": "2 - 2",
+            "odds": {
+                "home": 35,
+                "draw": 35,
+                "away": 30
+            },
+            "advice": "Double chance : Anderlecht or draw",
+            "comparison": {
+                "form": {
+                    "home": 56,
+                    "away": 44
+                },
+                "att": {
+                    "home": 37,
+                    "away": 63
+                },
+                "def": {
+                    "home": 57,
+                    "away": 43
+                },
+                "poisson": {
+                    "home": 65,
+                    "away": 35
+                },
+                "h2h": {
+                    "home": 50,
+                    "away": 50
+                },
+                "goals": {
+                    "home": 56,
+                    "away": 44
+                }
+            }
+        },
+        {
+            "league": "LaLiga",
+            "date": "2026-12-13",
+            "time": "20:00",
+            "home": "Atletico Madrid",
+            "away": "Valencia",
+            "stadium": "Riyadh Air Metropolitano",
+            "round": "Pekan 16",
+            "statusCode": "NS",
+            "homeLogo": "https://media.api-sports.io/football/teams/530.png",
+            "awayLogo": "https://media.api-sports.io/football/teams/532.png",
+            "prediction": "3 - 2",
+            "odds": {
+                "home": 45,
+                "draw": 45,
+                "away": 10
+            },
+            "advice": "Double chance : Atletico Madrid or draw",
+            "comparison": {
+                "form": {
+                    "home": 38,
+                    "away": 63
+                },
+                "att": {
+                    "home": 68,
+                    "away": 32
+                },
+                "def": {
+                    "home": 25,
+                    "away": 75
+                },
+                "poisson": {
+                    "home": 48,
+                    "away": 52
+                },
+                "h2h": {
+                    "home": 100,
+                    "away": 0
+                },
+                "goals": {
+                    "home": 92,
+                    "away": 8
+                }
+            }
+        },
+        {
+            "league": "Super Lig",
+            "date": "2026-12-13",
+            "time": "20:00",
+            "home": "Göztepe",
+            "away": "Konyaspor",
+            "stadium": "Gürsel Aksel Stadium",
+            "round": "Pekan 15",
+            "statusCode": "NS",
+            "homeLogo": "https://media.api-sports.io/football/teams/994.png",
+            "awayLogo": "https://media.api-sports.io/football/teams/607.png",
+            "prediction": "2 - 1",
+            "odds": {
+                "home": 35,
+                "draw": 35,
+                "away": 30
+            },
+            "advice": "Double chance : Göztepe or draw",
+            "comparison": {
+                "form": {
+                    "home": 54,
+                    "away": 46
+                },
+                "att": {
+                    "home": 45,
+                    "away": 55
+                },
+                "def": {
+                    "home": 67,
+                    "away": 33
+                },
+                "poisson": {
+                    "home": 53,
+                    "away": 47
+                },
+                "h2h": {
+                    "home": 38,
+                    "away": 62
+                },
+                "goals": {
+                    "home": 50,
+                    "away": 50
+                }
+            }
+        },
+        {
+            "league": "Super Lig",
+            "date": "2026-12-13",
+            "time": "20:00",
+            "home": "Rizespor",
+            "away": "Başakşehir",
+            "stadium": "Çaykur Didi Stadyumu",
+            "round": "Pekan 15",
+            "statusCode": "NS",
+            "homeLogo": "https://media.api-sports.io/football/teams/1007.png",
+            "awayLogo": "https://media.api-sports.io/football/teams/564.png",
+            "prediction": "2 - 3",
+            "odds": {
+                "home": 10,
+                "draw": 45,
+                "away": 45
+            },
+            "advice": "Combo Double chance : draw or Başakşehir and +1.5 goals",
+            "comparison": {
+                "form": {
+                    "home": 43,
+                    "away": 57
+                },
+                "att": {
+                    "home": 33,
+                    "away": 67
+                },
+                "def": {
+                    "home": 57,
+                    "away": 43
+                },
+                "poisson": {
+                    "home": 41,
+                    "away": 59
+                },
+                "h2h": {
+                    "home": 25,
+                    "away": 75
+                },
+                "goals": {
+                    "home": 30,
+                    "away": 70
+                }
+            }
+        },
+        {
+            "league": "Eredivisie",
+            "date": "2026-12-13",
+            "time": "20:30",
+            "home": "Willem II",
+            "away": "ADO Den Haag",
+            "stadium": "Koning Willem II Stadion",
+            "round": "Pekan 16",
+            "statusCode": "NS",
+            "homeLogo": "https://media.api-sports.io/football/teams/195.png",
+            "awayLogo": "https://media.api-sports.io/football/teams/198.png",
+            "prediction": "2 - 2",
+            "odds": {
+                "home": 35,
+                "draw": 35,
+                "away": 30
+            },
+            "advice": "Double chance : Willem II or draw",
+            "comparison": {
+                "form": {
+                    "home": 63,
+                    "away": 38
+                },
+                "att": {
+                    "home": 33,
+                    "away": 67
+                },
+                "def": {
+                    "home": 52,
+                    "away": 48
+                },
+                "poisson": {
+                    "home": 54,
+                    "away": 46
+                },
+                "h2h": {
+                    "home": 50,
+                    "away": 50
+                },
+                "goals": {
+                    "home": 44,
+                    "away": 56
+                }
+            }
+        },
+        {
+            "league": "Eredivisie",
+            "date": "2026-12-13",
+            "time": "20:30",
+            "home": "Groningen",
+            "away": "Feyenoord",
+            "stadium": "Hitachi Capital Mobility Stadion",
+            "round": "Pekan 16",
+            "statusCode": "NS",
+            "homeLogo": "https://media.api-sports.io/football/teams/202.png",
+            "awayLogo": "https://media.api-sports.io/football/teams/209.png",
+            "prediction": "2 - 3",
+            "odds": {
+                "home": 10,
+                "draw": 45,
+                "away": 45
+            },
+            "advice": "Combo Double chance : draw or Feyenoord and +1.5 goals",
+            "comparison": {
+                "form": {
+                    "home": 50,
+                    "away": 50
+                },
+                "att": {
+                    "home": 53,
+                    "away": 47
+                },
+                "def": {
+                    "home": 48,
+                    "away": 52
+                },
+                "poisson": {
+                    "home": 33,
+                    "away": 67
+                },
+                "h2h": {
+                    "home": 7,
+                    "away": 93
+                },
+                "goals": {
+                    "home": 29,
+                    "away": 71
+                }
+            }
+        },
+        {
+            "league": "Premier League",
+            "date": "2026-12-13",
+            "time": "21:00",
+            "home": "Arsenal",
+            "away": "Bournemouth",
+            "stadium": "Emirates Stadium",
+            "round": "Pekan 15",
+            "statusCode": "NS",
+            "homeLogo": "https://media.api-sports.io/football/teams/42.png",
+            "awayLogo": "https://media.api-sports.io/football/teams/35.png",
+            "prediction": "1 - 2",
+            "odds": {
+                "home": 10,
+                "draw": 45,
+                "away": 45
+            },
+            "advice": "Double chance : draw or Bournemouth",
+            "comparison": {
+                "form": {
+                    "home": 41,
+                    "away": 59
+                },
+                "att": {
+                    "home": 54,
+                    "away": 46
+                },
+                "def": {
+                    "home": 40,
+                    "away": 60
+                },
+                "poisson": {
+                    "home": 70,
+                    "away": 30
+                },
+                "h2h": {
+                    "home": 29,
+                    "away": 71
+                },
+                "goals": {
+                    "home": 40,
+                    "away": 60
+                }
+            }
+        },
+        {
+            "league": "Premier League",
+            "date": "2026-12-13",
+            "time": "21:00",
+            "home": "Brighton",
+            "away": "Everton",
+            "stadium": "American Express Stadium",
+            "round": "Pekan 15",
+            "statusCode": "NS",
+            "homeLogo": "https://media.api-sports.io/football/teams/51.png",
+            "awayLogo": "https://media.api-sports.io/football/teams/45.png",
+            "prediction": "1 - 1",
+            "odds": {
+                "home": 35,
+                "draw": 35,
+                "away": 30
+            },
+            "advice": "Double chance : Brighton or draw",
+            "comparison": {
+                "form": {
+                    "home": 50,
+                    "away": 50
+                },
+                "att": {
+                    "home": 22,
+                    "away": 78
+                },
+                "def": {
+                    "home": 77,
+                    "away": 23
+                },
+                "poisson": {
+                    "home": 93,
+                    "away": 7
+                },
+                "h2h": {
+                    "home": 38,
+                    "away": 62
+                },
+                "goals": {
+                    "home": 50,
+                    "away": 50
+                }
+            }
+        },
+        {
+            "league": "Premier League",
+            "date": "2026-12-13",
+            "time": "21:00",
+            "home": "Sunderland",
+            "away": "Nottingham Forest",
+            "stadium": "Stadium of Light",
+            "round": "Pekan 15",
+            "statusCode": "NS",
+            "homeLogo": "https://media.api-sports.io/football/teams/746.png",
+            "awayLogo": "https://media.api-sports.io/football/teams/65.png",
+            "prediction": "1 - 2",
+            "odds": {
+                "home": 10,
+                "draw": 45,
+                "away": 45
+            },
+            "advice": "Combo Double chance : draw or Nottingham Forest and -3.5 goals",
+            "comparison": {
+                "form": {
+                    "home": 47,
+                    "away": 53
+                },
+                "att": {
+                    "home": 30,
+                    "away": 70
+                },
+                "def": {
+                    "home": 60,
+                    "away": 40
+                },
+                "poisson": {
+                    "home": 30,
+                    "away": 70
+                },
+                "h2h": {
+                    "home": 50,
+                    "away": 50
+                },
+                "goals": {
+                    "home": 30,
+                    "away": 70
+                }
+            }
+        },
+        {
+            "league": "Ligue 1",
+            "date": "2026-12-13",
+            "time": "21:00",
+            "home": "Lorient",
+            "away": "Lille",
+            "stadium": "Stade du Moustoir",
+            "round": "Pekan 14",
+            "statusCode": "NS",
+            "homeLogo": "https://media.api-sports.io/football/teams/97.png",
+            "awayLogo": "https://media.api-sports.io/football/teams/79.png",
+            "prediction": "1 - 2",
+            "odds": {
+                "home": 10,
+                "draw": 45,
+                "away": 45
+            },
+            "advice": "Combo Double chance : draw or Lille and -3.5 goals",
+            "comparison": {
+                "form": {
+                    "home": 50,
+                    "away": 50
+                },
+                "att": {
+                    "home": 50,
+                    "away": 50
+                },
+                "def": {
+                    "home": 50,
+                    "away": 50
+                },
+                "poisson": {
+                    "home": 36,
+                    "away": 64
+                },
+                "h2h": {
+                    "home": 29,
+                    "away": 71
+                },
+                "goals": {
+                    "home": 32,
+                    "away": 68
+                }
+            }
+        },
+        {
+            "league": "Serie A",
+            "date": "2026-12-13",
+            "time": "21:00",
+            "home": "Inter",
+            "away": "Torino",
+            "stadium": "San Siro/Giuseppe Meazza",
+            "round": "Pekan 15",
+            "statusCode": "NS",
+            "homeLogo": "https://media.api-sports.io/football/teams/505.png",
+            "awayLogo": "https://media.api-sports.io/football/teams/503.png",
+            "prediction": "3 - 2",
+            "odds": {
+                "home": 45,
+                "draw": 45,
+                "away": 10
+            },
+            "advice": "Winner : Inter",
+            "comparison": {
+                "form": {
+                    "home": 80,
+                    "away": 20
+                },
+                "att": {
+                    "home": 79,
+                    "away": 21
+                },
+                "def": {
+                    "home": 42,
+                    "away": 58
+                },
+                "poisson": {
+                    "home": 73,
+                    "away": 27
+                },
+                "h2h": {
+                    "home": 93,
+                    "away": 7
+                },
+                "goals": {
+                    "home": 74,
+                    "away": 26
+                }
+            }
+        },
+        {
+            "league": "Bundesliga",
+            "date": "2026-12-13",
+            "time": "21:30",
+            "home": "FSV Mainz 05",
+            "away": "SC Freiburg",
+            "stadium": "MEWA Arena",
+            "round": "Pekan 13",
+            "statusCode": "NS",
+            "homeLogo": "https://media.api-sports.io/football/teams/164.png",
+            "awayLogo": "https://media.api-sports.io/football/teams/160.png",
+            "prediction": "1 - 2",
+            "odds": {
+                "home": 10,
+                "draw": 45,
+                "away": 45
+            },
+            "advice": "Double chance : draw or SC Freiburg",
+            "comparison": {
+                "form": {
+                    "home": 35,
+                    "away": 65
+                },
+                "att": {
+                    "home": 50,
+                    "away": 50
+                },
+                "def": {
+                    "home": 27,
+                    "away": 73
+                },
+                "poisson": {
+                    "home": 24,
+                    "away": 76
+                },
+                "h2h": {
+                    "home": 25,
+                    "away": 75
+                },
+                "goals": {
+                    "home": 27,
+                    "away": 73
+                }
+            }
+        },
+        {
+            "league": "Jupiler Pro League",
+            "date": "2026-12-13",
+            "time": "22:00",
+            "home": "Club Brugge KV",
+            "away": "KVC Westerlo",
+            "stadium": "Jan Breydel Stadium",
+            "round": "Pekan 14",
+            "statusCode": "NS",
+            "homeLogo": "https://media.api-sports.io/football/teams/569.png",
+            "awayLogo": "https://media.api-sports.io/football/teams/261.png",
+            "prediction": "3 - 2",
+            "odds": {
+                "home": 50,
+                "draw": 50,
+                "away": 33
+            },
+            "advice": "Combo Winner : Club Brugge KV and +1.5 goals",
+            "comparison": {
+                "form": {
+                    "home": 91,
+                    "away": 9
+                },
+                "att": {
+                    "home": 70,
+                    "away": 30
+                },
+                "def": {
+                    "home": 64,
+                    "away": 36
+                },
+                "poisson": {
+                    "home": 78,
+                    "away": 22
+                },
+                "h2h": {
+                    "home": 93,
+                    "away": 7
+                },
+                "goals": {
+                    "home": 62,
+                    "away": 38
+                }
+            }
+        },
+        {
+            "league": "Scottish Premiership",
+            "date": "2026-12-13",
+            "time": "22:00",
+            "home": "Celtic",
+            "away": "Hibernian",
+            "stadium": "Celtic Park",
+            "round": "Pekan 18",
+            "statusCode": "NS",
+            "homeLogo": "https://media.api-sports.io/football/teams/247.png",
+            "awayLogo": "https://media.api-sports.io/football/teams/249.png",
+            "prediction": "3 - 1",
+            "odds": {
+                "home": 45,
+                "draw": 45,
+                "away": 10
+            },
+            "advice": "Winner : Celtic",
+            "comparison": {
+                "form": {
+                    "home": 67,
+                    "away": 33
+                },
+                "att": {
+                    "home": 74,
+                    "away": 26
+                },
+                "def": {
+                    "home": 65,
+                    "away": 35
+                },
+                "poisson": {
+                    "home": 75,
+                    "away": 25
+                },
+                "h2h": {
+                    "home": 71,
+                    "away": 29
+                },
+                "goals": {
+                    "home": 58,
+                    "away": 42
+                }
+            }
+        },
+        {
+            "league": "Scottish Premiership",
+            "date": "2026-12-13",
+            "time": "22:00",
+            "home": "Heart Of Midlothian",
+            "away": "Motherwell",
+            "stadium": "Tynecastle Park",
+            "round": "Pekan 18",
+            "statusCode": "NS",
+            "homeLogo": "https://media.api-sports.io/football/teams/254.png",
+            "awayLogo": "https://media.api-sports.io/football/teams/256.png",
+            "prediction": "3 - 1",
+            "odds": {
+                "home": 45,
+                "draw": 45,
+                "away": 10
+            },
+            "advice": "Combo Winner : Heart Of Midlothian and +1.5 goals",
+            "comparison": {
+                "form": {
+                    "home": 71,
+                    "away": 29
+                },
+                "att": {
+                    "home": 79,
+                    "away": 21
+                },
+                "def": {
+                    "home": 42,
+                    "away": 58
+                },
+                "poisson": {
+                    "home": 72,
+                    "away": 28
+                },
+                "h2h": {
+                    "home": 75,
+                    "away": 25
+                },
+                "goals": {
+                    "home": 64,
+                    "away": 36
+                }
+            }
+        },
+        {
+            "league": "LaLiga",
+            "date": "2026-12-13",
+            "time": "22:15",
+            "home": "Deportivo La Coruna",
+            "away": "Athletic Club",
+            "stadium": "Estadio de Riazor",
+            "round": "Pekan 16",
+            "statusCode": "NS",
+            "homeLogo": "https://media.api-sports.io/football/teams/544.png",
+            "awayLogo": "https://media.api-sports.io/football/teams/531.png",
+            "prediction": "1 - 2",
+            "odds": {
+                "home": 10,
+                "draw": 45,
+                "away": 45
+            },
+            "advice": "Double chance : draw or Athletic Club",
+            "comparison": {
+                "form": {
+                    "home": 47,
+                    "away": 53
+                },
+                "att": {
+                    "home": 35,
+                    "away": 65
+                },
+                "def": {
+                    "home": 38,
+                    "away": 63
+                },
+                "poisson": {
+                    "home": 33,
+                    "away": 67
+                },
+                "h2h": {
+                    "home": 29,
+                    "away": 71
+                },
+                "goals": {
+                    "home": 39,
+                    "away": 61
+                }
+            }
+        },
+        {
+            "league": "Primeira Liga",
+            "date": "2026-12-13",
+            "time": "22:30",
+            "home": "Moreirense",
+            "away": "Famalicao",
+            "stadium": "Parque Joaquim Almeida Freitas",
+            "round": "Pekan 14",
+            "statusCode": "NS",
+            "homeLogo": "https://media.api-sports.io/football/teams/215.png",
+            "awayLogo": "https://media.api-sports.io/football/teams/242.png",
+            "prediction": "2 - 3",
+            "odds": {
+                "home": 10,
+                "draw": 45,
+                "away": 45
+            },
+            "advice": "Double chance : draw or Famalicao",
+            "comparison": {
+                "form": {
+                    "home": 40,
+                    "away": 60
+                },
+                "att": {
+                    "home": 47,
+                    "away": 53
+                },
+                "def": {
+                    "home": 47,
+                    "away": 53
+                },
+                "poisson": {
+                    "home": 39,
+                    "away": 61
+                },
+                "h2h": {
+                    "home": 25,
+                    "away": 75
+                },
+                "goals": {
+                    "home": 33,
+                    "away": 67
+                }
+            }
+        },
+        {
+            "league": "Primeira Liga",
+            "date": "2026-12-13",
+            "time": "22:30",
+            "home": "Casa Pia",
+            "away": "Nacional",
+            "stadium": "Estadio Municipal de Rio Maior",
+            "round": "Pekan 14",
+            "statusCode": "NS",
+            "homeLogo": "https://media.api-sports.io/football/teams/4716.png",
+            "awayLogo": "https://media.api-sports.io/football/teams/225.png",
+            "prediction": "1 - 2",
+            "odds": {
+                "home": 10,
+                "draw": 45,
+                "away": 45
+            },
+            "advice": "Double chance : draw or Nacional",
+            "comparison": {
+                "form": {
+                    "home": 40,
+                    "away": 60
+                },
+                "att": {
+                    "home": 60,
+                    "away": 40
+                },
+                "def": {
+                    "home": 50,
+                    "away": 50
+                },
+                "poisson": {
+                    "home": 17,
+                    "away": 83
+                },
+                "h2h": {
+                    "home": 38,
+                    "away": 62
+                },
+                "goals": {
+                    "home": 29,
+                    "away": 71
+                }
+            }
+        },
+        {
+            "league": "Eredivisie",
+            "date": "2026-12-13",
+            "time": "22:45",
+            "home": "AZ Alkmaar",
+            "away": "NEC Nijmegen",
+            "stadium": "AFAS Stadion（Alkmaar）",
+            "round": "Pekan 16",
+            "statusCode": "NS",
+            "homeLogo": "https://media.api-sports.io/football/teams/201.png",
+            "awayLogo": "https://media.api-sports.io/football/teams/413.png",
+            "prediction": "3 - 2",
+            "odds": {
+                "home": 45,
+                "draw": 45,
+                "away": 10
+            },
+            "advice": "Double chance : AZ Alkmaar or draw",
+            "comparison": {
+                "form": {
+                    "home": 54,
+                    "away": 46
+                },
+                "att": {
+                    "home": 61,
+                    "away": 39
+                },
+                "def": {
+                    "home": 50,
+                    "away": 50
+                },
+                "poisson": {
+                    "home": 50,
+                    "away": 50
+                },
+                "h2h": {
+                    "home": 50,
+                    "away": 50
+                },
+                "goals": {
+                    "home": 55,
+                    "away": 45
+                }
+            }
+        },
+        {
+            "league": "Eredivisie",
+            "date": "2026-12-13",
+            "time": "23:00",
+            "home": "Twente",
+            "away": "Sparta Rotterdam",
+            "stadium": "De Grolsch Veste",
+            "round": "Pekan 16",
+            "statusCode": "NS",
+            "homeLogo": "https://media.api-sports.io/football/teams/415.png",
+            "awayLogo": "https://media.api-sports.io/football/teams/426.png",
+            "prediction": "3 - 1",
+            "odds": {
+                "home": 50,
+                "draw": 50,
+                "away": 33
+            },
+            "advice": "Combo Double chance : Twente or draw and +1.5 goals",
+            "comparison": {
+                "form": {
+                    "home": 71,
+                    "away": 29
+                },
+                "att": {
+                    "home": 70,
+                    "away": 30
+                },
+                "def": {
+                    "home": 71,
+                    "away": 29
+                },
+                "poisson": {
+                    "home": 70,
+                    "away": 30
+                },
+                "h2h": {
+                    "home": 93,
+                    "away": 7
+                },
+                "goals": {
+                    "home": 82,
+                    "away": 18
+                }
+            }
+        },
+        {
+            "league": "Super Lig",
+            "date": "2026-12-13",
+            "time": "23:00",
+            "home": "Fenerbahçe",
+            "away": "Trabzonspor",
+            "stadium": "Chobani Stadium",
+            "round": "Pekan 15",
+            "statusCode": "NS",
+            "homeLogo": "https://media.api-sports.io/football/teams/611.png",
+            "awayLogo": "https://media.api-sports.io/football/teams/998.png",
+            "prediction": "1 - 2",
+            "odds": {
+                "home": 45,
+                "draw": 45,
+                "away": 10
+            },
+            "advice": "Double chance : Fenerbahçe or draw",
+            "comparison": {
+                "form": {
+                    "home": 35,
+                    "away": 65
+                },
+                "att": {
+                    "home": 59,
+                    "away": 41
+                },
+                "def": {
+                    "home": 0,
+                    "away": 100
+                },
+                "poisson": {
+                    "home": 61,
+                    "away": 39
+                },
+                "h2h": {
+                    "home": 100,
+                    "away": 0
+                },
+                "goals": {
+                    "home": 67,
+                    "away": 33
+                }
+            }
+        },
+        {
+            "league": "Ligue 1",
+            "date": "2026-12-13",
+            "time": "23:15",
+            "home": "Rennes",
+            "away": "Monaco",
+            "stadium": "Roazhon Park",
+            "round": "Pekan 14",
+            "statusCode": "NS",
+            "homeLogo": "https://media.api-sports.io/football/teams/94.png",
+            "awayLogo": "https://media.api-sports.io/football/teams/91.png",
+            "prediction": "2 - 3",
+            "odds": {
+                "home": 10,
+                "draw": 45,
+                "away": 45
+            },
+            "advice": "Double chance : draw or Monaco",
+            "comparison": {
+                "form": {
+                    "home": 33,
+                    "away": 67
+                },
+                "att": {
+                    "home": 56,
+                    "away": 44
+                },
+                "def": {
+                    "home": 33,
+                    "away": 67
+                },
+                "poisson": {
+                    "home": 58,
+                    "away": 42
+                },
+                "h2h": {
+                    "home": 20,
+                    "away": 80
+                },
+                "goals": {
+                    "home": 39,
+                    "away": 61
+                }
+            }
+        },
+        {
+            "league": "Premier League",
+            "date": "2026-12-13",
+            "time": "23:30",
+            "home": "Coventry",
+            "away": "Aston Villa",
+            "stadium": "Coventry Building Society Arena",
+            "round": "Pekan 15",
+            "statusCode": "NS",
+            "homeLogo": "https://media.api-sports.io/football/teams/1346.png",
+            "awayLogo": "https://media.api-sports.io/football/teams/66.png",
+            "prediction": "2 - 3",
+            "odds": {
+                "home": 10,
+                "draw": 45,
+                "away": 45
+            },
+            "advice": "Combo Double chance : draw or Aston Villa and +1.5 goals",
+            "comparison": {
+                "form": {
+                    "home": 46,
+                    "away": 54
+                },
+                "att": {
+                    "home": 39,
+                    "away": 61
+                },
+                "def": {
+                    "home": 48,
+                    "away": 52
+                },
+                "poisson": {
+                    "home": 51,
+                    "away": 49
+                },
+                "h2h": {
+                    "home": 0,
+                    "away": 100
+                },
+                "goals": {
+                    "home": 25,
+                    "away": 75
+                }
+            }
+        },
+        {
+            "league": "Bundesliga",
+            "date": "2026-12-13",
+            "time": "23:30",
+            "home": "1899 Hoffenheim",
+            "away": "Bayern München",
+            "stadium": "Prezero Arena",
+            "round": "Pekan 13",
+            "statusCode": "NS",
+            "homeLogo": "https://media.api-sports.io/football/teams/167.png",
+            "awayLogo": "https://media.api-sports.io/football/teams/157.png",
+            "prediction": "1 - 2",
+            "odds": {
+                "home": 34,
+                "draw": 50,
+                "away": 50
+            },
+            "advice": "Double chance : draw or Bayern München",
+            "comparison": {
+                "form": {
+                    "home": 31,
+                    "away": 69
+                },
+                "att": {
+                    "home": 33,
+                    "away": 67
+                },
+                "def": {
+                    "home": 31,
+                    "away": 69
+                },
+                "poisson": {
+                    "home": 25,
+                    "away": 75
+                },
+                "h2h": {
+                    "home": 20,
+                    "away": 80
+                },
+                "goals": {
+                    "home": 23,
+                    "away": 77
                 }
             }
         }
@@ -1833,15 +2737,26 @@ const siteData = {
                 "rank": 3,
                 "team": "Liverpool",
                 "logo": "https://media.api-sports.io/football/teams/40.png",
-                "played": 14,
+                "played": 15,
                 "win": 7,
-                "draw": 4,
+                "draw": 5,
                 "lose": 3,
                 "gd": 6,
-                "points": 25
+                "points": 26
             },
             {
                 "rank": 4,
+                "team": "Brentford",
+                "logo": "https://media.api-sports.io/football/teams/55.png",
+                "played": 15,
+                "win": 6,
+                "draw": 7,
+                "lose": 2,
+                "gd": 15,
+                "points": 25
+            },
+            {
+                "rank": 5,
                 "team": "Brighton",
                 "logo": "https://media.api-sports.io/football/teams/51.png",
                 "played": 14,
@@ -1852,26 +2767,15 @@ const siteData = {
                 "points": 24
             },
             {
-                "rank": 5,
+                "rank": 6,
                 "team": "Leeds",
                 "logo": "https://media.api-sports.io/football/teams/63.png",
-                "played": 14,
+                "played": 15,
                 "win": 6,
-                "draw": 5,
+                "draw": 6,
                 "lose": 3,
                 "gd": 7,
-                "points": 23
-            },
-            {
-                "rank": 6,
-                "team": "Brentford",
-                "logo": "https://media.api-sports.io/football/teams/55.png",
-                "played": 14,
-                "win": 5,
-                "draw": 7,
-                "lose": 2,
-                "gd": 13,
-                "points": 22
+                "points": 24
             },
             {
                 "rank": 7,
@@ -1897,6 +2801,17 @@ const siteData = {
             },
             {
                 "rank": 9,
+                "team": "Newcastle",
+                "logo": "https://media.api-sports.io/football/teams/34.png",
+                "played": 15,
+                "win": 6,
+                "draw": 4,
+                "lose": 5,
+                "gd": 1,
+                "points": 22
+            },
+            {
+                "rank": 10,
                 "team": "Hull City",
                 "logo": "https://media.api-sports.io/football/teams/64.png",
                 "played": 14,
@@ -1907,7 +2822,7 @@ const siteData = {
                 "points": 21
             },
             {
-                "rank": 10,
+                "rank": 11,
                 "team": "Tottenham",
                 "logo": "https://media.api-sports.io/football/teams/47.png",
                 "played": 14,
@@ -1918,24 +2833,13 @@ const siteData = {
                 "points": 20
             },
             {
-                "rank": 11,
+                "rank": 12,
                 "team": "Aston Villa",
                 "logo": "https://media.api-sports.io/football/teams/66.png",
                 "played": 14,
                 "win": 4,
                 "draw": 7,
                 "lose": 3,
-                "gd": -2,
-                "points": 19
-            },
-            {
-                "rank": 12,
-                "team": "Newcastle",
-                "logo": "https://media.api-sports.io/football/teams/34.png",
-                "played": 14,
-                "win": 5,
-                "draw": 4,
-                "lose": 5,
                 "gd": -2,
                 "points": 19
             },
@@ -1976,26 +2880,15 @@ const siteData = {
                 "rank": 16,
                 "team": "Fulham",
                 "logo": "https://media.api-sports.io/football/teams/36.png",
-                "played": 14,
+                "played": 15,
                 "win": 2,
                 "draw": 7,
-                "lose": 5,
-                "gd": -3,
+                "lose": 6,
+                "gd": -5,
                 "points": 13
             },
             {
                 "rank": 17,
-                "team": "Ipswich",
-                "logo": "https://media.api-sports.io/football/teams/57.png",
-                "played": 14,
-                "win": 3,
-                "draw": 3,
-                "lose": 8,
-                "gd": -10,
-                "points": 12
-            },
-            {
-                "rank": 18,
                 "team": "Sunderland",
                 "logo": "https://media.api-sports.io/football/teams/746.png",
                 "played": 14,
@@ -2003,6 +2896,17 @@ const siteData = {
                 "draw": 3,
                 "lose": 8,
                 "gd": -11,
+                "points": 12
+            },
+            {
+                "rank": 18,
+                "team": "Ipswich",
+                "logo": "https://media.api-sports.io/football/teams/57.png",
+                "played": 15,
+                "win": 3,
+                "draw": 3,
+                "lose": 9,
+                "gd": -13,
                 "points": 12
             },
             {
@@ -2086,6 +2990,17 @@ const siteData = {
             },
             {
                 "rank": 6,
+                "team": "Villarreal",
+                "logo": "https://media.api-sports.io/football/teams/533.png",
+                "played": 16,
+                "win": 7,
+                "draw": 3,
+                "lose": 6,
+                "gd": 6,
+                "points": 24
+            },
+            {
+                "rank": 7,
                 "team": "Athletic Club",
                 "logo": "https://media.api-sports.io/football/teams/531.png",
                 "played": 15,
@@ -2096,7 +3011,7 @@ const siteData = {
                 "points": 23
             },
             {
-                "rank": 7,
+                "rank": 8,
                 "team": "Real Sociedad",
                 "logo": "https://media.api-sports.io/football/teams/548.png",
                 "played": 16,
@@ -2107,26 +3022,15 @@ const siteData = {
                 "points": 22
             },
             {
-                "rank": 8,
-                "team": "Villarreal",
-                "logo": "https://media.api-sports.io/football/teams/533.png",
-                "played": 15,
-                "win": 6,
-                "draw": 3,
-                "lose": 6,
-                "gd": 4,
-                "points": 21
-            },
-            {
                 "rank": 9,
                 "team": "Alaves",
                 "logo": "https://media.api-sports.io/football/teams/542.png",
-                "played": 15,
+                "played": 16,
                 "win": 5,
-                "draw": 5,
+                "draw": 6,
                 "lose": 5,
                 "gd": 1,
-                "points": 20
+                "points": 21
             },
             {
                 "rank": 10,
@@ -2165,11 +3069,11 @@ const siteData = {
                 "rank": 13,
                 "team": "Rayo Vallecano",
                 "logo": "https://media.api-sports.io/football/teams/728.png",
-                "played": 15,
+                "played": 16,
                 "win": 5,
                 "draw": 3,
-                "lose": 7,
-                "gd": -10,
+                "lose": 8,
+                "gd": -12,
                 "points": 18
             },
             {
@@ -2207,6 +3111,17 @@ const siteData = {
             },
             {
                 "rank": 17,
+                "team": "Levante",
+                "logo": "https://media.api-sports.io/football/teams/539.png",
+                "played": 16,
+                "win": 2,
+                "draw": 7,
+                "lose": 7,
+                "gd": -8,
+                "points": 13
+            },
+            {
+                "rank": 18,
                 "team": "Getafe",
                 "logo": "https://media.api-sports.io/football/teams/546.png",
                 "played": 15,
@@ -2215,17 +3130,6 @@ const siteData = {
                 "lose": 8,
                 "gd": -16,
                 "points": 13
-            },
-            {
-                "rank": 18,
-                "team": "Levante",
-                "logo": "https://media.api-sports.io/football/teams/539.png",
-                "played": 15,
-                "win": 2,
-                "draw": 6,
-                "lose": 7,
-                "gd": -8,
-                "points": 12
             },
             {
                 "rank": 19,
@@ -2376,12 +3280,12 @@ const siteData = {
                 "rank": 12,
                 "team": "Cagliari",
                 "logo": "https://media.api-sports.io/football/teams/490.png",
-                "played": 14,
+                "played": 15,
                 "win": 5,
-                "draw": 1,
+                "draw": 2,
                 "lose": 8,
                 "gd": -10,
-                "points": 16
+                "points": 17
             },
             {
                 "rank": 13,
@@ -2431,12 +3335,12 @@ const siteData = {
                 "rank": 17,
                 "team": "Venezia",
                 "logo": "https://media.api-sports.io/football/teams/517.png",
-                "played": 14,
+                "played": 15,
                 "win": 3,
-                "draw": 1,
+                "draw": 2,
                 "lose": 10,
                 "gd": -16,
-                "points": 10
+                "points": 11
             },
             {
                 "rank": 18,
@@ -2477,12 +3381,12 @@ const siteData = {
                 "rank": 1,
                 "team": "Borussia Dortmund",
                 "logo": "https://media.api-sports.io/football/teams/165.png",
-                "played": 12,
-                "win": 8,
+                "played": 13,
+                "win": 9,
                 "draw": 3,
                 "lose": 1,
-                "gd": 10,
-                "points": 27
+                "gd": 12,
+                "points": 30
             },
             {
                 "rank": 2,
@@ -2521,11 +3425,11 @@ const siteData = {
                 "rank": 5,
                 "team": "RB Leipzig",
                 "logo": "https://media.api-sports.io/football/teams/173.png",
-                "played": 12,
+                "played": 13,
                 "win": 7,
                 "draw": 1,
-                "lose": 4,
-                "gd": 16,
+                "lose": 5,
+                "gd": 13,
                 "points": 22
             },
             {
@@ -2541,6 +3445,17 @@ const siteData = {
             },
             {
                 "rank": 7,
+                "team": "SV Elversberg",
+                "logo": "https://media.api-sports.io/football/teams/1660.png",
+                "played": 13,
+                "win": 6,
+                "draw": 1,
+                "lose": 6,
+                "gd": -1,
+                "points": 19
+            },
+            {
+                "rank": 8,
                 "team": "Eintracht Frankfurt",
                 "logo": "https://media.api-sports.io/football/teams/169.png",
                 "played": 12,
@@ -2551,18 +3466,40 @@ const siteData = {
                 "points": 19
             },
             {
-                "rank": 8,
+                "rank": 9,
                 "team": "FC Augsburg",
                 "logo": "https://media.api-sports.io/football/teams/170.png",
-                "played": 12,
+                "played": 13,
                 "win": 5,
                 "draw": 3,
-                "lose": 4,
-                "gd": 8,
+                "lose": 5,
+                "gd": 6,
                 "points": 18
             },
             {
-                "rank": 9,
+                "rank": 10,
+                "team": "VfB Stuttgart",
+                "logo": "https://media.api-sports.io/football/teams/172.png",
+                "played": 13,
+                "win": 5,
+                "draw": 2,
+                "lose": 6,
+                "gd": -2,
+                "points": 17
+            },
+            {
+                "rank": 11,
+                "team": "1. FC Köln",
+                "logo": "https://media.api-sports.io/football/teams/192.png",
+                "played": 13,
+                "win": 4,
+                "draw": 4,
+                "lose": 5,
+                "gd": 2,
+                "points": 16
+            },
+            {
+                "rank": 12,
                 "team": "FSV Mainz 05",
                 "logo": "https://media.api-sports.io/football/teams/164.png",
                 "played": 12,
@@ -2573,18 +3510,7 @@ const siteData = {
                 "points": 16
             },
             {
-                "rank": 10,
-                "team": "SV Elversberg",
-                "logo": "https://media.api-sports.io/football/teams/1660.png",
-                "played": 12,
-                "win": 5,
-                "draw": 1,
-                "lose": 6,
-                "gd": -4,
-                "points": 16
-            },
-            {
-                "rank": 11,
+                "rank": 13,
                 "team": "Hamburger SV",
                 "logo": "https://media.api-sports.io/football/teams/175.png",
                 "played": 13,
@@ -2595,36 +3521,14 @@ const siteData = {
                 "points": 16
             },
             {
-                "rank": 12,
-                "team": "VfB Stuttgart",
-                "logo": "https://media.api-sports.io/football/teams/172.png",
-                "played": 12,
-                "win": 4,
-                "draw": 2,
-                "lose": 6,
-                "gd": -3,
-                "points": 14
-            },
-            {
-                "rank": 13,
-                "team": "1. FC Köln",
-                "logo": "https://media.api-sports.io/football/teams/192.png",
-                "played": 12,
-                "win": 3,
-                "draw": 4,
-                "lose": 5,
-                "gd": -1,
-                "points": 13
-            },
-            {
                 "rank": 14,
                 "team": "SC Paderborn 07",
                 "logo": "https://media.api-sports.io/football/teams/185.png",
-                "played": 12,
+                "played": 13,
                 "win": 3,
                 "draw": 4,
-                "lose": 5,
-                "gd": -1,
+                "lose": 6,
+                "gd": -4,
                 "points": 13
             },
             {
@@ -2653,11 +3557,11 @@ const siteData = {
                 "rank": 17,
                 "team": "Union Berlin",
                 "logo": "https://media.api-sports.io/football/teams/182.png",
-                "played": 12,
+                "played": 13,
                 "win": 1,
                 "draw": 4,
-                "lose": 7,
-                "gd": -20,
+                "lose": 8,
+                "gd": -21,
                 "points": 7
             },
             {
@@ -2875,6 +3779,17 @@ const siteData = {
         "Liga 1 (Indonesia)": [
             {
                 "rank": 1,
+                "team": "Persija",
+                "logo": "https://media.api-sports.io/football/teams/10134.png",
+                "played": 14,
+                "win": 9,
+                "draw": 2,
+                "lose": 3,
+                "gd": 17,
+                "points": 29
+            },
+            {
+                "rank": 2,
                 "team": "Persita",
                 "logo": "https://media.api-sports.io/football/teams/4244.png",
                 "played": 13,
@@ -2885,7 +3800,7 @@ const siteData = {
                 "points": 27
             },
             {
-                "rank": 2,
+                "rank": 3,
                 "team": "Dewa United",
                 "logo": "https://media.api-sports.io/football/teams/17902.png",
                 "played": 13,
@@ -2896,36 +3811,25 @@ const siteData = {
                 "points": 27
             },
             {
-                "rank": 3,
-                "team": "Persija",
-                "logo": "https://media.api-sports.io/football/teams/10134.png",
-                "played": 13,
-                "win": 8,
-                "draw": 2,
-                "lose": 3,
-                "gd": 14,
-                "points": 26
-            },
-            {
                 "rank": 4,
                 "team": "Persepam Madura Utd",
                 "logo": "https://media.api-sports.io/football/teams/2444.png",
-                "played": 13,
+                "played": 14,
                 "win": 7,
                 "draw": 3,
-                "lose": 3,
-                "gd": 7,
+                "lose": 4,
+                "gd": 6,
                 "points": 24
             },
             {
                 "rank": 5,
                 "team": "Bali United",
                 "logo": "https://media.api-sports.io/football/teams/2448.png",
-                "played": 13,
+                "played": 14,
                 "win": 7,
                 "draw": 2,
-                "lose": 4,
-                "gd": 18,
+                "lose": 5,
+                "gd": 15,
                 "points": 23
             },
             {
@@ -2985,6 +3889,17 @@ const siteData = {
             },
             {
                 "rank": 11,
+                "team": "Isenmulang Kalteng",
+                "logo": "https://media.api-sports.io/football/teams/24993.png",
+                "played": 14,
+                "win": 5,
+                "draw": 3,
+                "lose": 6,
+                "gd": -10,
+                "points": 16
+            },
+            {
+                "rank": 12,
                 "team": "PSM Makassar",
                 "logo": "https://media.api-sports.io/football/teams/2441.png",
                 "played": 13,
@@ -2995,7 +3910,7 @@ const siteData = {
                 "points": 15
             },
             {
-                "rank": 12,
+                "rank": 13,
                 "team": "Persik Kediri",
                 "logo": "https://media.api-sports.io/football/teams/4241.png",
                 "played": 13,
@@ -3006,7 +3921,7 @@ const siteData = {
                 "points": 14
             },
             {
-                "rank": 13,
+                "rank": 14,
                 "team": "Persebaya Surabaya",
                 "logo": "https://media.api-sports.io/football/teams/2446.png",
                 "played": 13,
@@ -3017,7 +3932,7 @@ const siteData = {
                 "points": 14
             },
             {
-                "rank": 14,
+                "rank": 15,
                 "team": "Garudayaksa",
                 "logo": "https://media.api-sports.io/football/teams/26645.png",
                 "played": 13,
@@ -3026,17 +3941,6 @@ const siteData = {
                 "lose": 7,
                 "gd": -11,
                 "points": 14
-            },
-            {
-                "rank": 15,
-                "team": "Isenmulang Kalteng",
-                "logo": "https://media.api-sports.io/football/teams/24993.png",
-                "played": 13,
-                "win": 4,
-                "draw": 3,
-                "lose": 6,
-                "gd": -11,
-                "points": 13
             },
             {
                 "rank": 16,
@@ -3073,7 +3977,7 @@ const siteData = {
             }
         ]
     },
-    "standingsUpdated": "12/12/2026 10:53 WIB",
+    "standingsUpdated": "13/12/2026 02:08 WIB",
     "topScorers": {
         "Premier League": [
             {
@@ -3340,18 +4244,18 @@ const siteData = {
             },
             {
                 "rank": 3,
-                "name": "E. Wahi",
-                "photo": "https://media.api-sports.io/football/players/162707.png",
-                "team": "Nice",
-                "teamLogo": "https://media.api-sports.io/football/teams/84.png",
-                "value": 9
-            },
-            {
-                "rank": 4,
                 "name": "L. Sinayoko",
                 "photo": "https://media.api-sports.io/football/players/90617.png",
                 "team": "Paris FC",
                 "teamLogo": "https://media.api-sports.io/football/teams/114.png",
+                "value": 9
+            },
+            {
+                "rank": 4,
+                "name": "E. Wahi",
+                "photo": "https://media.api-sports.io/football/players/162707.png",
+                "team": "Nice",
+                "teamLogo": "https://media.api-sports.io/football/teams/84.png",
                 "value": 9
             },
             {
@@ -3696,6 +4600,14 @@ const siteData = {
             },
             {
                 "rank": 5,
+                "name": "F. Ghedjemis",
+                "photo": "https://media.api-sports.io/football/players/334915.png",
+                "team": "Frosinone",
+                "teamLogo": "https://media.api-sports.io/football/teams/512.png",
+                "value": 5
+            },
+            {
+                "rank": 6,
                 "name": "Wesley",
                 "photo": "https://media.api-sports.io/football/players/349001.png",
                 "team": "AS Roma",
@@ -3703,7 +4615,7 @@ const siteData = {
                 "value": 5
             },
             {
-                "rank": 6,
+                "rank": 7,
                 "name": "A. Diouf",
                 "photo": "https://media.api-sports.io/football/players/270509.png",
                 "team": "Inter",
@@ -3711,7 +4623,7 @@ const siteData = {
                 "value": 5
             },
             {
-                "rank": 7,
+                "rank": 8,
                 "name": "Juan Miranda",
                 "photo": "https://media.api-sports.io/football/players/134.png",
                 "team": "Bologna",
@@ -3719,7 +4631,7 @@ const siteData = {
                 "value": 5
             },
             {
-                "rank": 8,
+                "rank": 9,
                 "name": "N. Paz",
                 "photo": "https://media.api-sports.io/football/players/350037.png",
                 "team": "Como",
@@ -3727,19 +4639,11 @@ const siteData = {
                 "value": 4
             },
             {
-                "rank": 9,
+                "rank": 10,
                 "name": "Diego Moreira",
                 "photo": "https://media.api-sports.io/football/players/335056.png",
                 "team": "AC Milan",
                 "teamLogo": "https://media.api-sports.io/football/teams/489.png",
-                "value": 4
-            },
-            {
-                "rank": 10,
-                "name": "G. Kvernadze",
-                "photo": "https://media.api-sports.io/football/players/311251.png",
-                "team": "Frosinone",
-                "teamLogo": "https://media.api-sports.io/football/teams/512.png",
                 "value": 4
             }
         ],
@@ -3844,18 +4748,18 @@ const siteData = {
             },
             {
                 "rank": 3,
-                "name": "F. Rieder",
-                "photo": "https://media.api-sports.io/football/players/163032.png",
-                "team": "FC Augsburg",
-                "teamLogo": "https://media.api-sports.io/football/teams/170.png",
-                "value": 6
-            },
-            {
-                "rank": 4,
                 "name": "M. Grüll",
                 "photo": "https://media.api-sports.io/football/players/7073.png",
                 "team": "Werder Bremen",
                 "teamLogo": "https://media.api-sports.io/football/teams/162.png",
+                "value": 7
+            },
+            {
+                "rank": 4,
+                "name": "F. Rieder",
+                "photo": "https://media.api-sports.io/football/players/163032.png",
+                "team": "FC Augsburg",
+                "teamLogo": "https://media.api-sports.io/football/teams/170.png",
                 "value": 6
             },
             {
@@ -8134,7 +9038,7 @@ const siteData = {
                 "player": "R. Kofler",
                 "photo": "https://media.api-sports.io/football/players/377118.png",
                 "reason": "Knee Injury",
-                "since": "2026-12-12"
+                "since": "2026-12-07"
             },
             {
                 "player": "A. Deiola",
@@ -9112,7 +10016,7 @@ const siteData = {
                 "player": "I. Rondic",
                 "photo": "https://media.api-sports.io/football/players/80497.png",
                 "reason": "Muscle Injury",
-                "since": "2026-12-05"
+                "since": "2026-12-12"
             },
             {
                 "player": "L. Lochoshvili",
@@ -10543,14 +11447,14 @@ const siteData = {
             {
                 "player": "T. Hazard",
                 "photo": "https://media.api-sports.io/football/players/2929.png",
-                "reason": "Coach's decision",
-                "since": "2026-10-09"
+                "reason": "Inactive",
+                "since": "2026-12-12"
             },
             {
                 "player": "J. Todibo",
                 "photo": "https://media.api-sports.io/football/players/138.png",
-                "reason": "Injury",
-                "since": "2026-12-12"
+                "reason": "Inactive",
+                "since": "2026-10-09"
             },
             {
                 "player": "M. Udol",
@@ -10593,6 +11497,12 @@ const siteData = {
                 "photo": "https://media.api-sports.io/football/players/21568.png",
                 "reason": "Muscle Injury",
                 "since": "2026-11-28"
+            },
+            {
+                "player": "J. Kadile",
+                "photo": "https://media.api-sports.io/football/players/161620.png",
+                "reason": "Inactive",
+                "since": "2026-12-12"
             }
         ],
         "auxerre": [
@@ -10751,8 +11661,8 @@ const siteData = {
             {
                 "player": "P. Hojbjerg",
                 "photo": "https://media.api-sports.io/football/players/2735.png",
-                "reason": "Rest",
-                "since": "2026-12-13"
+                "reason": "Muscle Injury",
+                "since": "2026-10-18"
             },
             {
                 "player": "T. Weah",
@@ -11344,7 +12254,7 @@ const siteData = {
                 "player": "E. Quarshie",
                 "photo": "https://media.api-sports.io/football/players/24259.png",
                 "reason": "Coach's Decision",
-                "since": "2026-12-05"
+                "since": "2026-12-12"
             },
             {
                 "player": "D. Sidibe",
@@ -11374,7 +12284,7 @@ const siteData = {
                 "player": "B. Brahimi",
                 "photo": "https://media.api-sports.io/football/players/19250.png",
                 "reason": "Coach's Decision",
-                "since": "2026-12-05"
+                "since": "2026-12-12"
             },
             {
                 "player": "H. Diallo",
@@ -11933,2266 +12843,6 @@ const siteData = {
         ]
     },
     "history": {
-        "2026-11-28": [
-            {
-                "league": "Super Lig",
-                "date": "2026-11-28",
-                "time": "00:00",
-                "home": "Alanyaspor",
-                "away": "Konyaspor",
-                "stadium": "Alanya Oba Stadyumu",
-                "round": "Pekan 13",
-                "statusCode": "FT",
-                "minuteDisplay": "FT",
-                "homeScore": 1,
-                "awayScore": 2,
-                "homeLogo": "https://media.api-sports.io/football/teams/996.png",
-                "awayLogo": "https://media.api-sports.io/football/teams/607.png",
-                "prediction": "1 - 2",
-                "odds": {
-                    "home": 45,
-                    "draw": 45,
-                    "away": 10
-                },
-                "advice": "Double chance : Alanyaspor or draw",
-                "comparison": {
-                    "form": {
-                        "home": 0,
-                        "away": 100
-                    },
-                    "att": {
-                        "home": 33,
-                        "away": 67
-                    },
-                    "def": {
-                        "home": 42,
-                        "away": 58
-                    },
-                    "poisson": {
-                        "home": 65,
-                        "away": 35
-                    },
-                    "h2h": {
-                        "home": 100,
-                        "away": 0
-                    },
-                    "goals": {
-                        "home": 71,
-                        "away": 29
-                    }
-                },
-                "goals": [
-                    {
-                        "minute": "15",
-                        "player": "Ianis Hagi",
-                        "team": "home"
-                    },
-                    {
-                        "minute": "23",
-                        "player": "Jackson Muleka",
-                        "team": "away"
-                    },
-                    {
-                        "minute": "90+7",
-                        "player": "Mostafa Mohamed Ahmed Abdalla",
-                        "team": "away"
-                    }
-                ],
-                "cards": [
-                    {
-                        "minute": "19",
-                        "player": "İbrahim Kaya",
-                        "team": "home",
-                        "type": "yellow"
-                    },
-                    {
-                        "minute": "52",
-                        "player": "Florent Hadergjonaj",
-                        "team": "home",
-                        "type": "yellow"
-                    },
-                    {
-                        "minute": "75",
-                        "player": "Nuno Miguel Reis Lima",
-                        "team": "home",
-                        "type": "yellow"
-                    },
-                    {
-                        "minute": "78",
-                        "player": "Meschack Elia",
-                        "team": "home",
-                        "type": "yellow"
-                    },
-                    {
-                        "minute": "90+4",
-                        "player": "Paulo Victor",
-                        "team": "home",
-                        "type": "yellow"
-                    },
-                    {
-                        "minute": "90+4",
-                        "player": "Deniz Türüç",
-                        "team": "away",
-                        "type": "yellow"
-                    },
-                    {
-                        "minute": "90+5",
-                        "player": "Antonio Simao Muanza",
-                        "team": "home",
-                        "type": "yellow"
-                    },
-                    {
-                        "minute": "90+8",
-                        "player": "Mostafa Mohamed Ahmed Abdalla",
-                        "team": "away",
-                        "type": "yellow"
-                    },
-                    {
-                        "minute": "90+8",
-                        "player": "Deniz Ertas",
-                        "team": "away",
-                        "type": "yellow"
-                    }
-                ]
-            },
-            {
-                "league": "Super Lig",
-                "date": "2026-11-28",
-                "time": "00:00",
-                "home": "Rizespor",
-                "away": "Kasımpaşa",
-                "stadium": "Çaykur Didi Stadyumu",
-                "round": "Pekan 13",
-                "statusCode": "FT",
-                "minuteDisplay": "FT",
-                "homeScore": 3,
-                "awayScore": 2,
-                "homeLogo": "https://media.api-sports.io/football/teams/1007.png",
-                "awayLogo": "https://media.api-sports.io/football/teams/1004.png",
-                "prediction": "1 - 2",
-                "odds": {
-                    "home": 10,
-                    "draw": 45,
-                    "away": 45
-                },
-                "advice": "Double chance : draw or Kasımpaşa",
-                "comparison": {
-                    "form": {
-                        "home": 35,
-                        "away": 65
-                    },
-                    "att": {
-                        "home": 42,
-                        "away": 58
-                    },
-                    "def": {
-                        "home": 36,
-                        "away": 64
-                    },
-                    "poisson": {
-                        "home": 18,
-                        "away": 82
-                    },
-                    "h2h": {
-                        "home": 29,
-                        "away": 71
-                    },
-                    "goals": {
-                        "home": 50,
-                        "away": 50
-                    }
-                },
-                "goals": [
-                    {
-                        "minute": "22",
-                        "player": "Qazim Laci",
-                        "team": "home"
-                    },
-                    {
-                        "minute": "32",
-                        "player": "Claudio Winck",
-                        "team": "away"
-                    },
-                    {
-                        "minute": "47",
-                        "player": "Elson Mendes",
-                        "team": "away"
-                    },
-                    {
-                        "minute": "81",
-                        "player": "Emrecan Bulut",
-                        "team": "home"
-                    },
-                    {
-                        "minute": "90+1",
-                        "player": "Gennaro Borrelli",
-                        "team": "home"
-                    }
-                ],
-                "cards": [
-                    {
-                        "minute": "44",
-                        "player": "Ali Yavuz Kol",
-                        "team": "away",
-                        "type": "yellow"
-                    },
-                    {
-                        "minute": "63",
-                        "player": "Adem Arous",
-                        "team": "away",
-                        "type": "yellow"
-                    },
-                    {
-                        "minute": "89",
-                        "player": "Moussa Diakité",
-                        "team": "home",
-                        "type": "yellow"
-                    }
-                ]
-            },
-            {
-                "league": "Eredivisie",
-                "date": "2026-11-28",
-                "time": "02:00",
-                "home": "Groningen",
-                "away": "Willem II",
-                "stadium": "Hitachi Capital Mobility Stadion",
-                "round": "Pekan 14",
-                "statusCode": "FT",
-                "minuteDisplay": "FT",
-                "homeScore": 1,
-                "awayScore": 1,
-                "homeLogo": "https://media.api-sports.io/football/teams/202.png",
-                "awayLogo": "https://media.api-sports.io/football/teams/195.png",
-                "prediction": "3 - 2",
-                "odds": {
-                    "home": 45,
-                    "draw": 45,
-                    "away": 10
-                },
-                "advice": "Combo Double chance : Groningen or draw and +2.5 goals",
-                "comparison": {
-                    "form": {
-                        "home": 50,
-                        "away": 50
-                    },
-                    "att": {
-                        "home": 67,
-                        "away": 33
-                    },
-                    "def": {
-                        "home": 53,
-                        "away": 47
-                    },
-                    "poisson": {
-                        "home": 77,
-                        "away": 23
-                    },
-                    "h2h": {
-                        "home": 85,
-                        "away": 15
-                    },
-                    "goals": {
-                        "home": 75,
-                        "away": 25
-                    }
-                },
-                "goals": [
-                    {
-                        "minute": "38",
-                        "player": "Calvin Twigt",
-                        "team": "away"
-                    },
-                    {
-                        "minute": "90+3",
-                        "player": "Thom Van Bergen",
-                        "team": "home"
-                    }
-                ],
-                "cards": [
-                    {
-                        "minute": "55",
-                        "player": "Per van Loon",
-                        "team": "away",
-                        "type": "yellow"
-                    },
-                    {
-                        "minute": "75",
-                        "player": "kasper boogaard",
-                        "team": "away",
-                        "type": "yellow"
-                    },
-                    {
-                        "minute": "90+3",
-                        "player": "Devin Haen",
-                        "team": "away",
-                        "type": "yellow"
-                    }
-                ]
-            },
-            {
-                "league": "Bundesliga",
-                "date": "2026-11-28",
-                "time": "02:30",
-                "home": "Werder Bremen",
-                "away": "Borussia Mönchengladbach",
-                "stadium": "Weser-Stadion",
-                "round": "Pekan 11",
-                "statusCode": "FT",
-                "minuteDisplay": "FT",
-                "homeScore": 3,
-                "awayScore": 3,
-                "homeLogo": "https://media.api-sports.io/football/teams/162.png",
-                "awayLogo": "https://media.api-sports.io/football/teams/163.png",
-                "prediction": "2 - 1",
-                "odds": {
-                    "home": 45,
-                    "draw": 45,
-                    "away": 10
-                },
-                "advice": "Winner : Werder Bremen",
-                "comparison": {
-                    "form": {
-                        "home": 71,
-                        "away": 29
-                    },
-                    "att": {
-                        "home": 69,
-                        "away": 31
-                    },
-                    "def": {
-                        "home": 62,
-                        "away": 38
-                    },
-                    "poisson": {
-                        "home": 84,
-                        "away": 16
-                    },
-                    "h2h": {
-                        "home": 38,
-                        "away": 62
-                    },
-                    "goals": {
-                        "home": 48,
-                        "away": 52
-                    }
-                },
-                "goals": [
-                    {
-                        "minute": "27",
-                        "player": "Kevin Diks",
-                        "team": "away"
-                    },
-                    {
-                        "minute": "38",
-                        "player": "Eren Dinkci",
-                        "team": "home"
-                    },
-                    {
-                        "minute": "46",
-                        "player": "Franck Honorat",
-                        "team": "away"
-                    },
-                    {
-                        "minute": "78",
-                        "player": "Franck Honorat",
-                        "team": "away"
-                    },
-                    {
-                        "minute": "85",
-                        "player": "Eren Dinkci",
-                        "team": "home"
-                    },
-                    {
-                        "minute": "90+2",
-                        "player": "Niclas Füllkrug",
-                        "team": "home"
-                    }
-                ],
-                "cards": [
-                    {
-                        "minute": "36",
-                        "player": "Jens Castrop",
-                        "team": "away",
-                        "type": "yellow"
-                    },
-                    {
-                        "minute": "44",
-                        "player": "Niclas Füllkrug",
-                        "team": "home",
-                        "type": "yellow"
-                    },
-                    {
-                        "minute": "44",
-                        "player": "Philipp Sander",
-                        "team": "away",
-                        "type": "yellow"
-                    },
-                    {
-                        "minute": "55",
-                        "player": "Shuto Machino",
-                        "team": "away",
-                        "type": "yellow"
-                    },
-                    {
-                        "minute": "57",
-                        "player": "Mick Schmetgens",
-                        "team": "home",
-                        "type": "yellow"
-                    }
-                ]
-            },
-            {
-                "league": "Serie A",
-                "date": "2026-11-28",
-                "time": "02:45",
-                "home": "Venezia",
-                "away": "Bologna",
-                "stadium": "Stadio Pier Luigi Penzo",
-                "round": "Pekan 13",
-                "statusCode": "FT",
-                "minuteDisplay": "FT",
-                "homeScore": 0,
-                "awayScore": 0,
-                "homeLogo": "https://media.api-sports.io/football/teams/517.png",
-                "awayLogo": "https://media.api-sports.io/football/teams/500.png",
-                "prediction": "1 - 2",
-                "odds": {
-                    "home": 10,
-                    "draw": 45,
-                    "away": 45
-                },
-                "advice": "Winner : Bologna",
-                "comparison": {
-                    "form": {
-                        "home": 19,
-                        "away": 81
-                    },
-                    "att": {
-                        "home": 15,
-                        "away": 85
-                    },
-                    "def": {
-                        "home": 36,
-                        "away": 64
-                    },
-                    "poisson": {
-                        "home": 20,
-                        "away": 80
-                    },
-                    "h2h": {
-                        "home": 50,
-                        "away": 50
-                    },
-                    "goals": {
-                        "home": 42,
-                        "away": 58
-                    }
-                },
-                "cards": [
-                    {
-                        "minute": "15",
-                        "player": "Juan Jesus",
-                        "team": "home",
-                        "type": "yellow"
-                    },
-                    {
-                        "minute": "16",
-                        "player": "Nadir Zortea",
-                        "team": "away",
-                        "type": "yellow"
-                    },
-                    {
-                        "minute": "22",
-                        "player": "Martin Vitik",
-                        "team": "away",
-                        "type": "yellow"
-                    },
-                    {
-                        "minute": "28",
-                        "player": "Antoine Hainaut",
-                        "team": "home",
-                        "type": "yellow"
-                    },
-                    {
-                        "minute": "49",
-                        "player": "Jens Odgaard",
-                        "team": "away",
-                        "type": "yellow"
-                    },
-                    {
-                        "minute": "78",
-                        "player": "Albion Rrahmani",
-                        "team": "home",
-                        "type": "yellow"
-                    }
-                ]
-            },
-            {
-                "league": "Ligue 1",
-                "date": "2026-11-28",
-                "time": "02:45",
-                "home": "Stade Brestois 29",
-                "away": "Paris FC",
-                "stadium": "Stade Francis-Le-Blé",
-                "round": "Pekan 12",
-                "statusCode": "FT",
-                "minuteDisplay": "FT",
-                "homeScore": 1,
-                "awayScore": 0,
-                "homeLogo": "https://media.api-sports.io/football/teams/106.png",
-                "awayLogo": "https://media.api-sports.io/football/teams/114.png",
-                "prediction": "1 - 2",
-                "odds": {
-                    "home": 10,
-                    "draw": 45,
-                    "away": 45
-                },
-                "advice": "Double chance : draw or Paris FC",
-                "comparison": {
-                    "form": {
-                        "home": 45,
-                        "away": 55
-                    },
-                    "att": {
-                        "home": 35,
-                        "away": 65
-                    },
-                    "def": {
-                        "home": 67,
-                        "away": 33
-                    },
-                    "poisson": {
-                        "home": 58,
-                        "away": 42
-                    },
-                    "h2h": {
-                        "home": 50,
-                        "away": 50
-                    },
-                    "goals": {
-                        "home": 36,
-                        "away": 64
-                    }
-                },
-                "goals": [
-                    {
-                        "minute": "21",
-                        "player": "Luck Zogbe",
-                        "team": "home"
-                    }
-                ],
-                "cards": [
-                    {
-                        "minute": "2",
-                        "player": "Pierre Lees Melou",
-                        "team": "away",
-                        "type": "yellow"
-                    },
-                    {
-                        "minute": "30",
-                        "player": "Lucas Tousart",
-                        "team": "home",
-                        "type": "yellow"
-                    },
-                    {
-                        "minute": "36",
-                        "player": "Luca Koleosho",
-                        "team": "away",
-                        "type": "yellow"
-                    },
-                    {
-                        "minute": "60",
-                        "player": "Ilan Kebbal",
-                        "team": "away",
-                        "type": "yellow"
-                    },
-                    {
-                        "minute": "78",
-                        "player": "Egil Selvik",
-                        "team": "home",
-                        "type": "yellow"
-                    }
-                ]
-            },
-            {
-                "league": "Jupiler Pro League",
-                "date": "2026-11-28",
-                "time": "02:45",
-                "home": "OH Leuven",
-                "away": "Kortrijk",
-                "stadium": "Den Dreef Stadium",
-                "round": "Pekan 13",
-                "statusCode": "FT",
-                "minuteDisplay": "FT",
-                "homeScore": 2,
-                "awayScore": 2,
-                "homeLogo": "https://media.api-sports.io/football/teams/260.png",
-                "awayLogo": "https://media.api-sports.io/football/teams/734.png",
-                "prediction": "2 - 1",
-                "odds": {
-                    "home": 45,
-                    "draw": 45,
-                    "away": 10
-                },
-                "advice": "Double chance : OH Leuven or draw",
-                "comparison": {
-                    "form": {
-                        "home": 89,
-                        "away": 11
-                    },
-                    "att": {
-                        "home": 78,
-                        "away": 22
-                    },
-                    "def": {
-                        "home": 64,
-                        "away": 36
-                    },
-                    "poisson": {
-                        "home": 90,
-                        "away": 10
-                    },
-                    "h2h": {
-                        "home": 50,
-                        "away": 50
-                    },
-                    "goals": {
-                        "home": 57,
-                        "away": 43
-                    }
-                },
-                "goals": [
-                    {
-                        "minute": "14",
-                        "player": "Jamie Lawrence",
-                        "team": "home"
-                    },
-                    {
-                        "minute": "54",
-                        "player": "Goduine Koyalipou",
-                        "team": "away"
-                    },
-                    {
-                        "minute": "70",
-                        "player": "James Willy Ndjeungoue",
-                        "team": "away"
-                    },
-                    {
-                        "minute": "89",
-                        "player": "Robin Mirisola",
-                        "team": "home"
-                    }
-                ],
-                "cards": [
-                    {
-                        "minute": "30",
-                        "player": "Matthew Anderson",
-                        "team": "away",
-                        "type": "yellow"
-                    },
-                    {
-                        "minute": "43",
-                        "player": "Jamie Lawrence",
-                        "team": "home",
-                        "type": "yellow"
-                    },
-                    {
-                        "minute": "74",
-                        "player": "Brecht Dejaegere",
-                        "team": "away",
-                        "type": "yellow"
-                    }
-                ]
-            },
-            {
-                "league": "Premier League",
-                "date": "2026-11-28",
-                "time": "03:00",
-                "home": "Nottingham Forest",
-                "away": "Chelsea",
-                "stadium": "City Ground",
-                "round": "Pekan 12",
-                "statusCode": "FT",
-                "minuteDisplay": "FT",
-                "homeScore": 3,
-                "awayScore": 2,
-                "homeLogo": "https://media.api-sports.io/football/teams/65.png",
-                "awayLogo": "https://media.api-sports.io/football/teams/49.png",
-                "prediction": "1 - 2",
-                "odds": {
-                    "home": 10,
-                    "draw": 45,
-                    "away": 45
-                },
-                "advice": "Double chance : draw or Chelsea",
-                "comparison": {
-                    "form": {
-                        "home": 40,
-                        "away": 60
-                    },
-                    "att": {
-                        "home": 44,
-                        "away": 56
-                    },
-                    "def": {
-                        "home": 50,
-                        "away": 50
-                    },
-                    "poisson": {
-                        "home": 43,
-                        "away": 57
-                    },
-                    "h2h": {
-                        "home": 29,
-                        "away": 71
-                    },
-                    "goals": {
-                        "home": 40,
-                        "away": 60
-                    }
-                },
-                "goals": [
-                    {
-                        "minute": "5",
-                        "player": "Igor Jesus",
-                        "team": "home"
-                    },
-                    {
-                        "minute": "51",
-                        "player": "Morgan Gibbs-White",
-                        "team": "home"
-                    },
-                    {
-                        "minute": "54",
-                        "player": "Emanuel Emegha",
-                        "team": "away"
-                    },
-                    {
-                        "minute": "72",
-                        "player": "Morgan Gibbs-White",
-                        "team": "home"
-                    },
-                    {
-                        "minute": "89",
-                        "player": "Emanuel Emegha",
-                        "team": "away"
-                    }
-                ],
-                "cards": [
-                    {
-                        "minute": "49",
-                        "player": "Wesley Fofana",
-                        "team": "away",
-                        "type": "yellow"
-                    },
-                    {
-                        "minute": "61",
-                        "player": "Jordan Henderson",
-                        "team": "away",
-                        "type": "yellow"
-                    },
-                    {
-                        "minute": "70",
-                        "player": "Xabier Alonso Olano",
-                        "team": "away",
-                        "type": "yellow"
-                    },
-                    {
-                        "minute": "71",
-                        "player": "Pedro Neto",
-                        "team": "away",
-                        "type": "yellow"
-                    },
-                    {
-                        "minute": "80",
-                        "player": "Liam Delap",
-                        "team": "home",
-                        "type": "yellow"
-                    },
-                    {
-                        "minute": "90+3",
-                        "player": "Ibrahim Sangaré",
-                        "team": "home",
-                        "type": "yellow"
-                    }
-                ]
-            },
-            {
-                "league": "LaLiga",
-                "date": "2026-11-28",
-                "time": "03:00",
-                "home": "Levante",
-                "away": "Racing Santander",
-                "stadium": "Estadio Ciudad de Valencia",
-                "round": "Pekan 14",
-                "statusCode": "FT",
-                "minuteDisplay": "FT",
-                "homeScore": 1,
-                "awayScore": 3,
-                "homeLogo": "https://media.api-sports.io/football/teams/539.png",
-                "awayLogo": "https://media.api-sports.io/football/teams/4665.png",
-                "prediction": "2 - 1",
-                "odds": {
-                    "home": 45,
-                    "draw": 45,
-                    "away": 10
-                },
-                "advice": "Combo Double chance : Levante or draw and +1.5 goals",
-                "comparison": {
-                    "form": {
-                        "home": 36,
-                        "away": 64
-                    },
-                    "att": {
-                        "home": 42,
-                        "away": 58
-                    },
-                    "def": {
-                        "home": 60,
-                        "away": 40
-                    },
-                    "poisson": {
-                        "home": 73,
-                        "away": 27
-                    },
-                    "h2h": {
-                        "home": 50,
-                        "away": 50
-                    },
-                    "goals": {
-                        "home": 50,
-                        "away": 50
-                    }
-                },
-                "goals": [
-                    {
-                        "minute": "42",
-                        "player": "Iván Romero",
-                        "team": "home"
-                    },
-                    {
-                        "minute": "66",
-                        "player": "Pablo García",
-                        "team": "away"
-                    },
-                    {
-                        "minute": "81",
-                        "player": "Yassir Zabiri",
-                        "team": "away"
-                    },
-                    {
-                        "minute": "90+5",
-                        "player": "Pablo García",
-                        "team": "away"
-                    }
-                ],
-                "cards": [
-                    {
-                        "minute": "25",
-                        "player": "Pedro Felipe",
-                        "team": "away",
-                        "type": "yellow"
-                    },
-                    {
-                        "minute": "57",
-                        "player": "Daniel Requena Sánchez",
-                        "team": "home",
-                        "type": "yellow"
-                    },
-                    {
-                        "minute": "74",
-                        "player": "Iker Luque",
-                        "team": "away",
-                        "type": "yellow"
-                    },
-                    {
-                        "minute": "90+3",
-                        "player": "Jon Ander Olasagasti",
-                        "team": "home",
-                        "type": "yellow"
-                    }
-                ]
-            },
-            {
-                "league": "Primeira Liga",
-                "date": "2026-11-28",
-                "time": "03:15",
-                "home": "Maritimo",
-                "away": "Nacional",
-                "stadium": "Estádio do Marítimo",
-                "round": "Pekan 12",
-                "statusCode": "FT",
-                "minuteDisplay": "FT",
-                "homeScore": 1,
-                "awayScore": 2,
-                "homeLogo": "https://media.api-sports.io/football/teams/214.png",
-                "awayLogo": "https://media.api-sports.io/football/teams/225.png",
-                "prediction": "1 - 2",
-                "odds": {
-                    "home": 35,
-                    "draw": 35,
-                    "away": 30
-                },
-                "advice": "Double chance : Maritimo or draw",
-                "comparison": {
-                    "form": {
-                        "home": 14,
-                        "away": 86
-                    },
-                    "att": {
-                        "home": 43,
-                        "away": 57
-                    },
-                    "def": {
-                        "home": 38,
-                        "away": 62
-                    },
-                    "poisson": {
-                        "home": 52,
-                        "away": 48
-                    },
-                    "h2h": {
-                        "home": 100,
-                        "away": 0
-                    },
-                    "goals": {
-                        "home": 85,
-                        "away": 15
-                    }
-                },
-                "goals": [
-                    {
-                        "minute": "36",
-                        "player": "Song Min-kyu",
-                        "team": "away"
-                    },
-                    {
-                        "minute": "51",
-                        "player": "Markus Jensen",
-                        "team": "away"
-                    },
-                    {
-                        "minute": "90+4",
-                        "player": "Samuel Bamba",
-                        "team": "home"
-                    }
-                ],
-                "cards": [
-                    {
-                        "minute": "31",
-                        "player": "Paulo Henrique",
-                        "team": "home",
-                        "type": "yellow"
-                    },
-                    {
-                        "minute": "31",
-                        "player": "Miguel Baeza",
-                        "team": "away",
-                        "type": "yellow"
-                    },
-                    {
-                        "minute": "39",
-                        "player": "Gábor Szalai",
-                        "team": "home",
-                        "type": "yellow"
-                    },
-                    {
-                        "minute": "57",
-                        "player": "Williams Kokolo",
-                        "team": "away",
-                        "type": "yellow"
-                    },
-                    {
-                        "minute": "64",
-                        "player": "Maurice Boakye",
-                        "team": "home",
-                        "type": "yellow"
-                    },
-                    {
-                        "minute": "65",
-                        "player": "Renato Marin",
-                        "team": "away",
-                        "type": "yellow"
-                    },
-                    {
-                        "minute": "66",
-                        "player": "Chico Gonçalves",
-                        "team": "away",
-                        "type": "yellow"
-                    },
-                    {
-                        "minute": "80",
-                        "player": "Matchoi Djaló",
-                        "team": "away",
-                        "type": "yellow"
-                    },
-                    {
-                        "minute": "85",
-                        "player": "Romain Correia",
-                        "team": "home",
-                        "type": "yellow"
-                    },
-                    {
-                        "minute": "89",
-                        "player": "Romain Correia",
-                        "team": "home",
-                        "type": "red"
-                    }
-                ]
-            },
-            {
-                "league": "MLS",
-                "date": "2026-11-28",
-                "time": "08:00",
-                "home": "Columbus Crew",
-                "away": "Inter Miami",
-                "stadium": "ScottsMiracle-Gro Field",
-                "round": "Round of 16",
-                "statusCode": "FT",
-                "minuteDisplay": "FT",
-                "homeScore": 1,
-                "awayScore": 0,
-                "homeLogo": "https://media.api-sports.io/football/teams/1613.png",
-                "awayLogo": "https://media.api-sports.io/football/teams/9568.png",
-                "prediction": "3 - 1",
-                "odds": {
-                    "home": 45,
-                    "draw": 45,
-                    "away": 10
-                },
-                "advice": "Double chance : Columbus Crew or draw",
-                "comparison": {
-                    "form": {
-                        "home": 75,
-                        "away": 25
-                    },
-                    "att": {
-                        "home": 70,
-                        "away": 30
-                    },
-                    "def": {
-                        "home": 69,
-                        "away": 31
-                    },
-                    "poisson": {
-                        "home": 49,
-                        "away": 51
-                    },
-                    "h2h": {
-                        "home": 50,
-                        "away": 50
-                    },
-                    "goals": {
-                        "home": 47,
-                        "away": 53
-                    }
-                },
-                "goals": [
-                    {
-                        "minute": "90+2",
-                        "player": "Santiago Rodriguez",
-                        "team": "home"
-                    }
-                ],
-                "cards": [
-                    {
-                        "minute": "18",
-                        "player": "Fricio Caicedo",
-                        "team": "away",
-                        "type": "yellow"
-                    },
-                    {
-                        "minute": "45",
-                        "player": "Santiago Rodriguez",
-                        "team": "home",
-                        "type": "yellow"
-                    },
-                    {
-                        "minute": "65",
-                        "player": "Gonzalo Tapia",
-                        "team": "home",
-                        "type": "yellow"
-                    },
-                    {
-                        "minute": "79",
-                        "player": "Matías Galarza",
-                        "team": "away",
-                        "type": "yellow"
-                    },
-                    {
-                        "minute": "83",
-                        "player": "Sean Zawadzki",
-                        "team": "home",
-                        "type": "yellow"
-                    }
-                ]
-            },
-            {
-                "league": "MLS",
-                "date": "2026-11-28",
-                "time": "10:00",
-                "home": "Real Salt Lake",
-                "away": "Vancouver Whitecaps",
-                "stadium": "Rio Tinto Stadium",
-                "round": "Round of 16",
-                "statusCode": "FT",
-                "minuteDisplay": "FT",
-                "homeScore": 0,
-                "awayScore": 1,
-                "homeLogo": "https://media.api-sports.io/football/teams/1606.png",
-                "awayLogo": "https://media.api-sports.io/football/teams/1603.png",
-                "prediction": "1 - 2",
-                "odds": {
-                    "home": 34,
-                    "draw": 50,
-                    "away": 50
-                },
-                "advice": "Double chance : draw or Vancouver Whitecaps",
-                "comparison": {
-                    "form": {
-                        "home": 37,
-                        "away": 63
-                    },
-                    "att": {
-                        "home": 32,
-                        "away": 68
-                    },
-                    "def": {
-                        "home": 30,
-                        "away": 70
-                    },
-                    "poisson": {
-                        "home": 41,
-                        "away": 59
-                    },
-                    "h2h": {
-                        "home": 0,
-                        "away": 100
-                    },
-                    "goals": {
-                        "home": 21,
-                        "away": 79
-                    }
-                },
-                "goals": [
-                    {
-                        "minute": "58",
-                        "player": "Emmanuel Sabbi",
-                        "team": "away"
-                    }
-                ],
-                "cards": [
-                    {
-                        "minute": "16",
-                        "player": "Philip Quinton",
-                        "team": "home",
-                        "type": "yellow"
-                    },
-                    {
-                        "minute": "69",
-                        "player": "Andrés Cubas",
-                        "team": "away",
-                        "type": "yellow"
-                    },
-                    {
-                        "minute": "77",
-                        "player": "Morgan Guilavogui",
-                        "team": "home",
-                        "type": "yellow"
-                    },
-                    {
-                        "minute": "84",
-                        "player": "Bruno Caicedo",
-                        "team": "away",
-                        "type": "yellow"
-                    },
-                    {
-                        "minute": "87",
-                        "player": "Juan Sanabria",
-                        "team": "home",
-                        "type": "yellow"
-                    },
-                    {
-                        "minute": "90+5",
-                        "player": "Yadaly Diaby",
-                        "team": "away",
-                        "type": "yellow"
-                    }
-                ]
-            },
-            {
-                "league": "Liga 1 (Indonesia)",
-                "date": "2026-11-28",
-                "time": "15:30",
-                "home": "PSM Makassar",
-                "away": "Dewa United",
-                "stadium": "Gelora BJ Habibie",
-                "round": "Pekan 11",
-                "statusCode": "FT",
-                "minuteDisplay": "FT",
-                "homeScore": 0,
-                "awayScore": 3,
-                "homeLogo": "https://media.api-sports.io/football/teams/2441.png",
-                "awayLogo": "https://media.api-sports.io/football/teams/17902.png",
-                "prediction": "1 - 2",
-                "odds": {
-                    "home": 10,
-                    "draw": 45,
-                    "away": 45
-                },
-                "advice": "Double chance : draw or Dewa United",
-                "comparison": {
-                    "form": {
-                        "home": 40,
-                        "away": 60
-                    },
-                    "att": {
-                        "home": 33,
-                        "away": 67
-                    },
-                    "def": {
-                        "home": 70,
-                        "away": 30
-                    },
-                    "poisson": {
-                        "home": 41,
-                        "away": 59
-                    },
-                    "h2h": {
-                        "home": 50,
-                        "away": 50
-                    },
-                    "goals": {
-                        "home": 50,
-                        "away": 50
-                    }
-                },
-                "goals": [
-                    {
-                        "minute": "18",
-                        "player": "T. Marukawa",
-                        "team": "away"
-                    },
-                    {
-                        "minute": "31",
-                        "player": "Pedro",
-                        "team": "away"
-                    },
-                    {
-                        "minute": "57",
-                        "player": "A. Buffon",
-                        "team": "away"
-                    }
-                ],
-                "cards": [
-                    {
-                        "minute": "16",
-                        "player": "Ko Myeong-Seok",
-                        "team": "away",
-                        "type": "yellow"
-                    },
-                    {
-                        "minute": "20",
-                        "player": "K. Tanaka",
-                        "team": "home",
-                        "type": "yellow"
-                    },
-                    {
-                        "minute": "30",
-                        "player": "R. Struick",
-                        "team": "away",
-                        "type": "yellow"
-                    },
-                    {
-                        "minute": "36",
-                        "player": "A. Tanjung",
-                        "team": "home",
-                        "type": "yellow"
-                    },
-                    {
-                        "minute": "38",
-                        "player": "R. Fandi",
-                        "team": "home",
-                        "type": "red"
-                    },
-                    {
-                        "minute": "45+5",
-                        "player": "A. Raehan",
-                        "team": "home",
-                        "type": "yellow"
-                    },
-                    {
-                        "minute": "54",
-                        "player": "A. Messidoro",
-                        "team": "away",
-                        "type": "yellow"
-                    },
-                    {
-                        "minute": "60",
-                        "player": "Pedro",
-                        "team": "away",
-                        "type": "yellow"
-                    },
-                    {
-                        "minute": "80",
-                        "player": "M. Hidayat",
-                        "team": "home",
-                        "type": "yellow"
-                    }
-                ]
-            },
-            {
-                "league": "Liga 1 (Indonesia)",
-                "date": "2026-11-28",
-                "time": "15:30",
-                "home": "Bali United",
-                "away": "Bhayangkara FC",
-                "stadium": "Kapten I Wayan Dipta Stadium",
-                "round": "Pekan 11",
-                "statusCode": "FT",
-                "minuteDisplay": "FT",
-                "homeScore": 4,
-                "awayScore": 0,
-                "homeLogo": "https://media.api-sports.io/football/teams/2448.png",
-                "awayLogo": "https://media.api-sports.io/football/teams/2443.png",
-                "prediction": "2 - 1",
-                "odds": {
-                    "home": 45,
-                    "draw": 45,
-                    "away": 10
-                },
-                "advice": "Winner : Bali United",
-                "comparison": {
-                    "form": {
-                        "home": 56,
-                        "away": 44
-                    },
-                    "att": {
-                        "home": 81,
-                        "away": 19
-                    },
-                    "def": {
-                        "home": 43,
-                        "away": 57
-                    },
-                    "poisson": {
-                        "home": 85,
-                        "away": 15
-                    },
-                    "h2h": {
-                        "home": 60,
-                        "away": 40
-                    },
-                    "goals": {
-                        "home": 56,
-                        "away": 44
-                    }
-                },
-                "goals": [
-                    {
-                        "minute": "27",
-                        "player": "M. Dugandzic",
-                        "team": "home"
-                    },
-                    {
-                        "minute": "48",
-                        "player": "R. Arjuna",
-                        "team": "home"
-                    },
-                    {
-                        "minute": "60",
-                        "player": "Queven",
-                        "team": "home"
-                    },
-                    {
-                        "minute": "69",
-                        "player": "M. Dugandzic",
-                        "team": "home"
-                    }
-                ],
-                "cards": [
-                    {
-                        "minute": "38",
-                        "player": "M. Sidibe",
-                        "team": "away",
-                        "type": "yellow"
-                    },
-                    {
-                        "minute": "45+2",
-                        "player": "M. Dugandzic",
-                        "team": "home",
-                        "type": "yellow"
-                    },
-                    {
-                        "minute": "58",
-                        "player": "Moises Gaucho",
-                        "team": "away",
-                        "type": "yellow"
-                    },
-                    {
-                        "minute": "62",
-                        "player": "Allano",
-                        "team": "away",
-                        "type": "yellow"
-                    },
-                    {
-                        "minute": "87",
-                        "player": "B. Adi",
-                        "team": "home",
-                        "type": "yellow"
-                    }
-                ]
-            },
-            {
-                "league": "Liga 1 (Indonesia)",
-                "date": "2026-11-28",
-                "time": "15:30",
-                "home": "PSIM Yogyakarta",
-                "away": "Persijap",
-                "stadium": "Mandala Krida Stadium",
-                "round": "Pekan 11",
-                "statusCode": "FT",
-                "minuteDisplay": "FT",
-                "homeScore": 2,
-                "awayScore": 1,
-                "homeLogo": "https://media.api-sports.io/football/teams/4235.png",
-                "awayLogo": "https://media.api-sports.io/football/teams/11132.png",
-                "prediction": "2 - 1",
-                "odds": {
-                    "home": 45,
-                    "draw": 45,
-                    "away": 10
-                },
-                "advice": "Double chance : PSIM Yogyakarta or draw",
-                "comparison": {
-                    "form": {
-                        "home": 71,
-                        "away": 29
-                    },
-                    "att": {
-                        "home": 63,
-                        "away": 38
-                    },
-                    "def": {
-                        "home": 54,
-                        "away": 46
-                    },
-                    "poisson": {
-                        "home": 67,
-                        "away": 33
-                    },
-                    "h2h": {
-                        "home": 50,
-                        "away": 50
-                    },
-                    "goals": {
-                        "home": 50,
-                        "away": 50
-                    }
-                },
-                "goals": [
-                    {
-                        "minute": "34",
-                        "player": "Y. Yamadera",
-                        "team": "home"
-                    },
-                    {
-                        "minute": "65",
-                        "player": "V. Kalezic",
-                        "team": "away"
-                    },
-                    {
-                        "minute": "70",
-                        "player": "M. Iqbal",
-                        "team": "home"
-                    }
-                ],
-                "cards": [
-                    {
-                        "minute": "90",
-                        "player": "R. Cahyana",
-                        "team": "home",
-                        "type": "yellow"
-                    },
-                    {
-                        "minute": "90+1",
-                        "player": "E. Vidal",
-                        "team": "home",
-                        "type": "yellow"
-                    }
-                ]
-            },
-            {
-                "league": "Liga 1 (Indonesia)",
-                "date": "2026-11-28",
-                "time": "15:30",
-                "home": "Isenmulang Kalteng",
-                "away": "PSS Sleman",
-                "stadium": "Stadion Sriwedari",
-                "round": "Pekan 11",
-                "statusCode": "FT",
-                "minuteDisplay": "FT",
-                "homeScore": 4,
-                "awayScore": 2,
-                "homeLogo": "https://media.api-sports.io/football/teams/24993.png",
-                "awayLogo": "https://media.api-sports.io/football/teams/3882.png",
-                "prediction": "1 - 1",
-                "odds": {
-                    "home": 35,
-                    "draw": 35,
-                    "away": 30
-                },
-                "advice": "Combo Double chance : Isenmulang Kalteng or draw and -3.5 goals",
-                "comparison": {
-                    "form": {
-                        "home": 86,
-                        "away": 14
-                    },
-                    "att": {
-                        "home": 33,
-                        "away": 67
-                    },
-                    "def": {
-                        "home": 69,
-                        "away": 31
-                    },
-                    "poisson": {
-                        "home": 39,
-                        "away": 61
-                    },
-                    "h2h": {
-                        "home": 0,
-                        "away": 0
-                    },
-                    "goals": {
-                        "home": 0,
-                        "away": 0
-                    }
-                },
-                "goals": [
-                    {
-                        "minute": "23",
-                        "player": "A. Silva",
-                        "team": "home"
-                    },
-                    {
-                        "minute": "30",
-                        "player": "Rafael Ribeiro",
-                        "team": "home"
-                    },
-                    {
-                        "minute": "33",
-                        "player": "M. Bagayoko",
-                        "team": "away"
-                    },
-                    {
-                        "minute": "45+3",
-                        "player": "M. Manneh",
-                        "team": "home"
-                    },
-                    {
-                        "minute": "61",
-                        "player": "M. Manneh",
-                        "team": "home"
-                    },
-                    {
-                        "minute": "65",
-                        "player": "Matheus Fornazari",
-                        "team": "away"
-                    }
-                ],
-                "cards": [
-                    {
-                        "minute": "16",
-                        "player": "K. Gomes",
-                        "team": "away",
-                        "type": "yellow"
-                    },
-                    {
-                        "minute": "16",
-                        "player": "Gustavo Tocantins",
-                        "team": "away",
-                        "type": "yellow"
-                    },
-                    {
-                        "minute": "32",
-                        "player": "C. Mutzi",
-                        "team": "away",
-                        "type": "yellow"
-                    },
-                    {
-                        "minute": "39",
-                        "player": "Rafael Ribeiro",
-                        "team": "home",
-                        "type": "yellow"
-                    },
-                    {
-                        "minute": "54",
-                        "player": "M. Bagayoko",
-                        "team": "away",
-                        "type": "yellow"
-                    }
-                ]
-            },
-            {
-                "league": "Liga 1 (Indonesia)",
-                "date": "2026-11-28",
-                "time": "19:00",
-                "home": "Persepam Madura Utd",
-                "away": "Java United",
-                "stadium": "Gelora Ratu Pamelingan Stadium",
-                "round": "Pekan 11",
-                "statusCode": "FT",
-                "minuteDisplay": "FT",
-                "homeScore": 2,
-                "awayScore": 2,
-                "homeLogo": "https://media.api-sports.io/football/teams/2444.png",
-                "awayLogo": "https://media.api-sports.io/football/teams/22409.png",
-                "prediction": "1 - 2",
-                "odds": {
-                    "home": 10,
-                    "draw": 45,
-                    "away": 45
-                },
-                "advice": "Double chance : draw or Java United",
-                "comparison": {
-                    "form": {
-                        "home": 50,
-                        "away": 50
-                    },
-                    "att": {
-                        "home": 46,
-                        "away": 54
-                    },
-                    "def": {
-                        "home": 50,
-                        "away": 50
-                    },
-                    "poisson": {
-                        "home": 72,
-                        "away": 28
-                    },
-                    "h2h": {
-                        "home": 36,
-                        "away": 64
-                    },
-                    "goals": {
-                        "home": 36,
-                        "away": 64
-                    }
-                },
-                "goals": [
-                    {
-                        "minute": "5",
-                        "player": "Lulinha",
-                        "team": "home"
-                    },
-                    {
-                        "minute": "48",
-                        "player": "L. Brambilla",
-                        "team": "away"
-                    },
-                    {
-                        "minute": "54",
-                        "player": "Iran Junior",
-                        "team": "home"
-                    },
-                    {
-                        "minute": "80",
-                        "player": "Gustavo",
-                        "team": "away"
-                    }
-                ],
-                "cards": [
-                    {
-                        "minute": "27",
-                        "player": "G. Numberi",
-                        "team": "home",
-                        "type": "yellow"
-                    },
-                    {
-                        "minute": "47",
-                        "player": "P. Monteiro",
-                        "team": "home",
-                        "type": "yellow"
-                    }
-                ]
-            },
-            {
-                "league": "Liga 1 (Indonesia)",
-                "date": "2026-11-28",
-                "time": "19:00",
-                "home": "Persija",
-                "away": "Garudayaksa",
-                "stadium": "Bung Karno Stadium",
-                "round": "Pekan 11",
-                "statusCode": "FT",
-                "minuteDisplay": "FT",
-                "homeScore": 5,
-                "awayScore": 1,
-                "homeLogo": "https://media.api-sports.io/football/teams/10134.png",
-                "awayLogo": "https://media.api-sports.io/football/teams/26645.png",
-                "prediction": "2 - 1",
-                "odds": {
-                    "home": 45,
-                    "draw": 45,
-                    "away": 10
-                },
-                "advice": "Winner : Persija",
-                "comparison": {
-                    "form": {
-                        "home": 53,
-                        "away": 47
-                    },
-                    "att": {
-                        "home": 59,
-                        "away": 41
-                    },
-                    "def": {
-                        "home": 64,
-                        "away": 36
-                    },
-                    "poisson": {
-                        "home": 83,
-                        "away": 17
-                    },
-                    "h2h": {
-                        "home": 0,
-                        "away": 0
-                    },
-                    "goals": {
-                        "home": 0,
-                        "away": 0
-                    }
-                },
-                "goals": [
-                    {
-                        "minute": "15",
-                        "player": "Kwon Chang-Hoon",
-                        "team": "home"
-                    },
-                    {
-                        "minute": "29",
-                        "player": "A. Jeremejeff",
-                        "team": "home"
-                    },
-                    {
-                        "minute": "50",
-                        "player": "B. Rubio",
-                        "team": "away"
-                    },
-                    {
-                        "minute": "63",
-                        "player": "A. Jeremejeff",
-                        "team": "home"
-                    },
-                    {
-                        "minute": "66",
-                        "player": "W. Prasetyo",
-                        "team": "away"
-                    },
-                    {
-                        "minute": "74",
-                        "player": "I. Mamut",
-                        "team": "home"
-                    }
-                ],
-                "cards": [
-                    {
-                        "minute": "35",
-                        "player": "W. Prasetyo",
-                        "team": "away",
-                        "type": "yellow"
-                    },
-                    {
-                        "minute": "39",
-                        "player": "D. Kolinger",
-                        "team": "home",
-                        "type": "yellow"
-                    },
-                    {
-                        "minute": "90+5",
-                        "player": "M. Sihran",
-                        "team": "away",
-                        "type": "yellow"
-                    }
-                ]
-            },
-            {
-                "league": "LaLiga",
-                "date": "2026-11-28",
-                "time": "20:00",
-                "home": "Real Betis",
-                "away": "Rayo Vallecano",
-                "stadium": "Estadio de la Cartuja",
-                "round": "Pekan 14",
-                "statusCode": "2H",
-                "minuteDisplay": "86'",
-                "homeScore": 0,
-                "awayScore": 1,
-                "homeLogo": "https://media.api-sports.io/football/teams/543.png",
-                "awayLogo": "https://media.api-sports.io/football/teams/728.png",
-                "prediction": "2 - 1",
-                "odds": {
-                    "home": 45,
-                    "draw": 45,
-                    "away": 10
-                },
-                "advice": "Winner : Real Betis",
-                "comparison": {
-                    "form": {
-                        "home": 67,
-                        "away": 33
-                    },
-                    "att": {
-                        "home": 64,
-                        "away": 36
-                    },
-                    "def": {
-                        "home": 46,
-                        "away": 54
-                    },
-                    "poisson": {
-                        "home": 74,
-                        "away": 26
-                    },
-                    "h2h": {
-                        "home": 36,
-                        "away": 64
-                    },
-                    "goals": {
-                        "home": 40,
-                        "away": 60
-                    }
-                },
-                "goals": [
-                    {
-                        "minute": "72",
-                        "player": "Jorge De Frutos",
-                        "team": "away"
-                    }
-                ],
-                "cards": [
-                    {
-                        "minute": "19",
-                        "player": "Sergio Camello",
-                        "team": "away",
-                        "type": "yellow"
-                    },
-                    {
-                        "minute": "45",
-                        "player": "Junior Firpo",
-                        "team": "home",
-                        "type": "yellow"
-                    },
-                    {
-                        "minute": "66",
-                        "player": "Isco",
-                        "team": "home",
-                        "type": "yellow"
-                    },
-                    {
-                        "minute": "75",
-                        "player": "Unai López",
-                        "team": "away",
-                        "type": "yellow"
-                    },
-                    {
-                        "minute": "78",
-                        "player": "Abde Ezzalzouli",
-                        "team": "home",
-                        "type": "yellow"
-                    }
-                ]
-            },
-            {
-                "league": "Super Lig",
-                "date": "2026-11-28",
-                "time": "20:00",
-                "home": "Samsunspor",
-                "away": "Gençlerbirliği S.K.",
-                "stadium": "Samsun 19 Mayıs Stadyumu",
-                "round": "Pekan 13",
-                "statusCode": "2H",
-                "minuteDisplay": "90+1'",
-                "homeScore": 3,
-                "awayScore": 1,
-                "homeLogo": "https://media.api-sports.io/football/teams/3603.png",
-                "awayLogo": "https://media.api-sports.io/football/teams/997.png",
-                "prediction": "1 - 2",
-                "odds": {
-                    "home": 45,
-                    "draw": 45,
-                    "away": 10
-                },
-                "advice": "Double chance : Samsunspor or draw",
-                "comparison": {
-                    "form": {
-                        "home": 33,
-                        "away": 67
-                    },
-                    "att": {
-                        "home": 50,
-                        "away": 50
-                    },
-                    "def": {
-                        "home": 32,
-                        "away": 68
-                    },
-                    "poisson": {
-                        "home": 82,
-                        "away": 18
-                    },
-                    "h2h": {
-                        "home": 85,
-                        "away": 15
-                    },
-                    "goals": {
-                        "home": 67,
-                        "away": 33
-                    }
-                },
-                "goals": [
-                    {
-                        "minute": "7",
-                        "player": "Mohamed Bayo",
-                        "team": "home"
-                    },
-                    {
-                        "minute": "26",
-                        "player": "Tanguy Coulibaly",
-                        "team": "home"
-                    },
-                    {
-                        "minute": "39",
-                        "player": "Tanguy Coulibaly",
-                        "team": "home"
-                    },
-                    {
-                        "minute": "58",
-                        "player": "Pedro Manuel Lobo Peixoto Mineiro Mendes",
-                        "team": "away"
-                    }
-                ],
-                "cards": [
-                    {
-                        "minute": "13",
-                        "player": "Elliot Watt",
-                        "team": "home",
-                        "type": "yellow"
-                    },
-                    {
-                        "minute": "30",
-                        "player": "Cheikh Niasse",
-                        "team": "away",
-                        "type": "yellow"
-                    },
-                    {
-                        "minute": "34",
-                        "player": "İrfan Can Eğribayat",
-                        "team": "away",
-                        "type": "yellow"
-                    },
-                    {
-                        "minute": "36",
-                        "player": "Strahinja Erakovic",
-                        "team": "home",
-                        "type": "yellow"
-                    },
-                    {
-                        "minute": "43",
-                        "player": "Oğulcan Ulgun",
-                        "team": "away",
-                        "type": "yellow"
-                    },
-                    {
-                        "minute": "43",
-                        "player": "Bilal Bayazit",
-                        "team": "home",
-                        "type": "yellow"
-                    },
-                    {
-                        "minute": "88",
-                        "player": "Adama Traore",
-                        "team": "away",
-                        "type": "yellow"
-                    }
-                ]
-            },
-            {
-                "league": "Serie A",
-                "date": "2026-11-28",
-                "time": "21:00",
-                "home": "Frosinone",
-                "away": "Parma",
-                "stadium": "PSC Arena",
-                "round": "Pekan 13",
-                "statusCode": "HT",
-                "minuteDisplay": "HT",
-                "homeScore": 0,
-                "awayScore": 0,
-                "homeLogo": "https://media.api-sports.io/football/teams/512.png",
-                "awayLogo": "https://media.api-sports.io/football/teams/523.png",
-                "prediction": "3 - 2",
-                "odds": {
-                    "home": 45,
-                    "draw": 45,
-                    "away": 10
-                },
-                "advice": "Winner : Frosinone",
-                "comparison": {
-                    "form": {
-                        "home": 64,
-                        "away": 36
-                    },
-                    "att": {
-                        "home": 67,
-                        "away": 33
-                    },
-                    "def": {
-                        "home": 45,
-                        "away": 55
-                    },
-                    "poisson": {
-                        "home": 81,
-                        "away": 19
-                    },
-                    "h2h": {
-                        "home": 29,
-                        "away": 71
-                    },
-                    "goals": {
-                        "home": 44,
-                        "away": 56
-                    }
-                },
-                "cards": [
-                    {
-                        "minute": "28",
-                        "player": "Enrico Delprato",
-                        "team": "away",
-                        "type": "yellow"
-                    },
-                    {
-                        "minute": "33",
-                        "player": "Ilario Monterisi",
-                        "team": "home",
-                        "type": "yellow"
-                    },
-                    {
-                        "minute": "41",
-                        "player": "Hans Nicolussi Caviglia",
-                        "team": "away",
-                        "type": "yellow"
-                    }
-                ]
-            },
-            {
-                "league": "Bundesliga",
-                "date": "2026-11-28",
-                "time": "21:30",
-                "home": "FSV Mainz 05",
-                "away": "Union Berlin",
-                "stadium": "MEWA Arena",
-                "round": "Pekan 11",
-                "statusCode": "1H",
-                "minuteDisplay": "19'",
-                "homeScore": 0,
-                "awayScore": 0,
-                "homeLogo": "https://media.api-sports.io/football/teams/164.png",
-                "awayLogo": "https://media.api-sports.io/football/teams/182.png",
-                "prediction": "2 - 2",
-                "odds": {
-                    "home": 35,
-                    "draw": 35,
-                    "away": 30
-                },
-                "advice": "Double chance : FSV Mainz 05 or draw",
-                "comparison": {
-                    "form": {
-                        "home": 50,
-                        "away": 50
-                    },
-                    "att": {
-                        "home": 67,
-                        "away": 33
-                    },
-                    "def": {
-                        "home": 43,
-                        "away": 57
-                    },
-                    "poisson": {
-                        "home": 84,
-                        "away": 16
-                    },
-                    "h2h": {
-                        "home": 25,
-                        "away": 75
-                    },
-                    "goals": {
-                        "home": 40,
-                        "away": 60
-                    }
-                }
-            },
-            {
-                "league": "Bundesliga",
-                "date": "2026-11-28",
-                "time": "21:30",
-                "home": "Hamburger SV",
-                "away": "Bayern München",
-                "stadium": "Volksparkstadion",
-                "round": "Pekan 11",
-                "statusCode": "1H",
-                "minuteDisplay": "19'",
-                "homeScore": 0,
-                "awayScore": 0,
-                "homeLogo": "https://media.api-sports.io/football/teams/175.png",
-                "awayLogo": "https://media.api-sports.io/football/teams/157.png",
-                "prediction": "1 - 2",
-                "odds": {
-                    "home": 34,
-                    "draw": 50,
-                    "away": 50
-                },
-                "advice": "Winner : Bayern München",
-                "comparison": {
-                    "form": {
-                        "home": 35,
-                        "away": 65
-                    },
-                    "att": {
-                        "home": 26,
-                        "away": 74
-                    },
-                    "def": {
-                        "home": 40,
-                        "away": 60
-                    },
-                    "poisson": {
-                        "home": 24,
-                        "away": 76
-                    },
-                    "h2h": {
-                        "home": 7,
-                        "away": 93
-                    },
-                    "goals": {
-                        "home": 8,
-                        "away": 92
-                    }
-                }
-            },
-            {
-                "league": "Bundesliga",
-                "date": "2026-11-28",
-                "time": "21:30",
-                "home": "SC Paderborn 07",
-                "away": "FC Schalke 04",
-                "stadium": "Home Deluxe Arena",
-                "round": "Pekan 11",
-                "statusCode": "1H",
-                "minuteDisplay": "19'",
-                "homeScore": 0,
-                "awayScore": 0,
-                "homeLogo": "https://media.api-sports.io/football/teams/185.png",
-                "awayLogo": "https://media.api-sports.io/football/teams/174.png",
-                "prediction": "1 - 1",
-                "odds": {
-                    "home": 35,
-                    "draw": 35,
-                    "away": 30
-                },
-                "advice": "Combo Double chance : SC Paderborn 07 or draw and -3.5 goals",
-                "comparison": {
-                    "form": {
-                        "home": 75,
-                        "away": 25
-                    },
-                    "att": {
-                        "home": 83,
-                        "away": 17
-                    },
-                    "def": {
-                        "home": 38,
-                        "away": 62
-                    },
-                    "poisson": {
-                        "home": 51,
-                        "away": 49
-                    },
-                    "h2h": {
-                        "home": 29,
-                        "away": 71
-                    },
-                    "goals": {
-                        "home": 45,
-                        "away": 55
-                    }
-                }
-            },
-            {
-                "league": "Bundesliga",
-                "date": "2026-11-28",
-                "time": "21:30",
-                "home": "1. FC Köln",
-                "away": "SV Elversberg",
-                "stadium": "RheinEnergieStadion",
-                "round": "Pekan 11",
-                "statusCode": "1H",
-                "minuteDisplay": "19'",
-                "homeScore": 2,
-                "awayScore": 0,
-                "homeLogo": "https://media.api-sports.io/football/teams/192.png",
-                "awayLogo": "https://media.api-sports.io/football/teams/1660.png",
-                "prediction": "2 - 1",
-                "odds": {
-                    "home": 45,
-                    "draw": 45,
-                    "away": 10
-                },
-                "advice": "Double chance : 1. FC Köln or draw",
-                "comparison": {
-                    "form": {
-                        "home": 33,
-                        "away": 67
-                    },
-                    "att": {
-                        "home": 25,
-                        "away": 75
-                    },
-                    "def": {
-                        "home": 69,
-                        "away": 31
-                    },
-                    "poisson": {
-                        "home": 60,
-                        "away": 40
-                    },
-                    "h2h": {
-                        "home": 88,
-                        "away": 13
-                    },
-                    "goals": {
-                        "home": 63,
-                        "away": 38
-                    }
-                },
-                "goals": [
-                    {
-                        "minute": "8",
-                        "player": "Marius Bülter",
-                        "team": "home"
-                    },
-                    {
-                        "minute": "16",
-                        "player": "Said El Mala",
-                        "team": "home"
-                    }
-                ]
-            }
-        ],
         "2026-11-29": [
             {
                 "league": "Serie A",
@@ -31834,494 +30484,255 @@ const siteData = {
                     }
                 }
             }
-        ]
-    },
-    "upcoming": {
-        "2026-12-13": [
+        ],
+        "2026-12-12": [
             {
-                "league": "Serie A",
-                "date": "2026-12-13",
+                "league": "Super Lig",
+                "date": "2026-12-12",
                 "time": "00:00",
-                "home": "Lecce",
-                "away": "Sassuolo",
-                "stadium": "Stadio Via del Mare",
+                "home": "Çorum FK",
+                "away": "Amed",
+                "stadium": "Corum City Stadium",
                 "round": "Pekan 15",
-                "statusCode": "NS",
-                "homeLogo": "https://media.api-sports.io/football/teams/867.png",
-                "awayLogo": "https://media.api-sports.io/football/teams/488.png",
-                "prediction": "2 - 1",
-                "odds": {
-                    "home": 45,
-                    "draw": 45,
-                    "away": 10
-                },
-                "advice": "Double chance : Lecce or draw",
-                "comparison": {
-                    "form": {
-                        "home": 80,
-                        "away": 20
-                    },
-                    "att": {
-                        "home": 57,
-                        "away": 43
-                    },
-                    "def": {
-                        "home": 58,
-                        "away": 42
-                    },
-                    "poisson": {
-                        "home": 46,
-                        "away": 54
-                    },
-                    "h2h": {
-                        "home": 62,
-                        "away": 38
-                    },
-                    "goals": {
-                        "home": 58,
-                        "away": 42
-                    }
-                }
-            },
-            {
-                "league": "Jupiler Pro League",
-                "date": "2026-12-13",
-                "time": "00:15",
-                "home": "RAAL La Louvière",
-                "away": "Antwerp",
-                "stadium": "Stade Communal du Tivoli",
-                "round": "Pekan 14",
-                "statusCode": "NS",
-                "homeLogo": "https://media.api-sports.io/football/teams/5902.png",
-                "awayLogo": "https://media.api-sports.io/football/teams/740.png",
-                "prediction": "1 - 2",
-                "odds": {
-                    "home": 10,
-                    "draw": 45,
-                    "away": 45
-                },
-                "advice": "Double chance : draw or Antwerp",
-                "comparison": {
-                    "form": {
-                        "home": 55,
-                        "away": 45
-                    },
-                    "att": {
-                        "home": 47,
-                        "away": 53
-                    },
-                    "def": {
-                        "home": 44,
-                        "away": 56
-                    },
-                    "poisson": {
-                        "home": 57,
-                        "away": 43
-                    },
-                    "h2h": {
-                        "home": 9,
-                        "away": 91
-                    },
-                    "goals": {
-                        "home": 30,
-                        "away": 70
-                    }
-                }
-            },
-            {
-                "league": "Premier League",
-                "date": "2026-12-13",
-                "time": "00:30",
-                "home": "Manchester City",
-                "away": "Chelsea",
-                "stadium": "Etihad Stadium",
-                "round": "Pekan 15",
-                "statusCode": "NS",
-                "homeLogo": "https://media.api-sports.io/football/teams/50.png",
-                "awayLogo": "https://media.api-sports.io/football/teams/49.png",
-                "prediction": "3 - 2",
-                "odds": {
-                    "home": 45,
-                    "draw": 45,
-                    "away": 10
-                },
-                "advice": "Double chance : Manchester City or draw",
-                "comparison": {
-                    "form": {
-                        "home": 50,
-                        "away": 50
-                    },
-                    "att": {
-                        "home": 47,
-                        "away": 53
-                    },
-                    "def": {
-                        "home": 56,
-                        "away": 44
-                    },
-                    "poisson": {
-                        "home": 65,
-                        "away": 35
-                    },
-                    "h2h": {
-                        "home": 93,
-                        "away": 7
-                    },
-                    "goals": {
-                        "home": 83,
-                        "away": 17
-                    }
-                }
-            },
-            {
-                "league": "LaLiga",
-                "date": "2026-12-13",
-                "time": "00:30",
-                "home": "Malaga",
-                "away": "Barcelona",
-                "stadium": "La Rosaleda",
-                "round": "Pekan 16",
-                "statusCode": "NS",
-                "homeLogo": "https://media.api-sports.io/football/teams/535.png",
-                "awayLogo": "https://media.api-sports.io/football/teams/529.png",
+                "statusCode": "FT",
+                "minuteDisplay": "FT",
+                "homeScore": 0,
+                "awayScore": 4,
+                "homeLogo": "https://media.api-sports.io/football/teams/6343.png",
+                "awayLogo": "https://media.api-sports.io/football/teams/3579.png",
                 "prediction": "1 - 3",
                 "odds": {
-                    "home": 34,
-                    "draw": 50,
-                    "away": 50
-                },
-                "advice": "Combo Winner : Barcelona and +2.5 goals",
-                "comparison": {
-                    "form": {
-                        "home": 0,
-                        "away": 100
-                    },
-                    "att": {
-                        "home": 27,
-                        "away": 73
-                    },
-                    "def": {
-                        "home": 29,
-                        "away": 71
-                    },
-                    "poisson": {
-                        "home": 11,
-                        "away": 89
-                    },
-                    "h2h": {
-                        "home": 29,
-                        "away": 71
-                    },
-                    "goals": {
-                        "home": 33,
-                        "away": 67
-                    }
-                }
-            },
-            {
-                "league": "Bundesliga",
-                "date": "2026-12-13",
-                "time": "00:30",
-                "home": "Borussia Mönchengladbach",
-                "away": "Eintracht Frankfurt",
-                "stadium": "Borussia-Park",
-                "round": "Pekan 13",
-                "statusCode": "NS",
-                "homeLogo": "https://media.api-sports.io/football/teams/163.png",
-                "awayLogo": "https://media.api-sports.io/football/teams/169.png",
-                "prediction": "1 - 2",
-                "odds": {
-                    "home": 34,
-                    "draw": 50,
-                    "away": 50
-                },
-                "advice": "Double chance : draw or Eintracht Frankfurt",
-                "comparison": {
-                    "form": {
-                        "home": 15,
-                        "away": 85
-                    },
-                    "att": {
-                        "home": 33,
-                        "away": 67
-                    },
-                    "def": {
-                        "home": 38,
-                        "away": 63
-                    },
-                    "poisson": {
-                        "home": 38,
-                        "away": 62
-                    },
-                    "h2h": {
-                        "home": 7,
-                        "away": 93
-                    },
-                    "goals": {
-                        "home": 30,
-                        "away": 70
-                    }
-                }
-            },
-            {
-                "league": "Eredivisie",
-                "date": "2026-12-13",
-                "time": "00:45",
-                "home": "Heerenveen",
-                "away": "GO Ahead Eagles",
-                "stadium": "Abe Lenstra Stadion",
-                "round": "Pekan 16",
-                "statusCode": "NS",
-                "homeLogo": "https://media.api-sports.io/football/teams/210.png",
-                "awayLogo": "https://media.api-sports.io/football/teams/410.png",
-                "prediction": "2 - 1",
-                "odds": {
-                    "home": 45,
-                    "draw": 45,
-                    "away": 10
-                },
-                "advice": "Winner : Heerenveen",
-                "comparison": {
-                    "form": {
-                        "home": 71,
-                        "away": 29
-                    },
-                    "att": {
-                        "home": 76,
-                        "away": 24
-                    },
-                    "def": {
-                        "home": 65,
-                        "away": 35
-                    },
-                    "poisson": {
-                        "home": 81,
-                        "away": 19
-                    },
-                    "h2h": {
-                        "home": 50,
-                        "away": 50
-                    },
-                    "goals": {
-                        "home": 50,
-                        "away": 50
-                    }
-                }
-            },
-            {
-                "league": "Primeira Liga",
-                "date": "2026-12-13",
-                "time": "01:00",
-                "home": "Maritimo",
-                "away": "Rio Ave",
-                "stadium": "Estádio do Marítimo",
-                "round": "Pekan 14",
-                "statusCode": "NS",
-                "homeLogo": "https://media.api-sports.io/football/teams/214.png",
-                "awayLogo": "https://media.api-sports.io/football/teams/226.png",
-                "prediction": "1 - 2",
-                "odds": {
                     "home": 10,
                     "draw": 45,
                     "away": 45
                 },
-                "advice": "Double chance : draw or Rio Ave",
+                "advice": "Combo Double chance : draw or Amed and +1.5 goals",
                 "comparison": {
                     "form": {
-                        "home": 0,
-                        "away": 100
+                        "home": 30,
+                        "away": 70
                     },
                     "att": {
-                        "home": 57,
-                        "away": 43
+                        "home": 31,
+                        "away": 69
                     },
                     "def": {
                         "home": 39,
                         "away": 61
                     },
                     "poisson": {
-                        "home": 55,
-                        "away": 45
+                        "home": 34,
+                        "away": 66
                     },
                     "h2h": {
-                        "home": 62,
-                        "away": 38
+                        "home": 50,
+                        "away": 50
                     },
                     "goals": {
-                        "home": 58,
-                        "away": 42
+                        "home": 63,
+                        "away": 38
                     }
-                }
+                },
+                "goals": [
+                    {
+                        "minute": "18",
+                        "player": "Çağlar Söyüncü",
+                        "team": "home"
+                    },
+                    {
+                        "minute": "39",
+                        "player": "Gift Orban",
+                        "team": "away"
+                    },
+                    {
+                        "minute": "51",
+                        "player": "Gift Orban",
+                        "team": "away"
+                    },
+                    {
+                        "minute": "63",
+                        "player": "Samuel Ballet",
+                        "team": "away"
+                    }
+                ],
+                "cards": [
+                    {
+                        "minute": "-5",
+                        "player": "Burak Yılmaz",
+                        "team": "home",
+                        "type": "yellow"
+                    },
+                    {
+                        "minute": "32",
+                        "player": "Ylber Ramadani",
+                        "team": "home",
+                        "type": "yellow"
+                    },
+                    {
+                        "minute": "45+3",
+                        "player": "Jesús Ramírez",
+                        "team": "home",
+                        "type": "red"
+                    },
+                    {
+                        "minute": "49",
+                        "player": "Yira Sor",
+                        "team": "away",
+                        "type": "yellow"
+                    },
+                    {
+                        "minute": "55",
+                        "player": "Ahmed İldiz",
+                        "team": "home",
+                        "type": "yellow"
+                    },
+                    {
+                        "minute": "56",
+                        "player": "Samuel Ballet",
+                        "team": "away",
+                        "type": "yellow"
+                    }
+                ]
+            },
+            {
+                "league": "Bundesliga",
+                "date": "2026-12-12",
+                "time": "02:30",
+                "home": "Hamburger SV",
+                "away": "FC Schalke 04",
+                "stadium": "Volksparkstadion",
+                "round": "Pekan 13",
+                "statusCode": "FT",
+                "minuteDisplay": "FT",
+                "homeScore": 1,
+                "awayScore": 3,
+                "homeLogo": "https://media.api-sports.io/football/teams/175.png",
+                "awayLogo": "https://media.api-sports.io/football/teams/174.png",
+                "prediction": "2 - 1",
+                "odds": {
+                    "home": 50,
+                    "draw": 50,
+                    "away": 33
+                },
+                "advice": "Double chance : Hamburger SV or draw",
+                "comparison": {
+                    "form": {
+                        "home": 88,
+                        "away": 13
+                    },
+                    "att": {
+                        "home": 75,
+                        "away": 25
+                    },
+                    "def": {
+                        "home": 59,
+                        "away": 41
+                    },
+                    "poisson": {
+                        "home": 60,
+                        "away": 40
+                    },
+                    "h2h": {
+                        "home": 75,
+                        "away": 25
+                    },
+                    "goals": {
+                        "home": 60,
+                        "away": 40
+                    }
+                },
+                "goals": [
+                    {
+                        "minute": "10",
+                        "player": "Kenan Karaman",
+                        "team": "away"
+                    },
+                    {
+                        "minute": "11",
+                        "player": "Moussa Sylla",
+                        "team": "away"
+                    },
+                    {
+                        "minute": "45+4",
+                        "player": "Hwang Hee-Chan",
+                        "team": "away"
+                    },
+                    {
+                        "minute": "83",
+                        "player": "Sebastiaan Bornauw",
+                        "team": "home"
+                    }
+                ],
+                "cards": [
+                    {
+                        "minute": "31",
+                        "player": "Martin Adeline",
+                        "team": "home",
+                        "type": "yellow"
+                    },
+                    {
+                        "minute": "31",
+                        "player": "Nicolás Capaldo",
+                        "team": "home",
+                        "type": "yellow"
+                    },
+                    {
+                        "minute": "62",
+                        "player": "Dejan Ljubičić",
+                        "team": "away",
+                        "type": "yellow"
+                    },
+                    {
+                        "minute": "69",
+                        "player": "Zakaria El Ouahdi",
+                        "team": "home",
+                        "type": "yellow"
+                    },
+                    {
+                        "minute": "85",
+                        "player": "Edin Džeko",
+                        "team": "away",
+                        "type": "yellow"
+                    }
+                ]
             },
             {
                 "league": "Serie A",
-                "date": "2026-12-13",
+                "date": "2026-12-12",
                 "time": "02:45",
-                "home": "Como",
-                "away": "Bologna",
-                "stadium": "Stadio Giuseppe Sinigaglia",
+                "home": "Udinese",
+                "away": "Frosinone",
+                "stadium": "Bluenergy Stadium",
                 "round": "Pekan 15",
-                "statusCode": "NS",
-                "homeLogo": "https://media.api-sports.io/football/teams/895.png",
-                "awayLogo": "https://media.api-sports.io/football/teams/500.png",
-                "prediction": "1 - 2",
+                "statusCode": "FT",
+                "minuteDisplay": "FT",
+                "homeScore": 2,
+                "awayScore": 3,
+                "homeLogo": "https://media.api-sports.io/football/teams/494.png",
+                "awayLogo": "https://media.api-sports.io/football/teams/512.png",
+                "prediction": "2 - 3",
                 "odds": {
                     "home": 10,
                     "draw": 45,
                     "away": 45
                 },
-                "advice": "Combo Double chance : draw or Bologna and -3.5 goals",
+                "advice": "Winner : Frosinone",
                 "comparison": {
                     "form": {
+                        "home": 36,
+                        "away": 64
+                    },
+                    "att": {
+                        "home": 33,
+                        "away": 67
+                    },
+                    "def": {
                         "home": 45,
                         "away": 55
                     },
-                    "att": {
-                        "home": 50,
-                        "away": 50
-                    },
-                    "def": {
-                        "home": 43,
-                        "away": 57
-                    },
                     "poisson": {
-                        "home": 83,
-                        "away": 17
-                    },
-                    "h2h": {
-                        "home": 20,
-                        "away": 80
-                    },
-                    "goals": {
-                        "home": 33,
-                        "away": 67
-                    }
-                }
-            },
-            {
-                "league": "Ligue 1",
-                "date": "2026-12-13",
-                "time": "02:45",
-                "home": "Angers",
-                "away": "Strasbourg",
-                "stadium": "Stade Raymond Kopa",
-                "round": "Pekan 14",
-                "statusCode": "NS",
-                "homeLogo": "https://media.api-sports.io/football/teams/77.png",
-                "awayLogo": "https://media.api-sports.io/football/teams/95.png",
-                "prediction": "1 - 2",
-                "odds": {
-                    "home": 10,
-                    "draw": 45,
-                    "away": 45
-                },
-                "advice": "Combo Double chance : draw or Strasbourg and +1.5 goals",
-                "comparison": {
-                    "form": {
-                        "home": 0,
-                        "away": 100
-                    },
-                    "att": {
-                        "home": 25,
-                        "away": 75
-                    },
-                    "def": {
-                        "home": 35,
-                        "away": 65
-                    },
-                    "poisson": {
-                        "home": 35,
-                        "away": 65
-                    },
-                    "h2h": {
-                        "home": 62,
-                        "away": 38
-                    },
-                    "goals": {
-                        "home": 44,
-                        "away": 56
-                    }
-                }
-            },
-            {
-                "league": "Ligue 1",
-                "date": "2026-12-13",
-                "time": "02:45",
-                "home": "Nice",
-                "away": "Lens",
-                "stadium": "Allianz Riviera",
-                "round": "Pekan 14",
-                "statusCode": "NS",
-                "homeLogo": "https://media.api-sports.io/football/teams/84.png",
-                "awayLogo": "https://media.api-sports.io/football/teams/116.png",
-                "prediction": "2 - 1",
-                "odds": {
-                    "home": 35,
-                    "draw": 35,
-                    "away": 30
-                },
-                "advice": "Double chance : Nice or draw",
-                "comparison": {
-                    "form": {
-                        "home": 69,
-                        "away": 31
-                    },
-                    "att": {
-                        "home": 65,
-                        "away": 35
-                    },
-                    "def": {
-                        "home": 50,
-                        "away": 50
-                    },
-                    "poisson": {
-                        "home": 56,
-                        "away": 44
-                    },
-                    "h2h": {
-                        "home": 38,
-                        "away": 62
-                    },
-                    "goals": {
-                        "home": 40,
-                        "away": 60
-                    }
-                }
-            },
-            {
-                "league": "Ligue 1",
-                "date": "2026-12-13",
-                "time": "02:45",
-                "home": "Stade Brestois 29",
-                "away": "Estac Troyes",
-                "stadium": "Stade Francis-Le-Blé",
-                "round": "Pekan 14",
-                "statusCode": "NS",
-                "homeLogo": "https://media.api-sports.io/football/teams/106.png",
-                "awayLogo": "https://media.api-sports.io/football/teams/110.png",
-                "prediction": "2 - 1",
-                "odds": {
-                    "home": 45,
-                    "draw": 45,
-                    "away": 10
-                },
-                "advice": "Double chance : Stade Brestois 29 or draw",
-                "comparison": {
-                    "form": {
-                        "home": 67,
-                        "away": 33
-                    },
-                    "att": {
-                        "home": 56,
-                        "away": 44
-                    },
-                    "def": {
-                        "home": 67,
-                        "away": 33
-                    },
-                    "poisson": {
-                        "home": 84,
-                        "away": 16
+                        "home": 31,
+                        "away": 69
                     },
                     "h2h": {
                         "home": 85,
@@ -32331,1208 +30742,284 @@ const siteData = {
                         "home": 67,
                         "away": 33
                     }
-                }
+                },
+                "goals": [
+                    {
+                        "minute": "3",
+                        "player": "Farès Ghedjemis",
+                        "team": "away"
+                    },
+                    {
+                        "minute": "10",
+                        "player": "Romano Schmid",
+                        "team": "away"
+                    },
+                    {
+                        "minute": "32",
+                        "player": "James Abankwah",
+                        "team": "home"
+                    },
+                    {
+                        "minute": "75",
+                        "player": "Nicolo Zaniolo",
+                        "team": "home"
+                    },
+                    {
+                        "minute": "90+3",
+                        "player": "Ilario Monterisi",
+                        "team": "away"
+                    }
+                ],
+                "cards": [
+                    {
+                        "minute": "-5",
+                        "player": "Paolo Zanetti",
+                        "team": "home",
+                        "type": "yellow"
+                    },
+                    {
+                        "minute": "42",
+                        "player": "Ilario Monterisi",
+                        "team": "away",
+                        "type": "yellow"
+                    },
+                    {
+                        "minute": "50",
+                        "player": "Gabriele Bracaglia",
+                        "team": "away",
+                        "type": "yellow"
+                    },
+                    {
+                        "minute": "56",
+                        "player": "Giorgio Cittadini",
+                        "team": "away",
+                        "type": "yellow"
+                    },
+                    {
+                        "minute": "66",
+                        "player": "Omar Fayed",
+                        "team": "away",
+                        "type": "yellow"
+                    },
+                    {
+                        "minute": "81",
+                        "player": "James Abankwah",
+                        "team": "home",
+                        "type": "yellow"
+                    },
+                    {
+                        "minute": "85",
+                        "player": "Nicolo Zaniolo",
+                        "team": "home",
+                        "type": "yellow"
+                    },
+                    {
+                        "minute": "90+7",
+                        "player": "Patrizio Masini",
+                        "team": "away",
+                        "type": "yellow"
+                    }
+                ]
             },
             {
                 "league": "Ligue 1",
-                "date": "2026-12-13",
+                "date": "2026-12-12",
                 "time": "02:45",
-                "home": "Le Havre",
-                "away": "Le Mans",
-                "stadium": "Stade Océane",
+                "home": "Auxerre",
+                "away": "Toulouse",
+                "stadium": "Stade de l'Abbé-Deschamps",
                 "round": "Pekan 14",
-                "statusCode": "NS",
-                "homeLogo": "https://media.api-sports.io/football/teams/111.png",
-                "awayLogo": "https://media.api-sports.io/football/teams/1298.png",
+                "statusCode": "FT",
+                "minuteDisplay": "FT",
+                "homeScore": 1,
+                "awayScore": 1,
+                "homeLogo": "https://media.api-sports.io/football/teams/108.png",
+                "awayLogo": "https://media.api-sports.io/football/teams/96.png",
                 "prediction": "1 - 2",
                 "odds": {
                     "home": 10,
                     "draw": 45,
                     "away": 45
                 },
-                "advice": "Double chance : draw or Le Mans",
+                "advice": "Double chance : draw or Toulouse",
                 "comparison": {
                     "form": {
-                        "home": 27,
-                        "away": 73
+                        "home": 22,
+                        "away": 78
                     },
                     "att": {
-                        "home": 40,
-                        "away": 60
+                        "home": 30,
+                        "away": 70
                     },
                     "def": {
-                        "home": 32,
-                        "away": 68
+                        "home": 44,
+                        "away": 56
                     },
                     "poisson": {
-                        "home": 24,
-                        "away": 76
+                        "home": 33,
+                        "away": 67
                     },
                     "h2h": {
-                        "home": 71,
-                        "away": 29
+                        "home": 50,
+                        "away": 50
                     },
                     "goals": {
+                        "home": 44,
+                        "away": 56
+                    }
+                },
+                "goals": [
+                    {
+                        "minute": "49",
+                        "player": "Ismaïl Diallo",
+                        "team": "away"
+                    },
+                    {
+                        "minute": "79",
+                        "player": "Christ Tape",
+                        "team": "away"
+                    }
+                ],
+                "cards": [
+                    {
+                        "minute": "42",
+                        "player": "Mamoudou Cissokho",
+                        "team": "home",
+                        "type": "yellow"
+                    },
+                    {
+                        "minute": "64",
+                        "player": "Thomas Jorgensen",
+                        "team": "away",
+                        "type": "yellow"
+                    },
+                    {
+                        "minute": "83",
+                        "player": "Ilyas Azizi",
+                        "team": "away",
+                        "type": "yellow"
+                    },
+                    {
+                        "minute": "87",
+                        "player": "Cristian Casseres",
+                        "team": "away",
+                        "type": "yellow"
+                    }
+                ]
+            },
+            {
+                "league": "Jupiler Pro League",
+                "date": "2026-12-12",
+                "time": "02:45",
+                "home": "Genk",
+                "away": "OH Leuven",
+                "stadium": "Cegeka Arena",
+                "round": "Pekan 14",
+                "statusCode": "FT",
+                "minuteDisplay": "FT",
+                "homeScore": 0,
+                "awayScore": 2,
+                "homeLogo": "https://media.api-sports.io/football/teams/742.png",
+                "awayLogo": "https://media.api-sports.io/football/teams/260.png",
+                "prediction": "2 - 1",
+                "odds": {
+                    "home": 45,
+                    "draw": 45,
+                    "away": 10
+                },
+                "advice": "Winner : Genk",
+                "comparison": {
+                    "form": {
+                        "home": 47,
+                        "away": 53
+                    },
+                    "att": {
+                        "home": 50,
+                        "away": 50
+                    },
+                    "def": {
+                        "home": 50,
+                        "away": 50
+                    },
+                    "poisson": {
                         "home": 88,
-                        "away": 13
-                    }
-                }
-            },
-            {
-                "league": "Jupiler Pro League",
-                "date": "2026-12-13",
-                "time": "02:45",
-                "home": "Zulte Waregem",
-                "away": "Standard Liege",
-                "stadium": "Elindus Arena",
-                "round": "Pekan 14",
-                "statusCode": "NS",
-                "homeLogo": "https://media.api-sports.io/football/teams/600.png",
-                "awayLogo": "https://media.api-sports.io/football/teams/733.png",
-                "prediction": "1 - 2",
-                "odds": {
-                    "home": 10,
-                    "draw": 45,
-                    "away": 45
-                },
-                "advice": "Double chance : draw or Standard Liege",
-                "comparison": {
-                    "form": {
-                        "home": 29,
-                        "away": 71
-                    },
-                    "att": {
-                        "home": 38,
-                        "away": 63
-                    },
-                    "def": {
-                        "home": 28,
-                        "away": 72
-                    },
-                    "poisson": {
-                        "home": 47,
-                        "away": 53
+                        "away": 12
                     },
                     "h2h": {
-                        "home": 38,
-                        "away": 62
+                        "home": 93,
+                        "away": 7
                     },
                     "goals": {
-                        "home": 33,
-                        "away": 67
+                        "home": 80,
+                        "away": 20
                     }
-                }
-            },
-            {
-                "league": "Jupiler Pro League",
-                "date": "2026-12-13",
-                "time": "02:45",
-                "home": "SK Beveren",
-                "away": "Cercle Brugge",
-                "stadium": "Freethiel Stadion",
-                "round": "Pekan 14",
-                "statusCode": "NS",
-                "homeLogo": "https://media.api-sports.io/football/teams/738.png",
-                "awayLogo": "https://media.api-sports.io/football/teams/741.png",
-                "prediction": "1 - 2",
-                "odds": {
-                    "home": 10,
-                    "draw": 45,
-                    "away": 45
                 },
-                "advice": "Double chance : draw or Cercle Brugge",
-                "comparison": {
-                    "form": {
-                        "home": 29,
-                        "away": 71
+                "goals": [
+                    {
+                        "minute": "79",
+                        "player": "Kyan Vaesen",
+                        "team": "away"
                     },
-                    "att": {
-                        "home": 40,
-                        "away": 60
-                    },
-                    "def": {
-                        "home": 44,
-                        "away": 56
-                    },
-                    "poisson": {
-                        "home": 67,
-                        "away": 33
-                    },
-                    "h2h": {
-                        "home": 29,
-                        "away": 71
-                    },
-                    "goals": {
-                        "home": 30,
-                        "away": 70
+                    {
+                        "minute": "90+3",
+                        "player": "Abdoul Karim Traoré",
+                        "team": "away"
                     }
-                }
+                ],
+                "cards": [
+                    {
+                        "minute": "52",
+                        "player": "Christiaan Ravych",
+                        "team": "home",
+                        "type": "yellow"
+                    },
+                    {
+                        "minute": "76",
+                        "player": "Noë Dussenne",
+                        "team": "away",
+                        "type": "yellow"
+                    },
+                    {
+                        "minute": "84",
+                        "player": "Josue Kongolo",
+                        "team": "home",
+                        "type": "yellow"
+                    }
+                ]
             },
             {
                 "league": "LaLiga",
-                "date": "2026-12-13",
+                "date": "2026-12-12",
                 "time": "03:00",
-                "home": "Real Betis",
-                "away": "Racing Santander",
-                "stadium": "Estadio de la Cartuja",
+                "home": "Elche",
+                "away": "Sevilla",
+                "stadium": "Estadio Manuel Martínez Valero",
                 "round": "Pekan 16",
-                "statusCode": "NS",
-                "homeLogo": "https://media.api-sports.io/football/teams/543.png",
-                "awayLogo": "https://media.api-sports.io/football/teams/4665.png",
-                "prediction": "3 - 2",
-                "odds": {
-                    "home": 45,
-                    "draw": 45,
-                    "away": 10
-                },
-                "advice": "Combo Double chance : Real Betis or draw and +1.5 goals",
-                "comparison": {
-                    "form": {
-                        "home": 53,
-                        "away": 47
-                    },
-                    "att": {
-                        "home": 55,
-                        "away": 45
-                    },
-                    "def": {
-                        "home": 53,
-                        "away": 47
-                    },
-                    "poisson": {
-                        "home": 72,
-                        "away": 28
-                    },
-                    "h2h": {
-                        "home": 64,
-                        "away": 36
-                    },
-                    "goals": {
-                        "home": 75,
-                        "away": 25
-                    }
-                }
-            },
-            {
-                "league": "Eredivisie",
-                "date": "2026-12-13",
-                "time": "03:00",
-                "home": "PEC Zwolle",
-                "away": "Excelsior",
-                "stadium": "MAC³PARK Stadion",
-                "round": "Pekan 16",
-                "statusCode": "NS",
-                "homeLogo": "https://media.api-sports.io/football/teams/193.png",
-                "awayLogo": "https://media.api-sports.io/football/teams/196.png",
-                "prediction": "2 - 1",
-                "odds": {
-                    "home": 45,
-                    "draw": 45,
-                    "away": 10
-                },
-                "advice": "Double chance : PEC Zwolle or draw",
-                "comparison": {
-                    "form": {
-                        "home": 60,
-                        "away": 40
-                    },
-                    "att": {
-                        "home": 60,
-                        "away": 40
-                    },
-                    "def": {
-                        "home": 81,
-                        "away": 19
-                    },
-                    "poisson": {
-                        "home": 29,
-                        "away": 71
-                    },
-                    "h2h": {
-                        "home": 50,
-                        "away": 50
-                    },
-                    "goals": {
-                        "home": 50,
-                        "away": 50
-                    }
-                }
-            },
-            {
-                "league": "Primeira Liga",
-                "date": "2026-12-13",
-                "time": "03:30",
-                "home": "GIL Vicente",
-                "away": "Sporting CP",
-                "stadium": "Estadio Cidade de Barcelos",
-                "round": "Pekan 14",
-                "statusCode": "NS",
-                "homeLogo": "https://media.api-sports.io/football/teams/762.png",
-                "awayLogo": "https://media.api-sports.io/football/teams/228.png",
+                "statusCode": "FT",
+                "minuteDisplay": "FT",
+                "homeScore": 0,
+                "awayScore": 0,
+                "homeLogo": "https://media.api-sports.io/football/teams/797.png",
+                "awayLogo": "https://media.api-sports.io/football/teams/536.png",
                 "prediction": "1 - 2",
                 "odds": {
                     "home": 10,
                     "draw": 45,
                     "away": 45
                 },
-                "advice": "Double chance : draw or Sporting CP",
+                "advice": "Winner : Sevilla",
                 "comparison": {
                     "form": {
-                        "home": 44,
-                        "away": 56
+                        "home": 11,
+                        "away": 89
                     },
                     "att": {
-                        "home": 46,
-                        "away": 54
-                    },
-                    "def": {
-                        "home": 60,
-                        "away": 40
-                    },
-                    "poisson": {
-                        "home": 50,
-                        "away": 50
-                    },
-                    "h2h": {
-                        "home": 15,
-                        "away": 85
-                    },
-                    "goals": {
-                        "home": 22,
-                        "away": 78
-                    }
-                }
-            },
-            {
-                "league": "MLS",
-                "date": "2026-12-13",
-                "time": "06:30",
-                "home": "New England Revolution",
-                "away": "Charlotte",
-                "stadium": "Boston Stadium",
-                "round": "Semi-finals",
-                "statusCode": "NS",
-                "homeLogo": "https://media.api-sports.io/football/teams/1609.png",
-                "awayLogo": "https://media.api-sports.io/football/teams/18310.png",
-                "prediction": "1 - 2",
-                "odds": {
-                    "home": 10,
-                    "draw": 45,
-                    "away": 45
-                },
-                "advice": "Double chance : draw or Charlotte",
-                "comparison": {
-                    "form": {
-                        "home": 41,
-                        "away": 59
-                    },
-                    "att": {
-                        "home": 30,
-                        "away": 70
-                    },
-                    "def": {
-                        "home": 60,
-                        "away": 40
-                    },
-                    "poisson": {
-                        "home": 60,
-                        "away": 40
-                    },
-                    "h2h": {
-                        "home": 40,
-                        "away": 60
-                    },
-                    "goals": {
-                        "home": 30,
-                        "away": 70
-                    }
-                }
-            },
-            {
-                "league": "MLS",
-                "date": "2026-12-13",
-                "time": "09:00",
-                "home": "Vancouver Whitecaps",
-                "away": "St. Louis City",
-                "stadium": "BC Place",
-                "round": "Semi-finals",
-                "statusCode": "NS",
-                "homeLogo": "https://media.api-sports.io/football/teams/1603.png",
-                "awayLogo": "https://media.api-sports.io/football/teams/20787.png",
-                "prediction": "2 - 1",
-                "odds": {
-                    "home": 45,
-                    "draw": 45,
-                    "away": 10
-                },
-                "advice": "Double chance : Vancouver Whitecaps or draw",
-                "comparison": {
-                    "form": {
-                        "home": 56,
-                        "away": 44
-                    },
-                    "att": {
-                        "home": 64,
-                        "away": 36
-                    },
-                    "def": {
-                        "home": 67,
-                        "away": 33
-                    },
-                    "poisson": {
-                        "home": 70,
-                        "away": 30
-                    },
-                    "h2h": {
-                        "home": 62,
-                        "away": 38
-                    },
-                    "goals": {
-                        "home": 57,
-                        "away": 43
-                    }
-                }
-            },
-            {
-                "league": "Liga 1 (Indonesia)",
-                "date": "2026-12-13",
-                "time": "15:30",
-                "home": "Java United",
-                "away": "PSM Makassar",
-                "stadium": "Gelora Kie Raha Stadium",
-                "round": "Pekan 14",
-                "statusCode": "NS",
-                "homeLogo": "https://media.api-sports.io/football/teams/22409.png",
-                "awayLogo": "https://media.api-sports.io/football/teams/2441.png",
-                "prediction": "2 - 1",
-                "odds": {
-                    "home": 45,
-                    "draw": 45,
-                    "away": 10
-                },
-                "advice": "Double chance : Java United or draw",
-                "comparison": {
-                    "form": {
-                        "home": 65,
-                        "away": 35
-                    },
-                    "att": {
-                        "home": 64,
-                        "away": 36
-                    },
-                    "def": {
-                        "home": 64,
-                        "away": 36
-                    },
-                    "poisson": {
-                        "home": 74,
-                        "away": 26
-                    },
-                    "h2h": {
-                        "home": 50,
-                        "away": 50
-                    },
-                    "goals": {
-                        "home": 50,
-                        "away": 50
-                    }
-                }
-            },
-            {
-                "league": "Super Lig",
-                "date": "2026-12-13",
-                "time": "17:30",
-                "home": "Kocaelispor",
-                "away": "Gençlerbirliği S.K.",
-                "stadium": "Yildiz Entegre Kocaeli Stadyumu",
-                "round": "Pekan 15",
-                "statusCode": "NS",
-                "homeLogo": "https://media.api-sports.io/football/teams/7411.png",
-                "awayLogo": "https://media.api-sports.io/football/teams/997.png",
-                "prediction": "1 - 1",
-                "odds": {
-                    "home": 35,
-                    "draw": 35,
-                    "away": 30
-                },
-                "advice": "Double chance : Kocaelispor or draw",
-                "comparison": {
-                    "form": {
-                        "home": 56,
-                        "away": 44
-                    },
-                    "att": {
-                        "home": 50,
-                        "away": 50
-                    },
-                    "def": {
-                        "home": 60,
-                        "away": 40
-                    },
-                    "poisson": {
-                        "home": 93,
-                        "away": 7
-                    },
-                    "h2h": {
-                        "home": 40,
-                        "away": 60
-                    },
-                    "goals": {
-                        "home": 38,
-                        "away": 63
-                    }
-                }
-            },
-            {
-                "league": "Eredivisie",
-                "date": "2026-12-13",
-                "time": "18:15",
-                "home": "PSV Eindhoven",
-                "away": "Telstar",
-                "stadium": "Philips Stadion",
-                "round": "Pekan 16",
-                "statusCode": "NS",
-                "homeLogo": "https://media.api-sports.io/football/teams/197.png",
-                "awayLogo": "https://media.api-sports.io/football/teams/427.png",
-                "prediction": "3 - 1",
-                "odds": {
-                    "home": 45,
-                    "draw": 45,
-                    "away": 10
-                },
-                "advice": "Combo Winner : PSV Eindhoven and +1.5 goals",
-                "comparison": {
-                    "form": {
-                        "home": 75,
-                        "away": 25
-                    },
-                    "att": {
-                        "home": 73,
-                        "away": 27
-                    },
-                    "def": {
-                        "home": 69,
-                        "away": 31
-                    },
-                    "poisson": {
-                        "home": 89,
-                        "away": 11
-                    },
-                    "h2h": {
-                        "home": 33,
-                        "away": 67
-                    },
-                    "goals": {
-                        "home": 33,
-                        "away": 67
-                    }
-                }
-            },
-            {
-                "league": "Serie A",
-                "date": "2026-12-13",
-                "time": "18:30",
-                "home": "Lazio",
-                "away": "AS Roma",
-                "stadium": "Stadio Olimpico",
-                "round": "Pekan 15",
-                "statusCode": "NS",
-                "homeLogo": "https://media.api-sports.io/football/teams/487.png",
-                "awayLogo": "https://media.api-sports.io/football/teams/497.png",
-                "prediction": "1 - 2",
-                "odds": {
-                    "home": 10,
-                    "draw": 45,
-                    "away": 45
-                },
-                "advice": "Double chance : draw or AS Roma",
-                "comparison": {
-                    "form": {
-                        "home": 48,
-                        "away": 52
-                    },
-                    "att": {
-                        "home": 37,
-                        "away": 63
+                        "home": 20,
+                        "away": 80
                     },
                     "def": {
                         "home": 44,
                         "away": 56
-                    },
-                    "poisson": {
-                        "home": 39,
-                        "away": 61
-                    },
-                    "h2h": {
-                        "home": 7,
-                        "away": 93
-                    },
-                    "goals": {
-                        "home": 13,
-                        "away": 88
-                    }
-                }
-            },
-            {
-                "league": "Liga 1 (Indonesia)",
-                "date": "2026-12-13",
-                "time": "19:00",
-                "home": "Pusamania Borneo",
-                "away": "Persebaya Surabaya",
-                "stadium": "Stadion Batakan",
-                "round": "Pekan 14",
-                "statusCode": "NS",
-                "homeLogo": "https://media.api-sports.io/football/teams/2442.png",
-                "awayLogo": "https://media.api-sports.io/football/teams/2446.png",
-                "prediction": "2 - 1",
-                "odds": {
-                    "home": 45,
-                    "draw": 45,
-                    "away": 10
-                },
-                "advice": "Double chance : Pusamania Borneo or draw",
-                "comparison": {
-                    "form": {
-                        "home": 89,
-                        "away": 11
-                    },
-                    "att": {
-                        "home": 80,
-                        "away": 20
-                    },
-                    "def": {
-                        "home": 60,
-                        "away": 40
-                    },
-                    "poisson": {
-                        "home": 54,
-                        "away": 46
-                    },
-                    "h2h": {
-                        "home": 62,
-                        "away": 38
-                    },
-                    "goals": {
-                        "home": 61,
-                        "away": 39
-                    }
-                }
-            },
-            {
-                "league": "Liga 1 (Indonesia)",
-                "date": "2026-12-13",
-                "time": "19:00",
-                "home": "Garudayaksa",
-                "away": "Dewa United",
-                "stadium": "Pakansari Stadium",
-                "round": "Pekan 14",
-                "statusCode": "NS",
-                "homeLogo": "https://media.api-sports.io/football/teams/26645.png",
-                "awayLogo": "https://media.api-sports.io/football/teams/17902.png",
-                "prediction": "1 - 2",
-                "odds": {
-                    "home": 34,
-                    "draw": 50,
-                    "away": 50
-                },
-                "advice": "Winner : Dewa United",
-                "comparison": {
-                    "form": {
-                        "home": 38,
-                        "away": 63
-                    },
-                    "att": {
-                        "home": 31,
-                        "away": 69
-                    },
-                    "def": {
-                        "home": 23,
-                        "away": 77
-                    },
-                    "poisson": {
-                        "home": 29,
-                        "away": 71
-                    },
-                    "h2h": {
-                        "home": 0,
-                        "away": 0
-                    },
-                    "goals": {
-                        "home": 0,
-                        "away": 0
-                    }
-                }
-            },
-            {
-                "league": "Scottish Premiership",
-                "date": "2026-12-13",
-                "time": "19:00",
-                "home": "ST Johnstone",
-                "away": "Rangers",
-                "stadium": "McDiarmid Park",
-                "round": "Pekan 18",
-                "statusCode": "NS",
-                "homeLogo": "https://media.api-sports.io/football/teams/258.png",
-                "awayLogo": "https://media.api-sports.io/football/teams/257.png",
-                "prediction": "2 - 3",
-                "odds": {
-                    "home": 10,
-                    "draw": 45,
-                    "away": 45
-                },
-                "advice": "Combo Double chance : draw or Rangers and +1.5 goals",
-                "comparison": {
-                    "form": {
-                        "home": 29,
-                        "away": 71
-                    },
-                    "att": {
-                        "home": 50,
-                        "away": 50
-                    },
-                    "def": {
-                        "home": 26,
-                        "away": 74
-                    },
-                    "poisson": {
-                        "home": 34,
-                        "away": 66
-                    },
-                    "h2h": {
-                        "home": 0,
-                        "away": 100
-                    },
-                    "goals": {
-                        "home": 8,
-                        "away": 92
-                    }
-                }
-            },
-            {
-                "league": "Jupiler Pro League",
-                "date": "2026-12-13",
-                "time": "19:30",
-                "home": "Anderlecht",
-                "away": "Charleroi",
-                "stadium": "Lotto Park",
-                "round": "Pekan 14",
-                "statusCode": "NS",
-                "homeLogo": "https://media.api-sports.io/football/teams/554.png",
-                "awayLogo": "https://media.api-sports.io/football/teams/736.png",
-                "prediction": "2 - 2",
-                "odds": {
-                    "home": 35,
-                    "draw": 35,
-                    "away": 30
-                },
-                "advice": "Double chance : Anderlecht or draw",
-                "comparison": {
-                    "form": {
-                        "home": 56,
-                        "away": 44
-                    },
-                    "att": {
-                        "home": 37,
-                        "away": 63
-                    },
-                    "def": {
-                        "home": 57,
-                        "away": 43
-                    },
-                    "poisson": {
-                        "home": 65,
-                        "away": 35
-                    },
-                    "h2h": {
-                        "home": 50,
-                        "away": 50
-                    },
-                    "goals": {
-                        "home": 56,
-                        "away": 44
-                    }
-                }
-            },
-            {
-                "league": "LaLiga",
-                "date": "2026-12-13",
-                "time": "20:00",
-                "home": "Atletico Madrid",
-                "away": "Valencia",
-                "stadium": "Riyadh Air Metropolitano",
-                "round": "Pekan 16",
-                "statusCode": "NS",
-                "homeLogo": "https://media.api-sports.io/football/teams/530.png",
-                "awayLogo": "https://media.api-sports.io/football/teams/532.png",
-                "prediction": "3 - 2",
-                "odds": {
-                    "home": 45,
-                    "draw": 45,
-                    "away": 10
-                },
-                "advice": "Double chance : Atletico Madrid or draw",
-                "comparison": {
-                    "form": {
-                        "home": 38,
-                        "away": 63
-                    },
-                    "att": {
-                        "home": 68,
-                        "away": 32
-                    },
-                    "def": {
-                        "home": 25,
-                        "away": 75
-                    },
-                    "poisson": {
-                        "home": 48,
-                        "away": 52
-                    },
-                    "h2h": {
-                        "home": 100,
-                        "away": 0
-                    },
-                    "goals": {
-                        "home": 92,
-                        "away": 8
-                    }
-                }
-            },
-            {
-                "league": "Super Lig",
-                "date": "2026-12-13",
-                "time": "20:00",
-                "home": "Göztepe",
-                "away": "Konyaspor",
-                "stadium": "Gürsel Aksel Stadium",
-                "round": "Pekan 15",
-                "statusCode": "NS",
-                "homeLogo": "https://media.api-sports.io/football/teams/994.png",
-                "awayLogo": "https://media.api-sports.io/football/teams/607.png",
-                "prediction": "2 - 1",
-                "odds": {
-                    "home": 35,
-                    "draw": 35,
-                    "away": 30
-                },
-                "advice": "Double chance : Göztepe or draw",
-                "comparison": {
-                    "form": {
-                        "home": 54,
-                        "away": 46
-                    },
-                    "att": {
-                        "home": 45,
-                        "away": 55
-                    },
-                    "def": {
-                        "home": 67,
-                        "away": 33
-                    },
-                    "poisson": {
-                        "home": 53,
-                        "away": 47
-                    },
-                    "h2h": {
-                        "home": 38,
-                        "away": 62
-                    },
-                    "goals": {
-                        "home": 50,
-                        "away": 50
-                    }
-                }
-            },
-            {
-                "league": "Super Lig",
-                "date": "2026-12-13",
-                "time": "20:00",
-                "home": "Rizespor",
-                "away": "Başakşehir",
-                "stadium": "Çaykur Didi Stadyumu",
-                "round": "Pekan 15",
-                "statusCode": "NS",
-                "homeLogo": "https://media.api-sports.io/football/teams/1007.png",
-                "awayLogo": "https://media.api-sports.io/football/teams/564.png",
-                "prediction": "2 - 3",
-                "odds": {
-                    "home": 10,
-                    "draw": 45,
-                    "away": 45
-                },
-                "advice": "Combo Double chance : draw or Başakşehir and +1.5 goals",
-                "comparison": {
-                    "form": {
-                        "home": 43,
-                        "away": 57
-                    },
-                    "att": {
-                        "home": 33,
-                        "away": 67
-                    },
-                    "def": {
-                        "home": 57,
-                        "away": 43
-                    },
-                    "poisson": {
-                        "home": 41,
-                        "away": 59
-                    },
-                    "h2h": {
-                        "home": 25,
-                        "away": 75
-                    },
-                    "goals": {
-                        "home": 30,
-                        "away": 70
-                    }
-                }
-            },
-            {
-                "league": "Eredivisie",
-                "date": "2026-12-13",
-                "time": "20:30",
-                "home": "Willem II",
-                "away": "ADO Den Haag",
-                "stadium": "Koning Willem II Stadion",
-                "round": "Pekan 16",
-                "statusCode": "NS",
-                "homeLogo": "https://media.api-sports.io/football/teams/195.png",
-                "awayLogo": "https://media.api-sports.io/football/teams/198.png",
-                "prediction": "2 - 2",
-                "odds": {
-                    "home": 35,
-                    "draw": 35,
-                    "away": 30
-                },
-                "advice": "Double chance : Willem II or draw",
-                "comparison": {
-                    "form": {
-                        "home": 63,
-                        "away": 38
-                    },
-                    "att": {
-                        "home": 33,
-                        "away": 67
-                    },
-                    "def": {
-                        "home": 52,
-                        "away": 48
-                    },
-                    "poisson": {
-                        "home": 54,
-                        "away": 46
-                    },
-                    "h2h": {
-                        "home": 50,
-                        "away": 50
-                    },
-                    "goals": {
-                        "home": 44,
-                        "away": 56
-                    }
-                }
-            },
-            {
-                "league": "Eredivisie",
-                "date": "2026-12-13",
-                "time": "20:30",
-                "home": "Groningen",
-                "away": "Feyenoord",
-                "stadium": "Hitachi Capital Mobility Stadion",
-                "round": "Pekan 16",
-                "statusCode": "NS",
-                "homeLogo": "https://media.api-sports.io/football/teams/202.png",
-                "awayLogo": "https://media.api-sports.io/football/teams/209.png",
-                "prediction": "2 - 3",
-                "odds": {
-                    "home": 10,
-                    "draw": 45,
-                    "away": 45
-                },
-                "advice": "Combo Double chance : draw or Feyenoord and +1.5 goals",
-                "comparison": {
-                    "form": {
-                        "home": 50,
-                        "away": 50
-                    },
-                    "att": {
-                        "home": 53,
-                        "away": 47
-                    },
-                    "def": {
-                        "home": 48,
-                        "away": 52
-                    },
-                    "poisson": {
-                        "home": 33,
-                        "away": 67
-                    },
-                    "h2h": {
-                        "home": 7,
-                        "away": 93
-                    },
-                    "goals": {
-                        "home": 29,
-                        "away": 71
-                    }
-                }
-            },
-            {
-                "league": "Premier League",
-                "date": "2026-12-13",
-                "time": "21:00",
-                "home": "Arsenal",
-                "away": "Bournemouth",
-                "stadium": "Emirates Stadium",
-                "round": "Pekan 15",
-                "statusCode": "NS",
-                "homeLogo": "https://media.api-sports.io/football/teams/42.png",
-                "awayLogo": "https://media.api-sports.io/football/teams/35.png",
-                "prediction": "1 - 2",
-                "odds": {
-                    "home": 10,
-                    "draw": 45,
-                    "away": 45
-                },
-                "advice": "Double chance : draw or Bournemouth",
-                "comparison": {
-                    "form": {
-                        "home": 41,
-                        "away": 59
-                    },
-                    "att": {
-                        "home": 54,
-                        "away": 46
-                    },
-                    "def": {
-                        "home": 40,
-                        "away": 60
-                    },
-                    "poisson": {
-                        "home": 70,
-                        "away": 30
-                    },
-                    "h2h": {
-                        "home": 29,
-                        "away": 71
-                    },
-                    "goals": {
-                        "home": 40,
-                        "away": 60
-                    }
-                }
-            },
-            {
-                "league": "Premier League",
-                "date": "2026-12-13",
-                "time": "21:00",
-                "home": "Brighton",
-                "away": "Everton",
-                "stadium": "American Express Stadium",
-                "round": "Pekan 15",
-                "statusCode": "NS",
-                "homeLogo": "https://media.api-sports.io/football/teams/51.png",
-                "awayLogo": "https://media.api-sports.io/football/teams/45.png",
-                "prediction": "1 - 1",
-                "odds": {
-                    "home": 35,
-                    "draw": 35,
-                    "away": 30
-                },
-                "advice": "Double chance : Brighton or draw",
-                "comparison": {
-                    "form": {
-                        "home": 50,
-                        "away": 50
-                    },
-                    "att": {
-                        "home": 22,
-                        "away": 78
-                    },
-                    "def": {
-                        "home": 77,
-                        "away": 23
-                    },
-                    "poisson": {
-                        "home": 93,
-                        "away": 7
-                    },
-                    "h2h": {
-                        "home": 38,
-                        "away": 62
-                    },
-                    "goals": {
-                        "home": 50,
-                        "away": 50
-                    }
-                }
-            },
-            {
-                "league": "Premier League",
-                "date": "2026-12-13",
-                "time": "21:00",
-                "home": "Sunderland",
-                "away": "Nottingham Forest",
-                "stadium": "Stadium of Light",
-                "round": "Pekan 15",
-                "statusCode": "NS",
-                "homeLogo": "https://media.api-sports.io/football/teams/746.png",
-                "awayLogo": "https://media.api-sports.io/football/teams/65.png",
-                "prediction": "1 - 2",
-                "odds": {
-                    "home": 10,
-                    "draw": 45,
-                    "away": 45
-                },
-                "advice": "Combo Double chance : draw or Nottingham Forest and -3.5 goals",
-                "comparison": {
-                    "form": {
-                        "home": 47,
-                        "away": 53
-                    },
-                    "att": {
-                        "home": 30,
-                        "away": 70
-                    },
-                    "def": {
-                        "home": 60,
-                        "away": 40
-                    },
-                    "poisson": {
-                        "home": 30,
-                        "away": 70
-                    },
-                    "h2h": {
-                        "home": 50,
-                        "away": 50
-                    },
-                    "goals": {
-                        "home": 30,
-                        "away": 70
-                    }
-                }
-            },
-            {
-                "league": "Serie A",
-                "date": "2026-12-13",
-                "time": "21:00",
-                "home": "Inter",
-                "away": "Torino",
-                "stadium": "San Siro/Giuseppe Meazza",
-                "round": "Pekan 15",
-                "statusCode": "NS",
-                "homeLogo": "https://media.api-sports.io/football/teams/505.png",
-                "awayLogo": "https://media.api-sports.io/football/teams/503.png",
-                "prediction": "3 - 2",
-                "odds": {
-                    "home": 45,
-                    "draw": 45,
-                    "away": 10
-                },
-                "advice": "Winner : Inter",
-                "comparison": {
-                    "form": {
-                        "home": 80,
-                        "away": 20
-                    },
-                    "att": {
-                        "home": 79,
-                        "away": 21
-                    },
-                    "def": {
-                        "home": 42,
-                        "away": 58
-                    },
-                    "poisson": {
-                        "home": 73,
-                        "away": 27
-                    },
-                    "h2h": {
-                        "home": 93,
-                        "away": 7
-                    },
-                    "goals": {
-                        "home": 74,
-                        "away": 26
-                    }
-                }
-            },
-            {
-                "league": "Ligue 1",
-                "date": "2026-12-13",
-                "time": "21:00",
-                "home": "Lorient",
-                "away": "Lille",
-                "stadium": "Stade du Moustoir",
-                "round": "Pekan 14",
-                "statusCode": "NS",
-                "homeLogo": "https://media.api-sports.io/football/teams/97.png",
-                "awayLogo": "https://media.api-sports.io/football/teams/79.png",
-                "prediction": "1 - 2",
-                "odds": {
-                    "home": 10,
-                    "draw": 45,
-                    "away": 45
-                },
-                "advice": "Combo Double chance : draw or Lille and -3.5 goals",
-                "comparison": {
-                    "form": {
-                        "home": 50,
-                        "away": 50
-                    },
-                    "att": {
-                        "home": 50,
-                        "away": 50
-                    },
-                    "def": {
-                        "home": 50,
-                        "away": 50
-                    },
-                    "poisson": {
-                        "home": 36,
-                        "away": 64
-                    },
-                    "h2h": {
-                        "home": 29,
-                        "away": 71
-                    },
-                    "goals": {
-                        "home": 32,
-                        "away": 68
-                    }
-                }
-            },
-            {
-                "league": "Bundesliga",
-                "date": "2026-12-13",
-                "time": "21:30",
-                "home": "FSV Mainz 05",
-                "away": "SC Freiburg",
-                "stadium": "MEWA Arena",
-                "round": "Pekan 13",
-                "statusCode": "NS",
-                "homeLogo": "https://media.api-sports.io/football/teams/164.png",
-                "awayLogo": "https://media.api-sports.io/football/teams/160.png",
-                "prediction": "1 - 2",
-                "odds": {
-                    "home": 10,
-                    "draw": 45,
-                    "away": 45
-                },
-                "advice": "Double chance : draw or SC Freiburg",
-                "comparison": {
-                    "form": {
-                        "home": 35,
-                        "away": 65
-                    },
-                    "att": {
-                        "home": 50,
-                        "away": 50
-                    },
-                    "def": {
-                        "home": 27,
-                        "away": 73
                     },
                     "poisson": {
                         "home": 24,
@@ -33543,552 +31030,126 @@ const siteData = {
                         "away": 75
                     },
                     "goals": {
-                        "home": 27,
-                        "away": 73
-                    }
-                }
-            },
-            {
-                "league": "Jupiler Pro League",
-                "date": "2026-12-13",
-                "time": "22:00",
-                "home": "Club Brugge KV",
-                "away": "KVC Westerlo",
-                "stadium": "Jan Breydel Stadium",
-                "round": "Pekan 14",
-                "statusCode": "NS",
-                "homeLogo": "https://media.api-sports.io/football/teams/569.png",
-                "awayLogo": "https://media.api-sports.io/football/teams/261.png",
-                "prediction": "3 - 2",
-                "odds": {
-                    "home": 50,
-                    "draw": 50,
-                    "away": 33
-                },
-                "advice": "Combo Winner : Club Brugge KV and +1.5 goals",
-                "comparison": {
-                    "form": {
-                        "home": 91,
-                        "away": 9
-                    },
-                    "att": {
-                        "home": 70,
-                        "away": 30
-                    },
-                    "def": {
-                        "home": 64,
-                        "away": 36
-                    },
-                    "poisson": {
-                        "home": 78,
-                        "away": 22
-                    },
-                    "h2h": {
-                        "home": 93,
-                        "away": 7
-                    },
-                    "goals": {
-                        "home": 62,
-                        "away": 38
-                    }
-                }
-            },
-            {
-                "league": "Scottish Premiership",
-                "date": "2026-12-13",
-                "time": "22:00",
-                "home": "Celtic",
-                "away": "Hibernian",
-                "stadium": "Celtic Park",
-                "round": "Pekan 18",
-                "statusCode": "NS",
-                "homeLogo": "https://media.api-sports.io/football/teams/247.png",
-                "awayLogo": "https://media.api-sports.io/football/teams/249.png",
-                "prediction": "3 - 1",
-                "odds": {
-                    "home": 45,
-                    "draw": 45,
-                    "away": 10
-                },
-                "advice": "Winner : Celtic",
-                "comparison": {
-                    "form": {
-                        "home": 67,
-                        "away": 33
-                    },
-                    "att": {
-                        "home": 74,
-                        "away": 26
-                    },
-                    "def": {
-                        "home": 65,
-                        "away": 35
-                    },
-                    "poisson": {
-                        "home": 75,
-                        "away": 25
-                    },
-                    "h2h": {
-                        "home": 71,
-                        "away": 29
-                    },
-                    "goals": {
-                        "home": 58,
-                        "away": 42
-                    }
-                }
-            },
-            {
-                "league": "Scottish Premiership",
-                "date": "2026-12-13",
-                "time": "22:00",
-                "home": "Heart Of Midlothian",
-                "away": "Motherwell",
-                "stadium": "Tynecastle Park",
-                "round": "Pekan 18",
-                "statusCode": "NS",
-                "homeLogo": "https://media.api-sports.io/football/teams/254.png",
-                "awayLogo": "https://media.api-sports.io/football/teams/256.png",
-                "prediction": "3 - 1",
-                "odds": {
-                    "home": 45,
-                    "draw": 45,
-                    "away": 10
-                },
-                "advice": "Combo Winner : Heart Of Midlothian and +1.5 goals",
-                "comparison": {
-                    "form": {
-                        "home": 71,
-                        "away": 29
-                    },
-                    "att": {
-                        "home": 79,
-                        "away": 21
-                    },
-                    "def": {
-                        "home": 42,
-                        "away": 58
-                    },
-                    "poisson": {
-                        "home": 72,
-                        "away": 28
-                    },
-                    "h2h": {
-                        "home": 75,
-                        "away": 25
-                    },
-                    "goals": {
-                        "home": 64,
-                        "away": 36
-                    }
-                }
-            },
-            {
-                "league": "LaLiga",
-                "date": "2026-12-13",
-                "time": "22:15",
-                "home": "Deportivo La Coruna",
-                "away": "Athletic Club",
-                "stadium": "Estadio de Riazor",
-                "round": "Pekan 16",
-                "statusCode": "NS",
-                "homeLogo": "https://media.api-sports.io/football/teams/544.png",
-                "awayLogo": "https://media.api-sports.io/football/teams/531.png",
-                "prediction": "1 - 2",
-                "odds": {
-                    "home": 10,
-                    "draw": 45,
-                    "away": 45
-                },
-                "advice": "Double chance : draw or Athletic Club",
-                "comparison": {
-                    "form": {
-                        "home": 47,
-                        "away": 53
-                    },
-                    "att": {
-                        "home": 35,
-                        "away": 65
-                    },
-                    "def": {
-                        "home": 38,
-                        "away": 63
-                    },
-                    "poisson": {
                         "home": 33,
                         "away": 67
-                    },
-                    "h2h": {
-                        "home": 29,
-                        "away": 71
-                    },
-                    "goals": {
-                        "home": 39,
-                        "away": 61
                     }
-                }
+                },
+                "cards": [
+                    {
+                        "minute": "42",
+                        "player": "Gabriel Suazo",
+                        "team": "away",
+                        "type": "yellow"
+                    },
+                    {
+                        "minute": "54",
+                        "player": "Marc Aguado",
+                        "team": "home",
+                        "type": "yellow"
+                    },
+                    {
+                        "minute": "65",
+                        "player": "Federico Redondo Solari",
+                        "team": "home",
+                        "type": "yellow"
+                    }
+                ]
             },
             {
                 "league": "Primeira Liga",
-                "date": "2026-12-13",
-                "time": "22:30",
-                "home": "Moreirense",
-                "away": "Famalicao",
-                "stadium": "Parque Joaquim Almeida Freitas",
+                "date": "2026-12-12",
+                "time": "03:15",
+                "home": "Academico Viseu",
+                "away": "Arouca",
+                "stadium": "Estadio do Fontelo",
                 "round": "Pekan 14",
-                "statusCode": "NS",
-                "homeLogo": "https://media.api-sports.io/football/teams/215.png",
-                "awayLogo": "https://media.api-sports.io/football/teams/242.png",
-                "prediction": "2 - 3",
-                "odds": {
-                    "home": 10,
-                    "draw": 45,
-                    "away": 45
-                },
-                "advice": "Double chance : draw or Famalicao",
-                "comparison": {
-                    "form": {
-                        "home": 40,
-                        "away": 60
-                    },
-                    "att": {
-                        "home": 47,
-                        "away": 53
-                    },
-                    "def": {
-                        "home": 47,
-                        "away": 53
-                    },
-                    "poisson": {
-                        "home": 39,
-                        "away": 61
-                    },
-                    "h2h": {
-                        "home": 25,
-                        "away": 75
-                    },
-                    "goals": {
-                        "home": 33,
-                        "away": 67
-                    }
-                }
-            },
-            {
-                "league": "Primeira Liga",
-                "date": "2026-12-13",
-                "time": "22:30",
-                "home": "Casa Pia",
-                "away": "Nacional",
-                "stadium": "Estadio Municipal de Rio Maior",
-                "round": "Pekan 14",
-                "statusCode": "NS",
-                "homeLogo": "https://media.api-sports.io/football/teams/4716.png",
-                "awayLogo": "https://media.api-sports.io/football/teams/225.png",
+                "statusCode": "FT",
+                "minuteDisplay": "FT",
+                "homeScore": 1,
+                "awayScore": 1,
+                "homeLogo": "https://media.api-sports.io/football/teams/238.png",
+                "awayLogo": "https://media.api-sports.io/football/teams/240.png",
                 "prediction": "1 - 2",
                 "odds": {
                     "home": 10,
                     "draw": 45,
                     "away": 45
                 },
-                "advice": "Double chance : draw or Nacional",
-                "comparison": {
-                    "form": {
-                        "home": 40,
-                        "away": 60
-                    },
-                    "att": {
-                        "home": 60,
-                        "away": 40
-                    },
-                    "def": {
-                        "home": 50,
-                        "away": 50
-                    },
-                    "poisson": {
-                        "home": 17,
-                        "away": 83
-                    },
-                    "h2h": {
-                        "home": 38,
-                        "away": 62
-                    },
-                    "goals": {
-                        "home": 29,
-                        "away": 71
-                    }
-                }
-            },
-            {
-                "league": "Eredivisie",
-                "date": "2026-12-13",
-                "time": "22:45",
-                "home": "AZ Alkmaar",
-                "away": "NEC Nijmegen",
-                "stadium": "AFAS Stadion（Alkmaar）",
-                "round": "Pekan 16",
-                "statusCode": "NS",
-                "homeLogo": "https://media.api-sports.io/football/teams/201.png",
-                "awayLogo": "https://media.api-sports.io/football/teams/413.png",
-                "prediction": "3 - 2",
-                "odds": {
-                    "home": 45,
-                    "draw": 45,
-                    "away": 10
-                },
-                "advice": "Double chance : AZ Alkmaar or draw",
-                "comparison": {
-                    "form": {
-                        "home": 54,
-                        "away": 46
-                    },
-                    "att": {
-                        "home": 61,
-                        "away": 39
-                    },
-                    "def": {
-                        "home": 50,
-                        "away": 50
-                    },
-                    "poisson": {
-                        "home": 50,
-                        "away": 50
-                    },
-                    "h2h": {
-                        "home": 50,
-                        "away": 50
-                    },
-                    "goals": {
-                        "home": 55,
-                        "away": 45
-                    }
-                }
-            },
-            {
-                "league": "Eredivisie",
-                "date": "2026-12-13",
-                "time": "23:00",
-                "home": "Twente",
-                "away": "Sparta Rotterdam",
-                "stadium": "De Grolsch Veste",
-                "round": "Pekan 16",
-                "statusCode": "NS",
-                "homeLogo": "https://media.api-sports.io/football/teams/415.png",
-                "awayLogo": "https://media.api-sports.io/football/teams/426.png",
-                "prediction": "3 - 1",
-                "odds": {
-                    "home": 50,
-                    "draw": 50,
-                    "away": 33
-                },
-                "advice": "Combo Double chance : Twente or draw and +1.5 goals",
-                "comparison": {
-                    "form": {
-                        "home": 71,
-                        "away": 29
-                    },
-                    "att": {
-                        "home": 70,
-                        "away": 30
-                    },
-                    "def": {
-                        "home": 71,
-                        "away": 29
-                    },
-                    "poisson": {
-                        "home": 70,
-                        "away": 30
-                    },
-                    "h2h": {
-                        "home": 93,
-                        "away": 7
-                    },
-                    "goals": {
-                        "home": 82,
-                        "away": 18
-                    }
-                }
-            },
-            {
-                "league": "Super Lig",
-                "date": "2026-12-13",
-                "time": "23:00",
-                "home": "Fenerbahçe",
-                "away": "Trabzonspor",
-                "stadium": "Chobani Stadium",
-                "round": "Pekan 15",
-                "statusCode": "NS",
-                "homeLogo": "https://media.api-sports.io/football/teams/611.png",
-                "awayLogo": "https://media.api-sports.io/football/teams/998.png",
-                "prediction": "1 - 2",
-                "odds": {
-                    "home": 45,
-                    "draw": 45,
-                    "away": 10
-                },
-                "advice": "Double chance : Fenerbahçe or draw",
-                "comparison": {
-                    "form": {
-                        "home": 35,
-                        "away": 65
-                    },
-                    "att": {
-                        "home": 59,
-                        "away": 41
-                    },
-                    "def": {
-                        "home": 0,
-                        "away": 100
-                    },
-                    "poisson": {
-                        "home": 61,
-                        "away": 39
-                    },
-                    "h2h": {
-                        "home": 100,
-                        "away": 0
-                    },
-                    "goals": {
-                        "home": 67,
-                        "away": 33
-                    }
-                }
-            },
-            {
-                "league": "Ligue 1",
-                "date": "2026-12-13",
-                "time": "23:15",
-                "home": "Rennes",
-                "away": "Monaco",
-                "stadium": "Roazhon Park",
-                "round": "Pekan 14",
-                "statusCode": "NS",
-                "homeLogo": "https://media.api-sports.io/football/teams/94.png",
-                "awayLogo": "https://media.api-sports.io/football/teams/91.png",
-                "prediction": "2 - 3",
-                "odds": {
-                    "home": 10,
-                    "draw": 45,
-                    "away": 45
-                },
-                "advice": "Double chance : draw or Monaco",
-                "comparison": {
-                    "form": {
-                        "home": 33,
-                        "away": 67
-                    },
-                    "att": {
-                        "home": 56,
-                        "away": 44
-                    },
-                    "def": {
-                        "home": 33,
-                        "away": 67
-                    },
-                    "poisson": {
-                        "home": 58,
-                        "away": 42
-                    },
-                    "h2h": {
-                        "home": 20,
-                        "away": 80
-                    },
-                    "goals": {
-                        "home": 39,
-                        "away": 61
-                    }
-                }
-            },
-            {
-                "league": "Premier League",
-                "date": "2026-12-13",
-                "time": "23:30",
-                "home": "Coventry",
-                "away": "Aston Villa",
-                "stadium": "Coventry Building Society Arena",
-                "round": "Pekan 15",
-                "statusCode": "NS",
-                "homeLogo": "https://media.api-sports.io/football/teams/1346.png",
-                "awayLogo": "https://media.api-sports.io/football/teams/66.png",
-                "prediction": "2 - 3",
-                "odds": {
-                    "home": 10,
-                    "draw": 45,
-                    "away": 45
-                },
-                "advice": "Combo Double chance : draw or Aston Villa and +1.5 goals",
+                "advice": "Double chance : draw or Arouca",
                 "comparison": {
                     "form": {
                         "home": 46,
                         "away": 54
                     },
                     "att": {
-                        "home": 39,
-                        "away": 61
+                        "home": 60,
+                        "away": 40
                     },
                     "def": {
-                        "home": 48,
-                        "away": 52
-                    },
-                    "poisson": {
-                        "home": 50,
-                        "away": 50
-                    },
-                    "h2h": {
-                        "home": 0,
-                        "away": 100
-                    },
-                    "goals": {
-                        "home": 25,
-                        "away": 75
-                    }
-                }
-            },
-            {
-                "league": "Bundesliga",
-                "date": "2026-12-13",
-                "time": "23:30",
-                "home": "1899 Hoffenheim",
-                "away": "Bayern München",
-                "stadium": "Prezero Arena",
-                "round": "Pekan 13",
-                "statusCode": "NS",
-                "homeLogo": "https://media.api-sports.io/football/teams/167.png",
-                "awayLogo": "https://media.api-sports.io/football/teams/157.png",
-                "prediction": "1 - 2",
-                "odds": {
-                    "home": 34,
-                    "draw": 50,
-                    "away": 50
-                },
-                "advice": "Double chance : draw or Bayern München",
-                "comparison": {
-                    "form": {
-                        "home": 31,
-                        "away": 69
-                    },
-                    "att": {
                         "home": 33,
                         "away": 67
                     },
-                    "def": {
-                        "home": 31,
-                        "away": 69
-                    },
                     "poisson": {
-                        "home": 25,
-                        "away": 75
+                        "home": 51,
+                        "away": 49
                     },
                     "h2h": {
-                        "home": 20,
-                        "away": 80
+                        "home": 29,
+                        "away": 71
                     },
                     "goals": {
-                        "home": 23,
-                        "away": 77
+                        "home": 25,
+                        "away": 75
                     }
-                }
+                },
+                "goals": [
+                    {
+                        "minute": "20",
+                        "player": "Iván Barbero",
+                        "team": "away"
+                    },
+                    {
+                        "minute": "81",
+                        "player": "João Guilherme",
+                        "team": "home"
+                    }
+                ],
+                "cards": [
+                    {
+                        "minute": "17",
+                        "player": "Luis Silva",
+                        "team": "home",
+                        "type": "yellow"
+                    },
+                    {
+                        "minute": "20",
+                        "player": "Bruno Miguel Nogueira Pinheiro",
+                        "team": "home",
+                        "type": "yellow"
+                    },
+                    {
+                        "minute": "21",
+                        "player": "Tiago Esgaio",
+                        "team": "away",
+                        "type": "yellow"
+                    },
+                    {
+                        "minute": "33",
+                        "player": "Gustavo Costa",
+                        "team": "home",
+                        "type": "yellow"
+                    },
+                    {
+                        "minute": "57",
+                        "player": "João Guilherme",
+                        "team": "home",
+                        "type": "yellow"
+                    }
+                ]
             }
-        ],
+        ]
+    },
+    "upcoming": {
         "2026-12-14": [
             {
                 "league": "Serie A",
@@ -34212,8 +31273,8 @@ const siteData = {
                         "away": 73
                     },
                     "poisson": {
-                        "home": 9,
-                        "away": 91
+                        "home": 10,
+                        "away": 90
                     },
                     "h2h": {
                         "home": 29,
@@ -34451,51 +31512,6 @@ const siteData = {
                 }
             },
             {
-                "league": "Serie A",
-                "date": "2026-12-14",
-                "time": "02:45",
-                "home": "Napoli",
-                "away": "AC Milan",
-                "stadium": "Maradona Stadium",
-                "round": "Pekan 15",
-                "statusCode": "NS",
-                "homeLogo": "https://media.api-sports.io/football/teams/492.png",
-                "awayLogo": "https://media.api-sports.io/football/teams/489.png",
-                "prediction": "1 - 2",
-                "odds": {
-                    "home": 10,
-                    "draw": 45,
-                    "away": 45
-                },
-                "advice": "Double chance : draw or AC Milan",
-                "comparison": {
-                    "form": {
-                        "home": 25,
-                        "away": 75
-                    },
-                    "att": {
-                        "home": 14,
-                        "away": 86
-                    },
-                    "def": {
-                        "home": 43,
-                        "away": 57
-                    },
-                    "poisson": {
-                        "home": 39,
-                        "away": 61
-                    },
-                    "h2h": {
-                        "home": 80,
-                        "away": 20
-                    },
-                    "goals": {
-                        "home": 73,
-                        "away": 27
-                    }
-                }
-            },
-            {
                 "league": "Ligue 1",
                 "date": "2026-12-14",
                 "time": "02:45",
@@ -34537,6 +31553,51 @@ const siteData = {
                     "goals": {
                         "home": 47,
                         "away": 53
+                    }
+                }
+            },
+            {
+                "league": "Serie A",
+                "date": "2026-12-14",
+                "time": "02:45",
+                "home": "Napoli",
+                "away": "AC Milan",
+                "stadium": "Maradona Stadium",
+                "round": "Pekan 15",
+                "statusCode": "NS",
+                "homeLogo": "https://media.api-sports.io/football/teams/492.png",
+                "awayLogo": "https://media.api-sports.io/football/teams/489.png",
+                "prediction": "1 - 2",
+                "odds": {
+                    "home": 10,
+                    "draw": 45,
+                    "away": 45
+                },
+                "advice": "Double chance : draw or AC Milan",
+                "comparison": {
+                    "form": {
+                        "home": 25,
+                        "away": 75
+                    },
+                    "att": {
+                        "home": 14,
+                        "away": 86
+                    },
+                    "def": {
+                        "home": 43,
+                        "away": 57
+                    },
+                    "poisson": {
+                        "home": 39,
+                        "away": 61
+                    },
+                    "h2h": {
+                        "home": 80,
+                        "away": 20
+                    },
+                    "goals": {
+                        "home": 73,
+                        "away": 27
                     }
                 }
             },
@@ -34855,20 +31916,341 @@ const siteData = {
                     }
                 }
             }
+        ],
+        "2026-12-15": [
+            {
+                "league": "Super Lig",
+                "date": "2026-12-15",
+                "time": "00:00",
+                "home": "Gaziantep FK",
+                "away": "Beşiktaş",
+                "stadium": "Gaziantep Stadium",
+                "round": "Pekan 15",
+                "statusCode": "NS",
+                "homeLogo": "https://media.api-sports.io/football/teams/3573.png",
+                "awayLogo": "https://media.api-sports.io/football/teams/549.png",
+                "prediction": "1 - 3",
+                "odds": {
+                    "home": 10,
+                    "draw": 45,
+                    "away": 45
+                },
+                "advice": "Winner : Beşiktaş",
+                "comparison": {
+                    "form": {
+                        "home": 0,
+                        "away": 100
+                    },
+                    "att": {
+                        "home": 6,
+                        "away": 94
+                    },
+                    "def": {
+                        "home": 44,
+                        "away": 56
+                    },
+                    "poisson": {
+                        "home": 21,
+                        "away": 79
+                    },
+                    "h2h": {
+                        "home": 62,
+                        "away": 38
+                    },
+                    "goals": {
+                        "home": 54,
+                        "away": 46
+                    }
+                }
+            },
+            {
+                "league": "Serie A",
+                "date": "2026-12-15",
+                "time": "00:30",
+                "home": "Atalanta",
+                "away": "Genoa",
+                "stadium": "New Balance Arena",
+                "round": "Pekan 15",
+                "statusCode": "NS",
+                "homeLogo": "https://media.api-sports.io/football/teams/499.png",
+                "awayLogo": "https://media.api-sports.io/football/teams/495.png",
+                "prediction": "3 - 2",
+                "odds": {
+                    "home": 45,
+                    "draw": 45,
+                    "away": 10
+                },
+                "advice": "Double chance : Atalanta or draw",
+                "comparison": {
+                    "form": {
+                        "home": 53,
+                        "away": 47
+                    },
+                    "att": {
+                        "home": 56,
+                        "away": 44
+                    },
+                    "def": {
+                        "home": 47,
+                        "away": 53
+                    },
+                    "poisson": {
+                        "home": 62,
+                        "away": 38
+                    },
+                    "h2h": {
+                        "home": 93,
+                        "away": 7
+                    },
+                    "goals": {
+                        "home": 81,
+                        "away": 19
+                    }
+                }
+            },
+            {
+                "league": "Serie A",
+                "date": "2026-12-15",
+                "time": "02:45",
+                "home": "Juventus",
+                "away": "Monza",
+                "stadium": "Allianz Stadium",
+                "round": "Pekan 15",
+                "statusCode": "NS",
+                "homeLogo": "https://media.api-sports.io/football/teams/496.png",
+                "awayLogo": "https://media.api-sports.io/football/teams/1579.png",
+                "prediction": "2 - 1",
+                "odds": {
+                    "home": 45,
+                    "draw": 45,
+                    "away": 10
+                },
+                "advice": "Winner : Juventus",
+                "comparison": {
+                    "form": {
+                        "home": 63,
+                        "away": 38
+                    },
+                    "att": {
+                        "home": 67,
+                        "away": 33
+                    },
+                    "def": {
+                        "home": 58,
+                        "away": 42
+                    },
+                    "poisson": {
+                        "home": 89,
+                        "away": 11
+                    },
+                    "h2h": {
+                        "home": 80,
+                        "away": 20
+                    },
+                    "goals": {
+                        "home": 67,
+                        "away": 33
+                    }
+                }
+            },
+            {
+                "league": "Premier League",
+                "date": "2026-12-15",
+                "time": "03:00",
+                "home": "Hull City",
+                "away": "Tottenham",
+                "stadium": "MKM Stadium",
+                "round": "Pekan 15",
+                "statusCode": "NS",
+                "homeLogo": "https://media.api-sports.io/football/teams/64.png",
+                "awayLogo": "https://media.api-sports.io/football/teams/47.png",
+                "prediction": "1 - 2",
+                "odds": {
+                    "home": 10,
+                    "draw": 45,
+                    "away": 45
+                },
+                "advice": "Combo Double chance : draw or Tottenham and -3.5 goals",
+                "comparison": {
+                    "form": {
+                        "home": 56,
+                        "away": 44
+                    },
+                    "att": {
+                        "home": 57,
+                        "away": 43
+                    },
+                    "def": {
+                        "home": 43,
+                        "away": 57
+                    },
+                    "poisson": {
+                        "home": 56,
+                        "away": 44
+                    },
+                    "h2h": {
+                        "home": 7,
+                        "away": 93
+                    },
+                    "goals": {
+                        "home": 17,
+                        "away": 83
+                    }
+                }
+            },
+            {
+                "league": "LaLiga",
+                "date": "2026-12-15",
+                "time": "03:00",
+                "home": "Espanyol",
+                "away": "Celta Vigo",
+                "stadium": "RCDE Stadium",
+                "round": "Pekan 16",
+                "statusCode": "NS",
+                "homeLogo": "https://media.api-sports.io/football/teams/540.png",
+                "awayLogo": "https://media.api-sports.io/football/teams/538.png",
+                "prediction": "2 - 1",
+                "odds": {
+                    "home": 45,
+                    "draw": 45,
+                    "away": 10
+                },
+                "advice": "Combo Double chance : Espanyol or draw and -3.5 goals",
+                "comparison": {
+                    "form": {
+                        "home": 90,
+                        "away": 10
+                    },
+                    "att": {
+                        "home": 57,
+                        "away": 43
+                    },
+                    "def": {
+                        "home": 85,
+                        "away": 15
+                    },
+                    "poisson": {
+                        "home": 72,
+                        "away": 28
+                    },
+                    "h2h": {
+                        "home": 71,
+                        "away": 29
+                    },
+                    "goals": {
+                        "home": 60,
+                        "away": 40
+                    }
+                }
+            },
+            {
+                "league": "Primeira Liga",
+                "date": "2026-12-15",
+                "time": "03:15",
+                "home": "Benfica",
+                "away": "SC Braga",
+                "stadium": "Estádio da Luz",
+                "round": "Pekan 14",
+                "statusCode": "NS",
+                "homeLogo": "https://media.api-sports.io/football/teams/211.png",
+                "awayLogo": "https://media.api-sports.io/football/teams/217.png",
+                "prediction": "2 - 1",
+                "odds": {
+                    "home": 45,
+                    "draw": 45,
+                    "away": 10
+                },
+                "advice": "Double chance : Benfica or draw",
+                "comparison": {
+                    "form": {
+                        "home": 60,
+                        "away": 40
+                    },
+                    "att": {
+                        "home": 64,
+                        "away": 36
+                    },
+                    "def": {
+                        "home": 57,
+                        "away": 43
+                    },
+                    "poisson": {
+                        "home": 78,
+                        "away": 22
+                    },
+                    "h2h": {
+                        "home": 50,
+                        "away": 50
+                    },
+                    "goals": {
+                        "home": 47,
+                        "away": 53
+                    }
+                }
+            }
         ]
     },
     "predictionStats": {
-        "thisMonth": 165,
-        "correctScore": 170,
-        "correctWinner": 913,
+        "thisMonth": 172,
+        "correctScore": 171,
+        "correctWinner": 915,
         "winnerAccuracy": 44,
         "ouAccuracy": 56,
         "month": "2026-12",
-        "totalEvaluated": 2052,
-        "ouEvaluated": 2052,
-        "ouCorrect": 1150
+        "totalEvaluated": 2059,
+        "ouEvaluated": 2059,
+        "ouCorrect": 1153
     },
     "recentPredictions": [
+        {
+            "key": "Academico Viseu|Arouca|03:15",
+            "match": "Academico Viseu vs Arouca",
+            "predicted": "1 - 2",
+            "result": "1 - 1",
+            "correct": false
+        },
+        {
+            "key": "Elche|Sevilla|03:00",
+            "match": "Elche vs Sevilla",
+            "predicted": "1 - 2",
+            "result": "0 - 0",
+            "correct": false
+        },
+        {
+            "key": "Genk|OH Leuven|02:45",
+            "match": "Genk vs OH Leuven",
+            "predicted": "2 - 1",
+            "result": "0 - 2",
+            "correct": false
+        },
+        {
+            "key": "Auxerre|Toulouse|02:45",
+            "match": "Auxerre vs Toulouse",
+            "predicted": "1 - 2",
+            "result": "1 - 1",
+            "correct": false
+        },
+        {
+            "key": "Udinese|Frosinone|02:45",
+            "match": "Udinese vs Frosinone",
+            "predicted": "2 - 3",
+            "result": "2 - 3",
+            "correct": true
+        },
+        {
+            "key": "Hamburger SV|FC Schalke 04|02:30",
+            "match": "Hamburger SV vs FC Schalke 04",
+            "predicted": "2 - 1",
+            "result": "1 - 3",
+            "correct": false
+        },
+        {
+            "key": "Çorum FK|Amed|00:00",
+            "match": "Çorum FK vs Amed",
+            "predicted": "1 - 3",
+            "result": "0 - 4",
+            "correct": true
+        },
         {
             "key": "Cruz Azul|Guadalajara Chivas|09:00",
             "match": "Cruz Azul vs Guadalajara Chivas",
@@ -34957,55 +32339,6 @@ const siteData = {
             "key": "FC Thun|Gent|03:00",
             "match": "FC Thun vs Gent",
             "predicted": "1 - 2",
-            "result": "2 - 3",
-            "correct": true
-        },
-        {
-            "key": "St. Truiden|Ajax|03:00",
-            "match": "St. Truiden vs Ajax",
-            "predicted": "1 - 2",
-            "result": "2 - 0",
-            "correct": false
-        },
-        {
-            "key": "HNK Hajduk Split|FC Nordsjaelland|03:00",
-            "match": "HNK Hajduk Split vs FC Nordsjaelland",
-            "predicted": "2 - 2",
-            "result": "0 - 4",
-            "correct": false
-        },
-        {
-            "key": "Aarhus|Twente|03:00",
-            "match": "Aarhus vs Twente",
-            "predicted": "1 - 2",
-            "result": "1 - 0",
-            "correct": false
-        },
-        {
-            "key": "Heart Of Midlothian|Borac Banja Luka|03:00",
-            "match": "Heart Of Midlothian vs Borac Banja Luka",
-            "predicted": "2 - 3",
-            "result": "1 - 0",
-            "correct": false
-        },
-        {
-            "key": "Brighton|Monaco|03:00",
-            "match": "Brighton vs Monaco",
-            "predicted": "2 - 1",
-            "result": "2 - 2",
-            "correct": false
-        },
-        {
-            "key": "Celje|Olympiakos Piraeus|00:45",
-            "match": "Celje vs Olympiakos Piraeus",
-            "predicted": "1 - 2",
-            "result": "1 - 1",
-            "correct": false
-        },
-        {
-            "key": "Ararat-Armenia|NEC Nijmegen|00:45",
-            "match": "Ararat-Armenia vs NEC Nijmegen",
-            "predicted": "1 - 3",
             "result": "2 - 3",
             "correct": true
         }
