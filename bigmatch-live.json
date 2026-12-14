@@ -1,304 +1,304 @@
 {
-  "fixtureId": 1557515,
-  "home": "Manchester City",
-  "away": "Chelsea",
+  "fixtureId": 1557510,
+  "home": "Crystal Palace",
+  "away": "Manchester United",
   "statusCode": "FT",
-  "updatedAt": "13/12/2026 21:21 WIB",
+  "updatedAt": "14/12/2026 12:12 WIB",
   "statistics": {
     "home": {
-      "possession": 68,
-      "shotsTotal": 15,
-      "shotsOnTarget": 6,
-      "corners": 13,
-      "fouls": 14,
-      "offsides": 2,
+      "possession": 36,
+      "shotsTotal": 9,
+      "shotsOnTarget": 4,
+      "corners": 0,
+      "fouls": 10,
+      "offsides": 3,
       "yellowCards": 2,
       "redCards": 0,
-      "shotsInsidebox": 13,
+      "shotsInsidebox": 7,
       "shotsOutsidebox": 2,
-      "passesTotal": 686,
-      "passesAccurate": 609,
+      "passesTotal": 369,
+      "passesAccurate": 292,
       "passesPct": null
     },
     "away": {
-      "possession": 32,
-      "shotsTotal": 7,
-      "shotsOnTarget": 3,
-      "corners": 5,
-      "fouls": 9,
-      "offsides": 0,
-      "yellowCards": 4,
+      "possession": 64,
+      "shotsTotal": 25,
+      "shotsOnTarget": 8,
+      "corners": 10,
+      "fouls": 11,
+      "offsides": 1,
+      "yellowCards": 1,
       "redCards": 0,
-      "shotsInsidebox": 4,
-      "shotsOutsidebox": 3,
-      "passesTotal": 328,
-      "passesAccurate": 256,
+      "shotsInsidebox": 19,
+      "shotsOutsidebox": 6,
+      "passesTotal": 646,
+      "passesAccurate": 562,
       "passesPct": null
     }
   },
   "lineups": {
     "home": {
-      "formation": "4-2-3-1",
-      "coach": "E. Maresca",
+      "formation": "3-4-2-1",
+      "coach": "T. Frank",
       "startXI": [
         {
           "number": 1,
-          "name": "G. Donnarumma",
+          "name": "D. Henderson",
           "position": "Kiper",
-          "rating": "5.8"
+          "rating": "7.7"
         },
         {
-          "number": 45,
-          "name": "A. Khusanov",
+          "number": 26,
+          "name": "C. Richards",
           "position": "Bek",
-          "rating": "6.2"
+          "rating": "6.8"
         },
         {
-          "number": 3,
-          "name": "Rúben Dias",
+          "number": 5,
+          "name": "A. Disasi",
           "position": "Bek",
-          "rating": "6.1"
+          "rating": "6.8"
         },
         {
           "number": 6,
-          "name": "M. Guéhi",
+          "name": "J. Canvot",
           "position": "Bek",
-          "rating": "6.3"
+          "rating": "6.5"
         },
         {
-          "number": 24,
-          "name": "J. Gvardiol",
-          "position": "Bek",
-          "rating": "5.8"
+          "number": 30,
+          "name": "Óscar Mingueza",
+          "position": "Gelandang",
+          "rating": "6.2"
         },
         {
-          "number": 32,
-          "name": "A. Bouaddi",
+          "number": 20,
+          "name": "A. Wharton",
+          "position": "Gelandang",
+          "rating": "6.4"
+        },
+        {
+          "number": 18,
+          "name": "D. Kamada",
           "position": "Gelandang",
           "rating": "6.6"
         },
         {
-          "number": 5,
-          "name": "E. Anderson",
-          "position": "Gelandang",
-          "rating": "8.3"
-        },
-        {
-          "number": 42,
-          "name": "A. Semenyo",
-          "position": "Gelandang",
-          "rating": "6.0"
-        },
-        {
-          "number": 17,
-          "name": "E. Fernández",
+          "number": 33,
+          "name": "B. Chilwell",
           "position": "Gelandang",
           "rating": "6.7"
         },
         {
-          "number": 11,
-          "name": "J. Doku",
+          "number": 24,
+          "name": "D. Osorio",
           "position": "Gelandang",
-          "rating": "7.1"
+          "rating": "8.6"
         },
         {
-          "number": 9,
-          "name": "E. Haaland",
+          "number": 10,
+          "name": "Yeremy Pino",
+          "position": "Gelandang",
+          "rating": "6.3"
+        },
+        {
+          "number": 14,
+          "name": "J. Mateta",
           "position": "Penyerang",
-          "rating": "7.3"
+          "rating": "8.6"
         }
       ],
       "substitutes": [
         {
-          "number": 7,
-          "name": "I. Ndiaye",
-          "position": "Penyerang",
-          "rating": "8.0"
-        },
-        {
-          "number": 10,
-          "name": "R. Cherki",
-          "position": "Gelandang",
-          "rating": "5.9"
-        },
-        {
-          "number": 37,
-          "name": "Allan",
-          "position": "Penyerang",
-          "rating": "0.0"
-        },
-        {
-          "number": 47,
-          "name": "P. Foden",
-          "position": "Gelandang",
-          "rating": "0.0"
-        },
-        {
-          "number": 28,
-          "name": "G. Rulli",
-          "position": "Kiper",
-          "rating": "0.0"
-        },
-        {
           "number": 22,
-          "name": "Vitor Nunes",
-          "position": "Bek",
+          "name": "J. Strand Larsen",
+          "position": "Penyerang",
           "rating": "0.0"
         },
         {
-          "number": 33,
-          "name": "N. O&apos;Reilly",
-          "position": "Bek",
+          "number": 9,
+          "name": "E. Nketiah",
+          "position": "Penyerang",
           "rating": "0.0"
         },
         {
-          "number": 27,
-          "name": "Matheus Nunes",
+          "number": 11,
+          "name": "D. McNeil",
+          "position": "Penyerang",
+          "rating": "6.5"
+        },
+        {
+          "number": 19,
+          "name": "W. Hughes",
           "position": "Gelandang",
           "rating": "0.0"
         },
         {
-          "number": 82,
-          "name": "R. Lewis",
+          "number": 8,
+          "name": "J. Lerma",
+          "position": "Gelandang",
+          "rating": "6.3"
+        },
+        {
+          "number": 23,
+          "name": "Q. Timber",
+          "position": "Gelandang",
+          "rating": "0.0"
+        },
+        {
+          "number": 25,
+          "name": "A. Khalaili",
           "position": "Bek",
+          "rating": "6.2"
+        },
+        {
+          "number": 17,
+          "name": "T. Tomiyasu",
+          "position": "Bek",
+          "rating": "0.0"
+        },
+        {
+          "number": 31,
+          "name": "R. Matthews",
+          "position": "Kiper",
           "rating": "0.0"
         }
       ]
     },
     "away": {
       "formation": "4-2-3-1",
-      "coach": "Xabi Alonso",
+      "coach": "M. Pochettino",
       "startXI": [
         {
           "number": 1,
-          "name": "E. Martínez",
+          "name": "S. Lammens",
           "position": "Kiper",
-          "rating": "7.5"
+          "rating": "5.8"
         },
         {
           "number": 2,
-          "name": "M. Palestra",
+          "name": "Diogo Dalot",
           "position": "Bek",
-          "rating": "6.0"
+          "rating": "5.9"
         },
         {
-          "number": 34,
-          "name": "Joshua Kofi Acheampong",
+          "number": 5,
+          "name": "H. Maguire",
           "position": "Bek",
-          "rating": "6.3"
+          "rating": "7.4"
         },
         {
-          "number": 6,
-          "name": "L. Colwill",
+          "number": 26,
+          "name": "A. Heaven",
           "position": "Bek",
-          "rating": "6.0"
-        },
-        {
-          "number": 29,
-          "name": "Pep Chavarría",
-          "position": "Bek",
-          "rating": "5.6"
-        },
-        {
-          "number": 45,
-          "name": "R. Lavia",
-          "position": "Gelandang",
-          "rating": "6.2"
-        },
-        {
-          "number": 25,
-          "name": "M. Caicedo",
-          "position": "Gelandang",
           "rating": "6.7"
         },
         {
-          "number": 10,
-          "name": "C. Palmer",
+          "number": 23,
+          "name": "L. Shaw",
+          "position": "Bek",
+          "rating": "6.5"
+        },
+        {
+          "number": 18,
+          "name": "Y. Tielemans",
           "position": "Gelandang",
-          "rating": "7.3"
+          "rating": "6.9"
         },
         {
           "number": 17,
-          "name": "M. Rogers",
+          "name": "Andrey Santos",
           "position": "Gelandang",
-          "rating": "7.1"
+          "rating": "6.1"
+        },
+        {
+          "number": 19,
+          "name": "B. Mbeumo",
+          "position": "Gelandang",
+          "rating": "7.0"
+        },
+        {
+          "number": 8,
+          "name": "Bruno Fernandes",
+          "position": "Gelandang",
+          "rating": "7.2"
         },
         {
           "number": 7,
-          "name": "Pedro Neto",
+          "name": "M. Mount",
           "position": "Gelandang",
-          "rating": "7.5"
+          "rating": "6.3"
         },
         {
-          "number": 22,
-          "name": "E. Emegha",
+          "number": 11,
+          "name": "J. Zirkzee",
           "position": "Penyerang",
           "rating": "6.4"
         }
       ],
       "substitutes": [
         {
-          "number": 3,
-          "name": "W. Fofana",
-          "position": "Bek",
-          "rating": "0.0"
-        },
-        {
-          "number": 5,
-          "name": "M. Lacroix",
-          "position": "Bek",
-          "rating": "0.0"
-        },
-        {
-          "number": 27,
-          "name": "M. Gusto",
-          "position": "Bek",
-          "rating": "6.1"
-        },
-        {
-          "number": 4,
-          "name": "V. Barco",
-          "position": "Gelandang",
-          "rating": "0.0"
-        },
-        {
-          "number": 14,
-          "name": "J. Henderson",
-          "position": "Gelandang",
-          "rating": "5.6"
-        },
-        {
-          "number": 41,
-          "name": "Estêvão",
-          "position": "Penyerang",
-          "rating": "6.5"
-        },
-        {
-          "number": 23,
-          "name": "Geovany Tcherno Quenda",
-          "position": "Gelandang",
-          "rating": "0.0"
-        },
-        {
-          "number": 39,
-          "name": "M. Penders",
+          "number": 12,
+          "name": "K. Darlow",
           "position": "Kiper",
           "rating": "0.0"
         },
         {
-          "number": 18,
-          "name": "D. Welbeck",
+          "number": 3,
+          "name": "N. Mazraoui",
+          "position": "Bek",
+          "rating": "0.0"
+        },
+        {
+          "number": 41,
+          "name": "H. Amass",
+          "position": "Bek",
+          "rating": "0.0"
+        },
+        {
+          "number": 13,
+          "name": "P. Dorgu",
+          "position": "Bek",
+          "rating": "6.2"
+        },
+        {
+          "number": 37,
+          "name": "K. Mainoo",
+          "position": "Gelandang",
+          "rating": "7.1"
+        },
+        {
+          "number": 16,
+          "name": "A. Diallo",
           "position": "Penyerang",
           "rating": "6.4"
+        },
+        {
+          "number": 31,
+          "name": "S. Lacey",
+          "position": "Penyerang",
+          "rating": "6.6"
+        },
+        {
+          "number": 9,
+          "name": "M. Rashford",
+          "position": "Penyerang",
+          "rating": "7.2"
+        },
+        {
+          "number": 57,
+          "name": "Daniel Armer",
+          "position": "Bek",
+          "rating": "0.0"
         }
       ]
     }
   },
   "venue": {
-    "name": "Etihad Stadium",
-    "city": "Manchester",
-    "capacity": 55097,
-    "image": "https://media.api-sports.io/football/venues/555.png"
+    "name": "Selhurst Park",
+    "city": "London",
+    "capacity": 26309,
+    "image": "https://media.api-sports.io/football/venues/525.png"
   },
   "odds": null,
   "liveOdds": null
