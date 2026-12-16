@@ -1,26 +1,26 @@
 {
-  "fixtureId": 1622880,
-  "home": "Persija",
-  "away": "Persepam Madura Utd",
+  "fixtureId": 1622881,
+  "home": "PSM Makassar",
+  "away": "Garudayaksa",
   "statusCode": "NS",
-  "updatedAt": "16/12/2026 14:44 WIB",
+  "updatedAt": "17/12/2026 01:26 WIB",
   "statistics": null,
   "lineups": null,
   "venue": {
-    "name": "Bung Karno Stadium",
-    "city": "Jakarta",
+    "name": "Gelora BJ Habibie",
+    "city": "Parepare City",
     "capacity": null,
     "image": ""
   },
   "odds": {
     "bookmaker": "William Hill",
-    "home": "1.29",
-    "draw": "4.80",
-    "away": "8.50",
+    "home": "1.85",
+    "draw": "3.30",
+    "away": "3.75",
     "overUnder": null,
     "btts": {
-      "yes": "1.73",
-      "no": "2.00"
+      "yes": "1.62",
+      "no": "2.20"
     }
   },
   "liveOdds": null
