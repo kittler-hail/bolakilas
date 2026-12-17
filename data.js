@@ -1,7 +1,7 @@
 /* =========================================================
    BOLAKILAS — DATA HARIAN
    File ini di-generate OTOMATIS oleh fetch-schedule.js (sumber data:
-   API-Football v3) pada 2026-12-17T04:00:19.360Z.
+   API-Football v3) pada 2026-12-17T10:51:38.918Z.
 
    Field hasil fetch (matches, standings, history, upcoming) akan
    TERTIMPA tiap kali script dijalankan ulang — jangan diedit manual.
@@ -24,7 +24,10 @@ const siteData = {
         "stadium": "Stadion Mattoangin",
         "prediction": "2 - 1",
         "analysis": "PSM Makassar bertemu Garudayaksa dalam laga Liga 1 (Indonesia). Analisis API-Football: Double chance : PSM Makassar or draw.",
-        "statusCode": "NS",
+        "statusCode": "FT",
+        "minuteDisplay": "FT",
+        "homeScore": 2,
+        "awayScore": 3,
         "odds": {
             "home": 50,
             "draw": 50,
@@ -40,7 +43,13 @@ const siteData = {
         "awayTeamId": 26645,
         "homeLogo": "https://media.api-sports.io/football/teams/2441.png",
         "awayLogo": "https://media.api-sports.io/football/teams/26645.png",
-        "h2h": [],
+        "h2h": [
+            {
+                "home": "PSM Makassar",
+                "away": "Garudayaksa",
+                "score": "2-3"
+            }
+        ],
         "form": {
             "home": {
                 "results": [
@@ -85,7 +94,10 @@ const siteData = {
             "away": "Garudayaksa",
             "stadium": "Stadion Mattoangin",
             "round": "Pekan 15",
-            "statusCode": "NS",
+            "statusCode": "FT",
+            "minuteDisplay": "FT",
+            "homeScore": 2,
+            "awayScore": 3,
             "homeLogo": "https://media.api-sports.io/football/teams/2441.png",
             "awayLogo": "https://media.api-sports.io/football/teams/26645.png",
             "prediction": "2 - 1",
@@ -120,7 +132,60 @@ const siteData = {
                     "home": 0,
                     "away": 0
                 }
-            }
+            },
+            "goals": [
+                {
+                    "minute": "40",
+                    "player": "L. Bulatovic",
+                    "team": "home"
+                },
+                {
+                    "minute": "51",
+                    "player": "K. Tanaka",
+                    "team": "home"
+                },
+                {
+                    "minute": "79",
+                    "player": "J. Jean",
+                    "team": "away"
+                },
+                {
+                    "minute": "87",
+                    "player": "B. Rubio",
+                    "team": "away"
+                },
+                {
+                    "minute": "90+3",
+                    "player": "C. Iury",
+                    "team": "away"
+                }
+            ],
+            "cards": [
+                {
+                    "minute": "59",
+                    "player": "H. Hehanusa",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "60",
+                    "player": "S. Aguero",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "73",
+                    "player": "P. Ricardo",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "85",
+                    "player": "A. Busnic",
+                    "team": "away",
+                    "type": "yellow"
+                }
+            ]
         },
         {
             "league": "Liga 1 (Indonesia)",
@@ -1486,7 +1551,7 @@ const siteData = {
             }
         ]
     },
-    "standingsUpdated": "17/12/2026 11:00 WIB",
+    "standingsUpdated": "17/12/2026 17:51 WIB",
     "topScorers": {
         "Premier League": [
             {
@@ -28553,7 +28618,7 @@ const siteData = {
                 "time": "03:00",
                 "home": "Panathinaikos",
                 "away": "Brighton",
-                "stadium": "Apostolos Nikolaidis Stadium",
+                "stadium": "Athens Olympic Stadium",
                 "round": "League Stage - 6",
                 "statusCode": "NS",
                 "homeLogo": "https://media.api-sports.io/football/teams/617.png",
@@ -28868,7 +28933,7 @@ const siteData = {
                 "time": "03:00",
                 "home": "Pafos",
                 "away": "Heart Of Midlothian",
-                "stadium": "Stelios Kyriakides Stadium",
+                "stadium": "Alphamega Stadium",
                 "round": "League Stage - 6",
                 "statusCode": "NS",
                 "homeLogo": "https://media.api-sports.io/football/teams/3403.png",
