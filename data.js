@@ -1,7 +1,7 @@
 /* =========================================================
    BOLAKILAS — DATA HARIAN
    File ini di-generate OTOMATIS oleh fetch-schedule.js (sumber data:
-   API-Football v3) pada 2026-12-17T17:00:56.864Z.
+   API-Football v3) pada 2026-12-17T21:38:57.755Z.
 
    Field hasil fetch (matches, standings, history, upcoming) akan
    TERTIMPA tiap kali script dijalankan ulang — jangan diedit manual.
@@ -24,7 +24,10 @@ const siteData = {
         "stadium": "Stade Louis II",
         "prediction": "2 - 1",
         "analysis": "Monaco bertemu Lincoln Red Imps FC dalam laga UEFA Europa Conference League. Analisis API-Football: Winner : Monaco.",
-        "statusCode": "NS",
+        "statusCode": "2H",
+        "minuteDisplay": "80'",
+        "homeScore": 5,
+        "awayScore": 0,
         "odds": {
             "home": 50,
             "draw": 50,
@@ -40,7 +43,13 @@ const siteData = {
         "awayTeamId": 667,
         "homeLogo": "https://media.api-sports.io/football/teams/91.png",
         "awayLogo": "https://media.api-sports.io/football/teams/667.png",
-        "h2h": [],
+        "h2h": [
+            {
+                "home": "Monaco",
+                "away": "Lincoln Red Imps FC",
+                "score": "5-0"
+            }
+        ],
         "form": {
             "home": {
                 "results": [
@@ -85,7 +94,10 @@ const siteData = {
             "away": "Lincoln Red Imps FC",
             "stadium": "Stade Louis II",
             "round": "League Stage - 6",
-            "statusCode": "NS",
+            "statusCode": "2H",
+            "minuteDisplay": "80'",
+            "homeScore": 5,
+            "awayScore": 0,
             "homeLogo": "https://media.api-sports.io/football/teams/91.png",
             "awayLogo": "https://media.api-sports.io/football/teams/667.png",
             "prediction": "2 - 1",
@@ -120,7 +132,60 @@ const siteData = {
                     "home": 0,
                     "away": 0
                 }
-            }
+            },
+            "goals": [
+                {
+                    "minute": "10",
+                    "player": "Edan Diop",
+                    "team": "home"
+                },
+                {
+                    "minute": "27",
+                    "player": "Folarin Balogun",
+                    "team": "home"
+                },
+                {
+                    "minute": "35",
+                    "player": "Matthis Abline",
+                    "team": "home"
+                },
+                {
+                    "minute": "41",
+                    "player": "Mathys Detourbet",
+                    "team": "home"
+                },
+                {
+                    "minute": "45+2",
+                    "player": "Jordan Teze",
+                    "team": "home"
+                }
+            ],
+            "cards": [
+                {
+                    "minute": "53",
+                    "player": "José Manuel Martínez Oliver",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "61",
+                    "player": "Mandi",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "61",
+                    "player": "Mathys Detourbet",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "66",
+                    "player": "Christian Rutjens",
+                    "team": "away",
+                    "type": "yellow"
+                }
+            ]
         },
         {
             "league": "UEFA Europa Conference League",
@@ -130,7 +195,10 @@ const siteData = {
             "away": "Getafe",
             "stadium": "Johan Cruijff Arena",
             "round": "League Stage - 6",
-            "statusCode": "NS",
+            "statusCode": "2H",
+            "minuteDisplay": "77'",
+            "homeScore": 1,
+            "awayScore": 0,
             "homeLogo": "https://media.api-sports.io/football/teams/194.png",
             "awayLogo": "https://media.api-sports.io/football/teams/546.png",
             "prediction": "2 - 1",
@@ -165,7 +233,40 @@ const siteData = {
                     "home": 40,
                     "away": 60
                 }
-            }
+            },
+            "goals": [
+                {
+                    "minute": "21",
+                    "player": "Aaron Bouwman",
+                    "team": "home"
+                }
+            ],
+            "cards": [
+                {
+                    "minute": "4",
+                    "player": "Juan Sebastian Boselli Graf",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "5",
+                    "player": "Tolu Arokodare",
+                    "team": "home",
+                    "type": "red"
+                },
+                {
+                    "minute": "25",
+                    "player": "Mario Martín Rielves",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "28",
+                    "player": "Abdel Abqar",
+                    "team": "away",
+                    "type": "yellow"
+                }
+            ]
         },
         {
             "league": "UEFA Europa Conference League",
@@ -175,7 +276,10 @@ const siteData = {
             "away": "Egnatia Rrogozhinë",
             "stadium": "Estádio Municipal de Braga",
             "round": "League Stage - 6",
-            "statusCode": "NS",
+            "statusCode": "2H",
+            "minuteDisplay": "81'",
+            "homeScore": 4,
+            "awayScore": 2,
             "homeLogo": "https://media.api-sports.io/football/teams/217.png",
             "awayLogo": "https://media.api-sports.io/football/teams/3327.png",
             "prediction": "2 - 1",
@@ -210,7 +314,59 @@ const siteData = {
                     "home": 0,
                     "away": 0
                 }
-            }
+            },
+            "goals": [
+                {
+                    "minute": "9",
+                    "player": "Pau Victor",
+                    "team": "home"
+                },
+                {
+                    "minute": "32",
+                    "player": "Diogo Martins Travassos",
+                    "team": "home"
+                },
+                {
+                    "minute": "35",
+                    "player": "Daniel Claude Junior Adjessa",
+                    "team": "away"
+                },
+                {
+                    "minute": "41",
+                    "player": "Ildi Gruda",
+                    "team": "away"
+                },
+                {
+                    "minute": "54",
+                    "player": "Gabriel Silva",
+                    "team": "home"
+                },
+                {
+                    "minute": "68",
+                    "player": "Ricardo Horta",
+                    "team": "home"
+                }
+            ],
+            "cards": [
+                {
+                    "minute": "27",
+                    "player": "Gabriel Martínez Aguilera",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "42",
+                    "player": "Diogo Martins Travassos",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "64",
+                    "player": "Fernando Medeiros",
+                    "team": "away",
+                    "type": "yellow"
+                }
+            ]
         },
         {
             "league": "UEFA Europa Conference League",
@@ -220,7 +376,10 @@ const siteData = {
             "away": "HNK Hajduk Split",
             "stadium": "MCH Arena",
             "round": "League Stage - 6",
-            "statusCode": "NS",
+            "statusCode": "2H",
+            "minuteDisplay": "78'",
+            "homeScore": 0,
+            "awayScore": 0,
             "homeLogo": "https://media.api-sports.io/football/teams/397.png",
             "awayLogo": "https://media.api-sports.io/football/teams/608.png",
             "prediction": "2 - 1",
@@ -255,7 +414,33 @@ const siteData = {
                     "home": 0,
                     "away": 0
                 }
-            }
+            },
+            "cards": [
+                {
+                    "minute": "-5",
+                    "player": "Mike Tullberg",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "11",
+                    "player": "Friday Etim",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "12",
+                    "player": "Dario Marešić",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "29",
+                    "player": "Alberto del Moral Saelices",
+                    "team": "away",
+                    "type": "yellow"
+                }
+            ]
         },
         {
             "league": "UEFA Europa Conference League",
@@ -265,7 +450,10 @@ const siteData = {
             "away": "KuPS",
             "stadium": "Right to Dream Park",
             "round": "League Stage - 6",
-            "statusCode": "NS",
+            "statusCode": "2H",
+            "minuteDisplay": "81'",
+            "homeScore": 5,
+            "awayScore": 0,
             "homeLogo": "https://media.api-sports.io/football/teams/398.png",
             "awayLogo": "https://media.api-sports.io/football/teams/1165.png",
             "prediction": "2 - 1",
@@ -300,7 +488,48 @@ const siteData = {
                     "home": 0,
                     "away": 0
                 }
-            }
+            },
+            "goals": [
+                {
+                    "minute": "37",
+                    "player": "Ibrahim Adel",
+                    "team": "home"
+                },
+                {
+                    "minute": "44",
+                    "player": "Ibrahim Adel",
+                    "team": "home"
+                },
+                {
+                    "minute": "55",
+                    "player": "Prince Amoako Junior",
+                    "team": "home"
+                },
+                {
+                    "minute": "72",
+                    "player": "Hjalte Rasmussen",
+                    "team": "home"
+                },
+                {
+                    "minute": "76",
+                    "player": "Ibrahim Adel",
+                    "team": "home"
+                }
+            ],
+            "cards": [
+                {
+                    "minute": "9",
+                    "player": "Ibrahim Adel",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "32",
+                    "player": "Kasim Adams",
+                    "team": "away",
+                    "type": "yellow"
+                }
+            ]
         },
         {
             "league": "UEFA Europa Conference League",
@@ -310,7 +539,10 @@ const siteData = {
             "away": "Kairat Almaty",
             "stadium": "De Grolsch Veste",
             "round": "League Stage - 6",
-            "statusCode": "NS",
+            "statusCode": "2H",
+            "minuteDisplay": "80'",
+            "homeScore": 1,
+            "awayScore": 0,
             "homeLogo": "https://media.api-sports.io/football/teams/415.png",
             "awayLogo": "https://media.api-sports.io/football/teams/664.png",
             "prediction": "2 - 1",
@@ -345,7 +577,40 @@ const siteData = {
                     "home": 0,
                     "away": 0
                 }
-            }
+            },
+            "goals": [
+                {
+                    "minute": "12",
+                    "player": "Krzysztof Kurowski",
+                    "team": "home"
+                }
+            ],
+            "cards": [
+                {
+                    "minute": "29",
+                    "player": "Azamat Tuyakbaev",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "33",
+                    "player": "Krzysztof Kurowski",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "39",
+                    "player": "Aleksandr Mrynskiy",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "60",
+                    "player": "Ismail Bekbolat",
+                    "team": "away",
+                    "type": "yellow"
+                }
+            ]
         },
         {
             "league": "UEFA Europa Conference League",
@@ -355,7 +620,10 @@ const siteData = {
             "away": "Mjallby AIF",
             "stadium": "New Balance Arena",
             "round": "League Stage - 6",
-            "statusCode": "NS",
+            "statusCode": "2H",
+            "minuteDisplay": "79'",
+            "homeScore": 3,
+            "awayScore": 0,
             "homeLogo": "https://media.api-sports.io/football/teams/499.png",
             "awayLogo": "https://media.api-sports.io/football/teams/2240.png",
             "prediction": "2 - 1",
@@ -390,7 +658,38 @@ const siteData = {
                     "home": 0,
                     "away": 0
                 }
-            }
+            },
+            "goals": [
+                {
+                    "minute": "7",
+                    "player": "Gianluca Scamacca",
+                    "team": "home"
+                },
+                {
+                    "minute": "24",
+                    "player": "Lazar Samardzic",
+                    "team": "home"
+                },
+                {
+                    "minute": "43",
+                    "player": "Éderson José dos Santos",
+                    "team": "home"
+                }
+            ],
+            "cards": [
+                {
+                    "minute": "35",
+                    "player": "Jonathan Rowe",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "69",
+                    "player": "Jesper Gustavsson",
+                    "team": "away",
+                    "type": "yellow"
+                }
+            ]
         },
         {
             "league": "UEFA Europa Conference League",
@@ -400,7 +699,10 @@ const siteData = {
             "away": "Trabzonspor",
             "stadium": "Rajko Mitić Stadion",
             "round": "League Stage - 6",
-            "statusCode": "NS",
+            "statusCode": "2H",
+            "minuteDisplay": "80'",
+            "homeScore": 1,
+            "awayScore": 1,
             "homeLogo": "https://media.api-sports.io/football/teams/598.png",
             "awayLogo": "https://media.api-sports.io/football/teams/998.png",
             "prediction": "1 - 2",
@@ -435,7 +737,33 @@ const siteData = {
                     "home": 50,
                     "away": 50
                 }
-            }
+            },
+            "goals": [
+                {
+                    "minute": "43",
+                    "player": "Tim Jabol-Folcarelli",
+                    "team": "away"
+                },
+                {
+                    "minute": "64",
+                    "player": "Bamba Dieng",
+                    "team": "home"
+                }
+            ],
+            "cards": [
+                {
+                    "minute": "26",
+                    "player": "Wagner Pina",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "50",
+                    "player": "Vladimir Lucic",
+                    "team": "home",
+                    "type": "yellow"
+                }
+            ]
         },
         {
             "league": "UEFA Europa Conference League",
@@ -445,7 +773,10 @@ const siteData = {
             "away": "St. Truiden",
             "stadium": "AIL Arena",
             "round": "League Stage - 6",
-            "statusCode": "NS",
+            "statusCode": "2H",
+            "minuteDisplay": "78'",
+            "homeScore": 2,
+            "awayScore": 0,
             "homeLogo": "https://media.api-sports.io/football/teams/606.png",
             "awayLogo": "https://media.api-sports.io/football/teams/735.png",
             "prediction": "1 - 2",
@@ -480,7 +811,45 @@ const siteData = {
                     "home": 0,
                     "away": 0
                 }
-            }
+            },
+            "goals": [
+                {
+                    "minute": "23",
+                    "player": "Antonios Papadopoulos",
+                    "team": "home"
+                },
+                {
+                    "minute": "28",
+                    "player": "Leobrian Kokubo",
+                    "team": "away"
+                }
+            ],
+            "cards": [
+                {
+                    "minute": "50",
+                    "player": "Robert-Jan Vanwesemael",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "51",
+                    "player": "Mattia Zanotti",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "74",
+                    "player": "Uran Bislimi",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "75",
+                    "player": "Lars Lukas Mai",
+                    "team": "home",
+                    "type": "yellow"
+                }
+            ]
         },
         {
             "league": "UEFA Europa Conference League",
@@ -490,7 +859,10 @@ const siteData = {
             "away": "Brighton",
             "stadium": "Athens Olympic Stadium",
             "round": "League Stage - 6",
-            "statusCode": "NS",
+            "statusCode": "2H",
+            "minuteDisplay": "79'",
+            "homeScore": 1,
+            "awayScore": 1,
             "homeLogo": "https://media.api-sports.io/football/teams/617.png",
             "awayLogo": "https://media.api-sports.io/football/teams/51.png",
             "prediction": "1 - 2",
@@ -525,7 +897,45 @@ const siteData = {
                     "home": 0,
                     "away": 0
                 }
-            }
+            },
+            "goals": [
+                {
+                    "minute": "32",
+                    "player": "Charalampos Kostoulas",
+                    "team": "away"
+                },
+                {
+                    "minute": "62",
+                    "player": "Facundo Pellistri",
+                    "team": "home"
+                }
+            ],
+            "cards": [
+                {
+                    "minute": "55",
+                    "player": "Imrân Louza",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "66",
+                    "player": "Luka Vuskovic",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "72",
+                    "player": "Giorgos Kyriakopoulos",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "77",
+                    "player": "Chema Andrés",
+                    "team": "away",
+                    "type": "yellow"
+                }
+            ]
         },
         {
             "league": "UEFA Europa Conference League",
@@ -535,7 +945,10 @@ const siteData = {
             "away": "Brann",
             "stadium": "Planet Group Arena",
             "round": "League Stage - 6",
-            "statusCode": "NS",
+            "statusCode": "2H",
+            "minuteDisplay": "76'",
+            "homeScore": 2,
+            "awayScore": 0,
             "homeLogo": "https://media.api-sports.io/football/teams/631.png",
             "awayLogo": "https://media.api-sports.io/football/teams/319.png",
             "prediction": "1 - 2",
@@ -570,7 +983,45 @@ const siteData = {
                     "home": 0,
                     "away": 0
                 }
-            }
+            },
+            "goals": [
+                {
+                    "minute": "13",
+                    "player": "Momodou Sonko",
+                    "team": "home"
+                },
+                {
+                    "minute": "48",
+                    "player": "Ibrahima Cisse",
+                    "team": "home"
+                }
+            ],
+            "cards": [
+                {
+                    "minute": "7",
+                    "player": "Fredrik Knudsen",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "45+2",
+                    "player": "Leo Cornic",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "45+6",
+                    "player": "Mathias Delorge",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "50",
+                    "player": "Aime Ntsama Omgba",
+                    "team": "home",
+                    "type": "yellow"
+                }
+            ]
         },
         {
             "league": "UEFA Europa Conference League",
@@ -580,7 +1031,10 @@ const siteData = {
             "away": "FC Copenhagen",
             "stadium": "Stadionul Ion Oblemenco",
             "round": "League Stage - 6",
-            "statusCode": "NS",
+            "statusCode": "2H",
+            "minuteDisplay": "80'",
+            "homeScore": 0,
+            "awayScore": 3,
             "homeLogo": "https://media.api-sports.io/football/teams/632.png",
             "awayLogo": "https://media.api-sports.io/football/teams/400.png",
             "prediction": "2 - 1",
@@ -615,7 +1069,56 @@ const siteData = {
                     "home": 0,
                     "away": 0
                 }
-            }
+            },
+            "goals": [
+                {
+                    "minute": "26",
+                    "player": "Thapelo Maseko",
+                    "team": "away"
+                },
+                {
+                    "minute": "50",
+                    "player": "Robert Silva",
+                    "team": "away"
+                },
+                {
+                    "minute": "71",
+                    "player": "Mohamed Elyounoussi",
+                    "team": "away"
+                }
+            ],
+            "cards": [
+                {
+                    "minute": "34",
+                    "player": "Mohamed Elyounoussi",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "45",
+                    "player": "Carlos Mora",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "58",
+                    "player": "Thapelo Maseko",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "66",
+                    "player": "Adrian Rus",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "78",
+                    "player": "Tudor Băluță",
+                    "team": "home",
+                    "type": "yellow"
+                }
+            ]
         },
         {
             "league": "UEFA Europa Conference League",
@@ -625,7 +1128,10 @@ const siteData = {
             "away": "FC Thun",
             "stadium": "Balgarska Armiya Stadium",
             "round": "League Stage - 6",
-            "statusCode": "NS",
+            "statusCode": "2H",
+            "minuteDisplay": "79'",
+            "homeScore": 3,
+            "awayScore": 1,
             "homeLogo": "https://media.api-sports.io/football/teams/853.png",
             "awayLogo": "https://media.api-sports.io/football/teams/1012.png",
             "prediction": "2 - 1",
@@ -660,7 +1166,49 @@ const siteData = {
                     "home": 0,
                     "away": 0
                 }
-            }
+            },
+            "goals": [
+                {
+                    "minute": "29",
+                    "player": "Dinis Almeida",
+                    "team": "home"
+                },
+                {
+                    "minute": "54",
+                    "player": "Ioannis Pittas",
+                    "team": "home"
+                },
+                {
+                    "minute": "62",
+                    "player": "Tamimou Ouorou",
+                    "team": "home"
+                },
+                {
+                    "minute": "76",
+                    "player": "Dorian Derbaci",
+                    "team": "away"
+                }
+            ],
+            "cards": [
+                {
+                    "minute": "5",
+                    "player": "Stefano Sensi",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "72",
+                    "player": "Nicolas Bürgy",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "74",
+                    "player": "Nassim Zoukit",
+                    "team": "away",
+                    "type": "yellow"
+                }
+            ]
         },
         {
             "league": "UEFA Europa Conference League",
@@ -670,7 +1218,10 @@ const siteData = {
             "away": "FC Iberia 1999",
             "stadium": "Stadion Střelnice",
             "round": "League Stage - 6",
-            "statusCode": "NS",
+            "statusCode": "2H",
+            "minuteDisplay": "77'",
+            "homeScore": 0,
+            "awayScore": 0,
             "homeLogo": "https://media.api-sports.io/football/teams/1122.png",
             "awayLogo": "https://media.api-sports.io/football/teams/3502.png",
             "prediction": "2 - 1",
@@ -705,7 +1256,45 @@ const siteData = {
                     "home": 0,
                     "away": 0
                 }
-            }
+            },
+            "cards": [
+                {
+                    "minute": "15",
+                    "player": "Amiran Dzagania",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "20",
+                    "player": "Jemali-Giorgi Jinjolava",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "40",
+                    "player": "Jemali-Giorgi Jinjolava",
+                    "team": "away",
+                    "type": "red"
+                },
+                {
+                    "minute": "40",
+                    "player": "Garang Mawien Kuol",
+                    "team": "home",
+                    "type": "red"
+                },
+                {
+                    "minute": "43",
+                    "player": "Giorgi Makaridze",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "43",
+                    "player": "Nelson Okeke",
+                    "team": "home",
+                    "type": "yellow"
+                }
+            ]
         },
         {
             "league": "UEFA Europa Conference League",
@@ -715,7 +1304,10 @@ const siteData = {
             "away": "Aarhus",
             "stadium": "Estadi de la FAF",
             "round": "League Stage - 6",
-            "statusCode": "NS",
+            "statusCode": "2H",
+            "minuteDisplay": "79'",
+            "homeScore": 0,
+            "awayScore": 0,
             "homeLogo": "https://media.api-sports.io/football/teams/3342.png",
             "awayLogo": "https://media.api-sports.io/football/teams/406.png",
             "prediction": "1 - 2",
@@ -750,7 +1342,15 @@ const siteData = {
                     "home": 0,
                     "away": 0
                 }
-            }
+            },
+            "cards": [
+                {
+                    "minute": "74",
+                    "player": "Magnus Knudsen",
+                    "team": "away",
+                    "type": "yellow"
+                }
+            ]
         },
         {
             "league": "UEFA Europa Conference League",
@@ -760,7 +1360,10 @@ const siteData = {
             "away": "Riga",
             "stadium": "Gradski stadion Banja Luka",
             "round": "League Stage - 6",
-            "statusCode": "NS",
+            "statusCode": "2H",
+            "minuteDisplay": "80'",
+            "homeScore": 0,
+            "awayScore": 5,
             "homeLogo": "https://media.api-sports.io/football/teams/3364.png",
             "awayLogo": "https://media.api-sports.io/football/teams/10124.png",
             "prediction": "2 - 1",
@@ -795,7 +1398,60 @@ const siteData = {
                     "home": 33,
                     "away": 67
                 }
-            }
+            },
+            "goals": [
+                {
+                    "minute": "5",
+                    "player": "Orlando Galo Calderon",
+                    "team": "away"
+                },
+                {
+                    "minute": "49",
+                    "player": "Muhammed Badammosi",
+                    "team": "away"
+                },
+                {
+                    "minute": "53",
+                    "player": "Ferreira caio",
+                    "team": "away"
+                },
+                {
+                    "minute": "60",
+                    "player": "Samuel Pedro",
+                    "team": "away"
+                },
+                {
+                    "minute": "71",
+                    "player": "meissa diop",
+                    "team": "away"
+                }
+            ],
+            "cards": [
+                {
+                    "minute": "4",
+                    "player": "Andrés Salazar",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "10",
+                    "player": "Branimir Cipetić",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "16",
+                    "player": "erik ridjan",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "38",
+                    "player": "Samuel Pedro",
+                    "team": "away",
+                    "type": "yellow"
+                }
+            ]
         },
         {
             "league": "UEFA Europa Conference League",
@@ -805,7 +1461,10 @@ const siteData = {
             "away": "Heart Of Midlothian",
             "stadium": "Alphamega Stadium",
             "round": "League Stage - 6",
-            "statusCode": "NS",
+            "statusCode": "2H",
+            "minuteDisplay": "80'",
+            "homeScore": 0,
+            "awayScore": 1,
             "homeLogo": "https://media.api-sports.io/football/teams/3403.png",
             "awayLogo": "https://media.api-sports.io/football/teams/254.png",
             "prediction": "1 - 1",
@@ -840,7 +1499,40 @@ const siteData = {
                     "home": 0,
                     "away": 0
                 }
-            }
+            },
+            "goals": [
+                {
+                    "minute": "7",
+                    "player": "Claudio Rafael Soares Braga",
+                    "team": "away"
+                }
+            ],
+            "cards": [
+                {
+                    "minute": "6",
+                    "player": "Ken Sema",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "9",
+                    "player": "Tomas Bent Magnusson",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "26",
+                    "player": "Christian Dahle Borchgrevink",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "53",
+                    "player": "João Correia",
+                    "team": "home",
+                    "type": "yellow"
+                }
+            ]
         },
         {
             "league": "UEFA Europa Conference League",
@@ -850,7 +1542,10 @@ const siteData = {
             "away": "SC Freiburg",
             "stadium": "Darius and Girėnas Stadium",
             "round": "League Stage - 6",
-            "statusCode": "NS",
+            "statusCode": "2H",
+            "minuteDisplay": "74'",
+            "homeScore": 0,
+            "awayScore": 2,
             "homeLogo": "https://media.api-sports.io/football/teams/3872.png",
             "awayLogo": "https://media.api-sports.io/football/teams/160.png",
             "prediction": "1 - 2",
@@ -885,7 +1580,27 @@ const siteData = {
                     "home": 0,
                     "away": 0
                 }
-            }
+            },
+            "goals": [
+                {
+                    "minute": "43",
+                    "player": "Matthias Ginter",
+                    "team": "away"
+                },
+                {
+                    "minute": "45+5",
+                    "player": "Vincenzo Grifo",
+                    "team": "away"
+                }
+            ],
+            "cards": [
+                {
+                    "minute": "53",
+                    "player": "Yuito Suzuki",
+                    "team": "away",
+                    "type": "yellow"
+                }
+            ]
         },
         {
             "league": "Liga 1 (Indonesia)",
@@ -2386,7 +3101,7 @@ const siteData = {
             }
         ]
     },
-    "standingsUpdated": "18/12/2026 00:00 WIB",
+    "standingsUpdated": "18/12/2026 04:38 WIB",
     "topScorers": {
         "Premier League": [
             {
@@ -3287,13 +4002,13 @@ const siteData = {
                 "player": "B. Saka",
                 "photo": "https://media.api-sports.io/football/players/1460.png",
                 "reason": "Thigh Injury",
-                "since": "2026-12-13"
+                "since": "2026-12-20"
             },
             {
                 "player": "M. Zubimendi",
                 "photo": "https://media.api-sports.io/football/players/47315.png",
                 "reason": "Muscle Injury",
-                "since": "2026-12-06"
+                "since": "2026-12-20"
             },
             {
                 "player": "D. Raya",
@@ -3426,8 +4141,8 @@ const siteData = {
             {
                 "player": "R. Giles",
                 "photo": "https://media.api-sports.io/football/players/18747.png",
-                "reason": "Hip Injury",
-                "since": "2026-12-05"
+                "reason": "Calf Injury",
+                "since": "2026-12-19"
             },
             {
                 "player": "B. Norton-Cuffy",
@@ -3458,14 +4173,14 @@ const siteData = {
             {
                 "player": "M. de Ligt",
                 "photo": "https://media.api-sports.io/football/players/532.png",
-                "reason": "Back Injury",
-                "since": "2026-10-10"
+                "reason": "Injury",
+                "since": "2026-12-20"
             },
             {
                 "player": "C. Baleba",
                 "photo": "https://media.api-sports.io/football/players/356041.png",
                 "reason": "Thigh Injury",
-                "since": "2026-12-13"
+                "since": "2026-12-20"
             },
             {
                 "player": "A. Diallo",
@@ -3507,7 +4222,7 @@ const siteData = {
                 "player": "L. Martinez",
                 "photo": "https://media.api-sports.io/football/players/2467.png",
                 "reason": "Injury",
-                "since": "2026-12-13"
+                "since": "2026-12-20"
             },
             {
                 "player": "M. Rashford",
@@ -3519,13 +4234,13 @@ const siteData = {
                 "player": "B. Sesko",
                 "photo": "https://media.api-sports.io/football/players/115589.png",
                 "reason": "Leg Injury",
-                "since": "2026-12-13"
+                "since": "2026-12-20"
             },
             {
                 "player": "M. Ugarte",
                 "photo": "https://media.api-sports.io/football/players/51494.png",
                 "reason": "Knee Injury - ACL",
-                "since": "2026-12-13"
+                "since": "2026-12-20"
             },
             {
                 "player": "K. Darlow",
@@ -3555,7 +4270,13 @@ const siteData = {
                 "player": "L. Yoro",
                 "photo": "https://media.api-sports.io/football/players/342970.png",
                 "reason": "Hamstring Injury",
-                "since": "2026-12-13"
+                "since": "2026-12-20"
+            },
+            {
+                "player": "M. Cunha",
+                "photo": "https://media.api-sports.io/football/players/1165.png",
+                "reason": "Injury",
+                "since": "2026-12-20"
             }
         ],
         "nottingham-forest": [
@@ -3593,7 +4314,7 @@ const siteData = {
                 "player": "N. Dominguez",
                 "photo": "https://media.api-sports.io/football/players/6056.png",
                 "reason": "Muscle Injury",
-                "since": "2026-12-13"
+                "since": "2026-12-20"
             },
             {
                 "player": "N. Savona",
@@ -3629,7 +4350,13 @@ const siteData = {
                 "player": "J. McAtee",
                 "photo": "https://media.api-sports.io/football/players/158697.png",
                 "reason": "Muscle Injury",
-                "since": "2026-12-13"
+                "since": "2026-12-20"
+            },
+            {
+                "player": "Murillo",
+                "photo": "https://media.api-sports.io/football/players/363695.png",
+                "reason": "Yellow Cards",
+                "since": "2026-12-20"
             }
         ],
         "leeds": [
@@ -3642,8 +4369,8 @@ const siteData = {
             {
                 "player": "G. Gudmundsson",
                 "photo": "https://media.api-sports.io/football/players/47969.png",
-                "reason": "Back Injury",
-                "since": "2026-12-05"
+                "reason": "Knock",
+                "since": "2026-12-19"
             },
             {
                 "player": "M. Joseph",
@@ -3684,8 +4411,8 @@ const siteData = {
             {
                 "player": "A. Stach",
                 "photo": "https://media.api-sports.io/football/players/177665.png",
-                "reason": "Hip Injury",
-                "since": "2026-12-19"
+                "reason": "Foot Injury",
+                "since": "2026-11-07"
             },
             {
                 "player": "J. Bogle",
@@ -3734,8 +4461,8 @@ const siteData = {
             {
                 "player": "A. Elanga",
                 "photo": "https://media.api-sports.io/football/players/153430.png",
-                "reason": "Illness",
-                "since": "2026-12-19"
+                "reason": "Knee Injury",
+                "since": "2026-10-17"
             },
             {
                 "player": "E. Jaouen",
@@ -3784,12 +4511,6 @@ const siteData = {
                 "photo": "https://media.api-sports.io/football/players/20649.png",
                 "reason": "Illness",
                 "since": "2026-12-12"
-            },
-            {
-                "player": "J. Willock",
-                "photo": "https://media.api-sports.io/football/players/1463.png",
-                "reason": "Illness",
-                "since": "2026-12-19"
             }
         ],
         "liverpool": [
@@ -3955,7 +4676,7 @@ const siteData = {
                 "player": "Z. Yohanna",
                 "photo": "https://media.api-sports.io/football/players/524411.png",
                 "reason": "Thigh Injury",
-                "since": "2026-12-13"
+                "since": "2026-12-20"
             },
             {
                 "player": "P. Struijk",
@@ -3991,7 +4712,7 @@ const siteData = {
                 "player": "M. Yalcouye",
                 "photo": "https://media.api-sports.io/football/players/410125.png",
                 "reason": "Knee Injury",
-                "since": "2026-12-13"
+                "since": "2026-12-20"
             },
             {
                 "player": "O. Boscagli",
@@ -4003,7 +4724,7 @@ const siteData = {
                 "player": "L. Dunk",
                 "photo": "https://media.api-sports.io/football/players/18963.png",
                 "reason": "Hip Injury",
-                "since": "2026-12-13"
+                "since": "2026-12-20"
             },
             {
                 "player": "J. Hadjam",
@@ -4354,18 +5075,6 @@ const siteData = {
                 "photo": "https://media.api-sports.io/football/players/18886.png",
                 "reason": "Knee Injury",
                 "since": "2026-11-21"
-            },
-            {
-                "player": "S. Tonali",
-                "photo": "https://media.api-sports.io/football/players/31146.png",
-                "reason": "Knock",
-                "since": "2026-12-19"
-            },
-            {
-                "player": "J. P. van Hecke",
-                "photo": "https://media.api-sports.io/football/players/38695.png",
-                "reason": "Illness",
-                "since": "2026-12-19"
             }
         ],
         "bournemouth": [
@@ -4526,12 +5235,6 @@ const siteData = {
                 "photo": "https://media.api-sports.io/football/players/2939.png",
                 "reason": "Foot Injury",
                 "since": "2026-12-19"
-            },
-            {
-                "player": "K. Ajer",
-                "photo": "https://media.api-sports.io/football/players/1119.png",
-                "reason": "Illness",
-                "since": "2026-12-19"
             }
         ],
         "juventus": [
@@ -4550,8 +5253,8 @@ const siteData = {
             {
                 "player": "J. Ekhator",
                 "photo": "https://media.api-sports.io/football/players/451504.png",
-                "reason": "Muscle Injury",
-                "since": "2026-10-28"
+                "reason": "Illness",
+                "since": "2026-12-19"
             },
             {
                 "player": "F. Gatti",
@@ -4655,7 +5358,7 @@ const siteData = {
                 "player": "C. Norgaard",
                 "photo": "https://media.api-sports.io/football/players/30407.png",
                 "reason": "Achilles Tendon Injury",
-                "since": "2026-12-13"
+                "since": "2026-12-20"
             },
             {
                 "player": "M. Rohl",
@@ -4729,13 +5432,13 @@ const siteData = {
                 "player": "E. Palacios",
                 "photo": "https://media.api-sports.io/football/players/6002.png",
                 "reason": "Hamstring Injury",
-                "since": "2026-12-12"
+                "since": "2026-12-20"
             },
             {
                 "player": "D. Furlong",
                 "photo": "https://media.api-sports.io/football/players/19577.png",
                 "reason": "Knee Injury",
-                "since": "2026-12-12"
+                "since": "2026-12-20"
             }
         ],
         "sunderland": [
@@ -4772,8 +5475,8 @@ const siteData = {
             {
                 "player": "W. Isidor",
                 "photo": "https://media.api-sports.io/football/players/84087.png",
-                "reason": "Injury",
-                "since": "2026-10-25"
+                "reason": "Muscle Injury",
+                "since": "2026-12-20"
             },
             {
                 "player": "T. Meunier",
@@ -4796,38 +5499,56 @@ const siteData = {
             {
                 "player": "O. Alderete",
                 "photo": "https://media.api-sports.io/football/players/6168.png",
-                "reason": "Illness",
-                "since": "2026-12-13"
+                "reason": "Personal Reasons",
+                "since": "2026-12-20"
             },
             {
                 "player": "D. Ballard",
                 "photo": "https://media.api-sports.io/football/players/55904.png",
                 "reason": "Muscle Injury",
-                "since": "2026-12-13"
+                "since": "2026-12-20"
             },
             {
                 "player": "R. Mundle",
                 "photo": "https://media.api-sports.io/football/players/284414.png",
-                "reason": "Jumpers Knee",
+                "reason": "Knee Injury",
                 "since": "2026-12-20"
             },
             {
                 "player": "G. Xhaka",
                 "photo": "https://media.api-sports.io/football/players/1464.png",
                 "reason": "Calf Injury",
-                "since": "2026-12-13"
+                "since": "2026-12-20"
             },
             {
                 "player": "E. Le Fee",
                 "photo": "https://media.api-sports.io/football/players/20638.png",
                 "reason": "Muscle Injury",
-                "since": "2026-12-13"
+                "since": "2026-12-20"
             },
             {
                 "player": "N. Sadiki",
                 "photo": "https://media.api-sports.io/football/players/365331.png",
                 "reason": "Calf Injury",
-                "since": "2026-12-13"
+                "since": "2026-12-20"
+            },
+            {
+                "player": "A. Browne",
+                "photo": "https://media.api-sports.io/football/players/19446.png",
+                "reason": "Ankle Injury",
+                "since": "2026-12-20"
+            },
+            {
+                "player": "C. Talbi",
+                "photo": "https://media.api-sports.io/football/players/336659.png",
+                "reason": "Muscle Injury",
+                "since": "2026-12-20"
+            },
+            {
+                "player": "C. Rigg",
+                "photo": "https://media.api-sports.io/football/players/339201.png",
+                "reason": "Injury",
+                "since": "2026-12-20"
             }
         ],
         "fulham": [
@@ -4909,7 +5630,7 @@ const siteData = {
                 "player": "I. Sarr",
                 "photo": "https://media.api-sports.io/football/players/2218.png",
                 "reason": "Groin Injury",
-                "since": "2026-12-13"
+                "since": "2026-12-20"
             },
             {
                 "player": "E. Nketiah",
@@ -4975,7 +5696,7 @@ const siteData = {
                 "player": "T. Mitchell",
                 "photo": "https://media.api-sports.io/football/players/182201.png",
                 "reason": "Knee Injury",
-                "since": "2026-12-13"
+                "since": "2026-12-20"
             }
         ],
         "coventry": [
@@ -5404,8 +6125,8 @@ const siteData = {
             {
                 "player": "I. Romero",
                 "photo": "https://media.api-sports.io/football/players/185398.png",
-                "reason": "Muscle Injury",
-                "since": "2026-12-19"
+                "reason": "Knee Injury",
+                "since": "2026-11-06"
             },
             {
                 "player": "M. Sierra",
@@ -5443,7 +6164,7 @@ const siteData = {
                 "player": "Luiz Felipe",
                 "photo": "https://media.api-sports.io/football/players/1847.png",
                 "reason": "Knee Injury",
-                "since": "2026-12-12"
+                "since": "2026-12-20"
             },
             {
                 "player": "D. Mendez",
@@ -5455,7 +6176,7 @@ const siteData = {
                 "player": "A. Batalla",
                 "photo": "https://media.api-sports.io/football/players/11379.png",
                 "reason": "Broken Fibula",
-                "since": "2026-12-12"
+                "since": "2026-12-20"
             },
             {
                 "player": "I. Palazon",
@@ -5466,8 +6187,8 @@ const siteData = {
             {
                 "player": "J. Vertrouwd",
                 "photo": "https://media.api-sports.io/football/players/314006.png",
-                "reason": "Muscle Injury",
-                "since": "2026-11-21"
+                "reason": "Injury",
+                "since": "2026-12-20"
             },
             {
                 "player": "R. Nteka",
@@ -5522,6 +6243,18 @@ const siteData = {
                 "photo": "https://media.api-sports.io/football/players/47285.png",
                 "reason": "Yellow Cards",
                 "since": "2026-12-12"
+            },
+            {
+                "player": "P. Diaz",
+                "photo": "https://media.api-sports.io/football/players/46887.png",
+                "reason": "Red Card",
+                "since": "2026-12-20"
+            },
+            {
+                "player": "F. Lejeune",
+                "photo": "https://media.api-sports.io/football/players/18895.png",
+                "reason": "Muscle Injury",
+                "since": "2026-12-20"
             }
         ],
         "racing-santander": [
@@ -5851,7 +6584,7 @@ const siteData = {
                 "player": "J. Alvarez",
                 "photo": "https://media.api-sports.io/football/players/6009.png",
                 "reason": "Foot Injury",
-                "since": "2026-12-13"
+                "since": "2026-12-20"
             },
             {
                 "player": "C. Romero",
@@ -5863,7 +6596,7 @@ const siteData = {
                 "player": "A. Sorloth",
                 "photo": "https://media.api-sports.io/football/players/8492.png",
                 "reason": "Calf Injury",
-                "since": "2026-12-13"
+                "since": "2026-12-20"
             },
             {
                 "player": "O. Vargas",
@@ -5905,7 +6638,7 @@ const siteData = {
                 "player": "A. Lookman",
                 "photo": "https://media.api-sports.io/football/players/18767.png",
                 "reason": "Knee Injury",
-                "since": "2026-12-13"
+                "since": "2026-12-20"
             },
             {
                 "player": "M. Pubill",
@@ -5917,7 +6650,13 @@ const siteData = {
                 "player": "A. Baena",
                 "photo": "https://media.api-sports.io/football/players/182219.png",
                 "reason": "Groin Injury",
-                "since": "2026-12-13"
+                "since": "2026-12-20"
+            },
+            {
+                "player": "M. Hjulmand",
+                "photo": "https://media.api-sports.io/football/players/7712.png",
+                "reason": "Thigh Injury",
+                "since": "2026-12-20"
             }
         ],
         "malaga": [
@@ -5955,13 +6694,13 @@ const siteData = {
                 "player": "A. Ochoa",
                 "photo": "https://media.api-sports.io/football/players/444451.png",
                 "reason": "Knee Injury",
-                "since": "2026-12-12"
+                "since": "2026-12-20"
             },
             {
                 "player": "J. Lobete",
                 "photo": "https://media.api-sports.io/football/players/182602.png",
                 "reason": "Knee Injury - ACL",
-                "since": "2026-12-12"
+                "since": "2026-12-20"
             },
             {
                 "player": "A. Aznou",
@@ -5973,7 +6712,7 @@ const siteData = {
                 "player": "C. Dotor",
                 "photo": "https://media.api-sports.io/football/players/162034.png",
                 "reason": "Muscle Injury",
-                "since": "2026-12-12"
+                "since": "2026-12-20"
             },
             {
                 "player": "A. Pastor",
@@ -6002,8 +6741,8 @@ const siteData = {
             {
                 "player": "J. Salinas",
                 "photo": "https://media.api-sports.io/football/players/184407.png",
-                "reason": "Loan agreement",
-                "since": "2026-10-09"
+                "reason": "Broken Nose",
+                "since": "2026-12-20"
             },
             {
                 "player": "P. Martinez",
@@ -6027,13 +6766,25 @@ const siteData = {
                 "player": "R. Garrido",
                 "photo": "https://media.api-sports.io/football/players/551403.png",
                 "reason": "Hamstring Injury",
-                "since": "2026-12-12"
+                "since": "2026-12-20"
             },
             {
                 "player": "Juani",
                 "photo": "https://media.api-sports.io/football/players/670695.png",
                 "reason": "Inactive",
                 "since": "2026-11-28"
+            },
+            {
+                "player": "C. Puga",
+                "photo": "https://media.api-sports.io/football/players/185096.png",
+                "reason": "Yellow Cards",
+                "since": "2026-12-20"
+            },
+            {
+                "player": "D. Lorenzo",
+                "photo": "https://media.api-sports.io/football/players/337523.png",
+                "reason": "Calf Injury",
+                "since": "2026-12-20"
             }
         ],
         "athletic-club": [
@@ -6230,8 +6981,8 @@ const siteData = {
             {
                 "player": "G. Guedes",
                 "photo": "https://media.api-sports.io/football/players/925.png",
-                "reason": "Injury",
-                "since": "2026-08-21"
+                "reason": "Ankle Injury",
+                "since": "2026-12-19"
             },
             {
                 "player": "P. Marin",
@@ -6426,14 +7177,14 @@ const siteData = {
             {
                 "player": "B. Iglesias",
                 "photo": "https://media.api-sports.io/football/players/47348.png",
-                "reason": "Calf Injury",
-                "since": "2026-11-21"
+                "reason": "Injury",
+                "since": "2026-12-20"
             },
             {
                 "player": "A. Febas",
                 "photo": "https://media.api-sports.io/football/players/46711.png",
-                "reason": "Ribs Injury",
-                "since": "2026-09-13"
+                "reason": "Red Card",
+                "since": "2026-12-20"
             },
             {
                 "player": "M. Alonso",
@@ -6457,7 +7208,7 @@ const siteData = {
                 "player": "I. Aspas",
                 "photo": "https://media.api-sports.io/football/players/47445.png",
                 "reason": "Muscle Injury",
-                "since": "2026-12-14"
+                "since": "2026-12-20"
             },
             {
                 "player": "M. Roman",
@@ -6487,7 +7238,7 @@ const siteData = {
                 "player": "A. Nunez",
                 "photo": "https://media.api-sports.io/football/players/182661.png",
                 "reason": "Surgery",
-                "since": "2026-12-14"
+                "since": "2026-12-20"
             },
             {
                 "player": "A. Faye",
@@ -6511,7 +7262,7 @@ const siteData = {
                 "player": "S. Caceres",
                 "photo": "https://media.api-sports.io/football/players/51535.png",
                 "reason": "Hamstring Injury",
-                "since": "2026-12-14"
+                "since": "2026-12-20"
             }
         ],
         "villarreal": [
@@ -6985,13 +7736,13 @@ const siteData = {
                 "player": "A. Bastoni",
                 "photo": "https://media.api-sports.io/football/players/31009.png",
                 "reason": "Muscle Injury",
-                "since": "2026-12-18"
+                "since": "2026-12-13"
             },
             {
                 "player": "Y. Bisseck",
                 "photo": "https://media.api-sports.io/football/players/24953.png",
                 "reason": "Disciplinary Reasons",
-                "since": "2026-12-18"
+                "since": "2026-12-13"
             },
             {
                 "player": "J. Martinez",
@@ -7003,6 +7754,12 @@ const siteData = {
                 "player": "C. Augusto",
                 "photo": "https://media.api-sports.io/football/players/10238.png",
                 "reason": "Calf Injury",
+                "since": "2026-12-18"
+            },
+            {
+                "player": "A. Diouf",
+                "photo": "https://media.api-sports.io/football/players/270509.png",
+                "reason": "Muscle Injury",
                 "since": "2026-12-18"
             }
         ],
@@ -7053,7 +7810,7 @@ const siteData = {
                 "player": "P. Ciurria",
                 "photo": "https://media.api-sports.io/football/players/31532.png",
                 "reason": "Injury",
-                "since": "2026-12-14"
+                "since": "2026-12-20"
             },
             {
                 "player": "J. Ziolkowski",
@@ -7071,13 +7828,13 @@ const siteData = {
                 "player": "C. Ngonge",
                 "photo": "https://media.api-sports.io/football/players/85.png",
                 "reason": "Injury",
-                "since": "2026-12-14"
+                "since": "2026-12-20"
             },
             {
                 "player": "L. Lucchesi",
                 "photo": "https://media.api-sports.io/football/players/342018.png",
                 "reason": "Knee Injury",
-                "since": "2026-12-14"
+                "since": "2026-12-20"
             },
             {
                 "player": "Y. Maye",
@@ -7095,7 +7852,7 @@ const siteData = {
                 "player": "S. Birindelli",
                 "photo": "https://media.api-sports.io/football/players/30708.png",
                 "reason": "Broken Ankle",
-                "since": "2026-12-14"
+                "since": "2026-12-20"
             }
         ],
         "venezia": [
@@ -7133,7 +7890,7 @@ const siteData = {
                 "player": "B. Franjic",
                 "photo": "https://media.api-sports.io/football/players/14704.png",
                 "reason": "Shoulder Injury",
-                "since": "2026-12-12"
+                "since": "2026-12-20"
             },
             {
                 "player": "A. Adorante",
@@ -7163,7 +7920,7 @@ const siteData = {
                 "player": "M. Sverko",
                 "photo": "https://media.api-sports.io/football/players/26095.png",
                 "reason": "Hip Injury",
-                "since": "2026-12-12"
+                "since": "2026-12-20"
             },
             {
                 "player": "T. Correia",
@@ -7429,7 +8186,7 @@ const siteData = {
                 "player": "Y. Mina",
                 "photo": "https://media.api-sports.io/football/players/2484.png",
                 "reason": "Thigh Injury",
-                "since": "2026-12-12"
+                "since": "2026-12-20"
             },
             {
                 "player": "Y. Sugawara",
@@ -7459,7 +8216,7 @@ const siteData = {
                 "player": "M. Felici",
                 "photo": "https://media.api-sports.io/football/players/31734.png",
                 "reason": "Knee Injury - ACL",
-                "since": "2026-12-12"
+                "since": "2026-12-20"
             },
             {
                 "player": "H. Winks",
@@ -7471,13 +8228,13 @@ const siteData = {
                 "player": "J. Liteta",
                 "photo": "https://media.api-sports.io/football/players/417892.png",
                 "reason": "Knee Injury",
-                "since": "2026-12-12"
+                "since": "2026-12-20"
             },
             {
                 "player": "R. Kofler",
                 "photo": "https://media.api-sports.io/football/players/377118.png",
                 "reason": "Knee Injury",
-                "since": "2026-12-07"
+                "since": "2026-12-20"
             },
             {
                 "player": "A. Deiola",
@@ -7489,7 +8246,13 @@ const siteData = {
                 "player": "P. Mendy",
                 "photo": "https://media.api-sports.io/football/players/626704.png",
                 "reason": "Red Card",
-                "since": "2026-12-12"
+                "since": "2026-12-20"
+            },
+            {
+                "player": "N. Grandu",
+                "photo": "https://media.api-sports.io/football/players/468711.png",
+                "reason": "Ankle Injury",
+                "since": "2026-12-20"
             }
         ],
         "torino": [
@@ -7515,7 +8278,7 @@ const siteData = {
                 "player": "F. Israel",
                 "photo": "https://media.api-sports.io/football/players/56266.png",
                 "reason": "Shoulder Injury",
-                "since": "2026-12-13"
+                "since": "2026-12-20"
             },
             {
                 "player": "C. Casadei",
@@ -7551,13 +8314,13 @@ const siteData = {
                 "player": "R. Rodriguez",
                 "photo": "https://media.api-sports.io/football/players/1631.png",
                 "reason": "Inactive",
-                "since": "2026-12-13"
+                "since": "2026-12-20"
             },
             {
                 "player": "A. Cacciamani",
                 "photo": "https://media.api-sports.io/football/players/471040.png",
                 "reason": "Thigh Injury",
-                "since": "2026-12-13"
+                "since": "2026-12-20"
             },
             {
                 "player": "R. Mandragora",
@@ -7569,13 +8332,19 @@ const siteData = {
                 "player": "R. Belghali",
                 "photo": "https://media.api-sports.io/football/players/303362.png",
                 "reason": "Shoulder Injury",
-                "since": "2026-12-13"
+                "since": "2026-12-20"
             },
             {
                 "player": "A. Ismajli",
                 "photo": "https://media.api-sports.io/football/players/14329.png",
                 "reason": "Thigh Injury",
                 "since": "2026-11-28"
+            },
+            {
+                "player": "P. Comuzzo",
+                "photo": "https://media.api-sports.io/football/players/396637.png",
+                "reason": "Red Card",
+                "since": "2026-12-20"
             }
         ],
         "ac-milan": [
@@ -7735,13 +8504,13 @@ const siteData = {
                 "player": "M. Esteve",
                 "photo": "https://media.api-sports.io/football/players/179400.png",
                 "reason": "Face Injury",
-                "since": "2026-12-19"
+                "since": "2026-12-12"
             },
             {
                 "player": "C. Lukeba",
                 "photo": "https://media.api-sports.io/football/players/162761.png",
                 "reason": "Muscle Injury",
-                "since": "2026-12-19"
+                "since": "2026-12-12"
             },
             {
                 "player": "N. Seiwald",
@@ -7950,8 +8719,8 @@ const siteData = {
             {
                 "player": "R. Orsolini",
                 "photo": "https://media.api-sports.io/football/players/30488.png",
-                "reason": "Thigh Injury",
-                "since": "2026-10-28"
+                "reason": "Chest Injury",
+                "since": "2026-12-20"
             },
             {
                 "player": "A. Dovbyk",
@@ -7969,7 +8738,7 @@ const siteData = {
                 "player": "E. Holm",
                 "photo": "https://media.api-sports.io/football/players/47985.png",
                 "reason": "Thigh Injury",
-                "since": "2026-12-12"
+                "since": "2026-12-20"
             },
             {
                 "player": "S. Mbangula",
@@ -7999,7 +8768,7 @@ const siteData = {
                 "player": "J. Enem",
                 "photo": "https://media.api-sports.io/football/players/349185.png",
                 "reason": "Achilles Tendon Injury",
-                "since": "2026-12-12"
+                "since": "2026-12-20"
             },
             {
                 "player": "T. Heggem",
@@ -8010,8 +8779,8 @@ const siteData = {
             {
                 "player": "J. Miranda",
                 "photo": "https://media.api-sports.io/football/players/134.png",
-                "reason": "Muscle Injury",
-                "since": "2026-11-27"
+                "reason": "Inactive",
+                "since": "2026-12-20"
             },
             {
                 "player": "U. Happonen",
@@ -8024,6 +8793,24 @@ const siteData = {
                 "photo": "https://media.api-sports.io/football/players/287564.png",
                 "reason": "Knee Injury",
                 "since": "2026-12-12"
+            },
+            {
+                "player": "L. Ferguson",
+                "photo": "https://media.api-sports.io/football/players/44814.png",
+                "reason": "Muscle Injury",
+                "since": "2026-12-20"
+            },
+            {
+                "player": "T. Pobega",
+                "photo": "https://media.api-sports.io/football/players/31273.png",
+                "reason": "Yellow Cards",
+                "since": "2026-12-20"
+            },
+            {
+                "player": "F. Bernardeschi",
+                "photo": "https://media.api-sports.io/football/players/873.png",
+                "reason": "Ankle Injury",
+                "since": "2026-12-20"
             }
         ],
         "lazio": [
@@ -8116,6 +8903,12 @@ const siteData = {
                 "photo": "https://media.api-sports.io/football/players/38749.png",
                 "reason": "Thigh Injury",
                 "since": "2026-12-06"
+            },
+            {
+                "player": "A. Pedraza",
+                "photo": "https://media.api-sports.io/football/players/1702.png",
+                "reason": "Muscle Injury",
+                "since": "2026-12-18"
             }
         ],
         "as-roma": [
@@ -8369,7 +9162,7 @@ const siteData = {
                 "player": "F. Parisi",
                 "photo": "https://media.api-sports.io/football/players/136087.png",
                 "reason": "Knee Injury - ACL",
-                "since": "2026-12-13"
+                "since": "2026-12-20"
             },
             {
                 "player": "A. Atta",
@@ -8387,7 +9180,7 @@ const siteData = {
                 "player": "M. Pongracic",
                 "photo": "https://media.api-sports.io/football/players/1084.png",
                 "reason": "Muscle Injury",
-                "since": "2026-12-13"
+                "since": "2026-12-20"
             },
             {
                 "player": "Viery",
@@ -8399,7 +9192,7 @@ const siteData = {
                 "player": "V. Valdepenas",
                 "photo": "https://media.api-sports.io/football/players/490779.png",
                 "reason": "Muscle Injury",
-                "since": "2026-12-13"
+                "since": "2026-12-20"
             }
         ],
         "1-fc-koln": [
@@ -8486,12 +9279,6 @@ const siteData = {
                 "photo": "https://media.api-sports.io/football/players/15871.png",
                 "reason": "Back Injury",
                 "since": "2026-12-19"
-            },
-            {
-                "player": "B. Sosa",
-                "photo": "https://media.api-sports.io/football/players/26303.png",
-                "reason": "Injury",
-                "since": "2026-12-19"
             }
         ],
         "1899-hoffenheim": [
@@ -8517,13 +9304,13 @@ const siteData = {
                 "player": "Bernardo",
                 "photo": "https://media.api-sports.io/football/players/18964.png",
                 "reason": "Muscle Injury",
-                "since": "2026-12-13"
+                "since": "2026-12-20"
             },
             {
                 "player": "A. Hajdari",
                 "photo": "https://media.api-sports.io/football/players/278453.png",
                 "reason": "Foot Injury",
-                "since": "2026-12-13"
+                "since": "2026-12-20"
             },
             {
                 "player": "B. Conte",
@@ -8541,13 +9328,13 @@ const siteData = {
                 "player": "N. De Cat",
                 "photo": "https://media.api-sports.io/football/players/453903.png",
                 "reason": "Knee Injury",
-                "since": "2026-12-13"
+                "since": "2026-12-20"
             },
             {
                 "player": "V. Gendrey",
                 "photo": "https://media.api-sports.io/football/players/127631.png",
                 "reason": "Ankle Injury",
-                "since": "2026-12-13"
+                "since": "2026-12-20"
             },
             {
                 "player": "P. Wimmer",
@@ -8564,14 +9351,14 @@ const siteData = {
             {
                 "player": "W. Burger",
                 "photo": "https://media.api-sports.io/football/players/37153.png",
-                "reason": "Rib Injury",
-                "since": "2026-12-05"
+                "reason": "Yellow Cards",
+                "since": "2026-12-20"
             },
             {
                 "player": "O. Kabak",
                 "photo": "https://media.api-sports.io/football/players/26300.png",
                 "reason": "Red Card",
-                "since": "2026-12-13"
+                "since": "2026-12-20"
             },
             {
                 "player": "M. Rots",
@@ -8670,7 +9457,7 @@ const siteData = {
             {
                 "player": "T. Gayret",
                 "photo": "https://media.api-sports.io/football/players/108640.png",
-                "reason": "Knee Injury",
+                "reason": "Knee Injury - ACL",
                 "since": "2026-12-19"
             },
             {
@@ -8712,7 +9499,7 @@ const siteData = {
             {
                 "player": "M. Hansen",
                 "photo": "https://media.api-sports.io/football/players/334331.png",
-                "reason": "Head Injury",
+                "reason": "Concussion",
                 "since": "2026-12-19"
             }
         ],
@@ -9070,6 +9857,12 @@ const siteData = {
                 "photo": "https://media.api-sports.io/football/players/1149.png",
                 "reason": "Knee Injury",
                 "since": "2026-12-04"
+            },
+            {
+                "player": "L. Karl",
+                "photo": "https://media.api-sports.io/football/players/494131.png",
+                "reason": "Injury",
+                "since": "2026-12-18"
             }
         ],
         "vfb-stuttgart": [
@@ -9118,8 +9911,8 @@ const siteData = {
             {
                 "player": "D. Seimen",
                 "photo": "https://media.api-sports.io/football/players/327993.png",
-                "reason": "Thigh Injury",
-                "since": "2026-09-19"
+                "reason": "Muscle Injury",
+                "since": "2026-12-20"
             },
             {
                 "player": "D. Zagadou",
@@ -9167,13 +9960,13 @@ const siteData = {
                 "player": "J. Chabot",
                 "photo": "https://media.api-sports.io/football/players/38112.png",
                 "reason": "Thigh Injury",
-                "since": "2026-12-12"
+                "since": "2026-12-20"
             },
             {
                 "player": "Y. Spalt",
                 "photo": "https://media.api-sports.io/football/players/535120.png",
                 "reason": "Hip Injury",
-                "since": "2026-12-12"
+                "since": "2026-12-20"
             },
             {
                 "player": "F. Jeltsch",
@@ -9185,7 +9978,7 @@ const siteData = {
                 "player": "R. Hendriks",
                 "photo": "https://media.api-sports.io/football/players/135883.png",
                 "reason": "Foot Injury",
-                "since": "2026-12-12"
+                "since": "2026-12-20"
             }
         ],
         "sv-elversberg": [
@@ -9211,7 +10004,7 @@ const siteData = {
                 "player": "C. Campbell",
                 "photo": "https://media.api-sports.io/football/players/328617.png",
                 "reason": "Ankle Injury",
-                "since": "2026-12-19"
+                "since": "2026-12-12"
             },
             {
                 "player": "N. Darvich",
@@ -9365,7 +10158,13 @@ const siteData = {
                 "player": "D. Scherhant",
                 "photo": "https://media.api-sports.io/football/players/286710.png",
                 "reason": "Toe Injury",
-                "since": "2026-12-13"
+                "since": "2026-12-20"
+            },
+            {
+                "player": "I. Matanovic",
+                "photo": "https://media.api-sports.io/football/players/202696.png",
+                "reason": "Foot Injury",
+                "since": "2026-12-20"
             }
         ],
         "werder-bremen": [
@@ -9373,7 +10172,7 @@ const siteData = {
                 "player": "F. Agu",
                 "photo": "https://media.api-sports.io/football/players/26319.png",
                 "reason": "Calf Injury",
-                "since": "2026-12-18"
+                "since": "2026-12-13"
             },
             {
                 "player": "K. Topp",
@@ -9420,7 +10219,7 @@ const siteData = {
             {
                 "player": "S. Alvero",
                 "photo": "https://media.api-sports.io/football/players/193720.png",
-                "reason": "Calf Injury",
+                "reason": "Illness",
                 "since": "2026-12-18"
             },
             {
@@ -9457,6 +10256,12 @@ const siteData = {
                 "player": "M. Friedl",
                 "photo": "https://media.api-sports.io/football/players/25314.png",
                 "reason": "Red Card",
+                "since": "2026-12-18"
+            },
+            {
+                "player": "K. Quetant",
+                "photo": "https://media.api-sports.io/football/players/584356.png",
+                "reason": "Illness",
                 "since": "2026-12-18"
             },
             {
@@ -9671,13 +10476,13 @@ const siteData = {
                 "player": "B. Nadir",
                 "photo": "https://media.api-sports.io/football/players/283216.png",
                 "reason": "Muscle Injury",
-                "since": "2026-12-11"
+                "since": "2026-12-19"
             },
             {
                 "player": "Y. Poulsen",
                 "photo": "https://media.api-sports.io/football/players/1167.png",
                 "reason": "Thigh Injury",
-                "since": "2026-12-19"
+                "since": "2026-12-11"
             },
             {
                 "player": "F. Vieira",
@@ -9695,7 +10500,7 @@ const siteData = {
                 "player": "I. Pherai",
                 "photo": "https://media.api-sports.io/football/players/161923.png",
                 "reason": "Illness",
-                "since": "2026-12-19"
+                "since": "2026-12-11"
             }
         ],
         "fc-augsburg": [
@@ -9774,26 +10579,14 @@ const siteData = {
             {
                 "player": "C. Matsima",
                 "photo": "https://media.api-sports.io/football/players/163039.png",
-                "reason": "Groin Injury",
-                "since": "2026-12-05"
+                "reason": "Tooth Injury",
+                "since": "2026-12-19"
             },
             {
                 "player": "J. Gouweleeuw",
                 "photo": "https://media.api-sports.io/football/players/25290.png",
                 "reason": "Thigh Injury",
                 "since": "2026-11-29"
-            },
-            {
-                "player": "M. Komur",
-                "photo": "https://media.api-sports.io/football/players/348888.png",
-                "reason": "Illness",
-                "since": "2026-12-19"
-            },
-            {
-                "player": "Seol Young-Woo",
-                "photo": "https://media.api-sports.io/football/players/197985.png",
-                "reason": "Illness",
-                "since": "2026-12-19"
             }
         ],
         "fc-schalke-04": [
