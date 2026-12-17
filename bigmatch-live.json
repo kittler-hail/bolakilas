@@ -1,26 +1,26 @@
 {
-  "fixtureId": 1622881,
-  "home": "PSM Makassar",
-  "away": "Garudayaksa",
-  "statusCode": "FT",
-  "updatedAt": "17/12/2026 20:44 WIB",
+  "fixtureId": 1636455,
+  "home": "Monaco",
+  "away": "Lincoln Red Imps FC",
+  "statusCode": "NS",
+  "updatedAt": "18/12/2026 01:42 WIB",
   "statistics": null,
   "lineups": null,
   "venue": {
-    "name": "Gelora BJ Habibie",
-    "city": "Parepare City",
-    "capacity": null,
-    "image": ""
+    "name": "Stade Louis-II",
+    "city": "Monaco",
+    "capacity": 18523,
+    "image": "https://media.api-sports.io/football/venues/20470.png"
   },
   "odds": {
     "bookmaker": "William Hill",
-    "home": "1.85",
-    "draw": "3.30",
-    "away": "3.75",
+    "home": "1.04",
+    "draw": "15.00",
+    "away": "41.00",
     "overUnder": null,
     "btts": {
-      "yes": "1.62",
-      "no": "2.20"
+      "yes": "2.30",
+      "no": "1.57"
     }
   },
   "liveOdds": null
