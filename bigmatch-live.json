@@ -2,10 +2,328 @@
   "fixtureId": 1636455,
   "home": "Monaco",
   "away": "Lincoln Red Imps FC",
-  "statusCode": "NS",
-  "updatedAt": "18/12/2026 01:42 WIB",
-  "statistics": null,
-  "lineups": null,
+  "statusCode": "FT",
+  "updatedAt": "18/12/2026 05:32 WIB",
+  "statistics": {
+    "home": {
+      "possession": 65,
+      "shotsTotal": 33,
+      "shotsOnTarget": 15,
+      "corners": 12,
+      "fouls": 5,
+      "offsides": 2,
+      "yellowCards": 1,
+      "redCards": 0,
+      "shotsInsidebox": 26,
+      "shotsOutsidebox": 7,
+      "passesTotal": 634,
+      "passesAccurate": 585,
+      "passesPct": null
+    },
+    "away": {
+      "possession": 35,
+      "shotsTotal": 5,
+      "shotsOnTarget": 1,
+      "corners": 2,
+      "fouls": 11,
+      "offsides": 1,
+      "yellowCards": 3,
+      "redCards": 0,
+      "shotsInsidebox": 2,
+      "shotsOutsidebox": 3,
+      "passesTotal": 337,
+      "passesAccurate": 268,
+      "passesPct": null
+    }
+  },
+  "lineups": {
+    "home": {
+      "formation": "4-4-2",
+      "coach": "Filipe Luís",
+      "startXI": [
+        {
+          "number": 1,
+          "name": "L. Hrádecký",
+          "position": "Kiper",
+          "rating": "6.9"
+        },
+        {
+          "number": 4,
+          "name": "J. Teze",
+          "position": "Bek",
+          "rating": "8.7"
+        },
+        {
+          "number": 6,
+          "name": "D. Zakaria",
+          "position": "Bek",
+          "rating": "7.0"
+        },
+        {
+          "number": 15,
+          "name": "E. Dier",
+          "position": "Bek",
+          "rating": "7.5"
+        },
+        {
+          "number": 13,
+          "name": "C. Mawissa Elebi",
+          "position": "Bek",
+          "rating": "6.7"
+        },
+        {
+          "number": 48,
+          "name": "Ilies Belmokhtar",
+          "position": "Gelandang",
+          "rating": "7.7"
+        },
+        {
+          "number": 8,
+          "name": "L. Camara",
+          "position": "Gelandang",
+          "rating": "7.7"
+        },
+        {
+          "number": 37,
+          "name": "E. Diop",
+          "position": "Gelandang",
+          "rating": "8.2"
+        },
+        {
+          "number": 7,
+          "name": "M. Detourbet",
+          "position": "Gelandang",
+          "rating": "8.2"
+        },
+        {
+          "number": 9,
+          "name": "F. Balogun",
+          "position": "Penyerang",
+          "rating": "8.0"
+        },
+        {
+          "number": 11,
+          "name": "M. Abline",
+          "position": "Penyerang",
+          "rating": "8.7"
+        }
+      ],
+      "substitutes": [
+        {
+          "number": 47,
+          "name": "S. Benzahra",
+          "position": "Gelandang",
+          "rating": "7.4"
+        },
+        {
+          "number": 49,
+          "name": "I. Touré",
+          "position": "Gelandang",
+          "rating": "0.0"
+        },
+        {
+          "number": 14,
+          "name": "M. Biereth",
+          "position": "Penyerang",
+          "rating": "6.7"
+        },
+        {
+          "number": 28,
+          "name": "M. Coulibaly",
+          "position": "Gelandang",
+          "rating": "7.2"
+        },
+        {
+          "number": 17,
+          "name": "S. Idumbo-Muzambo",
+          "position": "Gelandang",
+          "rating": "8.1"
+        },
+        {
+          "number": 16,
+          "name": "P. Köhn",
+          "position": "Kiper",
+          "rating": "0.0"
+        },
+        {
+          "number": 18,
+          "name": "T. Minamino",
+          "position": "Gelandang",
+          "rating": "0.0"
+        },
+        {
+          "number": 20,
+          "name": "Flávio Nazinho",
+          "position": "Bek",
+          "rating": "0.0"
+        },
+        {
+          "number": 72,
+          "name": "Sadibou Sané",
+          "position": "Bek",
+          "rating": "0.0"
+        },
+        {
+          "number": 46,
+          "name": "A. Soubeir",
+          "position": "Gelandang",
+          "rating": "0.0"
+        },
+        {
+          "number": 40,
+          "name": "J. Stawiecki",
+          "position": "Kiper",
+          "rating": "0.0"
+        },
+        {
+          "number": 52,
+          "name": "Melvin Gomes Da Veiga",
+          "position": "Bek",
+          "rating": "7.1"
+        }
+      ]
+    },
+    "away": {
+      "formation": "4-1-4-1",
+      "coach": "Juanma Pavón",
+      "startXI": [
+        {
+          "number": 1,
+          "name": "Nauzet García",
+          "position": "Kiper",
+          "rating": "7.9"
+        },
+        {
+          "number": 5,
+          "name": "G. Cardozo",
+          "position": "Bek",
+          "rating": "5.8"
+        },
+        {
+          "number": 6,
+          "name": "B. Lopes",
+          "position": "Bek",
+          "rating": "6.0"
+        },
+        {
+          "number": 3,
+          "name": "Christian Rutjens",
+          "position": "Bek",
+          "rating": "5.4"
+        },
+        {
+          "number": 21,
+          "name": "Nano",
+          "position": "Bek",
+          "rating": "5.9"
+        },
+        {
+          "number": 23,
+          "name": "Joe",
+          "position": "Gelandang",
+          "rating": "5.6"
+        },
+        {
+          "number": 19,
+          "name": "Yussef Flalhi Idrissi",
+          "position": "Gelandang",
+          "rating": "6.1"
+        },
+        {
+          "number": 18,
+          "name": "Toni García",
+          "position": "Gelandang",
+          "rating": "5.6"
+        },
+        {
+          "number": 8,
+          "name": "Mandi",
+          "position": "Gelandang",
+          "rating": "5.2"
+        },
+        {
+          "number": 10,
+          "name": "Álex Mula",
+          "position": "Gelandang",
+          "rating": "5.4"
+        },
+        {
+          "number": 9,
+          "name": "K. Gómez",
+          "position": "Penyerang",
+          "rating": "6.2"
+        }
+      ],
+      "substitutes": [
+        {
+          "number": 22,
+          "name": "G. Torrilla",
+          "position": "Gelandang",
+          "rating": "0.0"
+        },
+        {
+          "number": 11,
+          "name": "Álvaro Romero",
+          "position": "Gelandang",
+          "rating": "5.7"
+        },
+        {
+          "number": 4,
+          "name": "N. Pinto",
+          "position": "Gelandang",
+          "rating": "0.0"
+        },
+        {
+          "number": 2,
+          "name": "E. Jolley",
+          "position": "Bek",
+          "rating": "5.5"
+        },
+        {
+          "number": 13,
+          "name": "J. Hankins",
+          "position": "Kiper",
+          "rating": "0.0"
+        },
+        {
+          "number": 27,
+          "name": "M. Hamm",
+          "position": "Kiper",
+          "rating": "0.0"
+        },
+        {
+          "number": 66,
+          "name": "J. Eersteling",
+          "position": "Bek",
+          "rating": "0.0"
+        },
+        {
+          "number": 7,
+          "name": "L. Casciaro",
+          "position": "Penyerang",
+          "rating": "0.0"
+        },
+        {
+          "number": 20,
+          "name": "E. Britto",
+          "position": "Bek",
+          "rating": "5.5"
+        },
+        {
+          "number": 32,
+          "name": "F. Álvarez",
+          "position": "Gelandang",
+          "rating": "5.8"
+        },
+        {
+          "number": 44,
+          "name": "M. Toledano",
+          "position": "Penyerang",
+          "rating": "6.4"
+        }
+      ]
+    }
+  },
   "venue": {
     "name": "Stade Louis-II",
     "city": "Monaco",
