@@ -1,7 +1,7 @@
 /* =========================================================
    BOLAKILAS — DATA HARIAN
    File ini di-generate OTOMATIS oleh fetch-schedule.js (sumber data:
-   API-Football v3) pada 2026-12-16T23:39:40.592Z.
+   API-Football v3) pada 2026-12-17T04:00:19.360Z.
 
    Field hasil fetch (matches, standings, history, upcoming) akan
    TERTIMPA tiap kali script dijalankan ulang — jangan diedit manual.
@@ -21,7 +21,7 @@ const siteData = {
         "time": "15:30",
         "home": "PSM Makassar",
         "away": "Garudayaksa",
-        "stadium": "Gelora BJ Habibie",
+        "stadium": "Stadion Mattoangin",
         "prediction": "2 - 1",
         "analysis": "PSM Makassar bertemu Garudayaksa dalam laga Liga 1 (Indonesia). Analisis API-Football: Double chance : PSM Makassar or draw.",
         "statusCode": "NS",
@@ -83,7 +83,7 @@ const siteData = {
             "time": "15:30",
             "home": "PSM Makassar",
             "away": "Garudayaksa",
-            "stadium": "Gelora BJ Habibie",
+            "stadium": "Stadion Mattoangin",
             "round": "Pekan 15",
             "statusCode": "NS",
             "homeLogo": "https://media.api-sports.io/football/teams/2441.png",
@@ -1486,7 +1486,7 @@ const siteData = {
             }
         ]
     },
-    "standingsUpdated": "17/12/2026 06:39 WIB",
+    "standingsUpdated": "17/12/2026 11:00 WIB",
     "topScorers": {
         "Premier League": [
             {
@@ -29500,7 +29500,7 @@ const siteData = {
                 "time": "17:30",
                 "home": "Konyaspor",
                 "away": "Eyüpspor",
-                "stadium": "Konya Buyuksehir Belediye Stadium",
+                "stadium": "Konya Büyükşehir Belediye Stadyumu",
                 "round": "Pekan 16",
                 "statusCode": "NS",
                 "homeLogo": "https://media.api-sports.io/football/teams/607.png",
@@ -29545,7 +29545,7 @@ const siteData = {
                 "time": "19:30",
                 "home": "Brentford",
                 "away": "Newcastle",
-                "stadium": "Brentford Community Stadium",
+                "stadium": "Gtech Community Stadium",
                 "round": "Pekan 16",
                 "statusCode": "NS",
                 "homeLogo": "https://media.api-sports.io/football/teams/55.png",
@@ -29590,7 +29590,7 @@ const siteData = {
                 "time": "20:00",
                 "home": "Sevilla",
                 "away": "Racing Santander",
-                "stadium": "",
+                "stadium": "Estadio Ramón Sánchez-Pizjuán",
                 "round": "Pekan 17",
                 "statusCode": "NS",
                 "homeLogo": "https://media.api-sports.io/football/teams/536.png",
@@ -29635,7 +29635,7 @@ const siteData = {
                 "time": "20:00",
                 "home": "Başakşehir",
                 "away": "Erzurumspor FK",
-                "stadium": "Basaksehir Fatih Terim Stadium",
+                "stadium": "Başakşehir Fatih Terim Stadyumu",
                 "round": "Pekan 16",
                 "statusCode": "NS",
                 "homeLogo": "https://media.api-sports.io/football/teams/564.png",
@@ -29680,7 +29680,7 @@ const siteData = {
                 "time": "21:00",
                 "home": "Sassuolo",
                 "away": "Parma",
-                "stadium": "",
+                "stadium": "Mapei Stadium – Città del Tricolore",
                 "round": "Pekan 16",
                 "statusCode": "NS",
                 "homeLogo": "https://media.api-sports.io/football/teams/488.png",
@@ -29725,7 +29725,7 @@ const siteData = {
                 "time": "21:30",
                 "home": "FSV Mainz 05",
                 "away": "1. FC Köln",
-                "stadium": "Mewa Arena",
+                "stadium": "MEWA Arena",
                 "round": "Pekan 14",
                 "statusCode": "NS",
                 "homeLogo": "https://media.api-sports.io/football/teams/164.png",
@@ -29860,7 +29860,7 @@ const siteData = {
                 "time": "21:30",
                 "home": "SV Elversberg",
                 "away": "Hamburger SV",
-                "stadium": "Waldstadion Kaiserlinde",
+                "stadium": "Ursapharm-Arena an der Kaiserlinde",
                 "round": "Pekan 14",
                 "statusCode": "NS",
                 "homeLogo": "https://media.api-sports.io/football/teams/1660.png",
@@ -30130,7 +30130,7 @@ const siteData = {
                 "time": "22:00",
                 "home": "ST Mirren",
                 "away": "Falkirk",
-                "stadium": "St Mirren Park",
+                "stadium": "The SMiSA Stadium",
                 "round": "Pekan 19",
                 "statusCode": "NS",
                 "homeLogo": "https://media.api-sports.io/football/teams/251.png",
@@ -30220,7 +30220,7 @@ const siteData = {
                 "time": "22:00",
                 "home": "Dundee Utd",
                 "away": "Kilmarnock",
-                "stadium": "Tannadice Park",
+                "stadium": "CalForth Construction Arena",
                 "round": "Pekan 19",
                 "statusCode": "NS",
                 "homeLogo": "https://media.api-sports.io/football/teams/1386.png",
@@ -30310,7 +30310,7 @@ const siteData = {
                 "time": "22:30",
                 "home": "Excelsior",
                 "away": "AZ Alkmaar",
-                "stadium": "Stadion Woudestein",
+                "stadium": "Van Donge & De Roo Stadion",
                 "round": "Pekan 17",
                 "statusCode": "NS",
                 "homeLogo": "https://media.api-sports.io/football/teams/196.png",
