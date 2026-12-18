@@ -1,7 +1,7 @@
 /* =========================================================
    BOLAKILAS — DATA HARIAN
    File ini di-generate OTOMATIS oleh fetch-schedule.js (sumber data:
-   API-Football v3) pada 2026-12-18T01:06:18.605Z.
+   API-Football v3) pada 2026-12-18T07:34:11.090Z.
 
    Field hasil fetch (matches, standings, history, upcoming) akan
    TERTIMPA tiap kali script dijalankan ulang — jangan diedit manual.
@@ -70,15 +70,15 @@ const siteData = {
             "away": {
                 "results": [
                     "L",
-                    "L",
                     "W",
+                    "L",
                     "L",
                     "L"
                 ],
                 "cleanSheets": 2,
-                "failedToScore": 2,
+                "failedToScore": 3,
                 "goalsFor": 7,
-                "goalsAgainst": 14,
+                "goalsAgainst": 20,
                 "winStreak": 1,
                 "attack": 25,
                 "defense": 29
@@ -3308,7 +3308,7 @@ const siteData = {
             }
         ]
     },
-    "standingsUpdated": "18/12/2026 08:06 WIB",
+    "standingsUpdated": "18/12/2026 14:34 WIB",
     "topScorers": {
         "Premier League": [
             {
@@ -8236,8 +8236,8 @@ const siteData = {
             {
                 "player": "K. Gaspar",
                 "photo": "https://media.api-sports.io/football/players/291589.png",
-                "reason": "Muscle Injury",
-                "since": "2026-12-18"
+                "reason": "Yellow Cards",
+                "since": "2026-12-12"
             },
             {
                 "player": "M. Kaba",
@@ -9144,8 +9144,8 @@ const siteData = {
             {
                 "player": "M. Zaccagni",
                 "photo": "https://media.api-sports.io/football/players/30937.png",
-                "reason": "Knee Injury",
-                "since": "2026-12-18"
+                "reason": "Thigh Injury",
+                "since": "2026-11-21"
             },
             {
                 "player": "K. Taylor",
@@ -9243,6 +9243,12 @@ const siteData = {
                 "player": "N. Molina",
                 "photo": "https://media.api-sports.io/football/players/6503.png",
                 "reason": "Muscle Injury",
+                "since": "2026-12-19"
+            },
+            {
+                "player": "M. Hermoso",
+                "photo": "https://media.api-sports.io/football/players/2669.png",
+                "reason": "Leg Injury",
                 "since": "2026-12-19"
             }
         ],
@@ -9447,6 +9453,12 @@ const siteData = {
                 "player": "V. Valdepenas",
                 "photo": "https://media.api-sports.io/football/players/490779.png",
                 "reason": "Muscle Injury",
+                "since": "2026-12-20"
+            },
+            {
+                "player": "A. Njie",
+                "photo": "https://media.api-sports.io/football/players/383006.png",
+                "reason": "Groin Injury",
                 "since": "2026-12-20"
             }
         ],
@@ -10099,7 +10111,7 @@ const siteData = {
                 "player": "M. Olise",
                 "photo": "https://media.api-sports.io/football/players/19617.png",
                 "reason": "Foot Injury",
-                "since": "2026-12-18"
+                "since": "2026-12-13"
             },
             {
                 "player": "K. Laimer",
@@ -10118,12 +10130,6 @@ const siteData = {
                 "photo": "https://media.api-sports.io/football/players/1149.png",
                 "reason": "Knee Injury",
                 "since": "2026-12-04"
-            },
-            {
-                "player": "L. Karl",
-                "photo": "https://media.api-sports.io/football/players/494131.png",
-                "reason": "Injury",
-                "since": "2026-12-18"
             }
         ],
         "vfb-stuttgart": [
