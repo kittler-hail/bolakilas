@@ -3,7 +3,7 @@
   "home": "Monaco",
   "away": "Lincoln Red Imps FC",
   "statusCode": "FT",
-  "updatedAt": "18/12/2026 14:20 WIB",
+  "updatedAt": "18/12/2026 21:11 WIB",
   "statistics": {
     "home": {
       "possession": 65,
@@ -16,8 +16,8 @@
       "redCards": 0,
       "shotsInsidebox": 26,
       "shotsOutsidebox": 7,
-      "passesTotal": 634,
-      "passesAccurate": 585,
+      "passesTotal": 635,
+      "passesAccurate": 586,
       "passesPct": null
     },
     "away": {
@@ -51,7 +51,7 @@
           "number": 4,
           "name": "J. Teze",
           "position": "Bek",
-          "rating": "8.7"
+          "rating": "8.5"
         },
         {
           "number": 6,
@@ -99,7 +99,7 @@
           "number": 9,
           "name": "F. Balogun",
           "position": "Penyerang",
-          "rating": "8.0"
+          "rating": "8.7"
         },
         {
           "number": 11,
