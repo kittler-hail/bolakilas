@@ -1,7 +1,7 @@
 /* =========================================================
    BOLAKILAS — DATA HARIAN
    File ini di-generate OTOMATIS oleh fetch-schedule.js (sumber data:
-   API-Football v3) pada 2026-12-18T07:34:11.090Z.
+   API-Football v3) pada 2026-12-18T14:32:24.818Z.
 
    Field hasil fetch (matches, standings, history, upcoming) akan
    TERTIMPA tiap kali script dijalankan ulang — jangan diedit manual.
@@ -242,24 +242,24 @@ const siteData = {
             "goals": [
                 {
                     "minute": "21",
-                    "player": "Aaron Bouwman",
+                    "player": "A. Bouwman",
                     "team": "home"
                 },
                 {
                     "minute": "83",
-                    "player": "Alberto Risco Alcántara",
+                    "player": "A. Risco",
                     "team": "away"
                 },
                 {
                     "minute": "87",
-                    "player": "Zaid Romero",
+                    "player": "Z. Romero",
                     "team": "away"
                 }
             ],
             "cards": [
                 {
                     "minute": "4",
-                    "player": "Juan Sebastian Boselli Graf",
+                    "player": "Sebastián Boselli",
                     "team": "away",
                     "type": "yellow"
                 },
@@ -271,7 +271,7 @@ const siteData = {
                 },
                 {
                     "minute": "25",
-                    "player": "Mario Martín Rielves",
+                    "player": "Mario Martín",
                     "team": "away",
                     "type": "yellow"
                 },
@@ -289,7 +289,7 @@ const siteData = {
                 },
                 {
                     "minute": "90+2",
-                    "player": "Lucas Oliveira·Rosa",
+                    "player": "Lucas Rosa",
                     "team": "home",
                     "type": "yellow"
                 },
@@ -351,22 +351,22 @@ const siteData = {
             "goals": [
                 {
                     "minute": "9",
-                    "player": "Pau Victor",
+                    "player": "P. Victor",
                     "team": "home"
                 },
                 {
                     "minute": "32",
-                    "player": "Diogo Martins Travassos",
+                    "player": "Travassos",
                     "team": "home"
                 },
                 {
                     "minute": "35",
-                    "player": "Daniel Claude Junior Adjessa",
+                    "player": "D. Adjessa",
                     "team": "away"
                 },
                 {
                     "minute": "41",
-                    "player": "Ildi Gruda",
+                    "player": "I. Gruda",
                     "team": "away"
                 },
                 {
@@ -376,20 +376,20 @@ const siteData = {
                 },
                 {
                     "minute": "68",
-                    "player": "Ricardo Horta",
+                    "player": "R. Horta",
                     "team": "home"
                 }
             ],
             "cards": [
                 {
                     "minute": "27",
-                    "player": "Gabriel Martínez Aguilera",
+                    "player": "Gabriel Martínez",
                     "team": "home",
                     "type": "yellow"
                 },
                 {
                     "minute": "42",
-                    "player": "Diogo Martins Travassos",
+                    "player": "Diogo Travassos",
                     "team": "home",
                     "type": "yellow"
                 },
@@ -401,7 +401,7 @@ const siteData = {
                 },
                 {
                     "minute": "89",
-                    "player": "Flinto Augusto Patrão Da Costa",
+                    "player": "Flinto Costa",
                     "team": "home",
                     "type": "yellow"
                 }
@@ -456,12 +456,6 @@ const siteData = {
             },
             "cards": [
                 {
-                    "minute": "-5",
-                    "player": "Mike Tullberg",
-                    "team": "home",
-                    "type": "yellow"
-                },
-                {
                     "minute": "11",
                     "player": "Friday Etim",
                     "team": "home",
@@ -475,7 +469,7 @@ const siteData = {
                 },
                 {
                     "minute": "29",
-                    "player": "Alberto del Moral Saelices",
+                    "player": "Alberto del Moral",
                     "team": "away",
                     "type": "yellow"
                 },
@@ -537,32 +531,32 @@ const siteData = {
             "goals": [
                 {
                     "minute": "37",
-                    "player": "Ibrahim Adel",
+                    "player": "I. Adel",
                     "team": "home"
                 },
                 {
                     "minute": "44",
-                    "player": "Ibrahim Adel",
+                    "player": "I. Adel",
                     "team": "home"
                 },
                 {
                     "minute": "55",
-                    "player": "Prince Amoako Junior",
+                    "player": "P. Amoako",
                     "team": "home"
                 },
                 {
                     "minute": "72",
-                    "player": "Hjalte Rasmussen",
+                    "player": "H. Rasmussen",
                     "team": "home"
                 },
                 {
                     "minute": "76",
-                    "player": "Ibrahim Adel",
+                    "player": "I. Adel",
                     "team": "home"
                 },
                 {
-                    "minute": "90+2",
-                    "player": "Joslyn Lutumba Luyeye",
+                    "minute": "90",
+                    "player": "J. Luyeye-Lutumba",
                     "team": "away"
                 }
             ],
@@ -631,14 +625,14 @@ const siteData = {
             "goals": [
                 {
                     "minute": "12",
-                    "player": "Krzysztof Kurowski",
+                    "player": "K. Kurowski",
                     "team": "home"
                 }
             ],
             "cards": [
                 {
                     "minute": "29",
-                    "player": "Azamat Tuyakbaev",
+                    "player": "Azamat Tuyakbayev",
                     "team": "away",
                     "type": "yellow"
                 },
@@ -662,19 +656,19 @@ const siteData = {
                 },
                 {
                     "minute": "87",
-                    "player": "Younes Taha El Idrissi",
+                    "player": "Younes Taha",
                     "team": "home",
                     "type": "yellow"
                 },
                 {
                     "minute": "89",
-                    "player": "Robin Propper",
+                    "player": "Robin Pröpper",
                     "team": "home",
                     "type": "yellow"
                 },
                 {
                     "minute": "90",
-                    "player": "Edmilson de Paula Santos Filho",
+                    "player": "Edmilson",
                     "team": "away",
                     "type": "yellow"
                 }
@@ -730,22 +724,22 @@ const siteData = {
             "goals": [
                 {
                     "minute": "7",
-                    "player": "Gianluca Scamacca",
+                    "player": "G. Scamacca",
                     "team": "home"
                 },
                 {
                     "minute": "24",
-                    "player": "Lazar Samardzic",
+                    "player": "L. Samardzic",
                     "team": "home"
                 },
                 {
                     "minute": "43",
-                    "player": "Éderson José dos Santos",
+                    "player": "Ederson",
                     "team": "home"
                 },
                 {
                     "minute": "87",
-                    "player": "Gianluca Scamacca",
+                    "player": "G. Scamacca",
                     "team": "home"
                 }
             ],
@@ -814,27 +808,21 @@ const siteData = {
             "goals": [
                 {
                     "minute": "43",
-                    "player": "Tim Jabol-Folcarelli",
+                    "player": "T. Jabol-Folcarelli",
                     "team": "away"
                 },
                 {
                     "minute": "64",
-                    "player": "Bamba Dieng",
+                    "player": "B. Dieng",
                     "team": "home"
                 },
                 {
                     "minute": "85",
-                    "player": "Tomas·Handel",
+                    "player": "T. Handel",
                     "team": "home"
                 }
             ],
             "cards": [
-                {
-                    "minute": "-5",
-                    "player": "S. Gilli",
-                    "team": "away",
-                    "type": "red"
-                },
                 {
                     "minute": "26",
                     "player": "Wagner Pina",
@@ -843,14 +831,8 @@ const siteData = {
                 },
                 {
                     "minute": "50",
-                    "player": "Vladimir Lucic",
+                    "player": "Vladimir Lučić",
                     "team": "home",
-                    "type": "yellow"
-                },
-                {
-                    "minute": "90+1",
-                    "player": "S. Gilli",
-                    "team": "away",
                     "type": "yellow"
                 }
             ]
@@ -1021,12 +1003,12 @@ const siteData = {
             "goals": [
                 {
                     "minute": "32",
-                    "player": "Charalampos Kostoulas",
+                    "player": "C. Kostoulas",
                     "team": "away"
                 },
                 {
                     "minute": "62",
-                    "player": "Facundo Pellistri",
+                    "player": "F. Pellistri",
                     "team": "home"
                 }
             ],
@@ -1107,12 +1089,12 @@ const siteData = {
             "goals": [
                 {
                     "minute": "13",
-                    "player": "Momodou Sonko",
+                    "player": "M. Sonko",
                     "team": "home"
                 },
                 {
                     "minute": "48",
-                    "player": "Ibrahima Cisse",
+                    "player": "I. Cisse",
                     "team": "home"
                 }
             ],
@@ -1211,17 +1193,17 @@ const siteData = {
             "goals": [
                 {
                     "minute": "26",
-                    "player": "Thapelo Maseko",
+                    "player": "T. Maseko",
                     "team": "away"
                 },
                 {
                     "minute": "50",
-                    "player": "Robert Silva",
+                    "player": "Robert",
                     "team": "away"
                 },
                 {
                     "minute": "71",
-                    "player": "Mohamed Elyounoussi",
+                    "player": "M. Elyounoussi",
                     "team": "away"
                 }
             ],
@@ -1308,27 +1290,27 @@ const siteData = {
             "goals": [
                 {
                     "minute": "29",
-                    "player": "Dinis Almeida",
+                    "player": "D. Almeida",
                     "team": "home"
                 },
                 {
                     "minute": "54",
-                    "player": "Ioannis Pittas",
+                    "player": "I. Pittas",
                     "team": "home"
                 },
                 {
                     "minute": "62",
-                    "player": "Tamimou Ouorou",
+                    "player": "T. Ouorou",
                     "team": "home"
                 },
                 {
                     "minute": "76",
-                    "player": "Dorian Derbaci",
+                    "player": "D. Derbaci",
                     "team": "away"
                 },
                 {
                     "minute": "86",
-                    "player": "Joel·Zwarts",
+                    "player": "J. Zwarts",
                     "team": "home"
                 }
             ],
@@ -1403,7 +1385,7 @@ const siteData = {
             "goals": [
                 {
                     "minute": "81",
-                    "player": "Richard Sedláček",
+                    "player": "R. Sedlacek",
                     "team": "home"
                 }
             ],
@@ -1416,27 +1398,27 @@ const siteData = {
                 },
                 {
                     "minute": "20",
-                    "player": "Jemali-Giorgi Jinjolava",
+                    "player": "Jemali Giorgi Jinjolava",
                     "team": "away",
                     "type": "yellow"
                 },
                 {
                     "minute": "40",
-                    "player": "Jemali-Giorgi Jinjolava",
-                    "team": "away",
-                    "type": "red"
-                },
-                {
-                    "minute": "40",
-                    "player": "Garang Mawien Kuol",
+                    "player": "Garang Kuol",
                     "team": "home",
                     "type": "red"
                 },
                 {
-                    "minute": "43",
-                    "player": "Giorgi Makaridze",
+                    "minute": "40",
+                    "player": "Jemali Giorgi Jinjolava",
                     "team": "away",
                     "type": "yellow"
+                },
+                {
+                    "minute": "40",
+                    "player": "Jemali Giorgi Jinjolava",
+                    "team": "away",
+                    "type": "red"
                 },
                 {
                     "minute": "43",
@@ -1445,8 +1427,14 @@ const siteData = {
                     "type": "yellow"
                 },
                 {
+                    "minute": "43",
+                    "player": "Giorgi Makaridze",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
                     "minute": "80",
-                    "player": "Lucas Oliveira Brune",
+                    "player": "Lucas Cafe",
                     "team": "away",
                     "type": "yellow"
                 },
@@ -1570,32 +1558,32 @@ const siteData = {
             "goals": [
                 {
                     "minute": "5",
-                    "player": "Orlando Galo Calderon",
+                    "player": "O. Galo",
                     "team": "away"
                 },
                 {
                     "minute": "49",
-                    "player": "Muhammed Badammosi",
+                    "player": "M. Badamosi",
                     "team": "away"
                 },
                 {
                     "minute": "53",
-                    "player": "Ferreira caio",
+                    "player": "Caio Ferreira",
                     "team": "away"
                 },
                 {
                     "minute": "60",
-                    "player": "Samuel Pedro",
+                    "player": "S. L. Robalo Pedro",
                     "team": "away"
                 },
                 {
                     "minute": "71",
-                    "player": "meissa diop",
+                    "player": "M. Diop",
                     "team": "away"
                 },
                 {
                     "minute": "81",
-                    "player": "Ahmed Ankrah",
+                    "player": "A. Ankrah",
                     "team": "away"
                 }
             ],
@@ -1614,7 +1602,7 @@ const siteData = {
                 },
                 {
                     "minute": "16",
-                    "player": "erik ridjan",
+                    "player": "Erik Riđan",
                     "team": "home",
                     "type": "yellow"
                 },
@@ -1676,12 +1664,12 @@ const siteData = {
             "goals": [
                 {
                     "minute": "7",
-                    "player": "Claudio Rafael Soares Braga",
+                    "player": "C. Braga",
                     "team": "away"
                 },
                 {
                     "minute": "86",
-                    "player": "Rogers Mato",
+                    "player": "R. Mato",
                     "team": "away"
                 }
             ],
@@ -1694,14 +1682,20 @@ const siteData = {
                 },
                 {
                     "minute": "9",
-                    "player": "Tomas Bent Magnusson",
+                    "player": "Tomas Magnusson",
                     "team": "away",
                     "type": "yellow"
                 },
                 {
                     "minute": "26",
-                    "player": "Christian Dahle Borchgrevink",
+                    "player": "Christian Borchgrevink",
                     "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "48",
+                    "player": "Lelê",
+                    "team": "home",
                     "type": "yellow"
                 },
                 {
@@ -1774,27 +1768,21 @@ const siteData = {
             "goals": [
                 {
                     "minute": "43",
-                    "player": "Matthias Ginter",
+                    "player": "M. Ginter",
                     "team": "away"
                 },
                 {
-                    "minute": "45+5",
-                    "player": "Vincenzo Grifo",
+                    "minute": "45",
+                    "player": "V. Grifo",
                     "team": "away"
                 },
                 {
-                    "minute": "90+3",
-                    "player": "Maximilian Rosenfelder",
+                    "minute": "90",
+                    "player": "M. Rosenfelder",
                     "team": "away"
                 }
             ],
             "cards": [
-                {
-                    "minute": "-5",
-                    "player": "Željko Sopić",
-                    "team": "home",
-                    "type": "yellow"
-                },
                 {
                     "minute": "53",
                     "player": "Yuito Suzuki",
@@ -1817,7 +1805,10 @@ const siteData = {
             "away": "Persijap",
             "stadium": "Maguwoharjo Stadium",
             "round": "Pekan 15",
-            "statusCode": "NS",
+            "statusCode": "FT",
+            "minuteDisplay": "FT",
+            "homeScore": 2,
+            "awayScore": 1,
             "homeLogo": "https://media.api-sports.io/football/teams/3882.png",
             "awayLogo": "https://media.api-sports.io/football/teams/11132.png",
             "prediction": "3 - 2",
@@ -1852,7 +1843,50 @@ const siteData = {
                     "home": 0,
                     "away": 0
                 }
-            }
+            },
+            "goals": [
+                {
+                    "minute": "20",
+                    "player": "Gustavo Tocantins",
+                    "team": "home"
+                },
+                {
+                    "minute": "47",
+                    "player": "V. Kalezic",
+                    "team": "away"
+                },
+                {
+                    "minute": "56",
+                    "player": "M. Bagayoko",
+                    "team": "home"
+                }
+            ],
+            "cards": [
+                {
+                    "minute": "39",
+                    "player": "A. Umanailo",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "41",
+                    "player": "K. Gomes",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "69",
+                    "player": "Cleberson",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "90",
+                    "player": "M. Drajad",
+                    "team": "home",
+                    "type": "yellow"
+                }
+            ]
         },
         {
             "league": "Liga 1 (Indonesia)",
@@ -1860,9 +1894,12 @@ const siteData = {
             "time": "15:30",
             "home": "Persik Kediri",
             "away": "Java United",
-            "stadium": "Brawijaya Stadium",
+            "stadium": "Stadion Brawijaya",
             "round": "Pekan 15",
-            "statusCode": "NS",
+            "statusCode": "FT",
+            "minuteDisplay": "FT",
+            "homeScore": 2,
+            "awayScore": 1,
             "homeLogo": "https://media.api-sports.io/football/teams/4241.png",
             "awayLogo": "https://media.api-sports.io/football/teams/22409.png",
             "prediction": "2 - 3",
@@ -1897,7 +1934,68 @@ const siteData = {
                     "home": 30,
                     "away": 70
                 }
-            }
+            },
+            "goals": [
+                {
+                    "minute": "38",
+                    "player": "S. Castel",
+                    "team": "home"
+                },
+                {
+                    "minute": "45+4",
+                    "player": "E. Gomez",
+                    "team": "home"
+                },
+                {
+                    "minute": "75",
+                    "player": "Ciro",
+                    "team": "away"
+                }
+            ],
+            "cards": [
+                {
+                    "minute": "11",
+                    "player": "D. Pamungkas",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "26",
+                    "player": "E. Barbosa",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "29",
+                    "player": "Cleylton",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "55",
+                    "player": "M. D. Asraf Huwaidi Syam",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "84",
+                    "player": "T. Setiawan",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "90+2",
+                    "player": "Z. Fariz",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "90+2",
+                    "player": "Y. Sayuri",
+                    "team": "away",
+                    "type": "red"
+                }
+            ]
         },
         {
             "league": "Liga 1 (Indonesia)",
@@ -1907,7 +2005,10 @@ const siteData = {
             "away": "PSIM Yogyakarta",
             "stadium": "Kapten I Wayan Dipta Stadium",
             "round": "Pekan 15",
-            "statusCode": "NS",
+            "statusCode": "FT",
+            "minuteDisplay": "FT",
+            "homeScore": 3,
+            "awayScore": 2,
             "homeLogo": "https://media.api-sports.io/football/teams/2448.png",
             "awayLogo": "https://media.api-sports.io/football/teams/4235.png",
             "prediction": "1 - 2",
@@ -1942,7 +2043,34 @@ const siteData = {
                     "home": 40,
                     "away": 60
                 }
-            }
+            },
+            "goals": [
+                {
+                    "minute": "6",
+                    "player": "I. Jaya",
+                    "team": "home"
+                },
+                {
+                    "minute": "30",
+                    "player": "R. Arjuna",
+                    "team": "home"
+                },
+                {
+                    "minute": "56",
+                    "player": "T. Yachida",
+                    "team": "home"
+                },
+                {
+                    "minute": "72",
+                    "player": "F. Ramos Mingo",
+                    "team": "away"
+                },
+                {
+                    "minute": "83",
+                    "player": "A. Dalmau",
+                    "team": "away"
+                }
+            ]
         },
         {
             "league": "Liga 1 (Indonesia)",
@@ -1950,9 +2078,12 @@ const siteData = {
             "time": "19:00",
             "home": "Persita",
             "away": "Persebaya Surabaya",
-            "stadium": "Utama Sport Center Kelapa Dua",
+            "stadium": "Banten International Stadium",
             "round": "Pekan 15",
-            "statusCode": "NS",
+            "statusCode": "FT",
+            "minuteDisplay": "FT",
+            "homeScore": 1,
+            "awayScore": 0,
             "homeLogo": "https://media.api-sports.io/football/teams/4244.png",
             "awayLogo": "https://media.api-sports.io/football/teams/2446.png",
             "prediction": "2 - 1",
@@ -1987,7 +2118,34 @@ const siteData = {
                     "home": 29,
                     "away": 71
                 }
-            }
+            },
+            "goals": [
+                {
+                    "minute": "45",
+                    "player": "Luquinhas",
+                    "team": "home"
+                }
+            ],
+            "cards": [
+                {
+                    "minute": "15",
+                    "player": "A. Nur Hardianto",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "62",
+                    "player": "M. Jardel",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "65",
+                    "player": "K. Ari",
+                    "team": "away",
+                    "type": "red"
+                }
+            ]
         }
     ],
     "news": [
@@ -3308,7 +3466,7 @@ const siteData = {
             }
         ]
     },
-    "standingsUpdated": "18/12/2026 14:34 WIB",
+    "standingsUpdated": "18/12/2026 21:32 WIB",
     "topScorers": {
         "Premier League": [
             {
@@ -6468,12 +6626,6 @@ const siteData = {
                 "photo": "https://media.api-sports.io/football/players/46887.png",
                 "reason": "Red Card",
                 "since": "2026-12-20"
-            },
-            {
-                "player": "F. Lejeune",
-                "photo": "https://media.api-sports.io/football/players/18895.png",
-                "reason": "Muscle Injury",
-                "since": "2026-12-20"
             }
         ],
         "racing-santander": [
@@ -8569,7 +8721,7 @@ const siteData = {
                 "player": "A. Cacciamani",
                 "photo": "https://media.api-sports.io/football/players/471040.png",
                 "reason": "Thigh Injury",
-                "since": "2026-12-20"
+                "since": "2026-12-13"
             },
             {
                 "player": "R. Mandragora",
@@ -9293,6 +9445,12 @@ const siteData = {
                 "player": "I. Monterisi",
                 "photo": "https://media.api-sports.io/football/players/180586.png",
                 "reason": "Yellow Cards",
+                "since": "2026-12-18"
+            },
+            {
+                "player": "O. Fayed",
+                "photo": "https://media.api-sports.io/football/players/381812.png",
+                "reason": "Muscle Injury",
                 "since": "2026-12-18"
             }
         ],
