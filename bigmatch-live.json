@@ -3,7 +3,7 @@
   "home": "Liverpool",
   "away": "Tottenham",
   "statusCode": "FT",
-  "updatedAt": "20/12/2026 03:32 WIB",
+  "updatedAt": "20/12/2026 06:28 WIB",
   "statistics": {
     "home": {
       "possession": 47,
@@ -16,8 +16,8 @@
       "redCards": 0,
       "shotsInsidebox": 14,
       "shotsOutsidebox": 7,
-      "passesTotal": 431,
-      "passesAccurate": 360,
+      "passesTotal": 439,
+      "passesAccurate": 365,
       "passesPct": null
     },
     "away": {
@@ -31,8 +31,8 @@
       "redCards": 0,
       "shotsInsidebox": 11,
       "shotsOutsidebox": 7,
-      "passesTotal": 479,
-      "passesAccurate": 420,
+      "passesTotal": 483,
+      "passesAccurate": 421,
       "passesPct": null
     }
   },
@@ -105,7 +105,7 @@
           "number": 9,
           "name": "A. Isak",
           "position": "Penyerang",
-          "rating": "5.9"
+          "rating": "6.1"
         }
       ],
       "substitutes": [
@@ -155,13 +155,13 @@
           "number": 30,
           "name": "J. Frimpong",
           "position": "Bek",
-          "rating": "6.0"
+          "rating": "5.8"
         },
         {
           "number": 2,
           "name": "J. Gomez",
           "position": "Bek",
-          "rating": "5.8"
+          "rating": "6.0"
         }
       ]
     },
