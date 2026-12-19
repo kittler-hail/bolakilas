@@ -1,7 +1,7 @@
 /* =========================================================
    BOLAKILAS — DATA HARIAN
    File ini di-generate OTOMATIS oleh fetch-schedule.js (sumber data:
-   API-Football v3) pada 2026-12-19T03:17:20.349Z.
+   API-Football v3) pada 2026-12-19T09:45:56.734Z.
 
    Field hasil fetch (matches, standings, history, upcoming) akan
    TERTIMPA tiap kali script dijalankan ulang — jangan diedit manual.
@@ -719,9 +719,9 @@ const siteData = {
             "away": "New England Revolution",
             "stadium": "BC Place",
             "round": "Final",
-            "statusCode": "HT",
-            "minuteDisplay": "HT",
-            "homeScore": 0,
+            "statusCode": "FT",
+            "minuteDisplay": "FT",
+            "homeScore": 1,
             "awayScore": 0,
             "homeLogo": "https://media.api-sports.io/football/teams/1603.png",
             "awayLogo": "https://media.api-sports.io/football/teams/1609.png",
@@ -757,7 +757,28 @@ const siteData = {
                     "home": 31,
                     "away": 69
                 }
-            }
+            },
+            "goals": [
+                {
+                    "minute": "62",
+                    "player": "Mathías Laborda",
+                    "team": "home"
+                }
+            ],
+            "cards": [
+                {
+                    "minute": "60",
+                    "player": "Andrés Cubas",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "71",
+                    "player": "Brooklyn Raines",
+                    "team": "away",
+                    "type": "yellow"
+                }
+            ]
         },
         {
             "league": "Super Lig",
@@ -1646,8 +1667,8 @@ const siteData = {
                     "away": 44
                 },
                 "poisson": {
-                    "home": 75,
-                    "away": 25
+                    "home": 74,
+                    "away": 26
                 },
                 "h2h": {
                     "home": 100,
@@ -2978,7 +2999,7 @@ const siteData = {
             }
         ]
     },
-    "standingsUpdated": "19/12/2026 10:17 WIB",
+    "standingsUpdated": "19/12/2026 16:45 WIB",
     "topScorers": {
         "Premier League": [
             {
@@ -3163,6 +3184,14 @@ const siteData = {
             },
             {
                 "rank": 3,
+                "name": "M. Thuram",
+                "photo": "https://media.api-sports.io/football/players/21509.png",
+                "team": "Inter",
+                "teamLogo": "https://media.api-sports.io/football/teams/505.png",
+                "value": 10
+            },
+            {
+                "rank": 4,
                 "name": "N. Krstović",
                 "photo": "https://media.api-sports.io/football/players/66817.png",
                 "team": "Atalanta",
@@ -3170,20 +3199,12 @@ const siteData = {
                 "value": 10
             },
             {
-                "rank": 4,
-                "name": "M. Thuram",
-                "photo": "https://media.api-sports.io/football/players/21509.png",
-                "team": "Inter",
-                "teamLogo": "https://media.api-sports.io/football/teams/505.png",
-                "value": 9
-            },
-            {
                 "rank": 5,
                 "name": "F. Esposito",
                 "photo": "https://media.api-sports.io/football/players/345808.png",
                 "team": "Inter",
                 "teamLogo": "https://media.api-sports.io/football/teams/505.png",
-                "value": 8
+                "value": 9
             },
             {
                 "rank": 6,
@@ -3191,7 +3212,7 @@ const siteData = {
                 "photo": "https://media.api-sports.io/football/players/314254.png",
                 "team": "Frosinone",
                 "teamLogo": "https://media.api-sports.io/football/teams/512.png",
-                "value": 8
+                "value": 9
             },
             {
                 "rank": 7,
@@ -3609,6 +3630,14 @@ const siteData = {
             },
             {
                 "rank": 6,
+                "name": "Lautaro Martínez",
+                "photo": "https://media.api-sports.io/football/players/217.png",
+                "team": "Inter",
+                "teamLogo": "https://media.api-sports.io/football/teams/505.png",
+                "value": 5
+            },
+            {
+                "rank": 7,
                 "name": "N. Paz",
                 "photo": "https://media.api-sports.io/football/players/350037.png",
                 "team": "Como",
@@ -3616,7 +3645,7 @@ const siteData = {
                 "value": 5
             },
             {
-                "rank": 7,
+                "rank": 8,
                 "name": "F. Ghedjemis",
                 "photo": "https://media.api-sports.io/football/players/334915.png",
                 "team": "Frosinone",
@@ -3624,27 +3653,19 @@ const siteData = {
                 "value": 5
             },
             {
-                "rank": 8,
-                "name": "G. Gineitis",
-                "photo": "https://media.api-sports.io/football/players/343189.png",
-                "team": "Torino",
-                "teamLogo": "https://media.api-sports.io/football/teams/503.png",
-                "value": 5
-            },
-            {
                 "rank": 9,
-                "name": "A. Diouf",
-                "photo": "https://media.api-sports.io/football/players/270509.png",
-                "team": "Inter",
-                "teamLogo": "https://media.api-sports.io/football/teams/505.png",
+                "name": "A. Zerbin",
+                "photo": "https://media.api-sports.io/football/players/31219.png",
+                "team": "Frosinone",
+                "teamLogo": "https://media.api-sports.io/football/teams/512.png",
                 "value": 5
             },
             {
                 "rank": 10,
-                "name": "Wesley",
-                "photo": "https://media.api-sports.io/football/players/349001.png",
-                "team": "AS Roma",
-                "teamLogo": "https://media.api-sports.io/football/teams/497.png",
+                "name": "F. Dimarco",
+                "photo": "https://media.api-sports.io/football/players/31010.png",
+                "team": "Inter",
+                "teamLogo": "https://media.api-sports.io/football/teams/505.png",
                 "value": 5
             }
         ],
@@ -4962,7 +4983,7 @@ const siteData = {
             {
                 "player": "M. Mudryk",
                 "photo": "https://media.api-sports.io/football/players/63577.png",
-                "reason": "Ankle Injury",
+                "reason": "Calf Injury",
                 "since": "2026-12-19"
             },
             {
@@ -5160,8 +5181,8 @@ const siteData = {
             {
                 "player": "J. Ekhator",
                 "photo": "https://media.api-sports.io/football/players/451504.png",
-                "reason": "Illness",
-                "since": "2026-12-19"
+                "reason": "Muscle Injury",
+                "since": "2026-10-28"
             },
             {
                 "player": "F. Gatti",
@@ -6044,8 +6065,8 @@ const siteData = {
             {
                 "player": "N. Guillen",
                 "photo": "https://media.api-sports.io/football/players/546882.png",
-                "reason": "Coach's decision",
-                "since": "2026-10-12"
+                "reason": "Inactive",
+                "since": "2026-12-19"
             },
             {
                 "player": "I. Munoz",
@@ -6093,6 +6114,12 @@ const siteData = {
                 "player": "J. Carmona",
                 "photo": "https://media.api-sports.io/football/players/195923.png",
                 "reason": "Broken Leg",
+                "since": "2026-12-19"
+            },
+            {
+                "player": "F. Cardoso",
+                "photo": "https://media.api-sports.io/football/players/41208.png",
+                "reason": "Inactive",
                 "since": "2026-12-19"
             }
         ],
@@ -8060,8 +8087,8 @@ const siteData = {
             {
                 "player": "S. Britschgi",
                 "photo": "https://media.api-sports.io/football/players/499380.png",
-                "reason": "Thigh Injury",
-                "since": "2026-12-06"
+                "reason": "Inactive",
+                "since": "2026-12-19"
             },
             {
                 "player": "A. Joujou",
@@ -8133,7 +8160,7 @@ const siteData = {
                 "player": "G. Fabbian",
                 "photo": "https://media.api-sports.io/football/players/322630.png",
                 "reason": "Red Card",
-                "since": "2026-12-13"
+                "since": "2026-12-19"
             }
         ],
         "cagliari": [
@@ -8219,12 +8246,6 @@ const siteData = {
                 "player": "P. Mendy",
                 "photo": "https://media.api-sports.io/football/players/626704.png",
                 "reason": "Red Card",
-                "since": "2026-12-20"
-            },
-            {
-                "player": "N. Grandu",
-                "photo": "https://media.api-sports.io/football/players/468711.png",
-                "reason": "Ankle Injury",
                 "since": "2026-12-20"
             }
         ],
@@ -10651,7 +10672,7 @@ const siteData = {
                 "player": "L. Vozar",
                 "photo": "https://media.api-sports.io/football/players/585777.png",
                 "reason": "Thigh Injury",
-                "since": "2026-12-20"
+                "since": "2026-12-11"
             },
             {
                 "player": "M. Wober",
