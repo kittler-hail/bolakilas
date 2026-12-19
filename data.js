@@ -1,7 +1,7 @@
 /* =========================================================
    BOLAKILAS — DATA HARIAN
    File ini di-generate OTOMATIS oleh fetch-schedule.js (sumber data:
-   API-Football v3) pada 2026-12-18T23:15:14.125Z.
+   API-Football v3) pada 2026-12-19T03:17:20.349Z.
 
    Field hasil fetch (matches, standings, history, upcoming) akan
    TERTIMPA tiap kali script dijalankan ulang — jangan diedit manual.
@@ -178,6 +178,12 @@ const siteData = {
                 {
                     "minute": "88+2",
                     "player": "",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "90+2",
+                    "player": "Ali Yavuz Kol",
                     "team": "home",
                     "type": "yellow"
                 }
@@ -713,7 +719,10 @@ const siteData = {
             "away": "New England Revolution",
             "stadium": "BC Place",
             "round": "Final",
-            "statusCode": "NS",
+            "statusCode": "HT",
+            "minuteDisplay": "HT",
+            "homeScore": 0,
+            "awayScore": 0,
             "homeLogo": "https://media.api-sports.io/football/teams/1603.png",
             "awayLogo": "https://media.api-sports.io/football/teams/1609.png",
             "prediction": "1 - 1",
@@ -2969,7 +2978,7 @@ const siteData = {
             }
         ]
     },
-    "standingsUpdated": "19/12/2026 06:15 WIB",
+    "standingsUpdated": "19/12/2026 10:17 WIB",
     "topScorers": {
         "Premier League": [
             {
@@ -4555,8 +4564,8 @@ const siteData = {
             {
                 "player": "P. Struijk",
                 "photo": "https://media.api-sports.io/football/players/64003.png",
-                "reason": "Rest",
-                "since": "2026-11-08"
+                "reason": "Injury",
+                "since": "2026-12-20"
             },
             {
                 "player": "O. Azeez",
@@ -4659,8 +4668,8 @@ const siteData = {
             {
                 "player": "L. Goretzka",
                 "photo": "https://media.api-sports.io/football/players/511.png",
-                "reason": "Knee Injury",
-                "since": "2026-10-10"
+                "reason": "Muscle Injury",
+                "since": "2026-12-21"
             },
             {
                 "player": "Alysson",
@@ -4721,6 +4730,18 @@ const siteData = {
                 "photo": "https://media.api-sports.io/football/players/162012.png",
                 "reason": "Muscle Injury",
                 "since": "2026-12-05"
+            },
+            {
+                "player": "A. Garnacho",
+                "photo": "https://media.api-sports.io/football/players/284324.png",
+                "reason": "Loan Agreement",
+                "since": "2026-12-21"
+            },
+            {
+                "player": "V. Lindelof",
+                "photo": "https://media.api-sports.io/football/players/889.png",
+                "reason": "Muscle Injury",
+                "since": "2026-12-21"
             }
         ],
         "chelsea": [
@@ -4734,7 +4755,7 @@ const siteData = {
                 "player": "A. Anselmino",
                 "photo": "https://media.api-sports.io/football/players/422780.png",
                 "reason": "Thigh Injury",
-                "since": "2026-12-12"
+                "since": "2026-12-21"
             },
             {
                 "player": "M. Caicedo",
@@ -4745,8 +4766,8 @@ const siteData = {
             {
                 "player": "E. Emegha",
                 "photo": "https://media.api-sports.io/football/players/203762.png",
-                "reason": "Muscle Injury",
-                "since": "2026-10-24"
+                "reason": "Hamstring Injury",
+                "since": "2026-12-21"
             },
             {
                 "player": "W. Fofana",
@@ -4794,7 +4815,7 @@ const siteData = {
                 "player": "J. Hato",
                 "photo": "https://media.api-sports.io/football/players/341642.png",
                 "reason": "Back Injury",
-                "since": "2026-12-12"
+                "since": "2026-12-21"
             },
             {
                 "player": "M. Lacroix",
@@ -4806,13 +4827,19 @@ const siteData = {
                 "player": "R. James",
                 "photo": "https://media.api-sports.io/football/players/19545.png",
                 "reason": "Knee Injury",
-                "since": "2026-12-12"
+                "since": "2026-12-21"
             },
             {
                 "player": "J. Gittens",
                 "photo": "https://media.api-sports.io/football/players/286894.png",
                 "reason": "Ankle Injury",
                 "since": "2026-12-02"
+            },
+            {
+                "player": "M. Nicoll-Jazuli",
+                "photo": "https://media.api-sports.io/football/players/506618.png",
+                "reason": "Injury",
+                "since": "2026-12-21"
             }
         ],
         "manchester-city": [
@@ -29978,8 +30005,8 @@ const siteData = {
                         "away": 38
                     },
                     "poisson": {
-                        "home": 62,
-                        "away": 38
+                        "home": 63,
+                        "away": 37
                     },
                     "h2h": {
                         "home": 91,
@@ -30082,51 +30109,6 @@ const siteData = {
                 }
             },
             {
-                "league": "Bundesliga",
-                "date": "2026-12-20",
-                "time": "00:30",
-                "home": "RB Leipzig",
-                "away": "Borussia Dortmund",
-                "stadium": "Leipzig Red Bull Arena",
-                "round": "Pekan 14",
-                "statusCode": "NS",
-                "homeLogo": "https://media.api-sports.io/football/teams/173.png",
-                "awayLogo": "https://media.api-sports.io/football/teams/165.png",
-                "prediction": "3 - 2",
-                "odds": {
-                    "home": 45,
-                    "draw": 45,
-                    "away": 10
-                },
-                "advice": "Double chance : RB Leipzig or draw",
-                "comparison": {
-                    "form": {
-                        "home": 37,
-                        "away": 63
-                    },
-                    "att": {
-                        "home": 61,
-                        "away": 39
-                    },
-                    "def": {
-                        "home": 29,
-                        "away": 71
-                    },
-                    "poisson": {
-                        "home": 62,
-                        "away": 38
-                    },
-                    "h2h": {
-                        "home": 62,
-                        "away": 38
-                    },
-                    "goals": {
-                        "home": 63,
-                        "away": 38
-                    }
-                }
-            },
-            {
                 "league": "LaLiga",
                 "date": "2026-12-20",
                 "time": "00:30",
@@ -30168,6 +30150,51 @@ const siteData = {
                     "goals": {
                         "home": 42,
                         "away": 58
+                    }
+                }
+            },
+            {
+                "league": "Bundesliga",
+                "date": "2026-12-20",
+                "time": "00:30",
+                "home": "RB Leipzig",
+                "away": "Borussia Dortmund",
+                "stadium": "Leipzig Red Bull Arena",
+                "round": "Pekan 14",
+                "statusCode": "NS",
+                "homeLogo": "https://media.api-sports.io/football/teams/173.png",
+                "awayLogo": "https://media.api-sports.io/football/teams/165.png",
+                "prediction": "3 - 2",
+                "odds": {
+                    "home": 45,
+                    "draw": 45,
+                    "away": 10
+                },
+                "advice": "Double chance : RB Leipzig or draw",
+                "comparison": {
+                    "form": {
+                        "home": 37,
+                        "away": 63
+                    },
+                    "att": {
+                        "home": 61,
+                        "away": 39
+                    },
+                    "def": {
+                        "home": 29,
+                        "away": 71
+                    },
+                    "poisson": {
+                        "home": 62,
+                        "away": 38
+                    },
+                    "h2h": {
+                        "home": 62,
+                        "away": 38
+                    },
+                    "goals": {
+                        "home": 63,
+                        "away": 38
                     }
                 }
             },
@@ -31690,8 +31717,8 @@ const siteData = {
                         "away": 52
                     },
                     "poisson": {
-                        "home": 55,
-                        "away": 45
+                        "home": 56,
+                        "away": 44
                     },
                     "h2h": {
                         "home": 80,
