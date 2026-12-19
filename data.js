@@ -1,7 +1,7 @@
 /* =========================================================
    BOLAKILAS — DATA HARIAN
    File ini di-generate OTOMATIS oleh fetch-schedule.js (sumber data:
-   API-Football v3) pada 2026-12-19T09:45:56.734Z.
+   API-Football v3) pada 2026-12-19T15:16:44.940Z.
 
    Field hasil fetch (matches, standings, history, upcoming) akan
    TERTIMPA tiap kali script dijalankan ulang — jangan diedit manual.
@@ -24,7 +24,10 @@ const siteData = {
         "stadium": "Gtech Community Stadium",
         "prediction": "2 - 1",
         "analysis": "Brentford bertemu Newcastle dalam laga Premier League. Analisis API-Football: Double chance : Brentford or draw.",
-        "statusCode": "NS",
+        "statusCode": "FT",
+        "minuteDisplay": "FT",
+        "homeScore": 1,
+        "awayScore": 4,
         "odds": {
             "home": 45,
             "draw": 45,
@@ -41,6 +44,11 @@ const siteData = {
         "homeLogo": "https://media.api-sports.io/football/teams/55.png",
         "awayLogo": "https://media.api-sports.io/football/teams/34.png",
         "h2h": [
+            {
+                "home": "Brentford",
+                "away": "Newcastle",
+                "score": "1-4"
+            },
             {
                 "home": "Newcastle",
                 "away": "Brentford",
@@ -60,11 +68,6 @@ const siteData = {
                 "home": "Newcastle",
                 "away": "Brentford",
                 "score": "3-1"
-            },
-            {
-                "home": "Brentford",
-                "away": "Newcastle",
-                "score": "4-2"
             }
         ],
         "form": {
@@ -239,17 +242,17 @@ const siteData = {
             "goals": [
                 {
                     "minute": "4",
-                    "player": "Gift Orban",
+                    "player": "G. Orban",
                     "team": "home"
                 },
                 {
                     "minute": "10",
-                    "player": "Dia Saba",
+                    "player": "D. Saba",
                     "team": "home"
                 },
                 {
                     "minute": "14",
-                    "player": "Gift Orban",
+                    "player": "G. Orban",
                     "team": "home"
                 }
             ],
@@ -318,42 +321,42 @@ const siteData = {
             "goals": [
                 {
                     "minute": "29",
-                    "player": "Fisayo Dele-Bashiru",
+                    "player": "F. Dele-Bashiru",
                     "team": "away"
                 },
                 {
                     "minute": "44",
-                    "player": "Gustav Isaksen",
+                    "player": "G. Isaksen",
                     "team": "away"
                 },
                 {
                     "minute": "46",
-                    "player": "Nicolò Rovella",
+                    "player": "N. Rovella",
                     "team": "away"
                 },
                 {
                     "minute": "55",
-                    "player": "Nicolò Rovella",
+                    "player": "N. Rovella",
                     "team": "away"
                 },
                 {
                     "minute": "63",
-                    "player": "Mattia Zaccagni",
+                    "player": "M. Zaccagni",
                     "team": "away"
                 },
                 {
                     "minute": "64",
-                    "player": "Davide Frattesi",
+                    "player": "D. Frattesi",
                     "team": "away"
                 },
                 {
                     "minute": "82",
-                    "player": "Antonio Raimondo",
+                    "player": "A. Raimondo",
                     "team": "home"
                 },
                 {
                     "minute": "86",
-                    "player": "Romano Schmid",
+                    "player": "R. Schmid",
                     "team": "home"
                 }
             ],
@@ -574,32 +577,32 @@ const siteData = {
             "goals": [
                 {
                     "minute": "15",
-                    "player": "Pio Esposito",
+                    "player": "F. Esposito",
                     "team": "away"
                 },
                 {
                     "minute": "17",
-                    "player": "Nicolò Barella",
+                    "player": "N. Barella",
                     "team": "away"
                 },
                 {
                     "minute": "43",
-                    "player": "Nicolò Barella",
+                    "player": "N. Barella",
                     "team": "away"
                 },
                 {
                     "minute": "55",
-                    "player": "Willem Geubbels",
+                    "player": "W. Geubbels",
                     "team": "home"
                 },
                 {
                     "minute": "64",
-                    "player": "Marcus Thuram",
+                    "player": "M. Thuram",
                     "team": "away"
                 },
                 {
                     "minute": "83",
-                    "player": "Ange-Yoan Bonny",
+                    "player": "A. Bonny",
                     "team": "away"
                 }
             ],
@@ -686,7 +689,7 @@ const siteData = {
                     "type": "yellow"
                 },
                 {
-                    "minute": "68",
+                    "minute": "67",
                     "player": "Jamie Lawrence",
                     "team": "away",
                     "type": "yellow"
@@ -699,14 +702,14 @@ const siteData = {
                 },
                 {
                     "minute": "90",
-                    "player": "Noë Dussenne",
-                    "team": "away",
+                    "player": "Arthur Vermeeren",
+                    "team": "home",
                     "type": "yellow"
                 },
                 {
                     "minute": "90",
-                    "player": "Arthur Vermeeren",
-                    "team": "home",
+                    "player": "Noë Dussenne",
+                    "team": "away",
                     "type": "yellow"
                 }
             ]
@@ -788,7 +791,10 @@ const siteData = {
             "away": "Eyüpspor",
             "stadium": "Konya Büyükşehir Belediye Stadyumu",
             "round": "Pekan 16",
-            "statusCode": "NS",
+            "statusCode": "FT",
+            "minuteDisplay": "FT",
+            "homeScore": 1,
+            "awayScore": 0,
             "homeLogo": "https://media.api-sports.io/football/teams/607.png",
             "awayLogo": "https://media.api-sports.io/football/teams/3588.png",
             "prediction": "2 - 1",
@@ -823,7 +829,28 @@ const siteData = {
                     "home": 67,
                     "away": 33
                 }
-            }
+            },
+            "goals": [
+                {
+                    "minute": "41",
+                    "player": "Melih Ibrahimoglu",
+                    "team": "home"
+                }
+            ],
+            "cards": [
+                {
+                    "minute": "38",
+                    "player": "Enis Destan",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "90",
+                    "player": "Yhoan Andzouana",
+                    "team": "home",
+                    "type": "yellow"
+                }
+            ]
         },
         {
             "league": "Premier League",
@@ -833,7 +860,10 @@ const siteData = {
             "away": "Newcastle",
             "stadium": "Gtech Community Stadium",
             "round": "Pekan 16",
-            "statusCode": "NS",
+            "statusCode": "FT",
+            "minuteDisplay": "FT",
+            "homeScore": 1,
+            "awayScore": 4,
             "homeLogo": "https://media.api-sports.io/football/teams/55.png",
             "awayLogo": "https://media.api-sports.io/football/teams/34.png",
             "prediction": "2 - 1",
@@ -868,7 +898,66 @@ const siteData = {
                     "home": 55,
                     "away": 45
                 }
-            }
+            },
+            "goals": [
+                {
+                    "minute": "4",
+                    "player": "Dango Ouattara",
+                    "team": "home"
+                },
+                {
+                    "minute": "34",
+                    "player": "Harvey Barnes",
+                    "team": "away"
+                },
+                {
+                    "minute": "47",
+                    "player": "Joelinton",
+                    "team": "away"
+                },
+                {
+                    "minute": "51",
+                    "player": "Harvey Barnes",
+                    "team": "away"
+                },
+                {
+                    "minute": "57",
+                    "player": "Matias Fernandez-Pardo",
+                    "team": "away"
+                }
+            ],
+            "cards": [
+                {
+                    "minute": "31",
+                    "player": "Caoimhin Kelleher",
+                    "team": "home",
+                    "type": "red"
+                },
+                {
+                    "minute": "42",
+                    "player": "Joelinton",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "47",
+                    "player": "Jacob Ramsey",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "62",
+                    "player": "Nico González",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "85",
+                    "player": "Yoane Wissa",
+                    "team": "away",
+                    "type": "yellow"
+                }
+            ]
         },
         {
             "league": "LaLiga",
@@ -878,7 +967,10 @@ const siteData = {
             "away": "Racing Santander",
             "stadium": "Estadio Ramón Sánchez-Pizjuán",
             "round": "Pekan 17",
-            "statusCode": "NS",
+            "statusCode": "FT",
+            "minuteDisplay": "FT",
+            "homeScore": 4,
+            "awayScore": 0,
             "homeLogo": "https://media.api-sports.io/football/teams/536.png",
             "awayLogo": "https://media.api-sports.io/football/teams/4665.png",
             "prediction": "2 - 1",
@@ -913,7 +1005,61 @@ const siteData = {
                     "home": 57,
                     "away": 43
                 }
-            }
+            },
+            "goals": [
+                {
+                    "minute": "14",
+                    "player": "Robbie Ure",
+                    "team": "home"
+                },
+                {
+                    "minute": "34",
+                    "player": "Rubén Vargas",
+                    "team": "home"
+                },
+                {
+                    "minute": "83",
+                    "player": "Giorgi Kochorashvili",
+                    "team": "home"
+                },
+                {
+                    "minute": "90",
+                    "player": "Marc Scuri Martí",
+                    "team": "home"
+                }
+            ],
+            "cards": [
+                {
+                    "minute": "40",
+                    "player": "Facundo González",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "47",
+                    "player": "Pedro Felipe",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "61",
+                    "player": "Iñigo Vicente",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "72",
+                    "player": "Lucien Agoumé",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "80",
+                    "player": "Isaac Romero",
+                    "team": "home",
+                    "type": "yellow"
+                }
+            ]
         },
         {
             "league": "Super Lig",
@@ -923,7 +1069,10 @@ const siteData = {
             "away": "Erzurumspor FK",
             "stadium": "Başakşehir Fatih Terim Stadyumu",
             "round": "Pekan 16",
-            "statusCode": "NS",
+            "statusCode": "FT",
+            "minuteDisplay": "FT",
+            "homeScore": 1,
+            "awayScore": 1,
             "homeLogo": "https://media.api-sports.io/football/teams/564.png",
             "awayLogo": "https://media.api-sports.io/football/teams/1009.png",
             "prediction": "2 - 1",
@@ -958,7 +1107,51 @@ const siteData = {
                     "home": 71,
                     "away": 29
                 }
-            }
+            },
+            "goals": [
+                {
+                    "minute": "2",
+                    "player": "Miguel Cardoso",
+                    "team": "away"
+                },
+                {
+                    "minute": "35",
+                    "player": "Umut Güneş",
+                    "team": "home"
+                }
+            ],
+            "cards": [
+                {
+                    "minute": "4",
+                    "player": "Ömer Ali Şahiner",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "5",
+                    "player": "Umut Güneş",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "8",
+                    "player": "Miguel Cardoso",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "48",
+                    "player": "Eren Tozlu",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "87",
+                    "player": "Umut Bozok",
+                    "team": "home",
+                    "type": "yellow"
+                }
+            ]
         },
         {
             "league": "Serie A",
@@ -968,7 +1161,10 @@ const siteData = {
             "away": "Parma",
             "stadium": "Mapei Stadium – Città del Tricolore",
             "round": "Pekan 16",
-            "statusCode": "NS",
+            "statusCode": "2H",
+            "minuteDisplay": "59'",
+            "homeScore": 0,
+            "awayScore": 1,
             "homeLogo": "https://media.api-sports.io/football/teams/488.png",
             "awayLogo": "https://media.api-sports.io/football/teams/523.png",
             "prediction": "1 - 2",
@@ -1003,7 +1199,34 @@ const siteData = {
                     "home": 50,
                     "away": 50
                 }
-            }
+            },
+            "goals": [
+                {
+                    "minute": "40",
+                    "player": "Emanuele Valeri",
+                    "team": "away"
+                }
+            ],
+            "cards": [
+                {
+                    "minute": "29",
+                    "player": "Pontus Almqvist",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "51",
+                    "player": "Domenico Berardi",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "54",
+                    "player": "Mandela Keita",
+                    "team": "away",
+                    "type": "yellow"
+                }
+            ]
         },
         {
             "league": "Bundesliga",
@@ -1013,7 +1236,10 @@ const siteData = {
             "away": "1. FC Köln",
             "stadium": "MEWA Arena",
             "round": "Pekan 14",
-            "statusCode": "NS",
+            "statusCode": "1H",
+            "minuteDisplay": "45+2'",
+            "homeScore": 2,
+            "awayScore": 1,
             "homeLogo": "https://media.api-sports.io/football/teams/164.png",
             "awayLogo": "https://media.api-sports.io/football/teams/192.png",
             "prediction": "1 - 2",
@@ -1048,7 +1274,32 @@ const siteData = {
                     "home": 38,
                     "away": 63
                 }
-            }
+            },
+            "goals": [
+                {
+                    "minute": "4",
+                    "player": "Phillip Tietz",
+                    "team": "home"
+                },
+                {
+                    "minute": "11",
+                    "player": "Stefan Posch",
+                    "team": "home"
+                },
+                {
+                    "minute": "21",
+                    "player": "Said El Mala",
+                    "team": "away"
+                }
+            ],
+            "cards": [
+                {
+                    "minute": "37",
+                    "player": "Fabio Gruber",
+                    "team": "home",
+                    "type": "yellow"
+                }
+            ]
         },
         {
             "league": "Bundesliga",
@@ -1058,7 +1309,10 @@ const siteData = {
             "away": "Eintracht Frankfurt",
             "stadium": "BayArena",
             "round": "Pekan 14",
-            "statusCode": "NS",
+            "statusCode": "1H",
+            "minuteDisplay": "45+1'",
+            "homeScore": 1,
+            "awayScore": 0,
             "homeLogo": "https://media.api-sports.io/football/teams/168.png",
             "awayLogo": "https://media.api-sports.io/football/teams/169.png",
             "prediction": "2 - 1",
@@ -1093,7 +1347,14 @@ const siteData = {
                     "home": 77,
                     "away": 23
                 }
-            }
+            },
+            "goals": [
+                {
+                    "minute": "11",
+                    "player": "Afonso Moreira",
+                    "team": "home"
+                }
+            ]
         },
         {
             "league": "Bundesliga",
@@ -1103,7 +1364,10 @@ const siteData = {
             "away": "SC Paderborn 07",
             "stadium": "WWK Arena",
             "round": "Pekan 14",
-            "statusCode": "NS",
+            "statusCode": "1H",
+            "minuteDisplay": "45+2'",
+            "homeScore": 0,
+            "awayScore": 1,
             "homeLogo": "https://media.api-sports.io/football/teams/170.png",
             "awayLogo": "https://media.api-sports.io/football/teams/185.png",
             "prediction": "3 - 2",
@@ -1138,7 +1402,14 @@ const siteData = {
                     "home": 71,
                     "away": 29
                 }
-            }
+            },
+            "goals": [
+                {
+                    "minute": "20",
+                    "player": "Steffen Tigges",
+                    "team": "away"
+                }
+            ]
         },
         {
             "league": "Bundesliga",
@@ -1148,7 +1419,10 @@ const siteData = {
             "away": "Hamburger SV",
             "stadium": "Ursapharm-Arena an der Kaiserlinde",
             "round": "Pekan 14",
-            "statusCode": "NS",
+            "statusCode": "1H",
+            "minuteDisplay": "45+1'",
+            "homeScore": 0,
+            "awayScore": 0,
             "homeLogo": "https://media.api-sports.io/football/teams/1660.png",
             "awayLogo": "https://media.api-sports.io/football/teams/175.png",
             "prediction": "3 - 2",
@@ -1183,7 +1457,15 @@ const siteData = {
                     "home": 60,
                     "away": 40
                 }
-            }
+            },
+            "cards": [
+                {
+                    "minute": "40",
+                    "player": "Alexander Rossing-Lelesiit",
+                    "team": "away",
+                    "type": "yellow"
+                }
+            ]
         },
         {
             "league": "Premier League",
@@ -1193,7 +1475,10 @@ const siteData = {
             "away": "Coventry",
             "stadium": "Vitality Stadium",
             "round": "Pekan 16",
-            "statusCode": "NS",
+            "statusCode": "1H",
+            "minuteDisplay": "16'",
+            "homeScore": 0,
+            "awayScore": 0,
             "homeLogo": "https://media.api-sports.io/football/teams/35.png",
             "awayLogo": "https://media.api-sports.io/football/teams/1346.png",
             "prediction": "2 - 1",
@@ -1238,7 +1523,10 @@ const siteData = {
             "away": "Hull City",
             "stadium": "Etihad Stadium",
             "round": "Pekan 16",
-            "statusCode": "NS",
+            "statusCode": "1H",
+            "minuteDisplay": "15'",
+            "homeScore": 0,
+            "awayScore": 0,
             "homeLogo": "https://media.api-sports.io/football/teams/50.png",
             "awayLogo": "https://media.api-sports.io/football/teams/64.png",
             "prediction": "1 - 2",
@@ -1283,7 +1571,10 @@ const siteData = {
             "away": "Fulham",
             "stadium": "Elland Road",
             "round": "Pekan 16",
-            "statusCode": "NS",
+            "statusCode": "1H",
+            "minuteDisplay": "16'",
+            "homeScore": 0,
+            "awayScore": 0,
             "homeLogo": "https://media.api-sports.io/football/teams/63.png",
             "awayLogo": "https://media.api-sports.io/football/teams/36.png",
             "prediction": "2 - 1",
@@ -1318,7 +1609,15 @@ const siteData = {
                     "home": 33,
                     "away": 67
                 }
-            }
+            },
+            "cards": [
+                {
+                    "minute": "9",
+                    "player": "Nico Elvedi",
+                    "team": "home",
+                    "type": "yellow"
+                }
+            ]
         },
         {
             "league": "Jupiler Pro League",
@@ -1328,7 +1627,10 @@ const siteData = {
             "away": "KV Mechelen",
             "stadium": "Freethiel Stadion",
             "round": "Pekan 15",
-            "statusCode": "NS",
+            "statusCode": "1H",
+            "minuteDisplay": "16'",
+            "homeScore": 0,
+            "awayScore": 0,
             "homeLogo": "https://media.api-sports.io/football/teams/738.png",
             "awayLogo": "https://media.api-sports.io/football/teams/266.png",
             "prediction": "2 - 1",
@@ -1373,7 +1675,10 @@ const siteData = {
             "away": "ST Johnstone",
             "stadium": "Easter Road",
             "round": "Pekan 19",
-            "statusCode": "NS",
+            "statusCode": "1H",
+            "minuteDisplay": "14'",
+            "homeScore": 0,
+            "awayScore": 0,
             "homeLogo": "https://media.api-sports.io/football/teams/249.png",
             "awayLogo": "https://media.api-sports.io/football/teams/258.png",
             "prediction": "2 - 2",
@@ -1418,7 +1723,10 @@ const siteData = {
             "away": "Falkirk",
             "stadium": "The SMiSA Stadium",
             "round": "Pekan 19",
-            "statusCode": "NS",
+            "statusCode": "1H",
+            "minuteDisplay": "17'",
+            "homeScore": 1,
+            "awayScore": 0,
             "homeLogo": "https://media.api-sports.io/football/teams/251.png",
             "awayLogo": "https://media.api-sports.io/football/teams/1389.png",
             "prediction": "1 - 2",
@@ -1453,7 +1761,14 @@ const siteData = {
                     "home": 55,
                     "away": 45
                 }
-            }
+            },
+            "goals": [
+                {
+                    "minute": "13",
+                    "player": "Fraser Taylor",
+                    "team": "home"
+                }
+            ]
         },
         {
             "league": "Scottish Premiership",
@@ -1463,7 +1778,10 @@ const siteData = {
             "away": "Dundee",
             "stadium": "Fir Park",
             "round": "Pekan 19",
-            "statusCode": "NS",
+            "statusCode": "1H",
+            "minuteDisplay": "15'",
+            "homeScore": 0,
+            "awayScore": 0,
             "homeLogo": "https://media.api-sports.io/football/teams/256.png",
             "awayLogo": "https://media.api-sports.io/football/teams/253.png",
             "prediction": "2 - 1",
@@ -1508,7 +1826,10 @@ const siteData = {
             "away": "Kilmarnock",
             "stadium": "CalForth Construction Arena",
             "round": "Pekan 19",
-            "statusCode": "NS",
+            "statusCode": "1H",
+            "minuteDisplay": "15'",
+            "homeScore": 0,
+            "awayScore": 0,
             "homeLogo": "https://media.api-sports.io/football/teams/1386.png",
             "awayLogo": "https://media.api-sports.io/football/teams/250.png",
             "prediction": "2 - 3",
@@ -1781,15 +2102,26 @@ const siteData = {
                 "rank": 5,
                 "team": "Brentford",
                 "logo": "https://media.api-sports.io/football/teams/55.png",
-                "played": 15,
+                "played": 16,
                 "win": 6,
                 "draw": 7,
-                "lose": 2,
-                "gd": 15,
+                "lose": 3,
+                "gd": 12,
                 "points": 25
             },
             {
                 "rank": 6,
+                "team": "Newcastle",
+                "logo": "https://media.api-sports.io/football/teams/34.png",
+                "played": 16,
+                "win": 7,
+                "draw": 4,
+                "lose": 5,
+                "gd": 4,
+                "points": 25
+            },
+            {
+                "rank": 7,
                 "team": "Hull City",
                 "logo": "https://media.api-sports.io/football/teams/64.png",
                 "played": 15,
@@ -1800,7 +2132,7 @@ const siteData = {
                 "points": 24
             },
             {
-                "rank": 7,
+                "rank": 8,
                 "team": "Leeds",
                 "logo": "https://media.api-sports.io/football/teams/63.png",
                 "played": 15,
@@ -1811,7 +2143,7 @@ const siteData = {
                 "points": 24
             },
             {
-                "rank": 8,
+                "rank": 9,
                 "team": "Chelsea",
                 "logo": "https://media.api-sports.io/football/teams/49.png",
                 "played": 15,
@@ -1822,7 +2154,7 @@ const siteData = {
                 "points": 23
             },
             {
-                "rank": 9,
+                "rank": 10,
                 "team": "Aston Villa",
                 "logo": "https://media.api-sports.io/football/teams/66.png",
                 "played": 15,
@@ -1830,17 +2162,6 @@ const siteData = {
                 "draw": 7,
                 "lose": 3,
                 "gd": 4,
-                "points": 22
-            },
-            {
-                "rank": 10,
-                "team": "Newcastle",
-                "logo": "https://media.api-sports.io/football/teams/34.png",
-                "played": 15,
-                "win": 6,
-                "draw": 4,
-                "lose": 5,
-                "gd": 1,
                 "points": 22
             },
             {
@@ -2999,7 +3320,7 @@ const siteData = {
             }
         ]
     },
-    "standingsUpdated": "19/12/2026 16:45 WIB",
+    "standingsUpdated": "19/12/2026 22:16 WIB",
     "topScorers": {
         "Premier League": [
             {
@@ -31241,8 +31562,8 @@ const siteData = {
                         "away": 60
                     },
                     "poisson": {
-                        "home": 53,
-                        "away": 47
+                        "home": 54,
+                        "away": 46
                     },
                     "h2h": {
                         "home": 40,
@@ -31286,8 +31607,8 @@ const siteData = {
                         "away": 50
                     },
                     "poisson": {
-                        "home": 50,
-                        "away": 50
+                        "home": 51,
+                        "away": 49
                     },
                     "h2h": {
                         "home": 85,
@@ -31331,8 +31652,8 @@ const siteData = {
                         "away": 33
                     },
                     "poisson": {
-                        "home": 69,
-                        "away": 31
+                        "home": 68,
+                        "away": 32
                     },
                     "h2h": {
                         "home": 40,
@@ -31601,8 +31922,8 @@ const siteData = {
                         "away": 50
                     },
                     "poisson": {
-                        "home": 69,
-                        "away": 31
+                        "home": 68,
+                        "away": 32
                     },
                     "h2h": {
                         "home": 62,
