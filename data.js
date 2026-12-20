@@ -1,7 +1,7 @@
 /* =========================================================
    BOLAKILAS — DATA HARIAN
    File ini di-generate OTOMATIS oleh fetch-schedule.js (sumber data:
-   API-Football v3) pada 2026-12-20T01:34:29.110Z.
+   API-Football v3) pada 2026-12-20T07:25:07.450Z.
 
    Field hasil fetch (matches, standings, history, upcoming) akan
    TERTIMPA tiap kali script dijalankan ulang — jangan diedit manual.
@@ -382,98 +382,6 @@ const siteData = {
             ]
         },
         {
-            "league": "Bundesliga",
-            "date": "2026-12-20",
-            "time": "00:30",
-            "home": "RB Leipzig",
-            "away": "Borussia Dortmund",
-            "stadium": "Leipzig Red Bull Arena",
-            "round": "Pekan 14",
-            "statusCode": "FT",
-            "minuteDisplay": "FT",
-            "homeScore": 2,
-            "awayScore": 0,
-            "homeLogo": "https://media.api-sports.io/football/teams/173.png",
-            "awayLogo": "https://media.api-sports.io/football/teams/165.png",
-            "prediction": "3 - 2",
-            "odds": {
-                "home": 45,
-                "draw": 45,
-                "away": 10
-            },
-            "advice": "Double chance : RB Leipzig or draw",
-            "comparison": {
-                "form": {
-                    "home": 37,
-                    "away": 63
-                },
-                "att": {
-                    "home": 61,
-                    "away": 39
-                },
-                "def": {
-                    "home": 29,
-                    "away": 71
-                },
-                "poisson": {
-                    "home": 62,
-                    "away": 38
-                },
-                "h2h": {
-                    "home": 62,
-                    "away": 38
-                },
-                "goals": {
-                    "home": 63,
-                    "away": 38
-                }
-            },
-            "goals": [
-                {
-                    "minute": "10",
-                    "player": "Christopher Nkunku",
-                    "team": "home"
-                },
-                {
-                    "minute": "81",
-                    "player": "Christopher Nkunku",
-                    "team": "home"
-                }
-            ],
-            "cards": [
-                {
-                    "minute": "36",
-                    "player": "Waldemar Anton",
-                    "team": "away",
-                    "type": "red"
-                },
-                {
-                    "minute": "43",
-                    "player": "Ezechiel Banzuzi",
-                    "team": "home",
-                    "type": "yellow"
-                },
-                {
-                    "minute": "65",
-                    "player": "Julian Ryerson",
-                    "team": "away",
-                    "type": "yellow"
-                },
-                {
-                    "minute": "67",
-                    "player": "David Raum",
-                    "team": "home",
-                    "type": "yellow"
-                },
-                {
-                    "minute": "79",
-                    "player": "Julian Ryerson",
-                    "team": "away",
-                    "type": "red"
-                }
-            ]
-        },
-        {
             "league": "LaLiga",
             "date": "2026-12-20",
             "time": "00:30",
@@ -602,6 +510,98 @@ const siteData = {
                     "player": "Diego Rico",
                     "team": "home",
                     "type": "yellow"
+                }
+            ]
+        },
+        {
+            "league": "Bundesliga",
+            "date": "2026-12-20",
+            "time": "00:30",
+            "home": "RB Leipzig",
+            "away": "Borussia Dortmund",
+            "stadium": "Leipzig Red Bull Arena",
+            "round": "Pekan 14",
+            "statusCode": "FT",
+            "minuteDisplay": "FT",
+            "homeScore": 2,
+            "awayScore": 0,
+            "homeLogo": "https://media.api-sports.io/football/teams/173.png",
+            "awayLogo": "https://media.api-sports.io/football/teams/165.png",
+            "prediction": "3 - 2",
+            "odds": {
+                "home": 45,
+                "draw": 45,
+                "away": 10
+            },
+            "advice": "Double chance : RB Leipzig or draw",
+            "comparison": {
+                "form": {
+                    "home": 37,
+                    "away": 63
+                },
+                "att": {
+                    "home": 61,
+                    "away": 39
+                },
+                "def": {
+                    "home": 29,
+                    "away": 71
+                },
+                "poisson": {
+                    "home": 62,
+                    "away": 38
+                },
+                "h2h": {
+                    "home": 62,
+                    "away": 38
+                },
+                "goals": {
+                    "home": 63,
+                    "away": 38
+                }
+            },
+            "goals": [
+                {
+                    "minute": "10",
+                    "player": "Christopher Nkunku",
+                    "team": "home"
+                },
+                {
+                    "minute": "81",
+                    "player": "Christopher Nkunku",
+                    "team": "home"
+                }
+            ],
+            "cards": [
+                {
+                    "minute": "36",
+                    "player": "Waldemar Anton",
+                    "team": "away",
+                    "type": "red"
+                },
+                {
+                    "minute": "43",
+                    "player": "Ezechiel Banzuzi",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "65",
+                    "player": "Julian Ryerson",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "67",
+                    "player": "David Raum",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "79",
+                    "player": "Julian Ryerson",
+                    "team": "away",
+                    "type": "red"
                 }
             ]
         },
@@ -1246,7 +1246,7 @@ const siteData = {
             "time": "15:30",
             "home": "Arema FC",
             "away": "Persib Bandung",
-            "stadium": "Kanjuruhan Stadium",
+            "stadium": "Kanjuruhan",
             "round": "Pekan 15",
             "statusCode": "NS",
             "homeLogo": "https://media.api-sports.io/football/teams/2438.png",
@@ -1291,7 +1291,7 @@ const siteData = {
             "time": "15:30",
             "home": "Bhayangkara FC",
             "away": "Pusamania Borneo",
-            "stadium": "Sumpah Pemuda",
+            "stadium": "Stadion Sumpah Pemuda",
             "round": "Pekan 15",
             "statusCode": "NS",
             "homeLogo": "https://media.api-sports.io/football/teams/2443.png",
@@ -3684,7 +3684,7 @@ const siteData = {
             }
         ]
     },
-    "standingsUpdated": "20/12/2026 08:34 WIB",
+    "standingsUpdated": "20/12/2026 14:25 WIB",
     "topScorers": {
         "Premier League": [
             {
@@ -6990,8 +6990,8 @@ const siteData = {
             {
                 "player": "Y. Hernandez",
                 "photo": "https://media.api-sports.io/football/players/295880.png",
-                "reason": "Knock",
-                "since": "2026-12-20"
+                "reason": "Groin Injury",
+                "since": "2026-08-17"
             },
             {
                 "player": "M. Casado",
@@ -7026,8 +7026,8 @@ const siteData = {
             {
                 "player": "Z. Eddahchouri",
                 "photo": "https://media.api-sports.io/football/players/37616.png",
-                "reason": "Hamstring Injury",
-                "since": "2026-12-20"
+                "reason": "Wrist Injury",
+                "since": "2026-11-21"
             },
             {
                 "player": "L. Amatucci",
@@ -7053,7 +7053,7 @@ const siteData = {
                 "player": "A. Boayar",
                 "photo": "https://media.api-sports.io/football/players/439293.png",
                 "reason": "Injury",
-                "since": "2026-12-20"
+                "since": "2026-12-11"
             },
             {
                 "player": "G. Diangana",
@@ -7396,8 +7396,8 @@ const siteData = {
             {
                 "player": "H. Abaida",
                 "photo": "https://media.api-sports.io/football/players/296695.png",
-                "reason": "Personal Reasons",
-                "since": "2026-11-28"
+                "reason": "Inactive",
+                "since": "2026-12-20"
             },
             {
                 "player": "J. Cruz",
@@ -7856,8 +7856,8 @@ const siteData = {
             {
                 "player": "B. Iglesias",
                 "photo": "https://media.api-sports.io/football/players/47348.png",
-                "reason": "Calf Injury",
-                "since": "2026-11-21"
+                "reason": "Injury",
+                "since": "2026-12-20"
             },
             {
                 "player": "A. Febas",
@@ -8476,8 +8476,8 @@ const siteData = {
             {
                 "player": "M. Folorunsho",
                 "photo": "https://media.api-sports.io/football/players/56851.png",
-                "reason": "Calf Injury",
-                "since": "2026-11-29"
+                "reason": "Injury",
+                "since": "2026-12-20"
             },
             {
                 "player": "G. Varela",
@@ -8856,10 +8856,10 @@ const siteData = {
                 "since": "2026-08-22"
             },
             {
-                "player": "Kevin",
+                "player": "K. Carlos",
                 "photo": "https://media.api-sports.io/football/players/188319.png",
-                "reason": "Personal Reasons",
-                "since": "2026-09-07"
+                "reason": "Thigh Injury",
+                "since": "2026-12-20"
             },
             {
                 "player": "Y. Mina",
@@ -9017,6 +9017,12 @@ const siteData = {
                 "player": "P. Comuzzo",
                 "photo": "https://media.api-sports.io/football/players/396637.png",
                 "reason": "Red Card",
+                "since": "2026-12-20"
+            },
+            {
+                "player": "D. Zapata",
+                "photo": "https://media.api-sports.io/football/players/2495.png",
+                "reason": "Injury",
                 "since": "2026-12-20"
             }
         ],
@@ -9460,6 +9466,12 @@ const siteData = {
                 "photo": "https://media.api-sports.io/football/players/287564.png",
                 "reason": "Knee Injury",
                 "since": "2026-12-12"
+            },
+            {
+                "player": "R. Alhassane",
+                "photo": "https://media.api-sports.io/football/players/295223.png",
+                "reason": "Illness",
+                "since": "2026-12-20"
             },
             {
                 "player": "L. Ferguson",
