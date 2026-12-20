@@ -3,7 +3,7 @@
   "home": "Liverpool",
   "away": "Tottenham",
   "statusCode": "FT",
-  "updatedAt": "20/12/2026 06:28 WIB",
+  "updatedAt": "20/12/2026 09:17 WIB",
   "statistics": {
     "home": {
       "possession": 47,
@@ -16,8 +16,8 @@
       "redCards": 0,
       "shotsInsidebox": 14,
       "shotsOutsidebox": 7,
-      "passesTotal": 439,
-      "passesAccurate": 365,
+      "passesTotal": 440,
+      "passesAccurate": 366,
       "passesPct": null
     },
     "away": {
@@ -31,8 +31,8 @@
       "redCards": 0,
       "shotsInsidebox": 11,
       "shotsOutsidebox": 7,
-      "passesTotal": 483,
-      "passesAccurate": 421,
+      "passesTotal": 489,
+      "passesAccurate": 424,
       "passesPct": null
     }
   },
@@ -51,7 +51,7 @@
           "number": 8,
           "name": "D. Szoboszlai",
           "position": "Bek",
-          "rating": "6.9"
+          "rating": "7.0"
         },
         {
           "number": 33,
@@ -63,13 +63,13 @@
           "number": 5,
           "name": "J. Jacquet",
           "position": "Bek",
-          "rating": "6.5"
+          "rating": "6.6"
         },
         {
           "number": 6,
           "name": "M. Kerkez",
           "position": "Bek",
-          "rating": "6.3"
+          "rating": "6.4"
         },
         {
           "number": 10,
@@ -99,13 +99,13 @@
           "number": 18,
           "name": "C. Gakpo",
           "position": "Gelandang",
-          "rating": "9.0"
+          "rating": "9.1"
         },
         {
           "number": 9,
           "name": "A. Isak",
           "position": "Penyerang",
-          "rating": "6.1"
+          "rating": "6.5"
         }
       ],
       "substitutes": [
@@ -173,19 +173,19 @@
           "number": 31,
           "name": "A. Kinský",
           "position": "Kiper",
-          "rating": "7.9"
+          "rating": "7.6"
         },
         {
           "number": 23,
           "name": "Pedro Porro",
           "position": "Bek",
-          "rating": "6.5"
+          "rating": "6.6"
         },
         {
           "number": 6,
           "name": "J. van Hecke",
           "position": "Bek",
-          "rating": "7.5"
+          "rating": "7.6"
         },
         {
           "number": 37,
@@ -203,7 +203,7 @@
           "number": 16,
           "name": "S. Tonali",
           "position": "Gelandang",
-          "rating": "6.8"
+          "rating": "6.9"
         },
         {
           "number": 18,
