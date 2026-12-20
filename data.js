@@ -1,7 +1,7 @@
 /* =========================================================
    BOLAKILAS — DATA HARIAN
    File ini di-generate OTOMATIS oleh fetch-schedule.js (sumber data:
-   API-Football v3) pada 2026-12-20T18:08:36.039Z.
+   API-Football v3) pada 2026-12-20T22:01:43.427Z.
 
    Field hasil fetch (matches, standings, history, upcoming) akan
    TERTIMPA tiap kali script dijalankan ulang — jangan diedit manual.
@@ -24,9 +24,9 @@ const siteData = {
         "stadium": "Estadio de Mendizorroza",
         "prediction": "2 - 1",
         "analysis": "Alaves bertemu Elche dalam laga LaLiga. Analisis API-Football: Double chance : Alaves or draw.",
-        "statusCode": "1H",
-        "minuteDisplay": "37'",
-        "homeScore": 0,
+        "statusCode": "FT",
+        "minuteDisplay": "FT",
+        "homeScore": 2,
         "awayScore": 0,
         "odds": {
             "home": 45,
@@ -44,6 +44,11 @@ const siteData = {
         "homeLogo": "https://media.api-sports.io/football/teams/542.png",
         "awayLogo": "https://media.api-sports.io/football/teams/797.png",
         "h2h": [
+            {
+                "home": "Alaves",
+                "away": "Elche",
+                "score": "2-0"
+            },
             {
                 "home": "Elche",
                 "away": "Alaves",
@@ -63,25 +68,20 @@ const siteData = {
                 "home": "Alaves",
                 "away": "Elche",
                 "score": "1-0"
-            },
-            {
-                "home": "Alaves",
-                "away": "Elche",
-                "score": "0-1"
             }
         ],
         "form": {
             "home": {
                 "results": [
-                    "D",
                     "W",
                     "W",
                     "D",
-                    "D"
+                    "D",
+                    "W"
                 ],
-                "cleanSheets": 4,
+                "cleanSheets": 5,
                 "failedToScore": 3,
-                "goalsFor": 25,
+                "goalsFor": 27,
                 "goalsAgainst": 24,
                 "winStreak": 2,
                 "attack": 77,
@@ -89,16 +89,16 @@ const siteData = {
             },
             "away": {
                 "results": [
-                    "L",
                     "D",
                     "L",
                     "L",
-                    "D"
+                    "D",
+                    "L"
                 ],
                 "cleanSheets": 4,
-                "failedToScore": 7,
+                "failedToScore": 8,
                 "goalsFor": 17,
-                "goalsAgainst": 26,
+                "goalsAgainst": 28,
                 "winStreak": 1,
                 "attack": 23,
                 "defense": 47
@@ -114,10 +114,10 @@ const siteData = {
             "away": "Udinese",
             "stadium": "Luigi Ferraris",
             "round": "Pekan 16",
-            "statusCode": "2H",
-            "minuteDisplay": "51'",
+            "statusCode": "FT",
+            "minuteDisplay": "FT",
             "homeScore": 0,
-            "awayScore": 0,
+            "awayScore": 2,
             "homeLogo": "https://media.api-sports.io/football/teams/495.png",
             "awayLogo": "https://media.api-sports.io/football/teams/494.png",
             "prediction": "3 - 2",
@@ -153,10 +153,40 @@ const siteData = {
                     "away": 30
                 }
             },
+            "goals": [
+                {
+                    "minute": "68",
+                    "player": "Oier Zarraga",
+                    "team": "away"
+                },
+                {
+                    "minute": "77",
+                    "player": "Idrissa Gueye",
+                    "team": "away"
+                }
+            ],
             "cards": [
                 {
-                    "minute": "24",
+                    "minute": "-5",
                     "player": "Daniele De Rossi",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "83",
+                    "player": "Oier Zarraga",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "90+4",
+                    "player": "Enzo Ebosse",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "90+4",
+                    "player": "Vítor Manuel Carvalho Oliveira",
                     "team": "home",
                     "type": "yellow"
                 }
@@ -170,9 +200,9 @@ const siteData = {
             "away": "Elche",
             "stadium": "Estadio de Mendizorroza",
             "round": "Pekan 17",
-            "statusCode": "1H",
-            "minuteDisplay": "37'",
-            "homeScore": 0,
+            "statusCode": "FT",
+            "minuteDisplay": "FT",
+            "homeScore": 2,
             "awayScore": 0,
             "homeLogo": "https://media.api-sports.io/football/teams/542.png",
             "awayLogo": "https://media.api-sports.io/football/teams/797.png",
@@ -211,9 +241,46 @@ const siteData = {
             },
             "goals": [
                 {
-                    "minute": "26",
-                    "player": "",
+                    "minute": "59",
+                    "player": "Toni Martínez",
                     "team": "home"
+                },
+                {
+                    "minute": "71",
+                    "player": "Lucas Boyé",
+                    "team": "home"
+                }
+            ],
+            "cards": [
+                {
+                    "minute": "44",
+                    "player": "Angel Pérez Hidalgo",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "66",
+                    "player": "Nahuel Tenaglia",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "66",
+                    "player": "Toni Martínez",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "69",
+                    "player": "Abderrahmane Rebbach",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "90+2",
+                    "player": "Ezequiel Ponce",
+                    "team": "away",
+                    "type": "yellow"
                 }
             ]
         },
@@ -225,9 +292,9 @@ const siteData = {
             "away": "Levante",
             "stadium": "Coliseum Alfonso Pérez",
             "round": "Pekan 17",
-            "statusCode": "1H",
-            "minuteDisplay": "37'",
-            "homeScore": 0,
+            "statusCode": "FT",
+            "minuteDisplay": "FT",
+            "homeScore": 1,
             "awayScore": 0,
             "homeLogo": "https://media.api-sports.io/football/teams/546.png",
             "awayLogo": "https://media.api-sports.io/football/teams/539.png",
@@ -264,6 +331,13 @@ const siteData = {
                     "away": 63
                 }
             },
+            "goals": [
+                {
+                    "minute": "90+1",
+                    "player": "Enes Ünal",
+                    "team": "home"
+                }
+            ],
             "cards": [
                 {
                     "minute": "2",
@@ -274,6 +348,42 @@ const siteData = {
                 {
                     "minute": "26",
                     "player": "Daniel Carvajal",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "43",
+                    "player": "Nacho Pérez Gómez",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "58",
+                    "player": "Andrés García",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "59",
+                    "player": "Iván Romero",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "90+2",
+                    "player": "Nacho Pérez Gómez",
+                    "team": "away",
+                    "type": "red"
+                },
+                {
+                    "minute": "90+6",
+                    "player": "Yanis Musuayi",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "90+7",
+                    "player": "Ramón Terrats",
                     "team": "home",
                     "type": "yellow"
                 }
@@ -287,10 +397,10 @@ const siteData = {
             "away": "Club Brugge KV",
             "stadium": "Stade Joseph Marien",
             "round": "Pekan 15",
-            "statusCode": "1H",
-            "minuteDisplay": "36'",
+            "statusCode": "FT",
+            "minuteDisplay": "FT",
             "homeScore": 2,
-            "awayScore": 1,
+            "awayScore": 2,
             "homeLogo": "https://media.api-sports.io/football/teams/1393.png",
             "awayLogo": "https://media.api-sports.io/football/teams/569.png",
             "prediction": "3 - 2",
@@ -341,6 +451,37 @@ const siteData = {
                     "minute": "32",
                     "player": "Kevin Rodriguez",
                     "team": "home"
+                },
+                {
+                    "minute": "73",
+                    "player": "Nicolo Tresoldi",
+                    "team": "away"
+                }
+            ],
+            "cards": [
+                {
+                    "minute": "-5",
+                    "player": "David Hubert",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "58",
+                    "player": "Félix Lemaréchal",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "65",
+                    "player": "Guilherme Smith",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "78",
+                    "player": "Brandon Mechele",
+                    "team": "away",
+                    "type": "yellow"
                 }
             ]
         },
@@ -352,10 +493,10 @@ const siteData = {
             "away": "Maritimo",
             "stadium": "Estadio Jose Gomes",
             "round": "Pekan 15",
-            "statusCode": "1H",
-            "minuteDisplay": "5'",
-            "homeScore": 0,
-            "awayScore": 0,
+            "statusCode": "FT",
+            "minuteDisplay": "FT",
+            "homeScore": 1,
+            "awayScore": 1,
             "homeLogo": "https://media.api-sports.io/football/teams/15130.png",
             "awayLogo": "https://media.api-sports.io/football/teams/214.png",
             "prediction": "2 - 1",
@@ -390,7 +531,39 @@ const siteData = {
                     "home": 50,
                     "away": 50
                 }
-            }
+            },
+            "goals": [
+                {
+                    "minute": "29",
+                    "player": "Simo Bouzaidi",
+                    "team": "away"
+                },
+                {
+                    "minute": "47",
+                    "player": "Leandro Antonetti",
+                    "team": "home"
+                }
+            ],
+            "cards": [
+                {
+                    "minute": "17",
+                    "player": "Martín Tejón",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "73",
+                    "player": "Eddy Doué",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "86",
+                    "player": "Simo Bouzaidi",
+                    "team": "away",
+                    "type": "yellow"
+                }
+            ]
         },
         {
             "league": "Jupiler Pro League",
@@ -400,7 +573,10 @@ const siteData = {
             "away": "Gent",
             "stadium": "Het Kuipje",
             "round": "Pekan 15",
-            "statusCode": "NS",
+            "statusCode": "FT",
+            "minuteDisplay": "FT",
+            "homeScore": 3,
+            "awayScore": 2,
             "homeLogo": "https://media.api-sports.io/football/teams/261.png",
             "awayLogo": "https://media.api-sports.io/football/teams/631.png",
             "prediction": "1 - 2",
@@ -435,7 +611,54 @@ const siteData = {
                     "home": 31,
                     "away": 69
                 }
-            }
+            },
+            "goals": [
+                {
+                    "minute": "13",
+                    "player": "Isa Sakamoto",
+                    "team": "home"
+                },
+                {
+                    "minute": "29",
+                    "player": "Norman Bassette",
+                    "team": "home"
+                },
+                {
+                    "minute": "71",
+                    "player": "Shunsuke Saito",
+                    "team": "home"
+                },
+                {
+                    "minute": "87",
+                    "player": "Josue Vergara",
+                    "team": "away"
+                },
+                {
+                    "minute": "90+2",
+                    "player": "Josue Vergara",
+                    "team": "away"
+                }
+            ],
+            "cards": [
+                {
+                    "minute": "18",
+                    "player": "Norman Bassette",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "28",
+                    "player": "Mamadou Diallo",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "63",
+                    "player": "Tiago Araújo",
+                    "team": "away",
+                    "type": "yellow"
+                }
+            ]
         },
         {
             "league": "Bundesliga",
@@ -445,7 +668,10 @@ const siteData = {
             "away": "Borussia Mönchengladbach",
             "stadium": "VELTINS-Arena",
             "round": "Pekan 14",
-            "statusCode": "NS",
+            "statusCode": "FT",
+            "minuteDisplay": "FT",
+            "homeScore": 2,
+            "awayScore": 1,
             "homeLogo": "https://media.api-sports.io/football/teams/174.png",
             "awayLogo": "https://media.api-sports.io/football/teams/163.png",
             "prediction": "2 - 3",
@@ -480,7 +706,50 @@ const siteData = {
                     "home": 36,
                     "away": 64
                 }
-            }
+            },
+            "goals": [
+                {
+                    "minute": "30",
+                    "player": "Hwang Hee-Chan",
+                    "team": "home"
+                },
+                {
+                    "minute": "50",
+                    "player": "Tim Kleindienst",
+                    "team": "away"
+                },
+                {
+                    "minute": "90+4",
+                    "player": "Mertcan Ayhan",
+                    "team": "home"
+                }
+            ],
+            "cards": [
+                {
+                    "minute": "17",
+                    "player": "Florian Neuhaus",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "33",
+                    "player": "Adrian Tobias Gantenbein",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "56",
+                    "player": "Zento Uno",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "90+2",
+                    "player": "Mertcan Ayhan",
+                    "team": "home",
+                    "type": "yellow"
+                }
+            ]
         },
         {
             "league": "Eredivisie",
@@ -490,7 +759,10 @@ const siteData = {
             "away": "PEC Zwolle",
             "stadium": "Philips Stadion",
             "round": "Pekan 17",
-            "statusCode": "NS",
+            "statusCode": "FT",
+            "minuteDisplay": "FT",
+            "homeScore": 1,
+            "awayScore": 0,
             "homeLogo": "https://media.api-sports.io/football/teams/197.png",
             "awayLogo": "https://media.api-sports.io/football/teams/193.png",
             "prediction": "2 - 1",
@@ -525,7 +797,34 @@ const siteData = {
                     "home": 83,
                     "away": 17
                 }
-            }
+            },
+            "goals": [
+                {
+                    "minute": "52",
+                    "player": "Ricardo Pepi",
+                    "team": "home"
+                }
+            ],
+            "cards": [
+                {
+                    "minute": "50",
+                    "player": "Sherel Floranus",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "81",
+                    "player": "Younes Namli",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "81",
+                    "player": "Kodai Sano",
+                    "team": "home",
+                    "type": "yellow"
+                }
+            ]
         },
         {
             "league": "Serie A",
@@ -535,7 +834,10 @@ const siteData = {
             "away": "Napoli",
             "stadium": "New Balance Arena",
             "round": "Pekan 16",
-            "statusCode": "NS",
+            "statusCode": "FT",
+            "minuteDisplay": "FT",
+            "homeScore": 2,
+            "awayScore": 2,
             "homeLogo": "https://media.api-sports.io/football/teams/499.png",
             "awayLogo": "https://media.api-sports.io/football/teams/492.png",
             "prediction": "2 - 1",
@@ -559,8 +861,8 @@ const siteData = {
                     "away": 70
                 },
                 "poisson": {
-                    "home": 47,
-                    "away": 53
+                    "home": 48,
+                    "away": 52
                 },
                 "h2h": {
                     "home": 60,
@@ -570,7 +872,37 @@ const siteData = {
                     "home": 61,
                     "away": 39
                 }
-            }
+            },
+            "goals": [
+                {
+                    "minute": "15",
+                    "player": "Rasmus Hojlund",
+                    "team": "away"
+                },
+                {
+                    "minute": "40",
+                    "player": "Franck Kessié",
+                    "team": "home"
+                },
+                {
+                    "minute": "45+1",
+                    "player": "Scott McTominay",
+                    "team": "away"
+                },
+                {
+                    "minute": "65",
+                    "player": "Nikola Krstović",
+                    "team": "home"
+                }
+            ],
+            "cards": [
+                {
+                    "minute": "55",
+                    "player": "Franck Kessié",
+                    "team": "home",
+                    "type": "yellow"
+                }
+            ]
         },
         {
             "league": "LaLiga",
@@ -580,7 +912,10 @@ const siteData = {
             "away": "Real Madrid",
             "stadium": "Estadio de Riazor",
             "round": "Pekan 17",
-            "statusCode": "NS",
+            "statusCode": "FT",
+            "minuteDisplay": "FT",
+            "homeScore": 0,
+            "awayScore": 3,
             "homeLogo": "https://media.api-sports.io/football/teams/544.png",
             "awayLogo": "https://media.api-sports.io/football/teams/541.png",
             "prediction": "1 - 2",
@@ -615,7 +950,56 @@ const siteData = {
                     "home": 20,
                     "away": 80
                 }
-            }
+            },
+            "goals": [
+                {
+                    "minute": "20",
+                    "player": "Kylian Mbappé",
+                    "team": "away"
+                },
+                {
+                    "minute": "65",
+                    "player": "Kylian Mbappé",
+                    "team": "away"
+                },
+                {
+                    "minute": "78",
+                    "player": "Jude Bellingham",
+                    "team": "away"
+                }
+            ],
+            "cards": [
+                {
+                    "minute": "13",
+                    "player": "Eduardo Camavinga",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "84",
+                    "player": "Miguel Loureiro",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "87",
+                    "player": "Kylian Mbappé",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "87",
+                    "player": "Marc Casadó",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "89",
+                    "player": "Adria Altimira",
+                    "team": "home",
+                    "type": "yellow"
+                }
+            ]
         },
         {
             "league": "Primeira Liga",
@@ -625,7 +1009,10 @@ const siteData = {
             "away": "Vitória SC",
             "stadium": "Estádio de São Miguel",
             "round": "Pekan 15",
-            "statusCode": "NS",
+            "statusCode": "2H",
+            "minuteDisplay": "75'",
+            "homeScore": 0,
+            "awayScore": 1,
             "homeLogo": "https://media.api-sports.io/football/teams/227.png",
             "awayLogo": "https://media.api-sports.io/football/teams/224.png",
             "prediction": "1 - 1",
@@ -660,7 +1047,28 @@ const siteData = {
                     "home": 42,
                     "away": 58
                 }
-            }
+            },
+            "goals": [
+                {
+                    "minute": "63",
+                    "player": "Gustavo Silva",
+                    "team": "away"
+                }
+            ],
+            "cards": [
+                {
+                    "minute": "28",
+                    "player": "Lohann Doucet",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "41",
+                    "player": "Fábio Samuel Amorim Silva",
+                    "team": "away",
+                    "type": "yellow"
+                }
+            ]
         },
         {
             "league": "Liga 1 (Indonesia)",
@@ -764,12 +1172,12 @@ const siteData = {
                 "rank": 1,
                 "team": "Arsenal",
                 "logo": "https://media.api-sports.io/football/teams/42.png",
-                "played": 15,
-                "win": 10,
+                "played": 16,
+                "win": 11,
                 "draw": 4,
                 "lose": 1,
-                "gd": 13,
-                "points": 34
+                "gd": 14,
+                "points": 37
             },
             {
                 "rank": 2,
@@ -973,11 +1381,11 @@ const siteData = {
                 "rank": 20,
                 "team": "Manchester United",
                 "logo": "https://media.api-sports.io/football/teams/33.png",
-                "played": 15,
+                "played": 16,
                 "win": 2,
                 "draw": 5,
-                "lose": 8,
-                "gd": -13,
+                "lose": 9,
+                "gd": -14,
                 "points": 11
             }
         ],
@@ -1008,12 +1416,12 @@ const siteData = {
                 "rank": 3,
                 "team": "Atletico Madrid",
                 "logo": "https://media.api-sports.io/football/teams/530.png",
-                "played": 17,
-                "win": 11,
+                "played": 18,
+                "win": 12,
                 "draw": 2,
                 "lose": 4,
-                "gd": 15,
-                "points": 35
+                "gd": 17,
+                "points": 38
             },
             {
                 "rank": 4,
@@ -1072,6 +1480,17 @@ const siteData = {
             },
             {
                 "rank": 9,
+                "team": "Alaves",
+                "logo": "https://media.api-sports.io/football/teams/542.png",
+                "played": 17,
+                "win": 6,
+                "draw": 6,
+                "lose": 5,
+                "gd": 3,
+                "points": 24
+            },
+            {
+                "rank": 10,
                 "team": "Espanyol",
                 "logo": "https://media.api-sports.io/football/teams/540.png",
                 "played": 17,
@@ -1079,17 +1498,6 @@ const siteData = {
                 "draw": 6,
                 "lose": 6,
                 "gd": 2,
-                "points": 21
-            },
-            {
-                "rank": 10,
-                "team": "Alaves",
-                "logo": "https://media.api-sports.io/football/teams/542.png",
-                "played": 16,
-                "win": 5,
-                "draw": 6,
-                "lose": 5,
-                "gd": 1,
                 "points": 21
             },
             {
@@ -1149,46 +1557,46 @@ const siteData = {
             },
             {
                 "rank": 16,
-                "team": "Celta Vigo",
-                "logo": "https://media.api-sports.io/football/teams/538.png",
-                "played": 16,
-                "win": 2,
-                "draw": 8,
-                "lose": 6,
-                "gd": -5,
-                "points": 14
+                "team": "Getafe",
+                "logo": "https://media.api-sports.io/football/teams/546.png",
+                "played": 17,
+                "win": 4,
+                "draw": 4,
+                "lose": 9,
+                "gd": -17,
+                "points": 16
             },
             {
                 "rank": 17,
-                "team": "Levante",
-                "logo": "https://media.api-sports.io/football/teams/539.png",
-                "played": 16,
+                "team": "Celta Vigo",
+                "logo": "https://media.api-sports.io/football/teams/538.png",
+                "played": 17,
                 "win": 2,
-                "draw": 7,
+                "draw": 8,
                 "lose": 7,
-                "gd": -8,
-                "points": 13
+                "gd": -7,
+                "points": 14
             },
             {
                 "rank": 18,
-                "team": "Getafe",
-                "logo": "https://media.api-sports.io/football/teams/546.png",
-                "played": 16,
-                "win": 3,
-                "draw": 4,
-                "lose": 9,
-                "gd": -18,
+                "team": "Levante",
+                "logo": "https://media.api-sports.io/football/teams/539.png",
+                "played": 17,
+                "win": 2,
+                "draw": 7,
+                "lose": 8,
+                "gd": -9,
                 "points": 13
             },
             {
                 "rank": 19,
                 "team": "Elche",
                 "logo": "https://media.api-sports.io/football/teams/797.png",
-                "played": 16,
+                "played": 17,
                 "win": 2,
                 "draw": 6,
-                "lose": 8,
-                "gd": -9,
+                "lose": 9,
+                "gd": -11,
                 "points": 12
             },
             {
@@ -1338,17 +1746,6 @@ const siteData = {
             },
             {
                 "rank": 13,
-                "team": "Genoa",
-                "logo": "https://media.api-sports.io/football/teams/495.png",
-                "played": 15,
-                "win": 5,
-                "draw": 2,
-                "lose": 8,
-                "gd": -10,
-                "points": 17
-            },
-            {
-                "rank": 14,
                 "team": "Cagliari",
                 "logo": "https://media.api-sports.io/football/teams/490.png",
                 "played": 16,
@@ -1356,6 +1753,17 @@ const siteData = {
                 "draw": 2,
                 "lose": 9,
                 "gd": -11,
+                "points": 17
+            },
+            {
+                "rank": 14,
+                "team": "Genoa",
+                "logo": "https://media.api-sports.io/football/teams/495.png",
+                "played": 16,
+                "win": 5,
+                "draw": 2,
+                "lose": 9,
+                "gd": -12,
                 "points": 17
             },
             {
@@ -1393,6 +1801,17 @@ const siteData = {
             },
             {
                 "rank": 18,
+                "team": "Udinese",
+                "logo": "https://media.api-sports.io/football/teams/494.png",
+                "played": 16,
+                "win": 3,
+                "draw": 3,
+                "lose": 10,
+                "gd": -15,
+                "points": 12
+            },
+            {
+                "rank": 19,
                 "team": "Venezia",
                 "logo": "https://media.api-sports.io/football/teams/517.png",
                 "played": 16,
@@ -1403,7 +1822,7 @@ const siteData = {
                 "points": 11
             },
             {
-                "rank": 19,
+                "rank": 20,
                 "team": "Parma",
                 "logo": "https://media.api-sports.io/football/teams/523.png",
                 "played": 16,
@@ -1412,17 +1831,6 @@ const siteData = {
                 "lose": 11,
                 "gd": -18,
                 "points": 11
-            },
-            {
-                "rank": 20,
-                "team": "Udinese",
-                "logo": "https://media.api-sports.io/football/teams/494.png",
-                "played": 15,
-                "win": 2,
-                "draw": 3,
-                "lose": 10,
-                "gd": -17,
-                "points": 9
             }
         ],
         "Bundesliga": [
@@ -1516,6 +1924,17 @@ const siteData = {
             },
             {
                 "rank": 9,
+                "team": "1899 Hoffenheim",
+                "logo": "https://media.api-sports.io/football/teams/167.png",
+                "played": 14,
+                "win": 6,
+                "draw": 1,
+                "lose": 7,
+                "gd": 0,
+                "points": 19
+            },
+            {
+                "rank": 10,
                 "team": "Werder Bremen",
                 "logo": "https://media.api-sports.io/football/teams/162.png",
                 "played": 14,
@@ -1526,7 +1945,7 @@ const siteData = {
                 "points": 19
             },
             {
-                "rank": 10,
+                "rank": 11,
                 "team": "1. FC Köln",
                 "logo": "https://media.api-sports.io/football/teams/192.png",
                 "played": 14,
@@ -1537,7 +1956,7 @@ const siteData = {
                 "points": 17
             },
             {
-                "rank": 11,
+                "rank": 12,
                 "team": "FSV Mainz 05",
                 "logo": "https://media.api-sports.io/football/teams/164.png",
                 "played": 14,
@@ -1548,7 +1967,7 @@ const siteData = {
                 "points": 17
             },
             {
-                "rank": 12,
+                "rank": 13,
                 "team": "VfB Stuttgart",
                 "logo": "https://media.api-sports.io/football/teams/172.png",
                 "played": 14,
@@ -1559,7 +1978,7 @@ const siteData = {
                 "points": 17
             },
             {
-                "rank": 13,
+                "rank": 14,
                 "team": "Hamburger SV",
                 "logo": "https://media.api-sports.io/football/teams/175.png",
                 "played": 14,
@@ -1568,17 +1987,6 @@ const siteData = {
                 "lose": 7,
                 "gd": -15,
                 "points": 17
-            },
-            {
-                "rank": 14,
-                "team": "1899 Hoffenheim",
-                "logo": "https://media.api-sports.io/football/teams/167.png",
-                "played": 13,
-                "win": 5,
-                "draw": 1,
-                "lose": 7,
-                "gd": -4,
-                "points": 16
             },
             {
                 "rank": 15,
@@ -1595,33 +2003,33 @@ const siteData = {
                 "rank": 16,
                 "team": "FC Schalke 04",
                 "logo": "https://media.api-sports.io/football/teams/174.png",
-                "played": 13,
-                "win": 2,
+                "played": 14,
+                "win": 3,
                 "draw": 4,
                 "lose": 7,
-                "gd": -12,
-                "points": 10
+                "gd": -11,
+                "points": 13
             },
             {
                 "rank": 17,
                 "team": "Union Berlin",
                 "logo": "https://media.api-sports.io/football/teams/182.png",
-                "played": 13,
+                "played": 14,
                 "win": 1,
                 "draw": 4,
-                "lose": 8,
-                "gd": -21,
+                "lose": 9,
+                "gd": -25,
                 "points": 7
             },
             {
                 "rank": 18,
                 "team": "Borussia Mönchengladbach",
                 "logo": "https://media.api-sports.io/football/teams/163.png",
-                "played": 13,
+                "played": 14,
                 "win": 1,
                 "draw": 3,
-                "lose": 9,
-                "gd": -16,
+                "lose": 10,
+                "gd": -17,
                 "points": 6
             }
         ],
@@ -2026,7 +2434,7 @@ const siteData = {
             }
         ]
     },
-    "standingsUpdated": "21/12/2026 01:08 WIB",
+    "standingsUpdated": "21/12/2026 05:01 WIB",
     "topScorers": {
         "Premier League": [
             {
