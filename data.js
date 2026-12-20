@@ -1,7 +1,7 @@
 /* =========================================================
    BOLAKILAS — DATA HARIAN
    File ini di-generate OTOMATIS oleh fetch-schedule.js (sumber data:
-   API-Football v3) pada 2026-12-19T22:40:09.371Z.
+   API-Football v3) pada 2026-12-20T01:34:29.110Z.
 
    Field hasil fetch (matches, standings, history, upcoming) akan
    TERTIMPA tiap kali script dijalankan ulang — jangan diedit manual.
@@ -73,16 +73,16 @@ const siteData = {
         "form": {
             "home": {
                 "results": [
-                    "W",
                     "D",
                     "W",
                     "L",
-                    "D"
+                    "D",
+                    "W"
                 ],
                 "cleanSheets": 6,
                 "failedToScore": 5,
-                "goalsFor": 21,
-                "goalsAgainst": 15,
+                "goalsFor": 23,
+                "goalsAgainst": 16,
                 "winStreak": 2,
                 "attack": 54,
                 "defense": 44
@@ -90,15 +90,15 @@ const siteData = {
             "away": {
                 "results": [
                     "W",
-                    "W",
                     "D",
                     "D",
+                    "L",
                     "L"
                 ],
                 "cleanSheets": 6,
                 "failedToScore": 6,
-                "goalsFor": 16,
-                "goalsAgainst": 15,
+                "goalsFor": 17,
+                "goalsAgainst": 17,
                 "winStreak": 3,
                 "attack": 46,
                 "defense": 56
@@ -382,6 +382,98 @@ const siteData = {
             ]
         },
         {
+            "league": "Bundesliga",
+            "date": "2026-12-20",
+            "time": "00:30",
+            "home": "RB Leipzig",
+            "away": "Borussia Dortmund",
+            "stadium": "Leipzig Red Bull Arena",
+            "round": "Pekan 14",
+            "statusCode": "FT",
+            "minuteDisplay": "FT",
+            "homeScore": 2,
+            "awayScore": 0,
+            "homeLogo": "https://media.api-sports.io/football/teams/173.png",
+            "awayLogo": "https://media.api-sports.io/football/teams/165.png",
+            "prediction": "3 - 2",
+            "odds": {
+                "home": 45,
+                "draw": 45,
+                "away": 10
+            },
+            "advice": "Double chance : RB Leipzig or draw",
+            "comparison": {
+                "form": {
+                    "home": 37,
+                    "away": 63
+                },
+                "att": {
+                    "home": 61,
+                    "away": 39
+                },
+                "def": {
+                    "home": 29,
+                    "away": 71
+                },
+                "poisson": {
+                    "home": 62,
+                    "away": 38
+                },
+                "h2h": {
+                    "home": 62,
+                    "away": 38
+                },
+                "goals": {
+                    "home": 63,
+                    "away": 38
+                }
+            },
+            "goals": [
+                {
+                    "minute": "10",
+                    "player": "Christopher Nkunku",
+                    "team": "home"
+                },
+                {
+                    "minute": "81",
+                    "player": "Christopher Nkunku",
+                    "team": "home"
+                }
+            ],
+            "cards": [
+                {
+                    "minute": "36",
+                    "player": "Waldemar Anton",
+                    "team": "away",
+                    "type": "red"
+                },
+                {
+                    "minute": "43",
+                    "player": "Ezechiel Banzuzi",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "65",
+                    "player": "Julian Ryerson",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "67",
+                    "player": "David Raum",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "79",
+                    "player": "Julian Ryerson",
+                    "team": "away",
+                    "type": "red"
+                }
+            ]
+        },
+        {
             "league": "LaLiga",
             "date": "2026-12-20",
             "time": "00:30",
@@ -510,98 +602,6 @@ const siteData = {
                     "player": "Diego Rico",
                     "team": "home",
                     "type": "yellow"
-                }
-            ]
-        },
-        {
-            "league": "Bundesliga",
-            "date": "2026-12-20",
-            "time": "00:30",
-            "home": "RB Leipzig",
-            "away": "Borussia Dortmund",
-            "stadium": "Leipzig Red Bull Arena",
-            "round": "Pekan 14",
-            "statusCode": "FT",
-            "minuteDisplay": "FT",
-            "homeScore": 2,
-            "awayScore": 0,
-            "homeLogo": "https://media.api-sports.io/football/teams/173.png",
-            "awayLogo": "https://media.api-sports.io/football/teams/165.png",
-            "prediction": "3 - 2",
-            "odds": {
-                "home": 45,
-                "draw": 45,
-                "away": 10
-            },
-            "advice": "Double chance : RB Leipzig or draw",
-            "comparison": {
-                "form": {
-                    "home": 37,
-                    "away": 63
-                },
-                "att": {
-                    "home": 61,
-                    "away": 39
-                },
-                "def": {
-                    "home": 29,
-                    "away": 71
-                },
-                "poisson": {
-                    "home": 62,
-                    "away": 38
-                },
-                "h2h": {
-                    "home": 62,
-                    "away": 38
-                },
-                "goals": {
-                    "home": 63,
-                    "away": 38
-                }
-            },
-            "goals": [
-                {
-                    "minute": "10",
-                    "player": "Christopher Nkunku",
-                    "team": "home"
-                },
-                {
-                    "minute": "81",
-                    "player": "Christopher Nkunku",
-                    "team": "home"
-                }
-            ],
-            "cards": [
-                {
-                    "minute": "36",
-                    "player": "Waldemar Anton",
-                    "team": "away",
-                    "type": "red"
-                },
-                {
-                    "minute": "43",
-                    "player": "Ezechiel Banzuzi",
-                    "team": "home",
-                    "type": "yellow"
-                },
-                {
-                    "minute": "65",
-                    "player": "Julian Ryerson",
-                    "team": "away",
-                    "type": "yellow"
-                },
-                {
-                    "minute": "67",
-                    "player": "David Raum",
-                    "team": "home",
-                    "type": "yellow"
-                },
-                {
-                    "minute": "79",
-                    "player": "Julian Ryerson",
-                    "team": "away",
-                    "type": "red"
                 }
             ]
         },
@@ -2644,12 +2644,12 @@ const siteData = {
                 "rank": 1,
                 "team": "Barcelona",
                 "logo": "https://media.api-sports.io/football/teams/529.png",
-                "played": 17,
-                "win": 16,
+                "played": 18,
+                "win": 17,
                 "draw": 0,
                 "lose": 1,
-                "gd": 50,
-                "points": 48
+                "gd": 53,
+                "points": 51
             },
             {
                 "rank": 2,
@@ -2710,11 +2710,11 @@ const siteData = {
                 "rank": 7,
                 "team": "Real Sociedad",
                 "logo": "https://media.api-sports.io/football/teams/548.png",
-                "played": 17,
+                "played": 18,
                 "win": 8,
                 "draw": 1,
-                "lose": 8,
-                "gd": -6,
+                "lose": 9,
+                "gd": -9,
                 "points": 25
             },
             {
@@ -3684,7 +3684,7 @@ const siteData = {
             }
         ]
     },
-    "standingsUpdated": "20/12/2026 05:40 WIB",
+    "standingsUpdated": "20/12/2026 08:34 WIB",
     "topScorers": {
         "Premier League": [
             {
@@ -32303,7 +32303,7 @@ const siteData = {
                 "time": "01:45",
                 "home": "Rio Ave",
                 "away": "Benfica",
-                "stadium": "",
+                "stadium": "Estádio dos Arcos",
                 "round": "Pekan 15",
                 "statusCode": "NS",
                 "homeLogo": "https://media.api-sports.io/football/teams/226.png",
@@ -32393,7 +32393,7 @@ const siteData = {
                 "time": "03:00",
                 "home": "Athletic Club",
                 "away": "Real Betis",
-                "stadium": "",
+                "stadium": "San Mamés Stadium",
                 "round": "Pekan 17",
                 "statusCode": "NS",
                 "homeLogo": "https://media.api-sports.io/football/teams/531.png",
@@ -32438,7 +32438,7 @@ const siteData = {
                 "time": "03:45",
                 "home": "Famalicao",
                 "away": "FC Porto",
-                "stadium": "Estadio Municipal de Famalicao",
+                "stadium": "Estadio Municipal 22 de Junho",
                 "round": "Pekan 15",
                 "statusCode": "NS",
                 "homeLogo": "https://media.api-sports.io/football/teams/242.png",
