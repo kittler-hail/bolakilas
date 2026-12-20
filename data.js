@@ -1,7 +1,7 @@
 /* =========================================================
    BOLAKILAS — DATA HARIAN
    File ini di-generate OTOMATIS oleh fetch-schedule.js (sumber data:
-   API-Football v3) pada 2026-12-20T07:25:07.450Z.
+   API-Football v3) pada 2026-12-20T13:57:40.718Z.
 
    Field hasil fetch (matches, standings, history, upcoming) akan
    TERTIMPA tiap kali script dijalankan ulang — jangan diedit manual.
@@ -1248,7 +1248,10 @@ const siteData = {
             "away": "Persib Bandung",
             "stadium": "Kanjuruhan",
             "round": "Pekan 15",
-            "statusCode": "NS",
+            "statusCode": "FT",
+            "minuteDisplay": "FT",
+            "homeScore": 3,
+            "awayScore": 6,
             "homeLogo": "https://media.api-sports.io/football/teams/2438.png",
             "awayLogo": "https://media.api-sports.io/football/teams/2445.png",
             "prediction": "2 - 3",
@@ -1283,7 +1286,92 @@ const siteData = {
                     "home": 30,
                     "away": 70
                 }
-            }
+            },
+            "goals": [
+                {
+                    "minute": "4",
+                    "player": "Matheus Blade",
+                    "team": "home"
+                },
+                {
+                    "minute": "16",
+                    "player": "L. Menalo",
+                    "team": "away"
+                },
+                {
+                    "minute": "21",
+                    "player": "Careca",
+                    "team": "home"
+                },
+                {
+                    "minute": "44",
+                    "player": "M. Peralta",
+                    "team": "away"
+                },
+                {
+                    "minute": "72",
+                    "player": "Careca",
+                    "team": "home"
+                },
+                {
+                    "minute": "82",
+                    "player": "A. Alis",
+                    "team": "away"
+                },
+                {
+                    "minute": "86",
+                    "player": "B. Sekulic",
+                    "team": "away"
+                },
+                {
+                    "minute": "89",
+                    "player": "Berguinho",
+                    "team": "away"
+                },
+                {
+                    "minute": "90+3",
+                    "player": "B. Sekulic",
+                    "team": "away"
+                }
+            ],
+            "cards": [
+                {
+                    "minute": "21",
+                    "player": "T. Paku Alam",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "29",
+                    "player": "Julio Cesar",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "31",
+                    "player": "P. Matricardi",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "38",
+                    "player": "S. Walsh",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "79",
+                    "player": "S. Tuharea",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "86",
+                    "player": "B. Sekulic",
+                    "team": "away",
+                    "type": "yellow"
+                }
+            ]
         },
         {
             "league": "Liga 1 (Indonesia)",
@@ -1293,7 +1381,10 @@ const siteData = {
             "away": "Pusamania Borneo",
             "stadium": "Stadion Sumpah Pemuda",
             "round": "Pekan 15",
-            "statusCode": "NS",
+            "statusCode": "FT",
+            "minuteDisplay": "FT",
+            "homeScore": 1,
+            "awayScore": 0,
             "homeLogo": "https://media.api-sports.io/football/teams/2443.png",
             "awayLogo": "https://media.api-sports.io/football/teams/2442.png",
             "prediction": "1 - 2",
@@ -1328,7 +1419,46 @@ const siteData = {
                     "home": 29,
                     "away": 71
                 }
-            }
+            },
+            "goals": [
+                {
+                    "minute": "63",
+                    "player": "M. Sidibe",
+                    "team": "home"
+                }
+            ],
+            "cards": [
+                {
+                    "minute": "17",
+                    "player": "J. Villa",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "40",
+                    "player": "M. Astina",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "89",
+                    "player": "M. Ocampo",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "90",
+                    "player": "A. Warman",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "90+3",
+                    "player": "F. Murari",
+                    "team": "home",
+                    "type": "yellow"
+                }
+            ]
         },
         {
             "league": "Super Lig",
@@ -1338,7 +1468,10 @@ const siteData = {
             "away": "Çorum FK",
             "stadium": "Eryaman Stadyumu",
             "round": "Pekan 16",
-            "statusCode": "NS",
+            "statusCode": "FT",
+            "minuteDisplay": "FT",
+            "homeScore": 2,
+            "awayScore": 1,
             "homeLogo": "https://media.api-sports.io/football/teams/997.png",
             "awayLogo": "https://media.api-sports.io/football/teams/6343.png",
             "prediction": "2 - 1",
@@ -1373,7 +1506,74 @@ const siteData = {
                     "home": 40,
                     "away": 60
                 }
-            }
+            },
+            "goals": [
+                {
+                    "minute": "19",
+                    "player": "Sekou Koita",
+                    "team": "home"
+                },
+                {
+                    "minute": "22",
+                    "player": "Alexandros Kyziridis",
+                    "team": "away"
+                },
+                {
+                    "minute": "54",
+                    "player": "Salih Uçan",
+                    "team": "home"
+                }
+            ],
+            "cards": [
+                {
+                    "minute": "15",
+                    "player": "Thalisson Kelven",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "27",
+                    "player": "Gökhan Sazdağı",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "31",
+                    "player": "Mohammed Diomande",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "36",
+                    "player": "Adama Traore",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "48",
+                    "player": "Franco Tongya",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "68",
+                    "player": "Göktan Gürpüz",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "73",
+                    "player": "Sekou Koita",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "90+1",
+                    "player": "Huseyin Bulut",
+                    "team": "away",
+                    "type": "yellow"
+                }
+            ]
         },
         {
             "league": "Eredivisie",
@@ -1383,7 +1583,10 @@ const siteData = {
             "away": "ADO Den Haag",
             "stadium": "Stadion de Goffert",
             "round": "Pekan 17",
-            "statusCode": "NS",
+            "statusCode": "FT",
+            "minuteDisplay": "FT",
+            "homeScore": 3,
+            "awayScore": 0,
             "homeLogo": "https://media.api-sports.io/football/teams/413.png",
             "awayLogo": "https://media.api-sports.io/football/teams/198.png",
             "prediction": "2 - 1",
@@ -1418,7 +1621,44 @@ const siteData = {
                     "home": 70,
                     "away": 30
                 }
-            }
+            },
+            "goals": [
+                {
+                    "minute": "18",
+                    "player": "Dušan Tadić",
+                    "team": "home"
+                },
+                {
+                    "minute": "73",
+                    "player": "Jamiro Monteiro",
+                    "team": "home"
+                },
+                {
+                    "minute": "76",
+                    "player": "Bryan Linssen",
+                    "team": "home"
+                }
+            ],
+            "cards": [
+                {
+                    "minute": "21",
+                    "player": "Milan Hokke",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "32",
+                    "player": "Mitchel Bakker",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "36",
+                    "player": "Juho Kilo",
+                    "team": "away",
+                    "type": "red"
+                }
+            ]
         },
         {
             "league": "Serie A",
@@ -1428,7 +1668,10 @@ const siteData = {
             "away": "Bologna",
             "stadium": "Stadio Artemio Franchi",
             "round": "Pekan 16",
-            "statusCode": "NS",
+            "statusCode": "FT",
+            "minuteDisplay": "FT",
+            "homeScore": 1,
+            "awayScore": 3,
             "homeLogo": "https://media.api-sports.io/football/teams/502.png",
             "awayLogo": "https://media.api-sports.io/football/teams/500.png",
             "prediction": "1 - 2",
@@ -1463,7 +1706,79 @@ const siteData = {
                     "home": 47,
                     "away": 53
                 }
-            }
+            },
+            "goals": [
+                {
+                    "minute": "12",
+                    "player": "Mateo Pellegrino",
+                    "team": "home"
+                },
+                {
+                    "minute": "51",
+                    "player": "Matteo Darmian",
+                    "team": "away"
+                },
+                {
+                    "minute": "66",
+                    "player": "Roberto Piccoli",
+                    "team": "away"
+                },
+                {
+                    "minute": "87",
+                    "player": "Jens Odgaard",
+                    "team": "away"
+                }
+            ],
+            "cards": [
+                {
+                    "minute": "19",
+                    "player": "Radu Drăguşin",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "34",
+                    "player": "Oussama El Azzouzi",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "37",
+                    "player": "Viery",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "41",
+                    "player": "Nadir Zortea",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "45",
+                    "player": "Christ Inao Oulaï",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "54",
+                    "player": "Christ Inao Oulaï",
+                    "team": "home",
+                    "type": "red"
+                },
+                {
+                    "minute": "59",
+                    "player": "Matteo Darmian",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "79",
+                    "player": "Juan Miranda",
+                    "team": "away",
+                    "type": "yellow"
+                }
+            ]
         },
         {
             "league": "Scottish Premiership",
@@ -1473,7 +1788,10 @@ const siteData = {
             "away": "Celtic",
             "stadium": "Pittodrie Stadium",
             "round": "Pekan 19",
-            "statusCode": "NS",
+            "statusCode": "FT",
+            "minuteDisplay": "FT",
+            "homeScore": 0,
+            "awayScore": 3,
             "homeLogo": "https://media.api-sports.io/football/teams/252.png",
             "awayLogo": "https://media.api-sports.io/football/teams/247.png",
             "prediction": "1 - 2",
@@ -1508,7 +1826,24 @@ const siteData = {
                     "home": 21,
                     "away": 79
                 }
-            }
+            },
+            "goals": [
+                {
+                    "minute": "29",
+                    "player": "Camilo Duran",
+                    "team": "away"
+                },
+                {
+                    "minute": "35",
+                    "player": "Joel van den Berg",
+                    "team": "away"
+                },
+                {
+                    "minute": "81",
+                    "player": "Luke McCowan",
+                    "team": "away"
+                }
+            ]
         },
         {
             "league": "Jupiler Pro League",
@@ -1518,7 +1853,10 @@ const siteData = {
             "away": "Anderlecht",
             "stadium": "Stade Maurice Dufrasne",
             "round": "Pekan 15",
-            "statusCode": "NS",
+            "statusCode": "2H",
+            "minuteDisplay": "65'",
+            "homeScore": 0,
+            "awayScore": 1,
             "homeLogo": "https://media.api-sports.io/football/teams/733.png",
             "awayLogo": "https://media.api-sports.io/football/teams/554.png",
             "prediction": "1 - 2",
@@ -1553,7 +1891,46 @@ const siteData = {
                     "home": 33,
                     "away": 67
                 }
-            }
+            },
+            "goals": [
+                {
+                    "minute": "31",
+                    "player": "Marten Winkler",
+                    "team": "away"
+                }
+            ],
+            "cards": [
+                {
+                    "minute": "21",
+                    "player": "Mihajlo Cvetkovic",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "27",
+                    "player": "Adriano Bertaccini",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "35",
+                    "player": "Marten Winkler",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "48",
+                    "player": "Giulian Biancone",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "62",
+                    "player": "Ibrahim Karamoko",
+                    "team": "home",
+                    "type": "yellow"
+                }
+            ]
         },
         {
             "league": "LaLiga",
@@ -1563,7 +1940,10 @@ const siteData = {
             "away": "Malaga",
             "stadium": "Estadio de Vallecas",
             "round": "Pekan 17",
-            "statusCode": "NS",
+            "statusCode": "HT",
+            "minuteDisplay": "HT",
+            "homeScore": 1,
+            "awayScore": 1,
             "homeLogo": "https://media.api-sports.io/football/teams/728.png",
             "awayLogo": "https://media.api-sports.io/football/teams/535.png",
             "prediction": "2 - 1",
@@ -1598,7 +1978,45 @@ const siteData = {
                     "home": 60,
                     "away": 40
                 }
-            }
+            },
+            "goals": [
+                {
+                    "minute": "3",
+                    "player": "Adrián Niño",
+                    "team": "away"
+                },
+                {
+                    "minute": "23",
+                    "player": "Alfonso Herrero",
+                    "team": "away"
+                }
+            ],
+            "cards": [
+                {
+                    "minute": "25",
+                    "player": "Oscar Gonzalez",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "29",
+                    "player": "Andrei Rațiu",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "32",
+                    "player": "Mujaid Sadick",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "38",
+                    "player": "Rafael Rodríguez Ruiz",
+                    "team": "away",
+                    "type": "yellow"
+                }
+            ]
         },
         {
             "league": "Super Lig",
@@ -1608,7 +2026,10 @@ const siteData = {
             "away": "Gaziantep FK",
             "stadium": "Samsun 19 Mayıs Stadyumu",
             "round": "Pekan 16",
-            "statusCode": "NS",
+            "statusCode": "HT",
+            "minuteDisplay": "HT",
+            "homeScore": 1,
+            "awayScore": 0,
             "homeLogo": "https://media.api-sports.io/football/teams/3603.png",
             "awayLogo": "https://media.api-sports.io/football/teams/3573.png",
             "prediction": "2 - 1",
@@ -1643,7 +2064,22 @@ const siteData = {
                     "home": 60,
                     "away": 40
                 }
-            }
+            },
+            "goals": [
+                {
+                    "minute": "29",
+                    "player": "Afonso Sousa",
+                    "team": "home"
+                }
+            ],
+            "cards": [
+                {
+                    "minute": "13",
+                    "player": "Efe Sarikaya",
+                    "team": "away",
+                    "type": "yellow"
+                }
+            ]
         },
         {
             "league": "Eredivisie",
@@ -1653,7 +2089,10 @@ const siteData = {
             "away": "Twente",
             "stadium": "Stadion Feijenoord",
             "round": "Pekan 17",
-            "statusCode": "NS",
+            "statusCode": "1H",
+            "minuteDisplay": "26'",
+            "homeScore": 1,
+            "awayScore": 0,
             "homeLogo": "https://media.api-sports.io/football/teams/209.png",
             "awayLogo": "https://media.api-sports.io/football/teams/415.png",
             "prediction": "2 - 3",
@@ -1688,7 +2127,14 @@ const siteData = {
                     "home": 60,
                     "away": 40
                 }
-            }
+            },
+            "goals": [
+                {
+                    "minute": "9",
+                    "player": "Gjivai Zechiel",
+                    "team": "home"
+                }
+            ]
         },
         {
             "league": "Eredivisie",
@@ -1698,7 +2144,10 @@ const siteData = {
             "away": "Groningen",
             "stadium": "Kooi Stadion",
             "round": "Pekan 17",
-            "statusCode": "NS",
+            "statusCode": "1H",
+            "minuteDisplay": "26'",
+            "homeScore": 0,
+            "awayScore": 0,
             "homeLogo": "https://media.api-sports.io/football/teams/420.png",
             "awayLogo": "https://media.api-sports.io/football/teams/202.png",
             "prediction": "2 - 3",
@@ -3684,7 +4133,7 @@ const siteData = {
             }
         ]
     },
-    "standingsUpdated": "20/12/2026 14:25 WIB",
+    "standingsUpdated": "20/12/2026 20:57 WIB",
     "topScorers": {
         "Premier League": [
             {
@@ -3693,10 +4142,18 @@ const siteData = {
                 "photo": "https://media.api-sports.io/football/players/1100.png",
                 "team": "Manchester City",
                 "teamLogo": "https://media.api-sports.io/football/teams/50.png",
-                "value": 13
+                "value": 15
             },
             {
                 "rank": 2,
+                "name": "D. Calvert-Lewin",
+                "photo": "https://media.api-sports.io/football/players/18766.png",
+                "team": "Leeds",
+                "teamLogo": "https://media.api-sports.io/football/teams/63.png",
+                "value": 10
+            },
+            {
+                "rank": 3,
                 "name": "N. Jackson",
                 "photo": "https://media.api-sports.io/football/players/283058.png",
                 "team": "Aston Villa",
@@ -3704,15 +4161,15 @@ const siteData = {
                 "value": 9
             },
             {
-                "rank": 3,
-                "name": "D. Calvert-Lewin",
-                "photo": "https://media.api-sports.io/football/players/18766.png",
-                "team": "Leeds",
-                "teamLogo": "https://media.api-sports.io/football/teams/63.png",
+                "rank": 4,
+                "name": "H. Barnes",
+                "photo": "https://media.api-sports.io/football/players/18778.png",
+                "team": "Newcastle",
+                "teamLogo": "https://media.api-sports.io/football/teams/34.png",
                 "value": 8
             },
             {
-                "rank": 4,
+                "rank": 5,
                 "name": "T. Barry",
                 "photo": "https://media.api-sports.io/football/players/343684.png",
                 "team": "Everton",
@@ -3720,7 +4177,7 @@ const siteData = {
                 "value": 7
             },
             {
-                "rank": 5,
+                "rank": 6,
                 "name": "A. Isak",
                 "photo": "https://media.api-sports.io/football/players/2864.png",
                 "team": "Liverpool",
@@ -3728,7 +4185,7 @@ const siteData = {
                 "value": 7
             },
             {
-                "rank": 6,
+                "rank": 7,
                 "name": "O. McBurnie",
                 "photo": "https://media.api-sports.io/football/players/19337.png",
                 "team": "Hull City",
@@ -3736,7 +4193,7 @@ const siteData = {
                 "value": 7
             },
             {
-                "rank": 7,
+                "rank": 8,
                 "name": "Evanilson",
                 "photo": "https://media.api-sports.io/football/players/152856.png",
                 "team": "Bournemouth",
@@ -3744,7 +4201,7 @@ const siteData = {
                 "value": 6
             },
             {
-                "rank": 8,
+                "rank": 9,
                 "name": "M. Rogers",
                 "photo": "https://media.api-sports.io/football/players/19170.png",
                 "team": "Chelsea",
@@ -3752,19 +4209,11 @@ const siteData = {
                 "value": 6
             },
             {
-                "rank": 9,
+                "rank": 10,
                 "name": "M. Tavernier",
                 "photo": "https://media.api-sports.io/football/players/19245.png",
                 "team": "Bournemouth",
                 "teamLogo": "https://media.api-sports.io/football/teams/35.png",
-                "value": 6
-            },
-            {
-                "rank": 10,
-                "name": "Alysson Edward",
-                "photo": "https://media.api-sports.io/football/players/464004.png",
-                "team": "Aston Villa",
-                "teamLogo": "https://media.api-sports.io/football/teams/66.png",
                 "value": 6
             }
         ],
@@ -3775,7 +4224,7 @@ const siteData = {
                 "photo": "https://media.api-sports.io/football/players/1496.png",
                 "team": "Barcelona",
                 "teamLogo": "https://media.api-sports.io/football/teams/529.png",
-                "value": 22
+                "value": 24
             },
             {
                 "rank": 2,
@@ -3823,10 +4272,18 @@ const siteData = {
                 "photo": "https://media.api-sports.io/football/players/312990.png",
                 "team": "Espanyol",
                 "teamLogo": "https://media.api-sports.io/football/teams/540.png",
-                "value": 8
+                "value": 9
             },
             {
                 "rank": 8,
+                "name": "G. Mikautadze",
+                "photo": "https://media.api-sports.io/football/players/180496.png",
+                "team": "Villarreal",
+                "teamLogo": "https://media.api-sports.io/football/teams/533.png",
+                "value": 8
+            },
+            {
+                "rank": 9,
                 "name": "Álex Grimaldo",
                 "photo": "https://media.api-sports.io/football/players/563.png",
                 "team": "Atletico Madrid",
@@ -3834,19 +4291,11 @@ const siteData = {
                 "value": 8
             },
             {
-                "rank": 9,
+                "rank": 10,
                 "name": "Álex Baena",
                 "photo": "https://media.api-sports.io/football/players/182219.png",
                 "team": "Atletico Madrid",
                 "teamLogo": "https://media.api-sports.io/football/teams/530.png",
-                "value": 7
-            },
-            {
-                "rank": 10,
-                "name": "Sergio Camello",
-                "photo": "https://media.api-sports.io/football/players/52.png",
-                "team": "Rayo Vallecano",
-                "teamLogo": "https://media.api-sports.io/football/teams/728.png",
                 "value": 7
             }
         ],
@@ -3925,11 +4374,11 @@ const siteData = {
             },
             {
                 "rank": 10,
-                "name": "A. Rabiot",
-                "photo": "https://media.api-sports.io/football/players/272.png",
+                "name": "C. Pulišić",
+                "photo": "https://media.api-sports.io/football/players/17.png",
                 "team": "AC Milan",
                 "teamLogo": "https://media.api-sports.io/football/teams/489.png",
-                "value": 6
+                "value": 7
             }
         ],
         "Ligue 1": [
@@ -4021,7 +4470,7 @@ const siteData = {
                 "photo": "https://media.api-sports.io/football/players/794.png",
                 "team": "Bayer Leverkusen",
                 "teamLogo": "https://media.api-sports.io/football/teams/168.png",
-                "value": 13
+                "value": 14
             },
             {
                 "rank": 2,
@@ -4033,6 +4482,14 @@ const siteData = {
             },
             {
                 "rank": 3,
+                "name": "P. Tietz",
+                "photo": "https://media.api-sports.io/football/players/26171.png",
+                "team": "FSV Mainz 05",
+                "teamLogo": "https://media.api-sports.io/football/teams/164.png",
+                "value": 9
+            },
+            {
+                "rank": 4,
                 "name": "Y. Ebnoutalib",
                 "photo": "https://media.api-sports.io/football/players/409190.png",
                 "team": "Eintracht Frankfurt",
@@ -4040,7 +4497,7 @@ const siteData = {
                 "value": 8
             },
             {
-                "rank": 4,
+                "rank": 5,
                 "name": "I. Matanović",
                 "photo": "https://media.api-sports.io/football/players/202696.png",
                 "team": "SC Freiburg",
@@ -4048,15 +4505,23 @@ const siteData = {
                 "value": 8
             },
             {
-                "rank": 5,
-                "name": "P. Tietz",
-                "photo": "https://media.api-sports.io/football/players/26171.png",
-                "team": "FSV Mainz 05",
-                "teamLogo": "https://media.api-sports.io/football/teams/164.png",
+                "rank": 6,
+                "name": "C. Nkunku",
+                "photo": "https://media.api-sports.io/football/players/269.png",
+                "team": "RB Leipzig",
+                "teamLogo": "https://media.api-sports.io/football/teams/173.png",
                 "value": 8
             },
             {
-                "rank": 6,
+                "rank": 7,
+                "name": "M. Gregoritsch",
+                "photo": "https://media.api-sports.io/football/players/25297.png",
+                "team": "FC Augsburg",
+                "teamLogo": "https://media.api-sports.io/football/teams/170.png",
+                "value": 8
+            },
+            {
+                "rank": 8,
                 "name": "M. Olise",
                 "photo": "https://media.api-sports.io/football/players/19617.png",
                 "team": "Bayern München",
@@ -4064,7 +4529,7 @@ const siteData = {
                 "value": 7
             },
             {
-                "rank": 7,
+                "rank": 9,
                 "name": "F. Nmecha",
                 "photo": "https://media.api-sports.io/football/players/637.png",
                 "team": "Borussia Dortmund",
@@ -4072,28 +4537,12 @@ const siteData = {
                 "value": 7
             },
             {
-                "rank": 8,
-                "name": "M. Gregoritsch",
-                "photo": "https://media.api-sports.io/football/players/25297.png",
-                "team": "FC Augsburg",
-                "teamLogo": "https://media.api-sports.io/football/teams/170.png",
-                "value": 7
-            },
-            {
-                "rank": 9,
-                "name": "J. Burkardt",
-                "photo": "https://media.api-sports.io/football/players/25926.png",
-                "team": "Eintracht Frankfurt",
-                "teamLogo": "https://media.api-sports.io/football/teams/169.png",
-                "value": 6
-            },
-            {
                 "rank": 10,
-                "name": "Y. Suzuki",
-                "photo": "https://media.api-sports.io/football/players/199143.png",
-                "team": "SC Freiburg",
-                "teamLogo": "https://media.api-sports.io/football/teams/160.png",
-                "value": 6
+                "name": "S. El Mala",
+                "photo": "https://media.api-sports.io/football/players/432310.png",
+                "team": "1. FC Köln",
+                "teamLogo": "https://media.api-sports.io/football/teams/192.png",
+                "value": 7
             }
         ],
         "Liga 1 (Indonesia)": [
@@ -4111,6 +4560,14 @@ const siteData = {
         "Premier League": [
             {
                 "rank": 1,
+                "name": "F. Wirtz",
+                "photo": "https://media.api-sports.io/football/players/203224.png",
+                "team": "Liverpool",
+                "teamLogo": "https://media.api-sports.io/football/teams/40.png",
+                "value": 6
+            },
+            {
+                "rank": 2,
                 "name": "D. Rice",
                 "photo": "https://media.api-sports.io/football/players/2937.png",
                 "team": "Arsenal",
@@ -4118,7 +4575,7 @@ const siteData = {
                 "value": 6
             },
             {
-                "rank": 2,
+                "rank": 3,
                 "name": "Evanilson",
                 "photo": "https://media.api-sports.io/football/players/152856.png",
                 "team": "Bournemouth",
@@ -4126,19 +4583,11 @@ const siteData = {
                 "value": 5
             },
             {
-                "rank": 3,
+                "rank": 4,
                 "name": "Pedro Neto",
                 "photo": "https://media.api-sports.io/football/players/1864.png",
                 "team": "Chelsea",
                 "teamLogo": "https://media.api-sports.io/football/teams/49.png",
-                "value": 5
-            },
-            {
-                "rank": 4,
-                "name": "F. Wirtz",
-                "photo": "https://media.api-sports.io/football/players/203224.png",
-                "team": "Liverpool",
-                "teamLogo": "https://media.api-sports.io/football/teams/40.png",
                 "value": 5
             },
             {
@@ -4159,6 +4608,22 @@ const siteData = {
             },
             {
                 "rank": 7,
+                "name": "J. Gvardiol",
+                "photo": "https://media.api-sports.io/football/players/129033.png",
+                "team": "Manchester City",
+                "teamLogo": "https://media.api-sports.io/football/teams/50.png",
+                "value": 5
+            },
+            {
+                "rank": 8,
+                "name": "B. Barcola",
+                "photo": "https://media.api-sports.io/football/players/161904.png",
+                "team": "Liverpool",
+                "teamLogo": "https://media.api-sports.io/football/teams/40.png",
+                "value": 5
+            },
+            {
+                "rank": 9,
                 "name": "P. Groß",
                 "photo": "https://media.api-sports.io/football/players/18970.png",
                 "team": "Brighton",
@@ -4166,27 +4631,11 @@ const siteData = {
                 "value": 4
             },
             {
-                "rank": 8,
+                "rank": 10,
                 "name": "Bruno Fernandes",
                 "photo": "https://media.api-sports.io/football/players/1485.png",
                 "team": "Manchester United",
                 "teamLogo": "https://media.api-sports.io/football/teams/33.png",
-                "value": 4
-            },
-            {
-                "rank": 9,
-                "name": "M. Gibbs-White",
-                "photo": "https://media.api-sports.io/football/players/18746.png",
-                "team": "Nottingham Forest",
-                "teamLogo": "https://media.api-sports.io/football/teams/65.png",
-                "value": 4
-            },
-            {
-                "rank": 10,
-                "name": "D. Gómez",
-                "photo": "https://media.api-sports.io/football/players/278370.png",
-                "team": "Brighton",
-                "teamLogo": "https://media.api-sports.io/football/teams/51.png",
                 "value": 4
             }
         ],
@@ -4249,6 +4698,14 @@ const siteData = {
             },
             {
                 "rank": 8,
+                "name": "Raphinha",
+                "photo": "https://media.api-sports.io/football/players/1496.png",
+                "team": "Barcelona",
+                "teamLogo": "https://media.api-sports.io/football/teams/529.png",
+                "value": 5
+            },
+            {
+                "rank": 9,
                 "name": "Álex Berenguer",
                 "photo": "https://media.api-sports.io/football/players/30510.png",
                 "team": "Athletic Club",
@@ -4256,19 +4713,11 @@ const siteData = {
                 "value": 5
             },
             {
-                "rank": 9,
+                "rank": 10,
                 "name": "M. Díaz",
                 "photo": "https://media.api-sports.io/football/players/760.png",
                 "team": "Alaves",
                 "teamLogo": "https://media.api-sports.io/football/teams/542.png",
-                "value": 5
-            },
-            {
-                "rank": 10,
-                "name": "Mikel Oyarzabal",
-                "photo": "https://media.api-sports.io/football/players/47323.png",
-                "team": "Real Sociedad",
-                "teamLogo": "https://media.api-sports.io/football/teams/548.png",
                 "value": 5
             }
         ],
@@ -4439,19 +4888,19 @@ const siteData = {
         "Bundesliga": [
             {
                 "rank": 1,
+                "name": "A. Nusa",
+                "photo": "https://media.api-sports.io/football/players/314511.png",
+                "team": "RB Leipzig",
+                "teamLogo": "https://media.api-sports.io/football/teams/173.png",
+                "value": 8
+            },
+            {
+                "rank": 2,
                 "name": "H. Kane",
                 "photo": "https://media.api-sports.io/football/players/184.png",
                 "team": "Bayern München",
                 "teamLogo": "https://media.api-sports.io/football/teams/157.png",
                 "value": 8
-            },
-            {
-                "rank": 2,
-                "name": "A. Nusa",
-                "photo": "https://media.api-sports.io/football/players/314511.png",
-                "team": "RB Leipzig",
-                "teamLogo": "https://media.api-sports.io/football/teams/173.png",
-                "value": 7
             },
             {
                 "rank": 3,
@@ -4471,6 +4920,14 @@ const siteData = {
             },
             {
                 "rank": 5,
+                "name": "I. Maza",
+                "photo": "https://media.api-sports.io/football/players/380587.png",
+                "team": "Bayer Leverkusen",
+                "teamLogo": "https://media.api-sports.io/football/teams/168.png",
+                "value": 5
+            },
+            {
+                "rank": 6,
                 "name": "A. Grønbæk",
                 "photo": "https://media.api-sports.io/football/players/263177.png",
                 "team": "Hamburger SV",
@@ -4478,7 +4935,7 @@ const siteData = {
                 "value": 5
             },
             {
-                "rank": 6,
+                "rank": 7,
                 "name": "B. Gruda",
                 "photo": "https://media.api-sports.io/football/players/328225.png",
                 "team": "RB Leipzig",
@@ -4486,7 +4943,7 @@ const siteData = {
                 "value": 5
             },
             {
-                "rank": 7,
+                "rank": 8,
                 "name": "T. Gomis",
                 "photo": "https://media.api-sports.io/football/players/383665.png",
                 "team": "RB Leipzig",
@@ -4494,19 +4951,11 @@ const siteData = {
                 "value": 4
             },
             {
-                "rank": 8,
+                "rank": 9,
                 "name": "L. Petkov",
                 "photo": "https://media.api-sports.io/football/players/177452.png",
                 "team": "SV Elversberg",
                 "teamLogo": "https://media.api-sports.io/football/teams/1660.png",
-                "value": 4
-            },
-            {
-                "rank": 9,
-                "name": "I. Maza",
-                "photo": "https://media.api-sports.io/football/players/380587.png",
-                "team": "Bayer Leverkusen",
-                "teamLogo": "https://media.api-sports.io/football/teams/168.png",
                 "value": 4
             },
             {
