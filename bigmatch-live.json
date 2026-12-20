@@ -3,7 +3,7 @@
   "home": "Liverpool",
   "away": "Tottenham",
   "statusCode": "FT",
-  "updatedAt": "20/12/2026 15:27 WIB",
+  "updatedAt": "20/12/2026 21:46 WIB",
   "statistics": {
     "home": {
       "possession": 47,
@@ -105,7 +105,7 @@
           "number": 9,
           "name": "A. Isak",
           "position": "Penyerang",
-          "rating": "6.5"
+          "rating": "6.3"
         }
       ],
       "substitutes": [
