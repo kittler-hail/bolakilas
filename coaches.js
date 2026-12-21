@@ -1,7 +1,7 @@
 /* =========================================================
    BOLAKILAS — PELATIH & PRESTASI
    File ini di-generate OTOMATIS oleh fetch-coaches.js (sumber data:
-   API-Football v3) pada 2026-12-14T21:58:54.089Z.
+   API-Football v3) pada 2026-12-21T12:36:25.137Z.
    Jangan diedit manual — akan tertimpa tiap run mingguan.
 
    Kunci objek = slug nama tim (lihat slugifyTeamName di
@@ -36,12 +36,33 @@ const teamCoaches = {
       }
     ]
   },
-  "manchester-united": {
-    "name": "Michael Carrick",
-    "photo": "https://media.api-sports.io/football/coachs/25762.png",
+  "arsenal": {
+    "name": "A. Wenger",
+    "photo": "https://media.api-sports.io/football/coachs/5594.png",
     "nationality": "",
     "age": null,
-    "trophies": []
+    "trophies": [
+      {
+        "league": "Community Shield",
+        "season": "2017/2018"
+      },
+      {
+        "league": "Emirates Cup",
+        "season": "2017"
+      },
+      {
+        "league": "FA Cup",
+        "season": "2016/2017"
+      },
+      {
+        "league": "Community Shield",
+        "season": "2015/2016"
+      },
+      {
+        "league": "Premier League Asia Trophy",
+        "season": "2015"
+      }
+    ]
   },
   "manchester-city": {
     "name": "Guardiola",
@@ -71,33 +92,12 @@ const teamCoaches = {
       }
     ]
   },
-  "arsenal": {
-    "name": "Mikel Arteta",
-    "photo": "https://media.api-sports.io/football/coachs/7248.png",
+  "manchester-united": {
+    "name": "Michael Carrick",
+    "photo": "https://media.api-sports.io/football/coachs/25762.png",
     "nationality": "",
     "age": null,
-    "trophies": [
-      {
-        "league": "Emirates Cup",
-        "season": "2024"
-      },
-      {
-        "league": "Community Shield",
-        "season": "2023/2024"
-      },
-      {
-        "league": "Emirates Cup",
-        "season": "2023"
-      },
-      {
-        "league": "MLS All-Star",
-        "season": "2023"
-      },
-      {
-        "league": "Florida Cup",
-        "season": "2022"
-      }
-    ]
+    "trophies": []
   },
   "aston-villa": {
     "name": "Unai Emery",
@@ -124,6 +124,106 @@ const teamCoaches = {
       {
         "league": "Coupe de la Ligue",
         "season": "2017/2018"
+      }
+    ]
+  },
+  "lyon": {
+    "name": "Paulo Fonseca",
+    "photo": "https://media.api-sports.io/football/coachs/2431.png",
+    "nationality": "Portugal",
+    "age": 52,
+    "trophies": [
+      {
+        "league": "Trofeo Silvio Berlusconi",
+        "season": "2024"
+      },
+      {
+        "league": "Premier League",
+        "season": "2018/2019"
+      },
+      {
+        "league": "Cup",
+        "season": "2018/2019"
+      },
+      {
+        "league": "Premier League",
+        "season": "2017/2018"
+      },
+      {
+        "league": "Cup",
+        "season": "2017/2018"
+      }
+    ]
+  },
+  "lens": {
+    "name": "P. Montanier",
+    "photo": "https://media.api-sports.io/football/coachs/1459.png",
+    "nationality": "France",
+    "age": 61,
+    "trophies": [
+      {
+        "league": "Coupe de France",
+        "season": "2022/2023"
+      },
+      {
+        "league": "Ligue 2",
+        "season": "2021/2022"
+      }
+    ]
+  },
+  "bayern-munchen": {
+    "name": "V. Kompany",
+    "photo": "https://media.api-sports.io/football/coachs/12590.png",
+    "nationality": "Belgium",
+    "age": 39,
+    "trophies": [
+      {
+        "league": "Bundesliga",
+        "season": "2024/2025"
+      },
+      {
+        "league": "Championship",
+        "season": "2022/2023"
+      },
+      {
+        "league": "Premier League",
+        "season": "2018/2019"
+      },
+      {
+        "league": "FA Cup",
+        "season": "2018/2019"
+      },
+      {
+        "league": "League Cup",
+        "season": "2018/2019"
+      }
+    ]
+  },
+  "borussia-dortmund": {
+    "name": "N. Kovač",
+    "photo": "https://media.api-sports.io/football/coachs/1528.png",
+    "nationality": "Croatia",
+    "age": 54,
+    "trophies": [
+      {
+        "league": "Bundesliga",
+        "season": "2018/2019"
+      },
+      {
+        "league": "DFB Pokal",
+        "season": "2018/2019"
+      },
+      {
+        "league": "Super Cup",
+        "season": "2018/2019"
+      },
+      {
+        "league": "DFB Pokal",
+        "season": "2017/2018"
+      },
+      {
+        "league": "Bundesliga",
+        "season": "2008/2009"
       }
     ]
   },
@@ -183,129 +283,12 @@ const teamCoaches = {
       }
     ]
   },
-  "bayern-munchen": {
-    "name": "J. Heynckes",
-    "photo": "https://media.api-sports.io/football/coachs/10281.png",
-    "nationality": "",
-    "age": null,
-    "trophies": [
-      {
-        "league": "Bundesliga",
-        "season": "2017/2018"
-      },
-      {
-        "league": "Bundesliga",
-        "season": "2012/2013"
-      },
-      {
-        "league": "DFB Pokal",
-        "season": "2012/2013"
-      },
-      {
-        "league": "Super Cup",
-        "season": "2012/2013"
-      },
-      {
-        "league": "UEFA Champions League",
-        "season": "2012/2013"
-      }
-    ]
-  },
-  "borussia-dortmund": {
-    "name": "N. Kovač",
-    "photo": "https://media.api-sports.io/football/coachs/1528.png",
-    "nationality": "Croatia",
-    "age": 54,
-    "trophies": [
-      {
-        "league": "Bundesliga",
-        "season": "2018/2019"
-      },
-      {
-        "league": "DFB Pokal",
-        "season": "2018/2019"
-      },
-      {
-        "league": "Super Cup",
-        "season": "2018/2019"
-      },
-      {
-        "league": "DFB Pokal",
-        "season": "2017/2018"
-      },
-      {
-        "league": "Bundesliga",
-        "season": "2008/2009"
-      }
-    ]
-  },
-  "lyon": {
-    "name": "Paulo Fonseca",
-    "photo": "https://media.api-sports.io/football/coachs/2431.png",
-    "nationality": "Portugal",
-    "age": 52,
-    "trophies": [
-      {
-        "league": "Trofeo Silvio Berlusconi",
-        "season": "2024"
-      },
-      {
-        "league": "Premier League",
-        "season": "2018/2019"
-      },
-      {
-        "league": "Cup",
-        "season": "2018/2019"
-      },
-      {
-        "league": "Premier League",
-        "season": "2017/2018"
-      },
-      {
-        "league": "Cup",
-        "season": "2017/2018"
-      }
-    ]
-  },
-  "lens": {
-    "name": "P. Montanier",
-    "photo": "https://media.api-sports.io/football/coachs/1459.png",
-    "nationality": "France",
-    "age": 61,
-    "trophies": [
-      {
-        "league": "Coupe de France",
-        "season": "2022/2023"
-      },
-      {
-        "league": "Ligue 2",
-        "season": "2021/2022"
-      }
-    ]
-  },
-  "psv-eindhoven": {
-    "name": "P. Bosz",
-    "photo": "https://media.api-sports.io/football/coachs/1532.png",
-    "nationality": "Netherlands",
-    "age": 62,
-    "trophies": [
-      {
-        "league": "Eredivisie",
-        "season": "2024/2025"
-      },
-      {
-        "league": "Eredivisie",
-        "season": "2023/2024"
-      },
-      {
-        "league": "Super Cup",
-        "season": "2023/2024"
-      },
-      {
-        "league": "Eerste Divisie",
-        "season": "2004/2005"
-      }
-    ]
+  "rb-leipzig": {
+    "name": "O. Werner",
+    "photo": "https://media.api-sports.io/football/coachs/1348.png",
+    "nationality": "Germany",
+    "age": 37,
+    "trophies": []
   },
   "feyenoord": {
     "name": "R. van Persie",
@@ -335,6 +318,30 @@ const teamCoaches = {
       }
     ]
   },
+  "psv-eindhoven": {
+    "name": "P. Bosz",
+    "photo": "https://media.api-sports.io/football/coachs/1532.png",
+    "nationality": "Netherlands",
+    "age": 62,
+    "trophies": [
+      {
+        "league": "Eredivisie",
+        "season": "2024/2025"
+      },
+      {
+        "league": "Eredivisie",
+        "season": "2023/2024"
+      },
+      {
+        "league": "Super Cup",
+        "season": "2023/2024"
+      },
+      {
+        "league": "Eerste Divisie",
+        "season": "2004/2005"
+      }
+    ]
+  },
   "fc-porto": {
     "name": "M. Anselmi",
     "photo": "https://media.api-sports.io/football/coachs/16602.png",
@@ -359,31 +366,15 @@ const teamCoaches = {
       }
     ]
   },
-  "sporting-cp": {
-    "name": "Emanuel Ferro",
-    "photo": "https://media.api-sports.io/football/coachs/6675.png",
-    "nationality": "Portugal",
-    "age": 46,
+  "vfb-stuttgart": {
+    "name": "S. Hoeneb",
+    "photo": "https://media.api-sports.io/football/coachs/1399.png",
+    "nationality": "Germany",
+    "age": 43,
     "trophies": [
       {
-        "league": "Primeira Liga",
-        "season": "2023/2024"
-      },
-      {
-        "league": "Taça da Liga",
-        "season": "2021/2022"
-      },
-      {
-        "league": "Super Cup",
-        "season": "2021/2022"
-      },
-      {
-        "league": "Primeira Liga",
-        "season": "2020/2021"
-      },
-      {
-        "league": "Taça da Liga",
-        "season": "2020/2021"
+        "league": "3. Liga",
+        "season": "2019/2020"
       }
     ]
   },
@@ -415,26 +406,6 @@ const teamCoaches = {
       }
     ]
   },
-  "heart-of-midlothian": {
-    "name": "D. McInnes",
-    "photo": "https://media.api-sports.io/football/coachs/2401.png",
-    "nationality": "Scotland",
-    "age": 54,
-    "trophies": [
-      {
-        "league": "Championship",
-        "season": "2021/2022"
-      },
-      {
-        "league": "League Cup",
-        "season": "2013/2014"
-      },
-      {
-        "league": "Championship",
-        "season": "2008/2009"
-      }
-    ]
-  },
   "vikingur-reykjavik": {
     "name": "S. Ottesen",
     "photo": "https://media.api-sports.io/football/coachs/24479.png",
@@ -460,18 +431,6 @@ const teamCoaches = {
       {
         "league": "Besta deild",
         "season": "2021"
-      }
-    ]
-  },
-  "vfb-stuttgart": {
-    "name": "S. Hoeneb",
-    "photo": "https://media.api-sports.io/football/coachs/1399.png",
-    "nationality": "Germany",
-    "age": 43,
-    "trophies": [
-      {
-        "league": "3. Liga",
-        "season": "2019/2020"
       }
     ]
   },
@@ -543,12 +502,81 @@ const teamCoaches = {
       }
     ]
   },
-  "rb-leipzig": {
-    "name": "O. Werner",
-    "photo": "https://media.api-sports.io/football/coachs/1348.png",
-    "nationality": "Germany",
-    "age": 37,
-    "trophies": []
+  "sporting-cp": {
+    "name": "Emanuel Ferro",
+    "photo": "https://media.api-sports.io/football/coachs/6675.png",
+    "nationality": "",
+    "age": null,
+    "trophies": [
+      {
+        "league": "Primeira Liga",
+        "season": "2023/2024"
+      },
+      {
+        "league": "Taça da Liga",
+        "season": "2021/2022"
+      },
+      {
+        "league": "Super Cup",
+        "season": "2021/2022"
+      },
+      {
+        "league": "Primeira Liga",
+        "season": "2020/2021"
+      },
+      {
+        "league": "Taça da Liga",
+        "season": "2020/2021"
+      }
+    ]
+  },
+  "the-new-saints": {
+    "name": "C. Harrison",
+    "photo": "https://media.api-sports.io/football/coachs/9319.png",
+    "nationality": "England",
+    "age": 48,
+    "trophies": [
+      {
+        "league": "Welsh Cup",
+        "season": "2024/2025"
+      },
+      {
+        "league": "League Cup",
+        "season": "2024/2025"
+      },
+      {
+        "league": "Premier League",
+        "season": "2023/2024"
+      },
+      {
+        "league": "League Cup",
+        "season": "2023/2024"
+      },
+      {
+        "league": "Premier League",
+        "season": "2022/2023"
+      }
+    ]
+  },
+  "heart-of-midlothian": {
+    "name": "D. McInnes",
+    "photo": "https://media.api-sports.io/football/coachs/2401.png",
+    "nationality": "Scotland",
+    "age": 54,
+    "trophies": [
+      {
+        "league": "Championship",
+        "season": "2021/2022"
+      },
+      {
+        "league": "League Cup",
+        "season": "2013/2014"
+      },
+      {
+        "league": "Championship",
+        "season": "2008/2009"
+      }
+    ]
   },
   "aarhus": {
     "name": "J. Poulsen",
@@ -571,6 +599,18 @@ const teamCoaches = {
       {
         "league": "Ligue 2",
         "season": "2012/2013"
+      }
+    ]
+  },
+  "nec-nijmegen": {
+    "name": "R. de Groot",
+    "photo": "https://media.api-sports.io/football/coachs/2009.png",
+    "nationality": "Netherlands",
+    "age": 59,
+    "trophies": [
+      {
+        "league": "Eerste Divisie",
+        "season": "2014/2015"
       }
     ]
   },
@@ -614,31 +654,31 @@ const teamCoaches = {
       }
     ]
   },
-  "inter": {
-    "name": "C. Chivu",
-    "photo": "https://media.api-sports.io/football/coachs/15642.png",
-    "nationality": "Romania",
-    "age": 45,
+  "barcelona": {
+    "name": "H. Flick",
+    "photo": "https://media.api-sports.io/football/coachs/6472.png",
+    "nationality": "Germany",
+    "age": 60,
     "trophies": [
       {
-        "league": "Campionato Primavera 1",
-        "season": "2021/2022"
+        "league": "La Liga",
+        "season": "2024/2025"
       },
       {
-        "league": "Coppa Italia",
-        "season": "2010/2011"
+        "league": "Copa del Rey",
+        "season": "2024/2025"
       },
       {
         "league": "Super Cup",
-        "season": "2010/2011"
+        "season": "2024/2025"
       },
       {
-        "league": "FIFA Intercontinental Cup",
-        "season": "2010 UAE"
+        "league": "Bundesliga",
+        "season": "2020/2021"
       },
       {
-        "league": "Serie A",
-        "season": "2009/2010"
+        "league": "Super Cup",
+        "season": "2020/2021"
       }
     ]
   },
@@ -670,6 +710,34 @@ const teamCoaches = {
       }
     ]
   },
+  "inter": {
+    "name": "C. Chivu",
+    "photo": "https://media.api-sports.io/football/coachs/15642.png",
+    "nationality": "Romania",
+    "age": 45,
+    "trophies": [
+      {
+        "league": "Campionato Primavera 1",
+        "season": "2021/2022"
+      },
+      {
+        "league": "Coppa Italia",
+        "season": "2010/2011"
+      },
+      {
+        "league": "Super Cup",
+        "season": "2010/2011"
+      },
+      {
+        "league": "FIFA Intercontinental Cup",
+        "season": "2010 UAE"
+      },
+      {
+        "league": "Serie A",
+        "season": "2009/2010"
+      }
+    ]
+  },
   "villarreal": {
     "name": "Marcelino",
     "photo": "https://media.api-sports.io/football/coachs/1585.png",
@@ -687,62 +755,6 @@ const teamCoaches = {
       {
         "league": "Segunda División",
         "season": "2005/2006"
-      }
-    ]
-  },
-  "barcelona": {
-    "name": "H. Flick",
-    "photo": "https://media.api-sports.io/football/coachs/6472.png",
-    "nationality": "Germany",
-    "age": 60,
-    "trophies": [
-      {
-        "league": "La Liga",
-        "season": "2024/2025"
-      },
-      {
-        "league": "Copa del Rey",
-        "season": "2024/2025"
-      },
-      {
-        "league": "Super Cup",
-        "season": "2024/2025"
-      },
-      {
-        "league": "Bundesliga",
-        "season": "2020/2021"
-      },
-      {
-        "league": "Super Cup",
-        "season": "2020/2021"
-      }
-    ]
-  },
-  "the-new-saints": {
-    "name": "C. Harrison",
-    "photo": "https://media.api-sports.io/football/coachs/9319.png",
-    "nationality": "",
-    "age": null,
-    "trophies": [
-      {
-        "league": "Welsh Cup",
-        "season": "2024/2025"
-      },
-      {
-        "league": "League Cup",
-        "season": "2024/2025"
-      },
-      {
-        "league": "Premier League",
-        "season": "2023/2024"
-      },
-      {
-        "league": "League Cup",
-        "season": "2023/2024"
-      },
-      {
-        "league": "Premier League",
-        "season": "2022/2023"
       }
     ]
   },
@@ -802,6 +814,18 @@ const teamCoaches = {
       }
     ]
   },
+  "olympiakos-piraeus": {
+    "name": "Imanol Alguacil",
+    "photo": "https://media.api-sports.io/football/coachs/1586.png",
+    "nationality": "Spain",
+    "age": 54,
+    "trophies": [
+      {
+        "league": "Copa del Rey",
+        "season": "2019/2020"
+      }
+    ]
+  },
   "slavia-praha": {
     "name": "J. Trpišovský",
     "photo": "https://media.api-sports.io/football/coachs/1813.png",
@@ -827,30 +851,6 @@ const teamCoaches = {
       {
         "league": "Czech Liga",
         "season": "2018/2019"
-      }
-    ]
-  },
-  "hapoel-beer-sheva": {
-    "name": "R. Kozuch",
-    "photo": "https://media.api-sports.io/football/coachs/15803.png",
-    "nationality": "Israel",
-    "age": 44,
-    "trophies": [
-      {
-        "league": "State Cup",
-        "season": "2023/2024"
-      },
-      {
-        "league": "Toto Cup Ligat Al",
-        "season": "2022/2023"
-      },
-      {
-        "league": "Liga Leumit",
-        "season": "2009/2010"
-      },
-      {
-        "league": "Toto Cup Ligat Leumit",
-        "season": "2009/2010"
       }
     ]
   },
@@ -882,111 +882,29 @@ const teamCoaches = {
       }
     ]
   },
-  "olympiakos-piraeus": {
-    "name": "Imanol Alguacil",
-    "photo": "https://media.api-sports.io/football/coachs/1586.png",
-    "nationality": "Spain",
-    "age": 54,
+  "hapoel-beer-sheva": {
+    "name": "R. Kozuch",
+    "photo": "https://media.api-sports.io/football/coachs/15803.png",
+    "nationality": "Israel",
+    "age": 44,
     "trophies": [
       {
-        "league": "Copa del Rey",
-        "season": "2019/2020"
-      }
-    ]
-  },
-  "club-brugge-kv": {
-    "name": "I. Leko",
-    "photo": "https://media.api-sports.io/football/coachs/1153.png",
-    "nationality": "Croatia",
-    "age": 47,
-    "trophies": [
+        "league": "State Cup",
+        "season": "2023/2024"
+      },
       {
-        "league": "Cup",
+        "league": "Toto Cup Ligat Al",
         "season": "2022/2023"
       },
       {
-        "league": "Cup",
-        "season": "2019/2020"
+        "league": "Liga Leumit",
+        "season": "2009/2010"
       },
       {
-        "league": "Super Cup",
-        "season": "2018/2019"
-      },
-      {
-        "league": "First Division A",
-        "season": "2017/2018"
-      },
-      {
-        "league": "Cup",
-        "season": "2011/2012"
+        "league": "Toto Cup Ligat Leumit",
+        "season": "2009/2010"
       }
     ]
-  },
-  "fk-crvena-zvezda": {
-    "name": "V. Milojević",
-    "photo": "https://media.api-sports.io/football/coachs/2511.png",
-    "nationality": "Serbia",
-    "age": 55,
-    "trophies": [
-      {
-        "league": "Super Liga",
-        "season": "2023/2024"
-      },
-      {
-        "league": "Cup",
-        "season": "2023/2024"
-      },
-      {
-        "league": "Super Liga",
-        "season": "2018/2019"
-      },
-      {
-        "league": "Super Liga",
-        "season": "2017/2018"
-      },
-      {
-        "league": "Cup",
-        "season": "2014/2015"
-      }
-    ]
-  },
-  "nec-nijmegen": {
-    "name": "R. de Groot",
-    "photo": "https://media.api-sports.io/football/coachs/2009.png",
-    "nationality": "Netherlands",
-    "age": 59,
-    "trophies": [
-      {
-        "league": "Eerste Divisie",
-        "season": "2014/2015"
-      }
-    ]
-  },
-  "fenerbahce": {
-    "name": "T. Karapınar",
-    "photo": "https://media.api-sports.io/football/coachs/11973.png",
-    "nationality": "",
-    "age": null,
-    "trophies": []
-  },
-  "dinamo-zagreb": {
-    "name": "M. Kovačević",
-    "photo": "https://media.api-sports.io/football/coachs/10720.png",
-    "nationality": "Croatia",
-    "age": 50,
-    "trophies": [
-      {
-        "league": "First NL",
-        "season": "2021/2022"
-      }
-    ]
-  },
-  "vardar-skopje": {
-    "name": "Goce Sedloski",
-    "photo": "https://media.api-sports.io/football/coachs/26258.png",
-    "nationality": "",
-    "age": null,
-    "trophies": []
   },
   "aek-athens-fc": {
     "name": "M. Nikolić",
@@ -1016,6 +934,52 @@ const teamCoaches = {
       }
     ]
   },
+  "fenerbahce": {
+    "name": "Z. Göle",
+    "photo": "https://media.api-sports.io/football/coachs/16420.png",
+    "nationality": "Türkiye",
+    "age": 46,
+    "trophies": []
+  },
+  "dinamo-zagreb": {
+    "name": "M. Kovačević",
+    "photo": "https://media.api-sports.io/football/coachs/10720.png",
+    "nationality": "Croatia",
+    "age": 50,
+    "trophies": [
+      {
+        "league": "First NL",
+        "season": "2021/2022"
+      }
+    ]
+  },
+  "club-brugge-kv": {
+    "name": "N. Hayen",
+    "photo": "https://media.api-sports.io/football/coachs/6608.png",
+    "nationality": "",
+    "age": null,
+    "trophies": [
+      {
+        "league": "Cup",
+        "season": "2024/2025"
+      },
+      {
+        "league": "First Division A",
+        "season": "2023/2024"
+      },
+      {
+        "league": "Challenger Pro League",
+        "season": "2010/2011"
+      }
+    ]
+  },
+  "vardar-skopje": {
+    "name": "Goce Sedloski",
+    "photo": "https://media.api-sports.io/football/coachs/26258.png",
+    "nationality": "",
+    "age": null,
+    "trophies": []
+  },
   "sparta-praha": {
     "name": "B. Priske",
     "photo": "https://media.api-sports.io/football/coachs/1682.png",
@@ -1041,6 +1005,34 @@ const teamCoaches = {
       {
         "league": "Superliga",
         "season": "2019/2020"
+      }
+    ]
+  },
+  "fk-crvena-zvezda": {
+    "name": "V. Milojević",
+    "photo": "https://media.api-sports.io/football/coachs/2511.png",
+    "nationality": "Serbia",
+    "age": 55,
+    "trophies": [
+      {
+        "league": "Super Liga",
+        "season": "2023/2024"
+      },
+      {
+        "league": "Cup",
+        "season": "2023/2024"
+      },
+      {
+        "league": "Super Liga",
+        "season": "2018/2019"
+      },
+      {
+        "league": "Super Liga",
+        "season": "2017/2018"
+      },
+      {
+        "league": "Cup",
+        "season": "2014/2015"
       }
     ]
   },
@@ -1147,13 +1139,6 @@ const teamCoaches = {
       }
     ]
   },
-  "slovan-bratislava": {
-    "name": "Vladimir Weiss",
-    "photo": "https://media.api-sports.io/football/coachs/27058.png",
-    "nationality": "",
-    "age": null,
-    "trophies": []
-  },
   "lincoln-red-imps-fc": {
     "name": "Yiyi",
     "photo": "https://media.api-sports.io/football/coachs/3398.png",
@@ -1163,22 +1148,6 @@ const teamCoaches = {
       {
         "league": "Premier Division",
         "season": "2017/2018"
-      }
-    ]
-  },
-  "kairat-almaty": {
-    "name": "R. Urazbakhtin",
-    "photo": "https://media.api-sports.io/football/coachs/22407.png",
-    "nationality": "Kazakhstan",
-    "age": 47,
-    "trophies": [
-      {
-        "league": "Super Cup",
-        "season": "2025"
-      },
-      {
-        "league": "Premier League",
-        "season": "2024"
       }
     ]
   },
@@ -1206,13 +1175,6 @@ const teamCoaches = {
       }
     ]
   },
-  "ki-klaksvik": {
-    "name": "M. Powell",
-    "photo": "https://media.api-sports.io/football/coachs/3144.png",
-    "nationality": "Sweden",
-    "age": 51,
-    "trophies": []
-  },
   "viking": {
     "name": "B. Aarsheim",
     "photo": "https://media.api-sports.io/football/coachs/14595.png",
@@ -1220,12 +1182,28 @@ const teamCoaches = {
     "age": 50,
     "trophies": []
   },
-  "fc-thun": {
-    "name": "C. Bernegger",
-    "photo": "https://media.api-sports.io/football/coachs/10495.png",
+  "slovan-bratislava": {
+    "name": "Vladimir Weiss",
+    "photo": "https://media.api-sports.io/football/coachs/27058.png",
     "nationality": "",
     "age": null,
     "trophies": []
+  },
+  "kairat-almaty": {
+    "name": "R. Urazbakhtin",
+    "photo": "https://media.api-sports.io/football/coachs/22407.png",
+    "nationality": "Kazakhstan",
+    "age": 47,
+    "trophies": [
+      {
+        "league": "Super Cup",
+        "season": "2025"
+      },
+      {
+        "league": "Premier League",
+        "season": "2024"
+      }
+    ]
   },
   "como": {
     "name": "Cesc Fàbregas",
@@ -1255,6 +1233,32 @@ const teamCoaches = {
       }
     ]
   },
+  "fc-thun": {
+    "name": "M. Lustrinelli",
+    "photo": "https://media.api-sports.io/football/coachs/5853.png",
+    "nationality": "Switzerland",
+    "age": 49,
+    "trophies": [
+      {
+        "league": "Cup",
+        "season": "2005/2006"
+      }
+    ]
+  },
+  "union-st-gilloise": {
+    "name": "David Hubert",
+    "photo": "https://media.api-sports.io/football/coachs/25728.png",
+    "nationality": "",
+    "age": null,
+    "trophies": []
+  },
+  "mjallby-aif": {
+    "name": "A. Torstensson",
+    "photo": "https://media.api-sports.io/football/coachs/9402.png",
+    "nationality": "Sweden",
+    "age": 59,
+    "trophies": []
+  },
   "lask-linz": {
     "name": "D. Kühbauer",
     "photo": "https://media.api-sports.io/football/coachs/1913.png",
@@ -1274,27 +1278,6 @@ const teamCoaches = {
   "kups": {
     "name": "E. Pekonen",
     "photo": "https://media.api-sports.io/football/coachs/10173.png",
-    "nationality": "",
-    "age": null,
-    "trophies": []
-  },
-  "union-st-gilloise": {
-    "name": "David Hubert",
-    "photo": "https://media.api-sports.io/football/coachs/25728.png",
-    "nationality": "",
-    "age": null,
-    "trophies": []
-  },
-  "mjallby-aif": {
-    "name": "A. Torstensson",
-    "photo": "https://media.api-sports.io/football/coachs/9402.png",
-    "nationality": "",
-    "age": null,
-    "trophies": []
-  },
-  "tre-fiori": {
-    "name": "D. Girolomoni",
-    "photo": "https://media.api-sports.io/football/coachs/15686.png",
     "nationality": "",
     "age": null,
     "trophies": []
@@ -1369,31 +1352,61 @@ const teamCoaches = {
       }
     ]
   },
-  "ararat-armenia": {
-    "name": "V. Minasyan",
-    "photo": "https://media.api-sports.io/football/coachs/3412.png",
-    "nationality": "Armenia",
+  "tre-fiori": {
+    "name": "D. Girolomoni",
+    "photo": "https://media.api-sports.io/football/coachs/15686.png",
+    "nationality": "Italy",
+    "age": 43,
+    "trophies": []
+  },
+  "ki-klaksvik": {
+    "name": "M. Powell",
+    "photo": "https://media.api-sports.io/football/coachs/3144.png",
+    "nationality": "Sweden",
     "age": 51,
+    "trophies": []
+  },
+  "fc-iberia-1999": {
+    "name": "L. Korghalidze",
+    "photo": "https://media.api-sports.io/football/coachs/1730.png",
+    "nationality": "Georgia",
+    "age": 45,
     "trophies": [
       {
-        "league": "Super Cup",
-        "season": "2024/2025"
+        "league": "Erovnuli Liga",
+        "season": "2024"
       },
+      {
+        "league": "David Kipiani Cup",
+        "season": "2021"
+      },
+      {
+        "league": "Supercupa",
+        "season": "2011/2012"
+      },
+      {
+        "league": "Super Liga",
+        "season": "2010/2011"
+      }
+    ]
+  },
+  "omonia-nicosia": {
+    "name": "Y. Anastasiou",
+    "photo": "https://media.api-sports.io/football/coachs/1097.png",
+    "nationality": "Greece",
+    "age": 52,
+    "trophies": [
       {
         "league": "Cup",
-        "season": "2023/2024"
+        "season": "2013/2014"
       },
       {
-        "league": "Premier League",
-        "season": "2019/2020"
+        "league": "KNVB Beker",
+        "season": "2005/2006"
       },
       {
         "league": "Super Cup",
-        "season": "2019/2020"
-      },
-      {
-        "league": "Premier League",
-        "season": "2018/2019"
+        "season": "2005/2006"
       }
     ]
   },
@@ -1421,47 +1434,31 @@ const teamCoaches = {
       }
     ]
   },
-  "omonia-nicosia": {
-    "name": "Y. Anastasiou",
-    "photo": "https://media.api-sports.io/football/coachs/1097.png",
-    "nationality": "Greece",
-    "age": 52,
+  "ararat-armenia": {
+    "name": "V. Minasyan",
+    "photo": "https://media.api-sports.io/football/coachs/3412.png",
+    "nationality": "Armenia",
+    "age": 51,
     "trophies": [
       {
-        "league": "Cup",
-        "season": "2013/2014"
+        "league": "Super Cup",
+        "season": "2024/2025"
       },
       {
-        "league": "KNVB Beker",
-        "season": "2005/2006"
+        "league": "Cup",
+        "season": "2023/2024"
+      },
+      {
+        "league": "Premier League",
+        "season": "2019/2020"
       },
       {
         "league": "Super Cup",
-        "season": "2005/2006"
-      }
-    ]
-  },
-  "fc-iberia-1999": {
-    "name": "L. Korghalidze",
-    "photo": "https://media.api-sports.io/football/coachs/1730.png",
-    "nationality": "Georgia",
-    "age": 45,
-    "trophies": [
-      {
-        "league": "Erovnuli Liga",
-        "season": "2024"
+        "season": "2019/2020"
       },
       {
-        "league": "David Kipiani Cup",
-        "season": "2021"
-      },
-      {
-        "league": "Supercupa",
-        "season": "2011/2012"
-      },
-      {
-        "league": "Super Liga",
-        "season": "2010/2011"
+        "league": "Premier League",
+        "season": "2018/2019"
       }
     ]
   },
@@ -1492,6 +1489,13 @@ const teamCoaches = {
         "season": "2013"
       }
     ]
+  },
+  "kauno-zalgiris": {
+    "name": "L. Bičkauskas",
+    "photo": "https://media.api-sports.io/football/coachs/9441.png",
+    "nationality": "",
+    "age": null,
+    "trophies": []
   },
   "ml-vitebsk": {
     "name": "M. Adiev",
@@ -1525,6 +1529,20 @@ const teamCoaches = {
       }
     ]
   },
+  "sabah-fa": {
+    "name": "Gomez Fernandez",
+    "photo": "https://media.api-sports.io/football/coachs/1268.png",
+    "nationality": "Spain",
+    "age": 54,
+    "trophies": []
+  },
+  "atert-bissen": {
+    "name": "P. Teixeira",
+    "photo": "https://media.api-sports.io/football/coachs/25179.png",
+    "nationality": "",
+    "age": null,
+    "trophies": []
+  },
   "floriana": {
     "name": "V. Potenza",
     "photo": "https://media.api-sports.io/football/coachs/1295.png",
@@ -1548,529 +1566,5 @@ const teamCoaches = {
         "season": "2014/2015"
       }
     ]
-  },
-  "sabah-fa": {
-    "name": "Gomez Fernandez",
-    "photo": "https://media.api-sports.io/football/coachs/1268.png",
-    "nationality": "Spain",
-    "age": 54,
-    "trophies": []
-  },
-  "drita": {
-    "name": "Z. Ramadani",
-    "photo": "https://media.api-sports.io/football/coachs/2485.png",
-    "nationality": "North Macedonia",
-    "age": 47,
-    "trophies": [
-      {
-        "league": "Superliga",
-        "season": "2020/2021"
-      },
-      {
-        "league": "Super Cup",
-        "season": "2020/2021"
-      },
-      {
-        "league": "Superliga",
-        "season": "2018/2019"
-      },
-      {
-        "league": "Cup",
-        "season": "2018/2019"
-      },
-      {
-        "league": "Super Cup",
-        "season": "2017/2018"
-      }
-    ]
-  },
-  "atert-bissen": {
-    "name": "P. Teixeira",
-    "photo": "https://media.api-sports.io/football/coachs/25179.png",
-    "nationality": "",
-    "age": null,
-    "trophies": []
-  },
-  "bournemouth": {
-    "name": "J. Tindall",
-    "photo": "https://media.api-sports.io/football/coachs/12777.png",
-    "nationality": "England",
-    "age": 48,
-    "trophies": [
-      {
-        "league": "League Cup",
-        "season": "2024/2025"
-      },
-      {
-        "league": "Championship",
-        "season": "2014/2015"
-      }
-    ]
-  },
-  "crystal-palace": {
-    "name": "T. Frank",
-    "photo": "https://media.api-sports.io/football/coachs/90.png",
-    "nationality": "Denmark",
-    "age": 52,
-    "trophies": []
-  },
-  "kauno-zalgiris": {
-    "name": "L. Bičkauskas",
-    "photo": "https://media.api-sports.io/football/coachs/9441.png",
-    "nationality": "",
-    "age": null,
-    "trophies": []
-  },
-  "rennes": {
-    "name": "F. Haise",
-    "photo": "https://media.api-sports.io/football/coachs/8665.png",
-    "nationality": "France",
-    "age": 54,
-    "trophies": []
-  },
-  "marseille": {
-    "name": "Bruno Genesio",
-    "photo": "https://media.api-sports.io/football/coachs/25653.png",
-    "nationality": "",
-    "age": null,
-    "trophies": []
-  },
-  "1899-hoffenheim": {
-    "name": "C. Ilzer",
-    "photo": "https://media.api-sports.io/football/coachs/1918.png",
-    "nationality": "Austria",
-    "age": 48,
-    "trophies": [
-      {
-        "league": "Bundesliga",
-        "season": "2023/2024"
-      },
-      {
-        "league": "Cup",
-        "season": "2023/2024"
-      },
-      {
-        "league": "Cup",
-        "season": "2022/2023"
-      }
-    ]
-  },
-  "az-alkmaar": {
-    "name": "M. Martens",
-    "photo": "https://media.api-sports.io/football/coachs/15114.png",
-    "nationality": "Belgium",
-    "age": 41,
-    "trophies": [
-      {
-        "league": "KNVB Beker",
-        "season": "2012/2013"
-      },
-      {
-        "league": "Super Cup",
-        "season": "2009/2010"
-      },
-      {
-        "league": "Eredivisie",
-        "season": "2008/2009"
-      },
-      {
-        "league": "First Division A",
-        "season": "2003/2004"
-      }
-    ]
-  },
-  "benfica": {
-    "name": "Marco Silva",
-    "photo": "https://media.api-sports.io/football/coachs/10.png",
-    "nationality": "Portugal",
-    "age": 48,
-    "trophies": [
-      {
-        "league": "Championship",
-        "season": "2021/2022"
-      },
-      {
-        "league": "Super League 1",
-        "season": "2015/2016"
-      },
-      {
-        "league": "Taça de Portugal",
-        "season": "2014/2015"
-      }
-    ]
-  },
-  "rangers": {
-    "name": "B. Ferguson",
-    "photo": "https://media.api-sports.io/football/coachs/4801.png",
-    "nationality": "Scotland",
-    "age": 47,
-    "trophies": [
-      {
-        "league": "League Cup",
-        "season": "2010/2011"
-      },
-      {
-        "league": "Premiership",
-        "season": "2008/2009"
-      },
-      {
-        "league": "Scottish Cup",
-        "season": "2008/2009"
-      },
-      {
-        "league": "Scottish Cup",
-        "season": "2007/2008"
-      },
-      {
-        "league": "League Cup",
-        "season": "2007/2008"
-      }
-    ]
-  },
-  "lillestrom": {
-    "name": "H. Ødegaard",
-    "photo": "https://media.api-sports.io/football/coachs/14612.png",
-    "nationality": "Norway",
-    "age": 51,
-    "trophies": []
-  },
-  "tromso": {
-    "name": "G. Helstrup",
-    "photo": "https://media.api-sports.io/football/coachs/1873.png",
-    "nationality": "Norway",
-    "age": 49,
-    "trophies": [
-      {
-        "league": "Eliteserien",
-        "season": "2024"
-      },
-      {
-        "league": "1. Division",
-        "season": "2020"
-      }
-    ]
-  },
-  "bayer-leverkusen": {
-    "name": "K. Hjulmand",
-    "photo": "https://media.api-sports.io/football/coachs/2869.png",
-    "nationality": "Denmark",
-    "age": 53,
-    "trophies": [
-      {
-        "league": "Superliga",
-        "season": "2011/2012"
-      }
-    ]
-  },
-  "hammarby-ff": {
-    "name": "Kalle Karlsson",
-    "photo": "https://media.api-sports.io/football/coachs/25904.png",
-    "nationality": "",
-    "age": null,
-    "trophies": []
-  },
-  "twente": {
-    "name": "J. van den Brom",
-    "photo": "https://media.api-sports.io/football/coachs/2003.png",
-    "nationality": "Netherlands",
-    "age": 59,
-    "trophies": [
-      {
-        "league": "Cup",
-        "season": "2020/2021"
-      },
-      {
-        "league": "Super Cup",
-        "season": "2013/2014"
-      },
-      {
-        "league": "First Division A",
-        "season": "2012/2013"
-      },
-      {
-        "league": "Super Cup",
-        "season": "2012/2013"
-      }
-    ]
-  },
-  "ac-milan": {
-    "name": "Ruben Amorim",
-    "photo": "https://media.api-sports.io/football/coachs/4720.png",
-    "nationality": "Portugal",
-    "age": 40,
-    "trophies": [
-      {
-        "league": "Primeira Liga",
-        "season": "2023/2024"
-      },
-      {
-        "league": "Taça da Liga",
-        "season": "2021/2022"
-      },
-      {
-        "league": "Super Cup",
-        "season": "2021/2022"
-      },
-      {
-        "league": "Primeira Liga",
-        "season": "2020/2021"
-      },
-      {
-        "league": "Taça da Liga",
-        "season": "2020/2021"
-      }
-    ]
-  },
-  "jagiellonia": {
-    "name": "R. Grzyb",
-    "photo": "https://media.api-sports.io/football/coachs/7621.png",
-    "nationality": "",
-    "age": null,
-    "trophies": [
-      {
-        "league": "Super Cup",
-        "season": "2010/2011"
-      },
-      {
-        "league": "Cup",
-        "season": "2009/2010"
-      }
-    ]
-  },
-  "celta-vigo": {
-    "name": "Claudio Giráldez",
-    "photo": "https://media.api-sports.io/football/coachs/18101.png",
-    "nationality": "Spain",
-    "age": 37,
-    "trophies": []
-  },
-  "fc-midtjylland": {
-    "name": "T. Thomasberg",
-    "photo": "https://media.api-sports.io/football/coachs/1669.png",
-    "nationality": "Denmark",
-    "age": 51,
-    "trophies": [
-      {
-        "league": "Superliga",
-        "season": "2023/2024"
-      },
-      {
-        "league": "DBU Pokalen",
-        "season": "2020/2021"
-      },
-      {
-        "league": "1. Division",
-        "season": "2016/2017"
-      }
-    ]
-  },
-  "real-sociedad": {
-    "name": "Pellegrino Matarazzo",
-    "photo": "https://media.api-sports.io/football/coachs/25673.png",
-    "nationality": "",
-    "age": null,
-    "trophies": []
-  },
-  "besiktas": {
-    "name": "O. Solskjær",
-    "photo": "https://media.api-sports.io/football/coachs/19.png",
-    "nationality": "Norway",
-    "age": 52,
-    "trophies": [
-      {
-        "league": "NM Cupen",
-        "season": "2013"
-      },
-      {
-        "league": "Eliteserien",
-        "season": "2012"
-      },
-      {
-        "league": "Eliteserien",
-        "season": "2011"
-      },
-      {
-        "league": "Premier League",
-        "season": "2006/2007"
-      },
-      {
-        "league": "League Cup",
-        "season": "2005/2006"
-      }
-    ]
-  },
-  "anderlecht": {
-    "name": "B. Hasi",
-    "photo": "https://media.api-sports.io/football/coachs/1168.png",
-    "nationality": "Albania",
-    "age": 54,
-    "trophies": [
-      {
-        "league": "Super Cup",
-        "season": "2014/2015"
-      },
-      {
-        "league": "First Division A",
-        "season": "2013/2014"
-      },
-      {
-        "league": "Super Cup",
-        "season": "2013/2014"
-      },
-      {
-        "league": "First Division A",
-        "season": "2012/2013"
-      },
-      {
-        "league": "Super Cup",
-        "season": "2012/2013"
-      }
-    ]
-  },
-  "juventus": {
-    "name": "M. Brambilla",
-    "photo": "https://media.api-sports.io/football/coachs/5340.png",
-    "nationality": "Italy",
-    "age": 52,
-    "trophies": [
-      {
-        "league": "Super Cup Primavera",
-        "season": "2020/2021"
-      },
-      {
-        "league": "Campionato Primavera 1",
-        "season": "2019/2020"
-      },
-      {
-        "league": "Super Cup Primavera",
-        "season": "2019/2020"
-      },
-      {
-        "league": "Campionato Primavera 1",
-        "season": "2018/2019"
-      }
-    ]
-  },
-  "qarabag": {
-    "name": "Qurban Qurbanov",
-    "photo": "https://media.api-sports.io/football/coachs/26000.png",
-    "nationality": "",
-    "age": null,
-    "trophies": []
-  },
-  "plzen": {
-    "name": "R. Kováč",
-    "photo": "https://media.api-sports.io/football/coachs/12311.png",
-    "nationality": "Czechia",
-    "age": 46,
-    "trophies": [
-      {
-        "league": "Super Cup",
-        "season": "2014/2015"
-      },
-      {
-        "league": "Super League",
-        "season": "2011/2012"
-      },
-      {
-        "league": "Schweizer Pokal",
-        "season": "2011/2012"
-      },
-      {
-        "league": "Cup",
-        "season": "2003/2004"
-      }
-    ]
-  },
-  "sheriff-tiraspol": {
-    "name": "Y. Gura",
-    "photo": "https://media.api-sports.io/football/coachs/9746.png",
-    "nationality": "",
-    "age": null,
-    "trophies": []
-  },
-  "maccabi-tel-aviv": {
-    "name": "Ž. Lazetić",
-    "photo": "https://media.api-sports.io/football/coachs/12159.png",
-    "nationality": "Serbia",
-    "age": 43,
-    "trophies": [
-      {
-        "league": "Super Cup",
-        "season": "2024/2025"
-      },
-      {
-        "league": "Toto Cup Ligat Al",
-        "season": "2024/2025"
-      }
-    ]
-  },
-  "hnk-hajduk-split": {
-    "name": "Gonzalo García",
-    "photo": "https://media.api-sports.io/football/coachs/1998.png",
-    "nationality": "Spain",
-    "age": 42,
-    "trophies": [
-      {
-        "league": "Ligat Ha'al",
-        "season": "2012/2013"
-      }
-    ]
-  },
-  "paok": {
-    "name": "A. Lisci",
-    "photo": "https://media.api-sports.io/football/coachs/13592.png",
-    "nationality": "",
-    "age": null,
-    "trophies": []
-  },
-  "ferencvarosi-tc": {
-    "name": "R. Keane",
-    "photo": "https://media.api-sports.io/football/coachs/20259.png",
-    "nationality": "Republic of Ireland",
-    "age": 45,
-    "trophies": [
-      {
-        "league": "Ligat Ha'al",
-        "season": "2023/2024"
-      },
-      {
-        "league": "Toto Cup Ligat Al",
-        "season": "2023/2024"
-      },
-      {
-        "league": "MLS",
-        "season": "2014"
-      },
-      {
-        "league": "MLS",
-        "season": "2012"
-      },
-      {
-        "league": "MLS",
-        "season": "2011"
-      }
-    ]
-  },
-  "red-bull-salzburg": {
-    "name": "D. Röhl",
-    "photo": "https://media.api-sports.io/football/coachs/22937.png",
-    "nationality": "Germany",
-    "age": 36,
-    "trophies": []
-  },
-  "derry-city": {
-    "name": "T. Lynch",
-    "photo": "https://media.api-sports.io/football/coachs/1576.png",
-    "nationality": "Northern Ireland",
-    "age": 49,
-    "trophies": []
-  },
-  "dynamo-kyiv": {
-    "name": "O. Blokhin",
-    "photo": "https://media.api-sports.io/football/coachs/9724.png",
-    "nationality": "",
-    "age": null,
-    "trophies": []
   }
 };
