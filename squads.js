@@ -1,7 +1,7 @@
 /* =========================================================
    BOLAKILAS — SKUAD PEMAIN
    File ini di-generate OTOMATIS oleh fetch-squads.js (sumber data:
-   API-Football v3) pada 2026-12-14T18:08:42.119Z.
+   API-Football v3) pada 2026-12-21T09:52:29.485Z.
    Jangan diedit manual — akan tertimpa tiap run mingguan.
 
    Kunci objek = slug nama tim (lihat slugifyTeamName di
@@ -12,486 +12,6 @@
    ========================================================= */
 
 const teamSquads = {
-  "manchester-united": [
-    {
-      "name": "K. Darlow",
-      "position": "Goalkeeper",
-      "number": 12,
-      "age": 35,
-      "photo": "https://media.api-sports.io/football/players/18885.png"
-    },
-    {
-      "name": "T. Heaton",
-      "position": "Goalkeeper",
-      "number": 22,
-      "age": 39,
-      "photo": "https://media.api-sports.io/football/players/2931.png"
-    },
-    {
-      "name": "S. Lammens",
-      "position": "Goalkeeper",
-      "number": 1,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/162511.png"
-    },
-    {
-      "name": "Dermot William Mee",
-      "position": "Goalkeeper",
-      "number": 1,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/284382.png"
-    },
-    {
-      "name": "H. Amass",
-      "position": "Defender",
-      "number": 41,
-      "age": 18,
-      "photo": "https://media.api-sports.io/football/players/403064.png"
-    },
-    {
-      "name": "Daniel Armer",
-      "position": "Defender",
-      "number": 57,
-      "age": 18,
-      "photo": "https://media.api-sports.io/football/players/407026.png"
-    },
-    {
-      "name": "Diogo Dalot",
-      "position": "Defender",
-      "number": 2,
-      "age": 27,
-      "photo": "https://media.api-sports.io/football/players/886.png"
-    },
-    {
-      "name": "P. Dorgu",
-      "position": "Defender",
-      "number": 13,
-      "age": 21,
-      "photo": "https://media.api-sports.io/football/players/382452.png"
-    },
-    {
-      "name": "A. Heaven",
-      "position": "Defender",
-      "number": 26,
-      "age": 19,
-      "photo": "https://media.api-sports.io/football/players/402329.png"
-    },
-    {
-      "name": "J. Kamason",
-      "position": "Defender",
-      "number": 2,
-      "age": 19,
-      "photo": "https://media.api-sports.io/football/players/402330.png"
-    },
-    {
-      "name": "H. Maguire",
-      "position": "Defender",
-      "number": 5,
-      "age": 32,
-      "photo": "https://media.api-sports.io/football/players/2935.png"
-    },
-    {
-      "name": "Lisandro Martínez",
-      "position": "Defender",
-      "number": 6,
-      "age": 27,
-      "photo": "https://media.api-sports.io/football/players/2467.png"
-    },
-    {
-      "name": "N. Mazraoui",
-      "position": "Defender",
-      "number": 3,
-      "age": 28,
-      "photo": "https://media.api-sports.io/football/players/545.png"
-    },
-    {
-      "name": "L. Shaw",
-      "position": "Defender",
-      "number": 23,
-      "age": 30,
-      "photo": "https://media.api-sports.io/football/players/891.png"
-    },
-    {
-      "name": "L. Yoro",
-      "position": "Defender",
-      "number": 15,
-      "age": 20,
-      "photo": "https://media.api-sports.io/football/players/342970.png"
-    },
-    {
-      "name": "M. de Ligt",
-      "position": "Defender",
-      "number": 4,
-      "age": 26,
-      "photo": "https://media.api-sports.io/football/players/532.png"
-    },
-    {
-      "name": "Andrey Santos",
-      "position": "Midfielder",
-      "number": 17,
-      "age": 21,
-      "photo": "https://media.api-sports.io/football/players/305834.png"
-    },
-    {
-      "name": "C. Baleba",
-      "position": "Midfielder",
-      "number": 20,
-      "age": 21,
-      "photo": "https://media.api-sports.io/football/players/356041.png"
-    },
-    {
-      "name": "Bruno Fernandes",
-      "position": "Midfielder",
-      "number": 8,
-      "age": 31,
-      "photo": "https://media.api-sports.io/football/players/1485.png"
-    },
-    {
-      "name": "J. Fletcher",
-      "position": "Midfielder",
-      "number": 10,
-      "age": 18,
-      "photo": "https://media.api-sports.io/football/players/383770.png"
-    },
-    {
-      "name": "T. Fletcher",
-      "position": "Midfielder",
-      "number": 39,
-      "age": 19,
-      "photo": "https://media.api-sports.io/football/players/557460.png"
-    },
-    {
-      "name": "K. Mainoo",
-      "position": "Midfielder",
-      "number": 37,
-      "age": 20,
-      "photo": "https://media.api-sports.io/football/players/284322.png"
-    },
-    {
-      "name": "M. Mount",
-      "position": "Midfielder",
-      "number": 7,
-      "age": 26,
-      "photo": "https://media.api-sports.io/football/players/19220.png"
-    },
-    {
-      "name": "Y. Tielemans",
-      "position": "Midfielder",
-      "number": 18,
-      "age": 28,
-      "photo": "https://media.api-sports.io/football/players/2926.png"
-    },
-    {
-      "name": "Matheus Cunha",
-      "position": "Attacker",
-      "number": 10,
-      "age": 26,
-      "photo": "https://media.api-sports.io/football/players/1165.png"
-    },
-    {
-      "name": "A. Diallo",
-      "position": "Attacker",
-      "number": 16,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/157997.png"
-    },
-    {
-      "name": "J. Gabriel",
-      "position": "Attacker",
-      "number": 77,
-      "age": 15,
-      "photo": "https://media.api-sports.io/football/players/517227.png"
-    },
-    {
-      "name": "S. Lacey",
-      "position": "Attacker",
-      "number": 31,
-      "age": 19,
-      "photo": "https://media.api-sports.io/football/players/557462.png"
-    },
-    {
-      "name": "B. Mbeumo",
-      "position": "Midfielder",
-      "number": 19,
-      "age": 26,
-      "photo": "https://media.api-sports.io/football/players/20589.png"
-    },
-    {
-      "name": "M. Rashford",
-      "position": "Attacker",
-      "number": 9,
-      "age": 28,
-      "photo": "https://media.api-sports.io/football/players/909.png"
-    },
-    {
-      "name": "B. Šeško",
-      "position": "Attacker",
-      "number": 30,
-      "age": 22,
-      "photo": "https://media.api-sports.io/football/players/115589.png"
-    },
-    {
-      "name": "T. Thompson",
-      "position": "Attacker",
-      "number": 27,
-      "age": 17,
-      "photo": "https://media.api-sports.io/football/players/465942.png"
-    },
-    {
-      "name": "J. Zirkzee",
-      "position": "Midfielder",
-      "number": 11,
-      "age": 24,
-      "photo": "https://media.api-sports.io/football/players/70100.png"
-    }
-  ],
-  "arsenal": [
-    {
-      "name": "Kepa",
-      "position": "Goalkeeper",
-      "number": 13,
-      "age": 31,
-      "photo": "https://media.api-sports.io/football/players/2273.png"
-    },
-    {
-      "name": "I. Meslier",
-      "position": "Goalkeeper",
-      "number": 30,
-      "age": 25,
-      "photo": "https://media.api-sports.io/football/players/20619.png"
-    },
-    {
-      "name": "J. Porter",
-      "position": "Goalkeeper",
-      "number": 55,
-      "age": 17,
-      "photo": "https://media.api-sports.io/football/players/416697.png"
-    },
-    {
-      "name": "K. Ranson",
-      "position": "Goalkeeper",
-      "number": 42,
-      "age": 18,
-      "photo": "https://media.api-sports.io/football/players/403221.png"
-    },
-    {
-      "name": "David Raya",
-      "position": "Goalkeeper",
-      "number": 1,
-      "age": 30,
-      "photo": "https://media.api-sports.io/football/players/19465.png"
-    },
-    {
-      "name": "R. Calafiori",
-      "position": "Defender",
-      "number": 33,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/157052.png"
-    },
-    {
-      "name": "B. Clarke",
-      "position": "Defender",
-      "number": 38,
-      "age": 18,
-      "photo": "https://media.api-sports.io/football/players/348818.png"
-    },
-    {
-      "name": "Gabriel Magalhães",
-      "position": "Defender",
-      "number": 6,
-      "age": 28,
-      "photo": "https://media.api-sports.io/football/players/22224.png"
-    },
-    {
-      "name": "P. Hincapié",
-      "position": "Defender",
-      "number": 5,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/127817.png"
-    },
-    {
-      "name": "E. Konsa",
-      "position": "Defender",
-      "number": 15,
-      "age": 28,
-      "photo": "https://media.api-sports.io/football/players/19354.png"
-    },
-    {
-      "name": "M. Lewis-Skelly",
-      "position": "Defender",
-      "number": 49,
-      "age": 19,
-      "photo": "https://media.api-sports.io/football/players/313245.png"
-    },
-    {
-      "name": "Cristhian Mosquera",
-      "position": "Defender",
-      "number": 3,
-      "age": 21,
-      "photo": "https://media.api-sports.io/football/players/333682.png"
-    },
-    {
-      "name": "W. Saliba",
-      "position": "Defender",
-      "number": 2,
-      "age": 24,
-      "photo": "https://media.api-sports.io/football/players/22090.png"
-    },
-    {
-      "name": "M. Salmon",
-      "position": "Defender",
-      "number": 89,
-      "age": 16,
-      "photo": "https://media.api-sports.io/football/players/482903.png"
-    },
-    {
-      "name": "J. Timber",
-      "position": "Defender",
-      "number": 12,
-      "age": 24,
-      "photo": "https://media.api-sports.io/football/players/38746.png"
-    },
-    {
-      "name": "M. Washington",
-      "position": "Defender",
-      "number": 3,
-      "age": 18,
-      "photo": "https://media.api-sports.io/football/players/557504.png"
-    },
-    {
-      "name": "B. White",
-      "position": "Defender",
-      "number": 4,
-      "age": 28,
-      "photo": "https://media.api-sports.io/football/players/19959.png"
-    },
-    {
-      "name": "Louie George Copley",
-      "position": "Midfielder",
-      "number": 30,
-      "age": 19,
-      "photo": "https://media.api-sports.io/football/players/409798.png"
-    },
-    {
-      "name": "M. Dowman",
-      "position": "Attacker",
-      "number": 56,
-      "age": 16,
-      "photo": "https://media.api-sports.io/football/players/442044.png"
-    },
-    {
-      "name": "E. Eze",
-      "position": "Midfielder",
-      "number": 10,
-      "age": 27,
-      "photo": "https://media.api-sports.io/football/players/19586.png"
-    },
-    {
-      "name": "Bruno Guimarães",
-      "position": "Midfielder",
-      "number": 39,
-      "age": 28,
-      "photo": "https://media.api-sports.io/football/players/10135.png"
-    },
-    {
-      "name": "M. Hashi",
-      "position": "Midfielder",
-      "number": 74,
-      "age": 17,
-      "photo": "https://media.api-sports.io/football/players/567716.png"
-    },
-    {
-      "name": "I. Ibrahim",
-      "position": "Midfielder",
-      "number": 44,
-      "age": 17,
-      "photo": "https://media.api-sports.io/football/players/457730.png"
-    },
-    {
-      "name": "T. Julienne",
-      "position": "Midfielder",
-      "number": 45,
-      "age": 17,
-      "photo": "https://media.api-sports.io/football/players/442045.png"
-    },
-    {
-      "name": "Mikel Merino",
-      "position": "Midfielder",
-      "number": 23,
-      "age": 29,
-      "photo": "https://media.api-sports.io/football/players/47311.png"
-    },
-    {
-      "name": "M. Ødegaard",
-      "position": "Midfielder",
-      "number": 8,
-      "age": 27,
-      "photo": "https://media.api-sports.io/football/players/37127.png"
-    },
-    {
-      "name": "D. Rice",
-      "position": "Midfielder",
-      "number": 41,
-      "age": 26,
-      "photo": "https://media.api-sports.io/football/players/2937.png"
-    },
-    {
-      "name": "Martín Zubimendi",
-      "position": "Midfielder",
-      "number": 36,
-      "age": 26,
-      "photo": "https://media.api-sports.io/football/players/47315.png"
-    },
-    {
-      "name": "A. Annous",
-      "position": "Attacker",
-      "number": 43,
-      "age": 18,
-      "photo": "https://media.api-sports.io/football/players/457731.png"
-    },
-    {
-      "name": "V. Gyökeres",
-      "position": "Attacker",
-      "number": 14,
-      "age": 28,
-      "photo": "https://media.api-sports.io/football/players/18979.png"
-    },
-    {
-      "name": "K. Havertz",
-      "position": "Attacker",
-      "number": 29,
-      "age": 26,
-      "photo": "https://media.api-sports.io/football/players/978.png"
-    },
-    {
-      "name": "N. Madueke",
-      "position": "Midfielder",
-      "number": 20,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/136723.png"
-    },
-    {
-      "name": "C. O’Neill",
-      "position": "Attacker",
-      "number": 53,
-      "age": 17,
-      "photo": "https://media.api-sports.io/football/players/446017.png"
-    },
-    {
-      "name": "B. Saka",
-      "position": "Attacker",
-      "number": 7,
-      "age": 24,
-      "photo": "https://media.api-sports.io/football/players/1460.png"
-    },
-    {
-      "name": "C. Tzolis",
-      "position": "Midfielder",
-      "number": 17,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/161800.png"
-    }
-  ],
   "manchester-city": [
     {
       "name": "M. Bettinelli",
@@ -572,7 +92,7 @@ const teamSquads = {
     },
     {
       "name": "Allan",
-      "position": "Attacker",
+      "position": "Midfielder",
       "number": 37,
       "age": 21,
       "photo": "https://media.api-sports.io/football/players/425714.png"
@@ -607,7 +127,7 @@ const teamSquads = {
     },
     {
       "name": "P. Foden",
-      "position": "Midfielder",
+      "position": "Attacker",
       "number": 47,
       "age": 25,
       "photo": "https://media.api-sports.io/football/players/631.png"
@@ -621,14 +141,14 @@ const teamSquads = {
     },
     {
       "name": "R. McAidoo",
-      "position": "Midfielder",
-      "number": 7,
+      "position": "Attacker",
+      "number": 56,
       "age": 17,
       "photo": "https://media.api-sports.io/football/players/442048.png"
     },
     {
       "name": "Matheus Nunes",
-      "position": "Midfielder",
+      "position": "Defender",
       "number": 27,
       "age": 27,
       "photo": "https://media.api-sports.io/football/players/41621.png"
@@ -643,7 +163,7 @@ const teamSquads = {
     {
       "name": "D. Oliver",
       "position": "Midfielder",
-      "number": 16,
+      "number": 76,
       "age": 17,
       "photo": "https://media.api-sports.io/football/players/637701.png"
     },
@@ -656,7 +176,7 @@ const teamSquads = {
     },
     {
       "name": "J. Doku",
-      "position": "Midfielder",
+      "position": "Attacker",
       "number": 11,
       "age": 23,
       "photo": "https://media.api-sports.io/football/players/1422.png"
@@ -688,119 +208,119 @@ const teamSquads = {
       "name": "Alisson Becker",
       "position": "Goalkeeper",
       "number": 1,
-      "age": 33,
+      "age": 34,
       "photo": "https://media.api-sports.io/football/players/280.png"
     },
     {
       "name": "H. Davies",
       "position": "Goalkeeper",
       "number": 1,
-      "age": 22,
+      "age": 23,
       "photo": "https://media.api-sports.io/football/players/180316.png"
     },
     {
       "name": "G. Mamardashvili",
       "position": "Goalkeeper",
       "number": 25,
-      "age": 25,
+      "age": 26,
       "photo": "https://media.api-sports.io/football/players/24760.png"
     },
     {
       "name": "F. Woodman",
       "position": "Goalkeeper",
       "number": 28,
-      "age": 28,
+      "age": 29,
       "photo": "https://media.api-sports.io/football/players/18889.png"
     },
     {
       "name": "R. Araújo",
       "position": "Defender",
       "number": 33,
-      "age": 26,
+      "age": 27,
       "photo": "https://media.api-sports.io/football/players/101814.png"
     },
     {
       "name": "L. Chambers",
       "position": "Defender",
       "number": 44,
-      "age": 21,
+      "age": 22,
       "photo": "https://media.api-sports.io/football/players/284366.png"
     },
     {
       "name": "J. Gomez",
       "position": "Defender",
       "number": 2,
-      "age": 28,
+      "age": 29,
       "photo": "https://media.api-sports.io/football/players/284.png"
     },
     {
       "name": "J. Jacquet",
       "position": "Defender",
       "number": 5,
-      "age": 20,
+      "age": 21,
       "photo": "https://media.api-sports.io/football/players/367636.png"
     },
     {
       "name": "M. Kerkez",
       "position": "Defender",
       "number": 6,
-      "age": 22,
+      "age": 23,
       "photo": "https://media.api-sports.io/football/players/206254.png"
     },
     {
       "name": "W. Omoruyi",
       "position": "Defender",
       "number": 4,
-      "age": 19,
+      "age": 20,
       "photo": "https://media.api-sports.io/football/players/328081.png"
     },
     {
       "name": "T. Ndiaye",
       "position": "Defender",
       "number": 75,
-      "age": 17,
+      "age": 18,
       "photo": "https://media.api-sports.io/football/players/606814.png"
     },
     {
       "name": "K. Tsimikas",
       "position": "Defender",
       "number": 21,
-      "age": 29,
+      "age": 30,
       "photo": "https://media.api-sports.io/football/players/1600.png"
     },
     {
       "name": "V. van Dijk",
       "position": "Defender",
       "number": 4,
-      "age": 34,
+      "age": 35,
       "photo": "https://media.api-sports.io/football/players/290.png"
     },
     {
       "name": "W. Endo",
       "position": "Midfielder",
       "number": 3,
-      "age": 32,
+      "age": 33,
       "photo": "https://media.api-sports.io/football/players/8500.png"
     },
     {
       "name": "J. Frimpong",
       "position": "Defender",
       "number": 30,
-      "age": 25,
+      "age": 26,
       "photo": "https://media.api-sports.io/football/players/152654.png"
     },
     {
       "name": "R. Gravenberch",
       "position": "Midfielder",
       "number": 38,
-      "age": 23,
+      "age": 24,
       "photo": "https://media.api-sports.io/football/players/542.png"
     },
     {
       "name": "M. Laffey",
       "position": "Midfielder",
       "number": 8,
-      "age": 20,
+      "age": 21,
       "photo": "https://media.api-sports.io/football/players/339205.png"
     },
     {
@@ -814,98 +334,98 @@ const teamSquads = {
       "name": "J. McConnell",
       "position": "Midfielder",
       "number": 53,
-      "age": 21,
+      "age": 22,
       "photo": "https://media.api-sports.io/football/players/287109.png"
     },
     {
       "name": "T. Nyoni",
       "position": "Midfielder",
       "number": 42,
-      "age": 18,
+      "age": 19,
       "photo": "https://media.api-sports.io/football/players/397997.png"
     },
     {
       "name": "D. Szoboszlai",
       "position": "Midfielder",
       "number": 8,
-      "age": 25,
+      "age": 26,
       "photo": "https://media.api-sports.io/football/players/1096.png"
     },
     {
       "name": "F. Wirtz",
       "position": "Midfielder",
       "number": 7,
-      "age": 22,
+      "age": 23,
       "photo": "https://media.api-sports.io/football/players/203224.png"
     },
     {
       "name": "Joshua Abe",
       "position": "Attacker",
       "number": 7,
-      "age": 15,
+      "age": 16,
       "photo": "https://media.api-sports.io/football/players/588501.png"
     },
     {
       "name": "B. Barcola",
-      "position": "Midfielder",
+      "position": "Attacker",
       "number": 29,
-      "age": 23,
+      "age": 24,
       "photo": "https://media.api-sports.io/football/players/161904.png"
     },
     {
       "name": "F. Chiesa",
       "position": "Attacker",
       "number": 14,
-      "age": 28,
+      "age": 29,
       "photo": "https://media.api-sports.io/football/players/30410.png"
     },
     {
       "name": "J. Danns",
       "position": "Attacker",
-      "number": 9,
-      "age": 19,
+      "number": 76,
+      "age": 20,
       "photo": "https://media.api-sports.io/football/players/314661.png"
     },
     {
       "name": "C. Gakpo",
-      "position": "Midfielder",
+      "position": "Attacker",
       "number": 18,
-      "age": 26,
+      "age": 27,
       "photo": "https://media.api-sports.io/football/players/247.png"
     },
     {
       "name": "A. Isak",
       "position": "Attacker",
       "number": 9,
-      "age": 26,
+      "age": 27,
       "photo": "https://media.api-sports.io/football/players/2864.png"
     },
     {
       "name": "L. Koumas",
       "position": "Attacker",
       "number": 67,
-      "age": 20,
+      "age": 21,
       "photo": "https://media.api-sports.io/football/players/328107.png"
     },
     {
       "name": "Víctor Muñoz",
-      "position": "Midfielder",
+      "position": "Attacker",
       "number": 23,
-      "age": 22,
+      "age": 23,
       "photo": "https://media.api-sports.io/football/players/338751.png"
     },
     {
       "name": "R. Ngumoha",
-      "position": "Midfielder",
+      "position": "Attacker",
       "number": 73,
-      "age": 17,
+      "age": 18,
       "photo": "https://media.api-sports.io/football/players/452685.png"
     },
     {
       "name": "J. Lambie",
       "position": "Attacker",
-      "number": 17,
-      "age": 18,
+      "number": 10,
+      "age": 19,
       "photo": "https://media.api-sports.io/football/players/437561.png"
     }
   ],
@@ -1364,14 +884,14 @@ const teamSquads = {
     },
     {
       "name": "Abner",
-      "position": "Attacker",
+      "position": "Defender",
       "number": 16,
       "age": 25,
       "photo": "https://media.api-sports.io/football/players/9700.png"
     },
     {
       "name": "Z. Athekame",
-      "position": "Defender",
+      "position": "Midfielder",
       "number": 13,
       "age": 21,
       "photo": "https://media.api-sports.io/football/players/396380.png"
@@ -1434,7 +954,7 @@ const teamSquads = {
     },
     {
       "name": "N. Tagliafico",
-      "position": "Defender",
+      "position": "Midfielder",
       "number": 3,
       "age": 33,
       "photo": "https://media.api-sports.io/football/players/529.png"
@@ -1455,7 +975,7 @@ const teamSquads = {
     },
     {
       "name": "K. Merah",
-      "position": "Midfielder",
+      "position": "Attacker",
       "number": 18,
       "age": 18,
       "photo": "https://media.api-sports.io/football/players/519664.png"
@@ -1539,14 +1059,14 @@ const teamSquads = {
     },
     {
       "name": "Keito Nakamura",
-      "position": "Attacker",
+      "position": "Midfielder",
       "number": 11,
       "age": 25,
       "photo": "https://media.api-sports.io/football/players/33321.png"
     },
     {
       "name": "E. Nuamah",
-      "position": "Attacker",
+      "position": "Midfielder",
       "number": 7,
       "age": 22,
       "photo": "https://media.api-sports.io/football/players/350856.png"
@@ -1674,7 +1194,7 @@ const teamSquads = {
     },
     {
       "name": "Senny Mayulu",
-      "position": "Midfielder",
+      "position": "Attacker",
       "number": 24,
       "age": 19,
       "photo": "https://media.api-sports.io/football/players/409216.png"
@@ -1928,7 +1448,7 @@ const teamSquads = {
     },
     {
       "name": "F. Ivanović",
-      "position": "Attacker",
+      "position": "Midfielder",
       "number": 29,
       "age": 22,
       "photo": "https://media.api-sports.io/football/players/202951.png"
@@ -1970,7 +1490,7 @@ const teamSquads = {
     },
     {
       "name": "F. Thauvin",
-      "position": "Attacker",
+      "position": "Midfielder",
       "number": 10,
       "age": 32,
       "photo": "https://media.api-sports.io/football/players/1922.png"
@@ -2021,7 +1541,7 @@ const teamSquads = {
     },
     {
       "name": "N. Brown",
-      "position": "Defender",
+      "position": "Midfielder",
       "number": 11,
       "age": 22,
       "photo": "https://media.api-sports.io/football/players/280074.png"
@@ -2043,7 +1563,7 @@ const teamSquads = {
     {
       "name": "Cassiano Kiala",
       "position": "Defender",
-      "number": 4,
+      "number": 30,
       "age": 16,
       "photo": "https://media.api-sports.io/football/players/524214.png"
     },
@@ -2112,7 +1632,7 @@ const teamSquads = {
     },
     {
       "name": "L. Karl",
-      "position": "Attacker",
+      "position": "Midfielder",
       "number": 42,
       "age": 17,
       "photo": "https://media.api-sports.io/football/players/494131.png"
@@ -2155,7 +1675,7 @@ const teamSquads = {
     {
       "name": "B. Assomo",
       "position": "Attacker",
-      "number": 33,
+      "number": 9,
       "age": 16,
       "photo": "https://media.api-sports.io/football/players/657672.png"
     },
@@ -2209,6 +1729,493 @@ const teamSquads = {
       "photo": "https://media.api-sports.io/football/players/19617.png"
     }
   ],
+  "arsenal": [
+    {
+      "name": "Kepa",
+      "position": "Goalkeeper",
+      "number": 13,
+      "age": 31,
+      "photo": "https://media.api-sports.io/football/players/2273.png"
+    },
+    {
+      "name": "I. Meslier",
+      "position": "Goalkeeper",
+      "number": 30,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/20619.png"
+    },
+    {
+      "name": "J. Porter",
+      "position": "Goalkeeper",
+      "number": 55,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/416697.png"
+    },
+    {
+      "name": "K. Ranson",
+      "position": "Goalkeeper",
+      "number": 42,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/403221.png"
+    },
+    {
+      "name": "David Raya",
+      "position": "Goalkeeper",
+      "number": 1,
+      "age": 30,
+      "photo": "https://media.api-sports.io/football/players/19465.png"
+    },
+    {
+      "name": "R. Calafiori",
+      "position": "Defender",
+      "number": 33,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/157052.png"
+    },
+    {
+      "name": "B. Clarke",
+      "position": "Defender",
+      "number": 38,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/348818.png"
+    },
+    {
+      "name": "Gabriel Magalhães",
+      "position": "Defender",
+      "number": 6,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/22224.png"
+    },
+    {
+      "name": "P. Hincapié",
+      "position": "Defender",
+      "number": 5,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/127817.png"
+    },
+    {
+      "name": "E. Konsa",
+      "position": "Defender",
+      "number": 15,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/19354.png"
+    },
+    {
+      "name": "M. Lewis-Skelly",
+      "position": "Defender",
+      "number": 49,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/313245.png"
+    },
+    {
+      "name": "Cristhian Mosquera",
+      "position": "Defender",
+      "number": 3,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/333682.png"
+    },
+    {
+      "name": "W. Saliba",
+      "position": "Defender",
+      "number": 2,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/22090.png"
+    },
+    {
+      "name": "M. Salmon",
+      "position": "Defender",
+      "number": 89,
+      "age": 16,
+      "photo": "https://media.api-sports.io/football/players/482903.png"
+    },
+    {
+      "name": "J. Timber",
+      "position": "Defender",
+      "number": 12,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/38746.png"
+    },
+    {
+      "name": "M. Washington",
+      "position": "Defender",
+      "number": 3,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/557504.png"
+    },
+    {
+      "name": "B. White",
+      "position": "Defender",
+      "number": 4,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/19959.png"
+    },
+    {
+      "name": "Louie George Copley",
+      "position": "Midfielder",
+      "number": 30,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/409798.png"
+    },
+    {
+      "name": "M. Dowman",
+      "position": "Attacker",
+      "number": 56,
+      "age": 16,
+      "photo": "https://media.api-sports.io/football/players/442044.png"
+    },
+    {
+      "name": "E. Eze",
+      "position": "Midfielder",
+      "number": 10,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/19586.png"
+    },
+    {
+      "name": "Bruno Guimarães",
+      "position": "Midfielder",
+      "number": 39,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/10135.png"
+    },
+    {
+      "name": "M. Hashi",
+      "position": "Midfielder",
+      "number": 74,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/567716.png"
+    },
+    {
+      "name": "I. Ibrahim",
+      "position": "Midfielder",
+      "number": 44,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/457730.png"
+    },
+    {
+      "name": "T. Julienne",
+      "position": "Midfielder",
+      "number": 45,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/442045.png"
+    },
+    {
+      "name": "Mikel Merino",
+      "position": "Midfielder",
+      "number": 23,
+      "age": 29,
+      "photo": "https://media.api-sports.io/football/players/47311.png"
+    },
+    {
+      "name": "M. Ødegaard",
+      "position": "Midfielder",
+      "number": 8,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/37127.png"
+    },
+    {
+      "name": "D. Rice",
+      "position": "Midfielder",
+      "number": 41,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/2937.png"
+    },
+    {
+      "name": "Martín Zubimendi",
+      "position": "Midfielder",
+      "number": 36,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/47315.png"
+    },
+    {
+      "name": "A. Annous",
+      "position": "Attacker",
+      "number": 43,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/457731.png"
+    },
+    {
+      "name": "V. Gyökeres",
+      "position": "Attacker",
+      "number": 14,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/18979.png"
+    },
+    {
+      "name": "K. Havertz",
+      "position": "Attacker",
+      "number": 29,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/978.png"
+    },
+    {
+      "name": "N. Madueke",
+      "position": "Midfielder",
+      "number": 20,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/136723.png"
+    },
+    {
+      "name": "C. O’Neill",
+      "position": "Attacker",
+      "number": 53,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/446017.png"
+    },
+    {
+      "name": "B. Saka",
+      "position": "Attacker",
+      "number": 7,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/1460.png"
+    },
+    {
+      "name": "C. Tzolis",
+      "position": "Midfielder",
+      "number": 17,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/161800.png"
+    }
+  ],
+  "manchester-united": [
+    {
+      "name": "K. Darlow",
+      "position": "Goalkeeper",
+      "number": 12,
+      "age": 35,
+      "photo": "https://media.api-sports.io/football/players/18885.png"
+    },
+    {
+      "name": "T. Heaton",
+      "position": "Goalkeeper",
+      "number": 22,
+      "age": 39,
+      "photo": "https://media.api-sports.io/football/players/2931.png"
+    },
+    {
+      "name": "S. Lammens",
+      "position": "Goalkeeper",
+      "number": 1,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/162511.png"
+    },
+    {
+      "name": "Dermot William Mee",
+      "position": "Goalkeeper",
+      "number": 1,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/284382.png"
+    },
+    {
+      "name": "H. Amass",
+      "position": "Defender",
+      "number": 41,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/403064.png"
+    },
+    {
+      "name": "Daniel Armer",
+      "position": "Defender",
+      "number": 57,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/407026.png"
+    },
+    {
+      "name": "Diogo Dalot",
+      "position": "Defender",
+      "number": 2,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/886.png"
+    },
+    {
+      "name": "P. Dorgu",
+      "position": "Defender",
+      "number": 13,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/382452.png"
+    },
+    {
+      "name": "A. Heaven",
+      "position": "Defender",
+      "number": 26,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/402329.png"
+    },
+    {
+      "name": "J. Kamason",
+      "position": "Defender",
+      "number": 2,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/402330.png"
+    },
+    {
+      "name": "H. Maguire",
+      "position": "Defender",
+      "number": 5,
+      "age": 32,
+      "photo": "https://media.api-sports.io/football/players/2935.png"
+    },
+    {
+      "name": "Lisandro Martínez",
+      "position": "Defender",
+      "number": 6,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/2467.png"
+    },
+    {
+      "name": "N. Mazraoui",
+      "position": "Defender",
+      "number": 3,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/545.png"
+    },
+    {
+      "name": "R. Munro",
+      "position": "Defender",
+      "number": 55,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/402331.png"
+    },
+    {
+      "name": "L. Shaw",
+      "position": "Defender",
+      "number": 23,
+      "age": 30,
+      "photo": "https://media.api-sports.io/football/players/891.png"
+    },
+    {
+      "name": "L. Yoro",
+      "position": "Defender",
+      "number": 15,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/342970.png"
+    },
+    {
+      "name": "M. de Ligt",
+      "position": "Defender",
+      "number": 4,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/532.png"
+    },
+    {
+      "name": "Andrey Santos",
+      "position": "Midfielder",
+      "number": 17,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/305834.png"
+    },
+    {
+      "name": "C. Baleba",
+      "position": "Midfielder",
+      "number": 20,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/356041.png"
+    },
+    {
+      "name": "Bruno Fernandes",
+      "position": "Midfielder",
+      "number": 8,
+      "age": 31,
+      "photo": "https://media.api-sports.io/football/players/1485.png"
+    },
+    {
+      "name": "J. Fletcher",
+      "position": "Midfielder",
+      "number": 38,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/383770.png"
+    },
+    {
+      "name": "T. Fletcher",
+      "position": "Midfielder",
+      "number": 39,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/557460.png"
+    },
+    {
+      "name": "K. Mainoo",
+      "position": "Midfielder",
+      "number": 37,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/284322.png"
+    },
+    {
+      "name": "M. Mount",
+      "position": "Midfielder",
+      "number": 7,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/19220.png"
+    },
+    {
+      "name": "Y. Tielemans",
+      "position": "Midfielder",
+      "number": 18,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/2926.png"
+    },
+    {
+      "name": "Matheus Cunha",
+      "position": "Attacker",
+      "number": 10,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/1165.png"
+    },
+    {
+      "name": "A. Diallo",
+      "position": "Attacker",
+      "number": 16,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/157997.png"
+    },
+    {
+      "name": "J. Gabriel",
+      "position": "Attacker",
+      "number": 77,
+      "age": 15,
+      "photo": "https://media.api-sports.io/football/players/517227.png"
+    },
+    {
+      "name": "S. Lacey",
+      "position": "Attacker",
+      "number": 31,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/557462.png"
+    },
+    {
+      "name": "B. Mbeumo",
+      "position": "Midfielder",
+      "number": 19,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/20589.png"
+    },
+    {
+      "name": "M. Rashford",
+      "position": "Attacker",
+      "number": 9,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/909.png"
+    },
+    {
+      "name": "B. Šeško",
+      "position": "Attacker",
+      "number": 30,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/115589.png"
+    },
+    {
+      "name": "T. Thompson",
+      "position": "Attacker",
+      "number": 27,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/465942.png"
+    },
+    {
+      "name": "J. Zirkzee",
+      "position": "Attacker",
+      "number": 11,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/70100.png"
+    }
+  ],
   "borussia-dortmund": [
     {
       "name": "P. Drewes",
@@ -2237,6 +2244,13 @@ const teamSquads = {
       "number": 31,
       "age": 22,
       "photo": "https://media.api-sports.io/football/players/280463.png"
+    },
+    {
+      "name": "M. Adje",
+      "position": "Defender",
+      "number": 47,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/567736.png"
     },
     {
       "name": "W. Anton",
@@ -2303,7 +2317,7 @@ const teamSquads = {
     },
     {
       "name": "D. Svensson",
-      "position": "Midfielder",
+      "position": "Defender",
       "number": 24,
       "age": 23,
       "photo": "https://media.api-sports.io/football/players/198654.png"
@@ -2502,7 +2516,7 @@ const teamSquads = {
     {
       "name": "L. Stergiou",
       "position": "Defender",
-      "number": 45,
+      "number": 20,
       "age": 23,
       "photo": "https://media.api-sports.io/football/players/48481.png"
     },
@@ -2536,7 +2550,7 @@ const teamSquads = {
     },
     {
       "name": "N. Nartey",
-      "position": "Midfielder",
+      "position": "Defender",
       "number": 28,
       "age": 25,
       "photo": "https://media.api-sports.io/football/players/24806.png"
@@ -2565,13 +2579,13 @@ const teamSquads = {
     {
       "name": "E. Yigit",
       "position": "Midfielder",
-      "number": 19,
+      "number": 10,
       "age": 17,
       "photo": "https://media.api-sports.io/football/players/570641.png"
     },
     {
       "name": "E. Demirović",
-      "position": "Midfielder",
+      "position": "Attacker",
       "number": 9,
       "age": 27,
       "photo": "https://media.api-sports.io/football/players/46930.png"
@@ -2613,14 +2627,14 @@ const teamSquads = {
     },
     {
       "name": "Tiago Tomás",
-      "position": "Attacker",
+      "position": "Midfielder",
       "number": 8,
       "age": 24,
       "photo": "https://media.api-sports.io/football/players/265363.png"
     },
     {
       "name": "D. Undav",
-      "position": "Midfielder",
+      "position": "Attacker",
       "number": 26,
       "age": 29,
       "photo": "https://media.api-sports.io/football/players/26475.png"
@@ -2742,13 +2756,13 @@ const teamSquads = {
     {
       "name": "V. Gebel",
       "position": "Midfielder",
-      "number": 24,
+      "number": 21,
       "age": 18,
       "photo": "https://media.api-sports.io/football/players/469695.png"
     },
     {
       "name": "B. Gruda",
-      "position": "Midfielder",
+      "position": "Attacker",
       "number": 10,
       "age": 21,
       "photo": "https://media.api-sports.io/football/players/328225.png"
@@ -2763,7 +2777,7 @@ const teamSquads = {
     {
       "name": "T. Langsteiner",
       "position": "Midfielder",
-      "number": 31,
+      "number": 8,
       "age": 17,
       "photo": "https://media.api-sports.io/football/players/606731.png"
     },
@@ -2832,7 +2846,7 @@ const teamSquads = {
     },
     {
       "name": "A. Nusa",
-      "position": "Midfielder",
+      "position": "Attacker",
       "number": 7,
       "age": 20,
       "photo": "https://media.api-sports.io/football/players/314511.png"
@@ -2856,7 +2870,7 @@ const teamSquads = {
     {
       "name": "Khadim Ngom",
       "position": "Goalkeeper",
-      "number": 1,
+      "number": 16,
       "age": 20,
       "photo": "https://media.api-sports.io/football/players/480858.png"
     },
@@ -2912,7 +2926,7 @@ const teamSquads = {
     {
       "name": "F. Merién",
       "position": "Defender",
-      "number": 4,
+      "number": 38,
       "age": 17,
       "photo": "https://media.api-sports.io/football/players/474551.png"
     },
@@ -2933,7 +2947,7 @@ const teamSquads = {
     {
       "name": "S. Cornecion",
       "position": "Midfielder",
-      "number": 10,
+      "number": 42,
       "age": 17,
       "photo": "https://media.api-sports.io/football/players/567746.png"
     },
@@ -2953,14 +2967,14 @@ const teamSquads = {
     },
     {
       "name": "F. Kostić",
-      "position": "Midfielder",
+      "position": "Defender",
       "number": 18,
       "age": 33,
       "photo": "https://media.api-sports.io/football/players/1821.png"
     },
     {
       "name": "S. Mijnans",
-      "position": "Attacker",
+      "position": "Midfielder",
       "number": 21,
       "age": 25,
       "photo": "https://media.api-sports.io/football/players/37438.png"
@@ -2974,7 +2988,7 @@ const teamSquads = {
     },
     {
       "name": "A. Santos",
-      "position": "Midfielder",
+      "position": "Attacker",
       "number": 35,
       "age": 20,
       "photo": "https://media.api-sports.io/football/players/435739.png"
@@ -3010,7 +3024,7 @@ const teamSquads = {
     {
       "name": "M. Hansen",
       "position": "Attacker",
-      "number": 7,
+      "number": 23,
       "age": 16,
       "photo": "https://media.api-sports.io/football/players/508061.png"
     },
@@ -3023,7 +3037,7 @@ const teamSquads = {
     },
     {
       "name": "S. Lammers",
-      "position": "Attacker",
+      "position": "Midfielder",
       "number": 29,
       "age": 28,
       "photo": "https://media.api-sports.io/football/players/36987.png"
@@ -3200,7 +3214,7 @@ const teamSquads = {
     },
     {
       "name": "L. Valente",
-      "position": "Midfielder",
+      "position": "Attacker",
       "number": 10,
       "age": 22,
       "photo": "https://media.api-sports.io/football/players/314266.png"
@@ -3271,7 +3285,7 @@ const teamSquads = {
     {
       "name": "J. Zinhagel",
       "position": "Attacker",
-      "number": 11,
+      "number": 36,
       "age": 17,
       "photo": "https://media.api-sports.io/football/players/584888.png"
     },
@@ -3364,7 +3378,7 @@ const teamSquads = {
     {
       "name": "Y. Pereira",
       "position": "Defender",
-      "number": 55,
+      "number": 6,
       "age": 17,
       "photo": "https://media.api-sports.io/football/players/586006.png"
     },
@@ -3441,7 +3455,7 @@ const teamSquads = {
     {
       "name": "T. Silva",
       "position": "Midfielder",
-      "number": 58,
+      "number": 2,
       "age": 19,
       "photo": "https://media.api-sports.io/football/players/550966.png"
     },
@@ -3476,7 +3490,7 @@ const teamSquads = {
     {
       "name": "Duarte Cunha",
       "position": "Attacker",
-      "number": 57,
+      "number": 7,
       "age": 18,
       "photo": "https://media.api-sports.io/football/players/586008.png"
     },
@@ -3575,7 +3589,7 @@ const teamSquads = {
     },
     {
       "name": "M. Araújo",
-      "position": "Midfielder",
+      "position": "Defender",
       "number": 20,
       "age": 26,
       "photo": "https://media.api-sports.io/football/players/51776.png"
@@ -3646,7 +3660,7 @@ const teamSquads = {
     {
       "name": "M. Zekri",
       "position": "Defender",
-      "number": 18,
+      "number": 11,
       "age": 17,
       "photo": "https://media.api-sports.io/football/players/515985.png"
     },
@@ -3666,7 +3680,7 @@ const teamSquads = {
     },
     {
       "name": "I. Doumbia",
-      "position": "Attacker",
+      "position": "Midfielder",
       "number": 77,
       "age": 22,
       "photo": "https://media.api-sports.io/football/players/331046.png"
@@ -3722,7 +3736,7 @@ const teamSquads = {
     },
     {
       "name": "Geny Catamo",
-      "position": "Midfielder",
+      "position": "Attacker",
       "number": 10,
       "age": 25,
       "photo": "https://media.api-sports.io/football/players/154839.png"
@@ -3744,7 +3758,7 @@ const teamSquads = {
     {
       "name": "C. Grombahi",
       "position": "Attacker",
-      "number": 57,
+      "number": 7,
       "age": 17,
       "photo": "https://media.api-sports.io/football/players/567965.png"
     },
@@ -3779,7 +3793,7 @@ const teamSquads = {
     {
       "name": "Gabriel Silva",
       "position": "Attacker",
-      "number": 82,
+      "number": 9,
       "age": 19,
       "photo": "https://media.api-sports.io/football/players/449624.png"
     },
@@ -3885,7 +3899,7 @@ const teamSquads = {
     },
     {
       "name": "L. Emenalo",
-      "position": "Defender",
+      "position": "Midfielder",
       "number": 12,
       "age": 17,
       "photo": "https://media.api-sports.io/football/players/454935.png"
@@ -4111,7 +4125,7 @@ const teamSquads = {
     },
     {
       "name": "A. Benjaminsen",
-      "position": "Attacker",
+      "position": "Midfielder",
       "number": 27,
       "age": 18,
       "photo": "https://media.api-sports.io/football/players/400499.png"
@@ -4182,7 +4196,7 @@ const teamSquads = {
     {
       "name": "G. Stevenson",
       "position": "Midfielder",
-      "number": 20,
+      "number": 38,
       "age": 18,
       "photo": "https://media.api-sports.io/football/players/553692.png"
     },
@@ -4585,7 +4599,7 @@ const teamSquads = {
     {
       "name": "J. Rabben Nygard",
       "position": "Midfielder",
-      "number": 14,
+      "number": 29,
       "age": 16,
       "photo": "https://media.api-sports.io/football/players/610675.png"
     },
@@ -4606,7 +4620,7 @@ const teamSquads = {
     {
       "name": "Assan Sanyang",
       "position": "Midfielder",
-      "number": 8,
+      "number": 26,
       "age": 18,
       "photo": "https://media.api-sports.io/football/players/681371.png"
     },
@@ -4620,7 +4634,7 @@ const teamSquads = {
     {
       "name": "K. Solhaug",
       "position": "Midfielder",
-      "number": 6,
+      "number": 9,
       "age": 18,
       "photo": "https://media.api-sports.io/football/players/568260.png"
     },
@@ -4655,7 +4669,7 @@ const teamSquads = {
     {
       "name": "A. Helmersen",
       "position": "Attacker",
-      "number": 9,
+      "number": 21,
       "age": 27,
       "photo": "https://media.api-sports.io/football/players/39099.png"
     }
@@ -4838,7 +4852,7 @@ const teamSquads = {
     },
     {
       "name": "M. Khlan",
-      "position": "Attacker",
+      "position": "Midfielder",
       "number": 33,
       "age": 22,
       "photo": "https://media.api-sports.io/football/players/264699.png"
@@ -5355,7 +5369,7 @@ const teamSquads = {
     },
     {
       "name": "J. Andersen",
-      "position": "Defender",
+      "position": "Midfielder",
       "number": 26,
       "age": 21,
       "photo": "https://media.api-sports.io/football/players/315567.png"
@@ -5397,14 +5411,14 @@ const teamSquads = {
     },
     {
       "name": "G. Links",
-      "position": "Defender",
+      "position": "Midfielder",
       "number": 11,
       "age": 27,
       "photo": "https://media.api-sports.io/football/players/46283.png"
     },
     {
       "name": "C. McCowatt",
-      "position": "Midfielder",
+      "position": "Attacker",
       "number": 18,
       "age": 26,
       "photo": "https://media.api-sports.io/football/players/94322.png"
@@ -5453,7 +5467,7 @@ const teamSquads = {
     },
     {
       "name": "Frederik Emmery",
-      "position": "Attacker",
+      "position": "Midfielder",
       "number": 39,
       "age": 19,
       "photo": "https://media.api-sports.io/football/players/470281.png"
@@ -5623,7 +5637,7 @@ const teamSquads = {
     },
     {
       "name": "N. Lebreton",
-      "position": "Attacker",
+      "position": "Midfielder",
       "number": 20,
       "age": 21,
       "photo": "https://media.api-sports.io/football/players/330315.png"
@@ -5637,7 +5651,7 @@ const teamSquads = {
     },
     {
       "name": "D. Nejašmić",
-      "position": "Midfielder",
+      "position": "Defender",
       "number": 6,
       "age": 26,
       "photo": "https://media.api-sports.io/football/players/14343.png"
@@ -5658,7 +5672,7 @@ const teamSquads = {
     },
     {
       "name": "W. Willumsson",
-      "position": "Midfielder",
+      "position": "Attacker",
       "number": 11,
       "age": 27,
       "photo": "https://media.api-sports.io/football/players/2320.png"
@@ -5697,232 +5711,6 @@ const teamSquads = {
       "number": 77,
       "age": 18,
       "photo": "https://media.api-sports.io/football/players/453722.png"
-    }
-  ],
-  "napoli": [
-    {
-      "name": "N. Contini",
-      "position": "Goalkeeper",
-      "number": 14,
-      "age": 29,
-      "photo": "https://media.api-sports.io/football/players/32172.png"
-    },
-    {
-      "name": "A. Meret",
-      "position": "Goalkeeper",
-      "number": 1,
-      "age": 28,
-      "photo": "https://media.api-sports.io/football/players/312.png"
-    },
-    {
-      "name": "V. Milinković-Savić",
-      "position": "Goalkeeper",
-      "number": 32,
-      "age": 28,
-      "photo": "https://media.api-sports.io/football/players/31156.png"
-    },
-    {
-      "name": "C. Pugliese",
-      "position": "Goalkeeper",
-      "number": 12,
-      "age": 17,
-      "photo": "https://media.api-sports.io/football/players/568114.png"
-    },
-    {
-      "name": "D. Spinelli",
-      "position": "Goalkeeper",
-      "number": 41,
-      "age": 17,
-      "photo": "https://media.api-sports.io/football/players/568115.png"
-    },
-    {
-      "name": "B. Badiashile",
-      "position": "Defender",
-      "number": 5,
-      "age": 24,
-      "photo": "https://media.api-sports.io/football/players/95.png"
-    },
-    {
-      "name": "S. Beukema",
-      "position": "Defender",
-      "number": 31,
-      "age": 27,
-      "photo": "https://media.api-sports.io/football/players/37604.png"
-    },
-    {
-      "name": "G. Di Lorenzo",
-      "position": "Defender",
-      "number": 22,
-      "age": 32,
-      "photo": "https://media.api-sports.io/football/players/31042.png"
-    },
-    {
-      "name": "C. Favasuli",
-      "position": "Attacker",
-      "number": 2,
-      "age": 21,
-      "photo": "https://media.api-sports.io/football/players/348532.png"
-    },
-    {
-      "name": "C. Lieto",
-      "position": "Defender",
-      "number": 40,
-      "age": 18,
-      "photo": "https://media.api-sports.io/football/players/680579.png"
-    },
-    {
-      "name": "Luca Marianucci",
-      "position": "Defender",
-      "number": 35,
-      "age": 21,
-      "photo": "https://media.api-sports.io/football/players/388547.png"
-    },
-    {
-      "name": "Rafa Marín",
-      "position": "Defender",
-      "number": 16,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/237066.png"
-    },
-    {
-      "name": "Nikita Melnyk",
-      "position": "Defender",
-      "number": 39,
-      "age": 17,
-      "photo": "https://media.api-sports.io/football/players/595794.png"
-    },
-    {
-      "name": "M. Olivera",
-      "position": "Defender",
-      "number": 17,
-      "age": 28,
-      "photo": "https://media.api-sports.io/football/players/47254.png"
-    },
-    {
-      "name": "Amir Rrahmani",
-      "position": "Defender",
-      "number": 13,
-      "age": 31,
-      "photo": "https://media.api-sports.io/football/players/1314.png"
-    },
-    {
-      "name": "L. Spinazzola",
-      "position": "Defender",
-      "number": 37,
-      "age": 32,
-      "photo": "https://media.api-sports.io/football/players/862.png"
-    },
-    {
-      "name": "A. Zambo Anguissa",
-      "position": "Midfielder",
-      "number": 99,
-      "age": 30,
-      "photo": "https://media.api-sports.io/football/players/3406.png"
-    },
-    {
-      "name": "A. Chiummariello",
-      "position": "Midfielder",
-      "number": 38,
-      "age": 17,
-      "photo": "https://media.api-sports.io/football/players/610910.png"
-    },
-    {
-      "name": "K. De Bruyne",
-      "position": "Midfielder",
-      "number": 11,
-      "age": 34,
-      "photo": "https://media.api-sports.io/football/players/629.png"
-    },
-    {
-      "name": "B. Gilmour",
-      "position": "Midfielder",
-      "number": 6,
-      "age": 24,
-      "photo": "https://media.api-sports.io/football/players/130423.png"
-    },
-    {
-      "name": "S. Lobotka",
-      "position": "Midfielder",
-      "number": 68,
-      "age": 31,
-      "photo": "https://media.api-sports.io/football/players/47439.png"
-    },
-    {
-      "name": "S. McTominay",
-      "position": "Midfielder",
-      "number": 8,
-      "age": 29,
-      "photo": "https://media.api-sports.io/football/players/903.png"
-    },
-    {
-      "name": "A. Vergara",
-      "position": "Midfielder",
-      "number": 26,
-      "age": 22,
-      "photo": "https://media.api-sports.io/football/players/347395.png"
-    },
-    {
-      "name": "Alisson Santos",
-      "position": "Attacker",
-      "number": 27,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/310943.png"
-    },
-    {
-      "name": "F. Barido",
-      "position": "Attacker",
-      "number": 18,
-      "age": 17,
-      "photo": "https://media.api-sports.io/football/players/579077.png"
-    },
-    {
-      "name": "David Neres",
-      "position": "Attacker",
-      "number": 7,
-      "age": 29,
-      "photo": "https://media.api-sports.io/football/players/552.png"
-    },
-    {
-      "name": "Giovane",
-      "position": "Attacker",
-      "number": 23,
-      "age": 22,
-      "photo": "https://media.api-sports.io/football/players/312615.png"
-    },
-    {
-      "name": "R. Højlund",
-      "position": "Attacker",
-      "number": 19,
-      "age": 22,
-      "photo": "https://media.api-sports.io/football/players/288006.png"
-    },
-    {
-      "name": "N. Lang",
-      "position": "Attacker",
-      "number": 70,
-      "age": 26,
-      "photo": "https://media.api-sports.io/football/players/544.png"
-    },
-    {
-      "name": "L. Lucca",
-      "position": "Attacker",
-      "number": 20,
-      "age": 25,
-      "photo": "https://media.api-sports.io/football/players/199089.png"
-    },
-    {
-      "name": "M. Pereyra",
-      "position": "Attacker",
-      "number": 9,
-      "age": 17,
-      "photo": "https://media.api-sports.io/football/players/643876.png"
-    },
-    {
-      "name": "M. Politano",
-      "position": "Attacker",
-      "number": 21,
-      "age": 32,
-      "photo": "https://media.api-sports.io/football/players/219.png"
     }
   ],
   "as-roma": [
@@ -6130,6 +5918,232 @@ const teamSquads = {
       "photo": "https://media.api-sports.io/football/players/81012.png"
     }
   ],
+  "napoli": [
+    {
+      "name": "N. Contini",
+      "position": "Goalkeeper",
+      "number": 14,
+      "age": 29,
+      "photo": "https://media.api-sports.io/football/players/32172.png"
+    },
+    {
+      "name": "A. Meret",
+      "position": "Goalkeeper",
+      "number": 1,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/312.png"
+    },
+    {
+      "name": "V. Milinković-Savić",
+      "position": "Goalkeeper",
+      "number": 32,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/31156.png"
+    },
+    {
+      "name": "C. Pugliese",
+      "position": "Goalkeeper",
+      "number": 12,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/568114.png"
+    },
+    {
+      "name": "D. Spinelli",
+      "position": "Goalkeeper",
+      "number": 12,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/568115.png"
+    },
+    {
+      "name": "B. Badiashile",
+      "position": "Defender",
+      "number": 5,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/95.png"
+    },
+    {
+      "name": "S. Beukema",
+      "position": "Defender",
+      "number": 31,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/37604.png"
+    },
+    {
+      "name": "G. Di Lorenzo",
+      "position": "Midfielder",
+      "number": 22,
+      "age": 32,
+      "photo": "https://media.api-sports.io/football/players/31042.png"
+    },
+    {
+      "name": "C. Favasuli",
+      "position": "Defender",
+      "number": 2,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/348532.png"
+    },
+    {
+      "name": "C. Lieto",
+      "position": "Defender",
+      "number": 13,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/680579.png"
+    },
+    {
+      "name": "Luca Marianucci",
+      "position": "Defender",
+      "number": 35,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/388547.png"
+    },
+    {
+      "name": "Rafa Marín",
+      "position": "Defender",
+      "number": 16,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/237066.png"
+    },
+    {
+      "name": "Nikita Melnyk",
+      "position": "Defender",
+      "number": 39,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/595794.png"
+    },
+    {
+      "name": "M. Olivera",
+      "position": "Defender",
+      "number": 17,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/47254.png"
+    },
+    {
+      "name": "Amir Rrahmani",
+      "position": "Defender",
+      "number": 13,
+      "age": 31,
+      "photo": "https://media.api-sports.io/football/players/1314.png"
+    },
+    {
+      "name": "L. Spinazzola",
+      "position": "Midfielder",
+      "number": 37,
+      "age": 32,
+      "photo": "https://media.api-sports.io/football/players/862.png"
+    },
+    {
+      "name": "A. Zambo Anguissa",
+      "position": "Midfielder",
+      "number": 99,
+      "age": 30,
+      "photo": "https://media.api-sports.io/football/players/3406.png"
+    },
+    {
+      "name": "A. Chiummariello",
+      "position": "Midfielder",
+      "number": 20,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/610910.png"
+    },
+    {
+      "name": "K. De Bruyne",
+      "position": "Attacker",
+      "number": 11,
+      "age": 34,
+      "photo": "https://media.api-sports.io/football/players/629.png"
+    },
+    {
+      "name": "B. Gilmour",
+      "position": "Midfielder",
+      "number": 6,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/130423.png"
+    },
+    {
+      "name": "S. Lobotka",
+      "position": "Midfielder",
+      "number": 68,
+      "age": 31,
+      "photo": "https://media.api-sports.io/football/players/47439.png"
+    },
+    {
+      "name": "S. McTominay",
+      "position": "Midfielder",
+      "number": 8,
+      "age": 29,
+      "photo": "https://media.api-sports.io/football/players/903.png"
+    },
+    {
+      "name": "A. Vergara",
+      "position": "Midfielder",
+      "number": 26,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/347395.png"
+    },
+    {
+      "name": "Alisson Santos",
+      "position": "Attacker",
+      "number": 27,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/310943.png"
+    },
+    {
+      "name": "F. Barido",
+      "position": "Attacker",
+      "number": 10,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/579077.png"
+    },
+    {
+      "name": "David Neres",
+      "position": "Attacker",
+      "number": 7,
+      "age": 29,
+      "photo": "https://media.api-sports.io/football/players/552.png"
+    },
+    {
+      "name": "Giovane",
+      "position": "Attacker",
+      "number": 23,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/312615.png"
+    },
+    {
+      "name": "R. Højlund",
+      "position": "Attacker",
+      "number": 19,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/288006.png"
+    },
+    {
+      "name": "N. Lang",
+      "position": "Attacker",
+      "number": 70,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/544.png"
+    },
+    {
+      "name": "L. Lucca",
+      "position": "Attacker",
+      "number": 20,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/199089.png"
+    },
+    {
+      "name": "M. Pereyra",
+      "position": "Attacker",
+      "number": 36,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/643876.png"
+    },
+    {
+      "name": "M. Politano",
+      "position": "Attacker",
+      "number": 21,
+      "age": 32,
+      "photo": "https://media.api-sports.io/football/players/219.png"
+    }
+  ],
   "inter": [
     {
       "name": "R. Di Gennaro",
@@ -6217,10 +6231,17 @@ const teamSquads = {
     },
     {
       "name": "D. Spence",
-      "position": "Defender",
+      "position": "Midfielder",
       "number": 99,
       "age": 25,
       "photo": "https://media.api-sports.io/football/players/19235.png"
+    },
+    {
+      "name": "F. Stante",
+      "position": "Defender",
+      "number": 45,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/386867.png"
     },
     {
       "name": "J. Stones",
@@ -6239,7 +6260,7 @@ const teamSquads = {
     {
       "name": "Leonardo Bovo",
       "position": "Midfielder",
-      "number": 14,
+      "number": 44,
       "age": 20,
       "photo": "https://media.api-sports.io/football/players/420715.png"
     },
@@ -6316,7 +6337,7 @@ const teamSquads = {
     {
       "name": "M. Lavelli",
       "position": "Attacker",
-      "number": 53,
+      "number": 45,
       "age": 19,
       "photo": "https://media.api-sports.io/football/players/461830.png"
     },
@@ -6330,7 +6351,7 @@ const teamSquads = {
     {
       "name": "M. Mosconi",
       "position": "Attacker",
-      "number": 30,
+      "number": 48,
       "age": 18,
       "photo": "https://media.api-sports.io/football/players/437678.png"
     },
@@ -6340,204 +6361,6 @@ const teamSquads = {
       "number": 9,
       "age": 28,
       "photo": "https://media.api-sports.io/football/players/21509.png"
-    }
-  ],
-  "atletico-madrid": [
-    {
-      "name": "Salvador Esquivel",
-      "position": "Goalkeeper",
-      "number": 25,
-      "age": 20,
-      "photo": "https://media.api-sports.io/football/players/393198.png"
-    },
-    {
-      "name": "J. Musso",
-      "position": "Goalkeeper",
-      "number": 1,
-      "age": 31,
-      "photo": "https://media.api-sports.io/football/players/2465.png"
-    },
-    {
-      "name": "A. Yaakobishvili",
-      "position": "Defender",
-      "number": 4,
-      "age": 21,
-      "photo": "https://media.api-sports.io/football/players/402280.png"
-    },
-    {
-      "name": "J. Castillo",
-      "position": "Midfielder",
-      "number": 46,
-      "age": 19,
-      "photo": "https://media.api-sports.io/football/players/548790.png"
-    },
-    {
-      "name": "O. Vargas",
-      "position": "Midfielder",
-      "number": 3,
-      "age": 20,
-      "photo": "https://media.api-sports.io/football/players/313383.png"
-    },
-    {
-      "name": "M. Llorente",
-      "position": "Defender",
-      "number": 14,
-      "age": 17,
-      "photo": "https://media.api-sports.io/football/players/548707.png"
-    },
-    {
-      "name": "Sergio Esteban",
-      "position": "Attacker",
-      "number": 9,
-      "age": 17,
-      "photo": "https://media.api-sports.io/football/players/491091.png"
-    },
-    {
-      "name": "Jan Oblak",
-      "position": "Goalkeeper",
-      "number": 13,
-      "age": 33,
-      "photo": "https://media.api-sports.io/football/players/29.png"
-    },
-    {
-      "name": "Alejandro Grimaldo",
-      "position": "Defender",
-      "number": 22,
-      "age": 31,
-      "photo": "https://media.api-sports.io/football/players/563.png"
-    },
-    {
-      "name": "Cristian Romero",
-      "position": "Defender",
-      "number": 21,
-      "age": 28,
-      "photo": "https://media.api-sports.io/football/players/30776.png"
-    },
-    {
-      "name": "Daniel Martinez Moreno",
-      "position": "Defender",
-      "number": 30,
-      "age": 22,
-      "photo": "https://media.api-sports.io/football/players/386869.png"
-    },
-    {
-      "name": "Dávid Hancko",
-      "position": "Defender",
-      "number": 17,
-      "age": 28,
-      "photo": "https://media.api-sports.io/football/players/30399.png"
-    },
-    {
-      "name": "Marcos Llorente",
-      "position": "Defender",
-      "number": 14,
-      "age": 31,
-      "photo": "https://media.api-sports.io/football/players/753.png"
-    },
-    {
-      "name": "Marc Pubill",
-      "position": "Defender",
-      "number": 18,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/295793.png"
-    },
-    {
-      "name": "Robin Le Normand",
-      "position": "Defender",
-      "number": 24,
-      "age": 29,
-      "photo": "https://media.api-sports.io/football/players/47301.png"
-    },
-    {
-      "name": "Johnny Cardoso",
-      "position": "Attacker",
-      "number": 5,
-      "age": 25,
-      "photo": "https://media.api-sports.io/football/players/133185.png"
-    },
-    {
-      "name": "Lee Kang-In",
-      "position": "Midfielder",
-      "number": 7,
-      "age": 25,
-      "photo": "https://media.api-sports.io/football/players/927.png"
-    },
-    {
-      "name": "Julián Álvarez",
-      "position": "Attacker",
-      "number": 19,
-      "age": 26,
-      "photo": "https://media.api-sports.io/football/players/6009.png"
-    },
-    {
-      "name": "Jonathan David",
-      "position": "Attacker",
-      "number": 15,
-      "age": 26,
-      "photo": "https://media.api-sports.io/football/players/8489.png"
-    },
-    {
-      "name": "Koke",
-      "position": "Midfielder",
-      "number": 6,
-      "age": 34,
-      "photo": "https://media.api-sports.io/football/players/50.png"
-    },
-    {
-      "name": "Morten Hjulmand",
-      "position": "Midfielder",
-      "number": 23,
-      "age": 27,
-      "photo": "https://media.api-sports.io/football/players/7712.png"
-    },
-    {
-      "name": "Pablo Barrios Rivas",
-      "position": "Midfielder",
-      "number": 8,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/336594.png"
-    },
-    {
-      "name": "Rodrigo Mendoza",
-      "position": "Midfielder",
-      "number": 4,
-      "age": 21,
-      "photo": "https://media.api-sports.io/football/players/341371.png"
-    },
-    {
-      "name": "Ademola Lookman",
-      "position": "Attacker",
-      "number": 11,
-      "age": 28,
-      "photo": "https://media.api-sports.io/football/players/18767.png"
-    },
-    {
-      "name": "Alejandro Baena Rodríguez",
-      "position": "Attacker",
-      "number": 10,
-      "age": 25,
-      "photo": "https://media.api-sports.io/football/players/182219.png"
-    },
-    {
-      "name": "Alexander Sørloth",
-      "position": "Attacker",
-      "number": 9,
-      "age": 30,
-      "photo": "https://media.api-sports.io/football/players/8492.png"
-    },
-    {
-      "name": "Arnau Ortiz",
-      "position": "Attacker",
-      "number": 16,
-      "age": 24,
-      "photo": "https://media.api-sports.io/football/players/183948.png"
-    },
-    {
-      "name": "Giuliano Simeone Baldini",
-      "position": "Midfielder",
-      "number": 20,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/323935.png"
     }
   ],
   "barcelona": [
@@ -6592,7 +6415,7 @@ const teamSquads = {
     },
     {
       "name": "João Cancelo",
-      "position": "Defender",
+      "position": "Attacker",
       "number": 2,
       "age": 32,
       "photo": "https://media.api-sports.io/football/players/855.png"
@@ -6662,7 +6485,7 @@ const teamSquads = {
     },
     {
       "name": "B. Farinas",
-      "position": "Midfielder",
+      "position": "Defender",
       "number": 4,
       "age": 19,
       "photo": "https://media.api-sports.io/football/players/574799.png"
@@ -6761,7 +6584,7 @@ const teamSquads = {
     {
       "name": "Òscar Gistau",
       "position": "Attacker",
-      "number": 42,
+      "number": 9,
       "age": 19,
       "photo": "https://media.api-sports.io/football/players/448967.png"
     },
@@ -6774,7 +6597,7 @@ const teamSquads = {
     },
     {
       "name": "Lamine Yamal",
-      "position": "Midfielder",
+      "position": "Attacker",
       "number": 10,
       "age": 18,
       "photo": "https://media.api-sports.io/football/players/386828.png"
@@ -6785,6 +6608,204 @@ const teamSquads = {
       "number": 11,
       "age": 29,
       "photo": "https://media.api-sports.io/football/players/1496.png"
+    }
+  ],
+  "atletico-madrid": [
+    {
+      "name": "Salvador Esquivel",
+      "position": "Goalkeeper",
+      "number": 25,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/393198.png"
+    },
+    {
+      "name": "J. Musso",
+      "position": "Goalkeeper",
+      "number": 1,
+      "age": 31,
+      "photo": "https://media.api-sports.io/football/players/2465.png"
+    },
+    {
+      "name": "A. Yaakobishvili",
+      "position": "Defender",
+      "number": 4,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/402280.png"
+    },
+    {
+      "name": "J. Castillo",
+      "position": "Midfielder",
+      "number": 46,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/548790.png"
+    },
+    {
+      "name": "O. Vargas",
+      "position": "Midfielder",
+      "number": 3,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/313383.png"
+    },
+    {
+      "name": "M. Llorente",
+      "position": "Defender",
+      "number": 29,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/548707.png"
+    },
+    {
+      "name": "Sergio Esteban",
+      "position": "Attacker",
+      "number": 9,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/491091.png"
+    },
+    {
+      "name": "Jan Oblak",
+      "position": "Goalkeeper",
+      "number": 13,
+      "age": 33,
+      "photo": "https://media.api-sports.io/football/players/29.png"
+    },
+    {
+      "name": "Alejandro Grimaldo",
+      "position": "Defender",
+      "number": 22,
+      "age": 31,
+      "photo": "https://media.api-sports.io/football/players/563.png"
+    },
+    {
+      "name": "Cristian Romero",
+      "position": "Defender",
+      "number": 21,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/30776.png"
+    },
+    {
+      "name": "Daniel Martinez Moreno",
+      "position": "Defender",
+      "number": 30,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/386869.png"
+    },
+    {
+      "name": "Dávid Hancko",
+      "position": "Defender",
+      "number": 17,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/30399.png"
+    },
+    {
+      "name": "Marcos Llorente",
+      "position": "Midfielder",
+      "number": 14,
+      "age": 31,
+      "photo": "https://media.api-sports.io/football/players/753.png"
+    },
+    {
+      "name": "Marc Pubill",
+      "position": "Defender",
+      "number": 18,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/295793.png"
+    },
+    {
+      "name": "Robin Le Normand",
+      "position": "Defender",
+      "number": 24,
+      "age": 29,
+      "photo": "https://media.api-sports.io/football/players/47301.png"
+    },
+    {
+      "name": "Johnny Cardoso",
+      "position": "Midfielder",
+      "number": 5,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/133185.png"
+    },
+    {
+      "name": "Lee Kang-In",
+      "position": "Midfielder",
+      "number": 7,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/927.png"
+    },
+    {
+      "name": "Julián Álvarez",
+      "position": "Attacker",
+      "number": 19,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/6009.png"
+    },
+    {
+      "name": "Jonathan David",
+      "position": "Attacker",
+      "number": 15,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/8489.png"
+    },
+    {
+      "name": "Koke",
+      "position": "Midfielder",
+      "number": 6,
+      "age": 34,
+      "photo": "https://media.api-sports.io/football/players/50.png"
+    },
+    {
+      "name": "Morten Hjulmand",
+      "position": "Midfielder",
+      "number": 23,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/7712.png"
+    },
+    {
+      "name": "Pablo Barrios Rivas",
+      "position": "Midfielder",
+      "number": 8,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/336594.png"
+    },
+    {
+      "name": "Rodrigo Mendoza",
+      "position": "Midfielder",
+      "number": 4,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/341371.png"
+    },
+    {
+      "name": "Ademola Lookman",
+      "position": "Attacker",
+      "number": 11,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/18767.png"
+    },
+    {
+      "name": "Alejandro Baena Rodríguez",
+      "position": "Attacker",
+      "number": 10,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/182219.png"
+    },
+    {
+      "name": "Alexander Sørloth",
+      "position": "Attacker",
+      "number": 9,
+      "age": 30,
+      "photo": "https://media.api-sports.io/football/players/8492.png"
+    },
+    {
+      "name": "Arnau Ortiz",
+      "position": "Midfielder",
+      "number": 16,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/183948.png"
+    },
+    {
+      "name": "Giuliano Simeone Baldini",
+      "position": "Midfielder",
+      "number": 20,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/323935.png"
     }
   ],
   "villarreal": [
@@ -6801,13 +6822,6 @@ const teamSquads = {
       "number": 25,
       "age": 35,
       "photo": "https://media.api-sports.io/football/players/1139.png"
-    },
-    {
-      "name": "Y. Kinareykin",
-      "position": "Goalkeeper",
-      "number": 1,
-      "age": 21,
-      "photo": "https://media.api-sports.io/football/players/548871.png"
     },
     {
       "name": "Luíz Júnior",
@@ -6867,7 +6881,7 @@ const teamSquads = {
     },
     {
       "name": "Carlos Romero",
-      "position": "Midfielder",
+      "position": "Defender",
       "number": 20,
       "age": 24,
       "photo": "https://media.api-sports.io/football/players/184420.png"
@@ -6878,20 +6892,6 @@ const teamSquads = {
       "number": 12,
       "age": 23,
       "photo": "https://media.api-sports.io/football/players/336671.png"
-    },
-    {
-      "name": "S. Barrera",
-      "position": "Midfielder",
-      "number": 38,
-      "age": 19,
-      "photo": "https://media.api-sports.io/football/players/567723.png"
-    },
-    {
-      "name": "T. Buchanan",
-      "position": "Midfielder",
-      "number": 17,
-      "age": 26,
-      "photo": "https://media.api-sports.io/football/players/51016.png"
     },
     {
       "name": "Santi Comesaña",
@@ -6922,20 +6922,6 @@ const teamSquads = {
       "photo": "https://media.api-sports.io/football/players/548734.png"
     },
     {
-      "name": "Alberto Moleiro",
-      "position": "Attacker",
-      "number": 10,
-      "age": 22,
-      "photo": "https://media.api-sports.io/football/players/182519.png"
-    },
-    {
-      "name": "M. Martinez",
-      "position": "Midfielder",
-      "number": 10,
-      "age": 18,
-      "photo": "https://media.api-sports.io/football/players/567724.png"
-    },
-    {
       "name": "N. Saliba",
       "position": "Midfielder",
       "number": 24,
@@ -6951,14 +6937,28 @@ const teamSquads = {
     },
     {
       "name": "Ilias Akhomach",
-      "position": "Attacker",
+      "position": "Midfielder",
       "number": 11,
       "age": 21,
       "photo": "https://media.api-sports.io/football/players/290740.png"
     },
     {
+      "name": "S. Barrera",
+      "position": "Midfielder",
+      "number": 38,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/567723.png"
+    },
+    {
+      "name": "T. Buchanan",
+      "position": "Midfielder",
+      "number": 17,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/51016.png"
+    },
+    {
       "name": "N. El Jmili",
-      "position": "Attacker",
+      "position": "Midfielder",
       "number": 27,
       "age": 21,
       "photo": "https://media.api-sports.io/football/players/616886.png"
@@ -6973,7 +6973,7 @@ const teamSquads = {
     {
       "name": "A. Garcia",
       "position": "Attacker",
-      "number": 29,
+      "number": 9,
       "age": 20,
       "photo": "https://media.api-sports.io/football/players/548713.png"
     },
@@ -6983,6 +6983,13 @@ const teamSquads = {
       "number": 9,
       "age": 25,
       "photo": "https://media.api-sports.io/football/players/180496.png"
+    },
+    {
+      "name": "Alberto Moleiro",
+      "position": "Midfielder",
+      "number": 10,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/182519.png"
     },
     {
       "name": "Gerard Moreno",
@@ -7000,7 +7007,7 @@ const teamSquads = {
     },
     {
       "name": "N. Pépé",
-      "position": "Midfielder",
+      "position": "Attacker",
       "number": 19,
       "age": 30,
       "photo": "https://media.api-sports.io/football/players/3246.png"
@@ -7011,6 +7018,13 @@ const teamSquads = {
       "number": 22,
       "age": 32,
       "photo": "https://media.api-sports.io/football/players/18906.png"
+    },
+    {
+      "name": "M. Martinez",
+      "position": "Attacker",
+      "number": 10,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/567724.png"
     }
   ],
   "real-madrid": [
@@ -7038,7 +7052,7 @@ const teamSquads = {
     {
       "name": "Javier Navarro",
       "position": "Goalkeeper",
-      "number": 13,
+      "number": 31,
       "age": 18,
       "photo": "https://media.api-sports.io/football/players/494060.png"
     },
@@ -7051,7 +7065,7 @@ const teamSquads = {
     },
     {
       "name": "T. Alexander-Arnold",
-      "position": "Defender",
+      "position": "Midfielder",
       "number": 12,
       "age": 27,
       "photo": "https://media.api-sports.io/football/players/283.png"
@@ -7164,16 +7178,9 @@ const teamSquads = {
     {
       "name": "J. Cestero Sancho",
       "position": "Midfielder",
-      "number": 6,
+      "number": 29,
       "age": 19,
       "photo": "https://media.api-sports.io/football/players/560905.png"
-    },
-    {
-      "name": "Brahim Díaz",
-      "position": "Midfielder",
-      "number": 21,
-      "age": 26,
-      "photo": "https://media.api-sports.io/football/players/744.png"
     },
     {
       "name": "A. Güler",
@@ -7205,7 +7212,7 @@ const teamSquads = {
     },
     {
       "name": "A. Tchouaméni",
-      "position": "Midfielder",
+      "position": "Defender",
       "number": 14,
       "age": 25,
       "photo": "https://media.api-sports.io/football/players/1271.png"
@@ -7220,20 +7227,27 @@ const teamSquads = {
     {
       "name": "A. Ciria",
       "position": "Attacker",
-      "number": 17,
+      "number": 11,
       "age": 17,
       "photo": "https://media.api-sports.io/football/players/548685.png"
     },
     {
-      "name": "Y. Diomande",
+      "name": "Brahim Díaz",
       "position": "Midfielder",
+      "number": 21,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/744.png"
+    },
+    {
+      "name": "Y. Diomande",
+      "position": "Attacker",
       "number": 25,
       "age": 19,
       "photo": "https://media.api-sports.io/football/players/513776.png"
     },
     {
       "name": "Endrick",
-      "position": "Attacker",
+      "position": "Midfielder",
       "number": 9,
       "age": 19,
       "photo": "https://media.api-sports.io/football/players/377122.png"
@@ -7254,7 +7268,7 @@ const teamSquads = {
     },
     {
       "name": "Vinícius Júnior",
-      "position": "Attacker",
+      "position": "Midfielder",
       "number": 7,
       "age": 25,
       "photo": "https://media.api-sports.io/football/players/762.png"
@@ -7286,7 +7300,7 @@ const teamSquads = {
       "name": "Alejandro Postigo",
       "position": "Goalkeeper",
       "number": 51,
-      "age": null,
+      "age": 20,
       "photo": "https://media.api-sports.io/football/players/591886.png"
     },
     {
@@ -7423,6 +7437,13 @@ const teamSquads = {
       "photo": "https://media.api-sports.io/football/players/1578.png"
     },
     {
+      "name": "Iker Losada",
+      "position": "Attacker",
+      "number": 14,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/128985.png"
+    },
+    {
       "name": "Ricardo Fúnez",
       "position": "Midfielder",
       "number": 8,
@@ -7465,13 +7486,6 @@ const teamSquads = {
       "photo": "https://media.api-sports.io/football/players/47582.png"
     },
     {
-      "name": "Iker Losada",
-      "position": "Attacker",
-      "number": 14,
-      "age": 24,
-      "photo": "https://media.api-sports.io/football/players/128985.png"
-    },
-    {
       "name": "Rodrigo Marina",
       "position": "Attacker",
       "number": 29,
@@ -7480,7 +7494,7 @@ const teamSquads = {
     },
     {
       "name": "J. A. Morante",
-      "position": "Attacker",
+      "position": "Midfielder",
       "number": 27,
       "age": 18,
       "photo": "https://media.api-sports.io/football/players/544644.png"
@@ -7501,7 +7515,7 @@ const teamSquads = {
     },
     {
       "name": "Aitor Ruibal",
-      "position": "Attacker",
+      "position": "Midfielder",
       "number": 24,
       "age": 29,
       "photo": "https://media.api-sports.io/football/players/47119.png"
@@ -8067,7 +8081,7 @@ const teamSquads = {
     },
     {
       "name": "M. Konečný",
-      "position": "Midfielder",
+      "position": "Defender",
       "number": 42,
       "age": 19,
       "photo": "https://media.api-sports.io/football/players/388774.png"
@@ -8137,8 +8151,8 @@ const teamSquads = {
     },
     {
       "name": "H. Kante",
-      "position": "Midfielder",
-      "number": 3,
+      "position": "Defender",
+      "number": 24,
       "age": 21,
       "photo": "https://media.api-sports.io/football/players/512717.png"
     },
@@ -8180,7 +8194,7 @@ const teamSquads = {
     {
       "name": "A. Rajnoha",
       "position": "Midfielder",
-      "number": 9,
+      "number": 8,
       "age": 17,
       "photo": "https://media.api-sports.io/football/players/497651.png"
     },
@@ -8398,7 +8412,7 @@ const teamSquads = {
     },
     {
       "name": "Z. Ahmed",
-      "position": "Attacker",
+      "position": "Midfielder",
       "number": 9,
       "age": 24,
       "photo": "https://media.api-sports.io/football/players/137521.png"
@@ -8458,1355 +8472,6 @@ const teamSquads = {
       "number": 66,
       "age": 27,
       "photo": "https://media.api-sports.io/football/players/45983.png"
-    }
-  ],
-  "vardar-skopje": [
-    {
-      "name": "D. Dikovski",
-      "position": "Goalkeeper",
-      "number": 1,
-      "age": 19,
-      "photo": "https://media.api-sports.io/football/players/642455.png"
-    },
-    {
-      "name": "D. Taleski",
-      "position": "Goalkeeper",
-      "number": 95,
-      "age": 30,
-      "photo": "https://media.api-sports.io/football/players/26792.png"
-    },
-    {
-      "name": "M. Velkovski",
-      "position": "Goalkeeper",
-      "number": 12,
-      "age": 25,
-      "photo": "https://media.api-sports.io/football/players/302971.png"
-    },
-    {
-      "name": "F. Cvetkovski",
-      "position": "Defender",
-      "number": 27,
-      "age": 16,
-      "photo": "https://media.api-sports.io/football/players/570693.png"
-    },
-    {
-      "name": "S. Diabaté",
-      "position": "Defender",
-      "number": 14,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/344159.png"
-    },
-    {
-      "name": "G. Jankulov",
-      "position": "Defender",
-      "number": 21,
-      "age": 24,
-      "photo": "https://media.api-sports.io/football/players/215946.png"
-    },
-    {
-      "name": "Hristijan Jevtoski",
-      "position": "Defender",
-      "number": 2,
-      "age": 17,
-      "photo": "https://media.api-sports.io/football/players/669794.png"
-    },
-    {
-      "name": "M. Manevski",
-      "position": "Defender",
-      "number": 3,
-      "age": 26,
-      "photo": "https://media.api-sports.io/football/players/109613.png"
-    },
-    {
-      "name": "M. Matić",
-      "position": "Defender",
-      "number": 4,
-      "age": 25,
-      "photo": "https://media.api-sports.io/football/players/68080.png"
-    },
-    {
-      "name": "N. Mishkovski",
-      "position": "Defender",
-      "number": 18,
-      "age": 39,
-      "photo": "https://media.api-sports.io/football/players/109583.png"
-    },
-    {
-      "name": "F. Najdovski",
-      "position": "Defender",
-      "number": 5,
-      "age": 33,
-      "photo": "https://media.api-sports.io/football/players/109588.png"
-    },
-    {
-      "name": "D. Babunski",
-      "position": "Midfielder",
-      "number": 6,
-      "age": 31,
-      "photo": "https://media.api-sports.io/football/players/33484.png"
-    },
-    {
-      "name": "B. Bajrami",
-      "position": "Midfielder",
-      "number": 77,
-      "age": 15,
-      "photo": "https://media.api-sports.io/football/players/656883.png"
-    },
-    {
-      "name": "N. Bosančić",
-      "position": "Midfielder",
-      "number": 88,
-      "age": 30,
-      "photo": "https://media.api-sports.io/football/players/45391.png"
-    },
-    {
-      "name": "F. Duranski",
-      "position": "Midfielder",
-      "number": 23,
-      "age": 34,
-      "photo": "https://media.api-sports.io/football/players/106907.png"
-    },
-    {
-      "name": "Miguel Ângelo Ferreira Pires",
-      "position": "Midfielder",
-      "number": 71,
-      "age": 26,
-      "photo": "https://media.api-sports.io/football/players/107374.png"
-    },
-    {
-      "name": "B. Nikolov",
-      "position": "Midfielder",
-      "number": 8,
-      "age": 31,
-      "photo": "https://media.api-sports.io/football/players/2346.png"
-    },
-    {
-      "name": "D. Todorovski",
-      "position": "Midfielder",
-      "number": 22,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/147853.png"
-    },
-    {
-      "name": "D. Castañeda",
-      "position": "Attacker",
-      "number": 32,
-      "age": 27,
-      "photo": "https://media.api-sports.io/football/players/295470.png"
-    },
-    {
-      "name": "D. Danev",
-      "position": "Attacker",
-      "number": 49,
-      "age": 19,
-      "photo": "https://media.api-sports.io/football/players/423221.png"
-    },
-    {
-      "name": "I. Hasani",
-      "position": "Attacker",
-      "number": 47,
-      "age": 18,
-      "photo": "https://media.api-sports.io/football/players/567940.png"
-    },
-    {
-      "name": "Ognen Jakov",
-      "position": "Attacker",
-      "number": 30,
-      "age": 16,
-      "photo": "https://media.api-sports.io/football/players/669797.png"
-    },
-    {
-      "name": "I. Markovski",
-      "position": "Attacker",
-      "number": 31,
-      "age": 17,
-      "photo": "https://media.api-sports.io/football/players/550307.png"
-    },
-    {
-      "name": "I. Mitanoski",
-      "position": "Attacker",
-      "number": 24,
-      "age": 17,
-      "photo": "https://media.api-sports.io/football/players/550356.png"
-    },
-    {
-      "name": "Matej Nikolov",
-      "position": "Attacker",
-      "number": 19,
-      "age": 16,
-      "photo": "https://media.api-sports.io/football/players/669795.png"
-    },
-    {
-      "name": "A. Omeragikj",
-      "position": "Attacker",
-      "number": 9,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/304331.png"
-    },
-    {
-      "name": "I. Puleio",
-      "position": "Attacker",
-      "number": 34,
-      "age": 27,
-      "photo": "https://media.api-sports.io/football/players/145946.png"
-    },
-    {
-      "name": "E. Spahiu",
-      "position": "Attacker",
-      "number": 17,
-      "age": 24,
-      "photo": "https://media.api-sports.io/football/players/161680.png"
-    },
-    {
-      "name": "J. Torres",
-      "position": "Attacker",
-      "number": 99,
-      "age": 28,
-      "photo": "https://media.api-sports.io/football/players/6355.png"
-    },
-    {
-      "name": "Goran Zakarić",
-      "position": "Attacker",
-      "number": 10,
-      "age": 33,
-      "photo": "https://media.api-sports.io/football/players/9068.png"
-    }
-  ],
-  "aek-athens-fc": [
-    {
-      "name": "Marios Balamotis",
-      "position": "Goalkeeper",
-      "number": 41,
-      "age": 20,
-      "photo": "https://media.api-sports.io/football/players/592903.png"
-    },
-    {
-      "name": "A. Brignoli",
-      "position": "Goalkeeper",
-      "number": 91,
-      "age": 34,
-      "photo": "https://media.api-sports.io/football/players/31538.png"
-    },
-    {
-      "name": "Georgios Sarakasidis",
-      "position": "Goalkeeper",
-      "number": 31,
-      "age": 15,
-      "photo": "https://media.api-sports.io/football/players/682969.png"
-    },
-    {
-      "name": "T. Strakosha",
-      "position": "Goalkeeper",
-      "number": 1,
-      "age": 30,
-      "photo": "https://media.api-sports.io/football/players/1835.png"
-    },
-    {
-      "name": "C. Alexiou",
-      "position": "Defender",
-      "number": 5,
-      "age": 20,
-      "photo": "https://media.api-sports.io/football/players/343345.png"
-    },
-    {
-      "name": "S. Christakopoulos",
-      "position": "Defender",
-      "number": 57,
-      "age": 19,
-      "photo": "https://media.api-sports.io/football/players/669218.png"
-    },
-    {
-      "name": "M. Todorski",
-      "position": "Defender",
-      "number": 15,
-      "age": 21,
-      "photo": "https://media.api-sports.io/football/players/426673.png"
-    },
-    {
-      "name": "C. Lykogiannis",
-      "position": "Defender",
-      "number": 22,
-      "age": 32,
-      "photo": "https://media.api-sports.io/football/players/30553.png"
-    },
-    {
-      "name": "H. Moukoudi",
-      "position": "Defender",
-      "number": 2,
-      "age": 28,
-      "photo": "https://media.api-sports.io/football/players/20689.png"
-    },
-    {
-      "name": "S. Pilios",
-      "position": "Defender",
-      "number": 3,
-      "age": 25,
-      "photo": "https://media.api-sports.io/football/players/26936.png"
-    },
-    {
-      "name": "Filipe Relvas",
-      "position": "Defender",
-      "number": 44,
-      "age": 26,
-      "photo": "https://media.api-sports.io/football/players/141841.png"
-    },
-    {
-      "name": "L. Rota",
-      "position": "Defender",
-      "number": 12,
-      "age": 28,
-      "photo": "https://media.api-sports.io/football/players/61257.png"
-    },
-    {
-      "name": "D. Vida",
-      "position": "Defender",
-      "number": 21,
-      "age": 36,
-      "photo": "https://media.api-sports.io/football/players/1986.png"
-    },
-    {
-      "name": "K. Arriaga",
-      "position": "Midfielder",
-      "number": 16,
-      "age": 27,
-      "photo": "https://media.api-sports.io/football/players/125239.png"
-    },
-    {
-      "name": "M. Gaćinović",
-      "position": "Attacker",
-      "number": 8,
-      "age": 30,
-      "photo": "https://media.api-sports.io/football/players/1818.png"
-    },
-    {
-      "name": "João Mário",
-      "position": "Midfielder",
-      "number": 23,
-      "age": 33,
-      "photo": "https://media.api-sports.io/football/players/206.png"
-    },
-    {
-      "name": "K. Kairinen",
-      "position": "Midfielder",
-      "number": 6,
-      "age": 27,
-      "photo": "https://media.api-sports.io/football/players/55404.png"
-    },
-    {
-      "name": "Dimitrios Kaloskamis",
-      "position": "Midfielder",
-      "number": 17,
-      "age": 20,
-      "photo": "https://media.api-sports.io/football/players/343313.png"
-    },
-    {
-      "name": "L. Majer",
-      "position": "Midfielder",
-      "number": 14,
-      "age": 27,
-      "photo": "https://media.api-sports.io/football/players/1321.png"
-    },
-    {
-      "name": "P. Mantalos",
-      "position": "Midfielder",
-      "number": 20,
-      "age": 34,
-      "photo": "https://media.api-sports.io/football/players/606.png"
-    },
-    {
-      "name": "R. Marin",
-      "position": "Midfielder",
-      "number": 18,
-      "age": 29,
-      "photo": "https://media.api-sports.io/football/players/2118.png"
-    },
-    {
-      "name": "H. Sahabo",
-      "position": "Midfielder",
-      "number": 80,
-      "age": 20,
-      "photo": "https://media.api-sports.io/football/players/351886.png"
-    },
-    {
-      "name": "M. Vitális",
-      "position": "Midfielder",
-      "number": 27,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/28041.png"
-    },
-    {
-      "name": "Argyris Argyriou",
-      "position": "Attacker",
-      "number": 76,
-      "age": 17,
-      "photo": "https://media.api-sports.io/football/players/678974.png"
-    },
-    {
-      "name": "L. Jović",
-      "position": "Attacker",
-      "number": 9,
-      "age": 28,
-      "photo": "https://media.api-sports.io/football/players/1828.png"
-    },
-    {
-      "name": "A. Koita",
-      "position": "Attacker",
-      "number": 11,
-      "age": 27,
-      "photo": "https://media.api-sports.io/football/players/8543.png"
-    },
-    {
-      "name": "D. Kutesa",
-      "position": "Midfielder",
-      "number": 7,
-      "age": 28,
-      "photo": "https://media.api-sports.io/football/players/48488.png"
-    },
-    {
-      "name": "B. Varga",
-      "position": "Attacker",
-      "number": 19,
-      "age": 31,
-      "photo": "https://media.api-sports.io/football/players/7398.png"
-    },
-    {
-      "name": "Zini",
-      "position": "Attacker",
-      "number": 90,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/237121.png"
-    },
-    {
-      "name": "O. Zubkov",
-      "position": "Attacker",
-      "number": 10,
-      "age": 29,
-      "photo": "https://media.api-sports.io/football/players/105320.png"
-    }
-  ],
-  "fk-crvena-zvezda": [
-    {
-      "name": "I. Guteša",
-      "position": "Goalkeeper",
-      "number": 77,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/198395.png"
-    },
-    {
-      "name": "Matheus",
-      "position": "Goalkeeper",
-      "number": 1,
-      "age": 34,
-      "photo": "https://media.api-sports.io/football/players/41089.png"
-    },
-    {
-      "name": "S. Radanović",
-      "position": "Goalkeeper",
-      "number": 50,
-      "age": 16,
-      "photo": "https://media.api-sports.io/football/players/496789.png"
-    },
-    {
-      "name": "S. Gudelj",
-      "position": "Defender",
-      "number": 45,
-      "age": 19,
-      "photo": "https://media.api-sports.io/football/players/495936.png"
-    },
-    {
-      "name": "D. Luckassen",
-      "position": "Defender",
-      "number": 32,
-      "age": 30,
-      "photo": "https://media.api-sports.io/football/players/25341.png"
-    },
-    {
-      "name": "Y. Nakayama",
-      "position": "Defender",
-      "number": 3,
-      "age": 28,
-      "photo": "https://media.api-sports.io/football/players/36920.png"
-    },
-    {
-      "name": "M. Ristić",
-      "position": "Defender",
-      "number": 23,
-      "age": 30,
-      "photo": "https://media.api-sports.io/football/players/21584.png"
-    },
-    {
-      "name": "Andrej Sibinovic",
-      "position": "Defender",
-      "number": 66,
-      "age": 17,
-      "photo": "https://media.api-sports.io/football/players/686974.png"
-    },
-    {
-      "name": "M. Strika",
-      "position": "Defender",
-      "number": 27,
-      "age": 16,
-      "photo": "https://media.api-sports.io/football/players/610938.png"
-    },
-    {
-      "name": "F. Tebo Uchenna",
-      "position": "Defender",
-      "number": 30,
-      "age": 25,
-      "photo": "https://media.api-sports.io/football/players/319388.png"
-    },
-    {
-      "name": "M. Veljković",
-      "position": "Defender",
-      "number": 13,
-      "age": 30,
-      "photo": "https://media.api-sports.io/football/players/2821.png"
-    },
-    {
-      "name": "M. Abu Fani",
-      "position": "Midfielder",
-      "number": 15,
-      "age": 27,
-      "photo": "https://media.api-sports.io/football/players/108017.png"
-    },
-    {
-      "name": "M. Bajo",
-      "position": "Midfielder",
-      "number": 6,
-      "age": 21,
-      "photo": "https://media.api-sports.io/football/players/408543.png"
-    },
-    {
-      "name": "M. Cham",
-      "position": "Midfielder",
-      "number": 70,
-      "age": 25,
-      "photo": "https://media.api-sports.io/football/players/146008.png"
-    },
-    {
-      "name": "T. Elšnik",
-      "position": "Midfielder",
-      "number": 21,
-      "age": 27,
-      "photo": "https://media.api-sports.io/football/players/17789.png"
-    },
-    {
-      "name": "M. Gashtarov",
-      "position": "Defender",
-      "number": 60,
-      "age": 19,
-      "photo": "https://media.api-sports.io/football/players/491074.png"
-    },
-    {
-      "name": "Tomás Händel",
-      "position": "Midfielder",
-      "number": 20,
-      "age": 25,
-      "photo": "https://media.api-sports.io/football/players/187926.png"
-    },
-    {
-      "name": "L. Ilić",
-      "position": "Midfielder",
-      "number": 21,
-      "age": 26,
-      "photo": "https://media.api-sports.io/football/players/38699.png"
-    },
-    {
-      "name": "M. Ivanić",
-      "position": "Midfielder",
-      "number": 4,
-      "age": 32,
-      "photo": "https://media.api-sports.io/football/players/353.png"
-    },
-    {
-      "name": "A. Katai",
-      "position": "Midfielder",
-      "number": 10,
-      "age": 34,
-      "photo": "https://media.api-sports.io/football/players/50910.png"
-    },
-    {
-      "name": "Kim Ye-geon",
-      "position": "Midfielder",
-      "number": 19,
-      "age": 17,
-      "photo": "https://media.api-sports.io/football/players/606918.png"
-    },
-    {
-      "name": "V. Kostov",
-      "position": "Attacker",
-      "number": 22,
-      "age": 17,
-      "photo": "https://media.api-sports.io/football/players/462208.png"
-    },
-    {
-      "name": "R. Krunić",
-      "position": "Midfielder",
-      "number": 33,
-      "age": 32,
-      "photo": "https://media.api-sports.io/football/players/31054.png"
-    },
-    {
-      "name": "M. Arnautović",
-      "position": "Attacker",
-      "number": 7,
-      "age": 36,
-      "photo": "https://media.api-sports.io/football/players/18830.png"
-    },
-    {
-      "name": "K. Balov",
-      "position": "Attacker",
-      "number": 8,
-      "age": 19,
-      "photo": "https://media.api-sports.io/football/players/394173.png"
-    },
-    {
-      "name": "O. Bukari",
-      "position": "Midfielder",
-      "number": 14,
-      "age": 27,
-      "photo": "https://media.api-sports.io/football/players/61418.png"
-    },
-    {
-      "name": "B. Dieng",
-      "position": "Attacker",
-      "number": 9,
-      "age": 25,
-      "photo": "https://media.api-sports.io/football/players/284072.png"
-    },
-    {
-      "name": "L. Loizou",
-      "position": "Attacker",
-      "number": 75,
-      "age": 22,
-      "photo": "https://media.api-sports.io/football/players/68106.png"
-    },
-    {
-      "name": "V. Lučić",
-      "position": "Midfielder",
-      "number": 37,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/264495.png"
-    },
-    {
-      "name": "D. Saric",
-      "position": "Attacker",
-      "number": 60,
-      "age": 17,
-      "photo": "https://media.api-sports.io/football/players/610569.png"
-    }
-  ],
-  "dinamo-zagreb": [
-    {
-      "name": "I. Filipović",
-      "position": "Goalkeeper",
-      "number": 44,
-      "age": 31,
-      "photo": "https://media.api-sports.io/football/players/14406.png"
-    },
-    {
-      "name": "D. Kotarski",
-      "position": "Goalkeeper",
-      "number": 24,
-      "age": 25,
-      "photo": "https://media.api-sports.io/football/players/524.png"
-    },
-    {
-      "name": "I. Nevistić",
-      "position": "Goalkeeper",
-      "number": 33,
-      "age": 27,
-      "photo": "https://media.api-sports.io/football/players/14532.png"
-    },
-    {
-      "name": "D. Zagorac",
-      "position": "Goalkeeper",
-      "number": 1,
-      "age": 38,
-      "photo": "https://media.api-sports.io/football/players/1306.png"
-    },
-    {
-      "name": "T. Znuderl",
-      "position": "Goalkeeper",
-      "number": 1,
-      "age": 19,
-      "photo": "https://media.api-sports.io/football/players/576947.png"
-    },
-    {
-      "name": "Sergi Domínguez",
-      "position": "Defender",
-      "number": 36,
-      "age": 20,
-      "photo": "https://media.api-sports.io/football/players/396624.png"
-    },
-    {
-      "name": "N. Galešić",
-      "position": "Defender",
-      "number": 15,
-      "age": 24,
-      "photo": "https://media.api-sports.io/football/players/263476.png"
-    },
-    {
-      "name": "B. Goda",
-      "position": "Defender",
-      "number": 3,
-      "age": 27,
-      "photo": "https://media.api-sports.io/football/players/14410.png"
-    },
-    {
-      "name": "S. McKenna",
-      "position": "Defender",
-      "number": 26,
-      "age": 29,
-      "photo": "https://media.api-sports.io/football/players/44811.png"
-    },
-    {
-      "name": "N. Mikic",
-      "position": "Defender",
-      "number": 2,
-      "age": 18,
-      "photo": "https://media.api-sports.io/football/players/419622.png"
-    },
-    {
-      "name": "B. OrliÄ",
-      "position": "Defender",
-      "number": 4,
-      "age": 19,
-      "photo": "https://media.api-sports.io/football/players/490480.png"
-    },
-    {
-      "name": "Olof Matteo Perez Vinlöf",
-      "position": "Defender",
-      "number": 22,
-      "age": 20,
-      "photo": "https://media.api-sports.io/football/players/338947.png"
-    },
-    {
-      "name": "S. Radeljić",
-      "position": "Defender",
-      "number": 6,
-      "age": 28,
-      "photo": "https://media.api-sports.io/football/players/14301.png"
-    },
-    {
-      "name": "Paul Bismarck Tabinas",
-      "position": "Defender",
-      "number": 13,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/307952.png"
-    },
-    {
-      "name": "M. Valinčić",
-      "position": "Defender",
-      "number": 25,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/288319.png"
-    },
-    {
-      "name": "P. Zaja",
-      "position": "Defender",
-      "number": 13,
-      "age": 18,
-      "photo": "https://media.api-sports.io/football/players/653226.png"
-    },
-    {
-      "name": "Iker Almena",
-      "position": "Attacker",
-      "number": 23,
-      "age": 21,
-      "photo": "https://media.api-sports.io/football/players/389602.png"
-    },
-    {
-      "name": "L. Ivanušec",
-      "position": "Midfielder",
-      "number": 17,
-      "age": 27,
-      "photo": "https://media.api-sports.io/football/players/14394.png"
-    },
-    {
-      "name": "L. Kačavenda",
-      "position": "Midfielder",
-      "number": 80,
-      "age": 22,
-      "photo": "https://media.api-sports.io/football/players/310135.png"
-    },
-    {
-      "name": "K. Kravtsov",
-      "position": "Midfielder",
-      "number": 5,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/162172.png"
-    },
-    {
-      "name": "J. Mišić",
-      "position": "Midfielder",
-      "number": 27,
-      "age": 32,
-      "photo": "https://media.api-sports.io/football/players/2373.png"
-    },
-    {
-      "name": "E. Molchan",
-      "position": "Midfielder",
-      "number": 34,
-      "age": 17,
-      "photo": "https://media.api-sports.io/football/players/561626.png"
-    },
-    {
-      "name": "R. Mudražija",
-      "position": "Midfielder",
-      "number": 20,
-      "age": 28,
-      "photo": "https://media.api-sports.io/football/players/1297.png"
-    },
-    {
-      "name": "N. Nsoki",
-      "position": "Midfielder",
-      "number": 16,
-      "age": 18,
-      "photo": "https://media.api-sports.io/football/players/567804.png"
-    },
-    {
-      "name": "Dani Rodríguez",
-      "position": "Attacker",
-      "number": 7,
-      "age": 20,
-      "photo": "https://media.api-sports.io/football/players/371912.png"
-    },
-    {
-      "name": "F. Taylor",
-      "position": "Midfielder",
-      "number": 30,
-      "age": 17,
-      "photo": "https://media.api-sports.io/football/players/559133.png"
-    },
-    {
-      "name": "M. Zajc",
-      "position": "Midfielder",
-      "number": 8,
-      "age": 31,
-      "photo": "https://media.api-sports.io/football/players/1369.png"
-    },
-    {
-      "name": "D. Beljo",
-      "position": "Attacker",
-      "number": 9,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/182434.png"
-    },
-    {
-      "name": "P. Horvat",
-      "position": "Attacker",
-      "number": 47,
-      "age": 17,
-      "photo": "https://media.api-sports.io/football/players/583902.png"
-    },
-    {
-      "name": "A. Hoxha",
-      "position": "Midfielder",
-      "number": 11,
-      "age": 27,
-      "photo": "https://media.api-sports.io/football/players/105993.png"
-    },
-    {
-      "name": "M. Lisica",
-      "position": "Attacker",
-      "number": 21,
-      "age": 22,
-      "photo": "https://media.api-sports.io/football/players/265491.png"
-    },
-    {
-      "name": "M. Oršić",
-      "position": "Attacker",
-      "number": 99,
-      "age": 33,
-      "photo": "https://media.api-sports.io/football/players/1330.png"
-    },
-    {
-      "name": "S. Prevljak",
-      "position": "Attacker",
-      "number": 14,
-      "age": 30,
-      "photo": "https://media.api-sports.io/football/players/1102.png"
-    },
-    {
-      "name": "A. StojakoviÄ",
-      "position": "Attacker",
-      "number": 19,
-      "age": 21,
-      "photo": "https://media.api-sports.io/football/players/428414.png"
-    },
-    {
-      "name": "L. Stojković",
-      "position": "Midfielder",
-      "number": 10,
-      "age": 22,
-      "photo": "https://media.api-sports.io/football/players/308814.png"
-    },
-    {
-      "name": "S. Sunta",
-      "position": "Attacker",
-      "number": 10,
-      "age": 18,
-      "photo": "https://media.api-sports.io/football/players/570214.png"
-    },
-    {
-      "name": "F. Topić",
-      "position": "Midfielder",
-      "number": 30,
-      "age": 21,
-      "photo": "https://media.api-sports.io/football/players/339162.png"
-    }
-  ],
-  "universitatea-craiova": [
-    {
-      "name": "A. Maxim",
-      "position": "Goalkeeper",
-      "number": 1,
-      "age": 18,
-      "photo": "https://media.api-sports.io/football/players/401860.png"
-    },
-    {
-      "name": "L. Popescu",
-      "position": "Goalkeeper",
-      "number": 21,
-      "age": 28,
-      "photo": "https://media.api-sports.io/football/players/43040.png"
-    },
-    {
-      "name": "R. Sava",
-      "position": "Goalkeeper",
-      "number": 90,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/197830.png"
-    },
-    {
-      "name": "N. Bancu",
-      "position": "Midfielder",
-      "number": 11,
-      "age": 33,
-      "photo": "https://media.api-sports.io/football/players/43048.png"
-    },
-    {
-      "name": "O. Romanchuk",
-      "position": "Defender",
-      "number": 3,
-      "age": 26,
-      "photo": "https://media.api-sports.io/football/players/172883.png"
-    },
-    {
-      "name": "B. Roux",
-      "position": "Defender",
-      "number": 5,
-      "age": 26,
-      "photo": "https://media.api-sports.io/football/players/174693.png"
-    },
-    {
-      "name": "A. Rus",
-      "position": "Defender",
-      "number": 28,
-      "age": 29,
-      "photo": "https://media.api-sports.io/football/players/43129.png"
-    },
-    {
-      "name": "V. Screciu",
-      "position": "Defender",
-      "number": 6,
-      "age": 25,
-      "photo": "https://media.api-sports.io/football/players/104481.png"
-    },
-    {
-      "name": "N. Stevanović",
-      "position": "Defender",
-      "number": 24,
-      "age": 27,
-      "photo": "https://media.api-sports.io/football/players/46136.png"
-    },
-    {
-      "name": "R. Webster",
-      "position": "Defender",
-      "number": 31,
-      "age": 24,
-      "photo": "https://media.api-sports.io/football/players/32403.png"
-    },
-    {
-      "name": "T. Băluță",
-      "position": "Midfielder",
-      "number": 8,
-      "age": 26,
-      "photo": "https://media.api-sports.io/football/players/43071.png"
-    },
-    {
-      "name": "L. Băsceanu",
-      "position": "Midfielder",
-      "number": 29,
-      "age": 19,
-      "photo": "https://media.api-sports.io/football/players/450410.png"
-    },
-    {
-      "name": "A. Cicâldău",
-      "position": "Midfielder",
-      "number": 20,
-      "age": 28,
-      "photo": "https://media.api-sports.io/football/players/43050.png"
-    },
-    {
-      "name": "A. Crețu",
-      "position": "Midfielder",
-      "number": 4,
-      "age": 33,
-      "photo": "https://media.api-sports.io/football/players/104553.png"
-    },
-    {
-      "name": "João Lameira",
-      "position": "Midfielder",
-      "number": 16,
-      "age": 26,
-      "photo": "https://media.api-sports.io/football/players/41727.png"
-    },
-    {
-      "name": "D. Matei",
-      "position": "Midfielder",
-      "number": 30,
-      "age": 19,
-      "photo": "https://media.api-sports.io/football/players/409845.png"
-    },
-    {
-      "name": "Sebastian Serban",
-      "position": "Midfielder",
-      "number": 39,
-      "age": 19,
-      "photo": "https://media.api-sports.io/football/players/592907.png"
-    },
-    {
-      "name": "Samuel Teles",
-      "position": "Midfielder",
-      "number": 23,
-      "age": 28,
-      "photo": "https://media.api-sports.io/football/players/142018.png"
-    },
-    {
-      "name": "A. Al Hamlawi",
-      "position": "Attacker",
-      "number": 9,
-      "age": 25,
-      "photo": "https://media.api-sports.io/football/players/190548.png"
-    },
-    {
-      "name": "Ș. Baiaram",
-      "position": "Attacker",
-      "number": 10,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/119077.png"
-    },
-    {
-      "name": "S. Elisor",
-      "position": "Attacker",
-      "number": 22,
-      "age": 26,
-      "photo": "https://media.api-sports.io/football/players/190985.png"
-    },
-    {
-      "name": "M. Etim",
-      "position": "Attacker",
-      "number": 12,
-      "age": 27,
-      "photo": "https://media.api-sports.io/football/players/102823.png"
-    },
-    {
-      "name": "Heriberto Tavares",
-      "position": "Defender",
-      "number": 19,
-      "age": 29,
-      "photo": "https://media.api-sports.io/football/players/41125.png"
-    },
-    {
-      "name": "C. Mora",
-      "position": "Midfielder",
-      "number": 17,
-      "age": 24,
-      "photo": "https://media.api-sports.io/football/players/196480.png"
-    },
-    {
-      "name": "S. Nsimba",
-      "position": "Attacker",
-      "number": 7,
-      "age": 29,
-      "photo": "https://media.api-sports.io/football/players/107426.png"
-    },
-    {
-      "name": "M. Rădulescu",
-      "position": "Midfielder",
-      "number": 18,
-      "age": 20,
-      "photo": "https://media.api-sports.io/football/players/367688.png"
-    }
-  ],
-  "sturm-graz": [
-    {
-      "name": "A. Helac",
-      "position": "Goalkeeper",
-      "number": 22,
-      "age": 27,
-      "photo": "https://media.api-sports.io/football/players/7169.png"
-    },
-    {
-      "name": "D. Khudyakov",
-      "position": "Goalkeeper",
-      "number": 53,
-      "age": 21,
-      "photo": "https://media.api-sports.io/football/players/281989.png"
-    },
-    {
-      "name": "E. Lorenz",
-      "position": "Goalkeeper",
-      "number": 41,
-      "age": 19,
-      "photo": "https://media.api-sports.io/football/players/366341.png"
-    },
-    {
-      "name": "A. Stejskal",
-      "position": "Goalkeeper",
-      "number": 1,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/7315.png"
-    },
-    {
-      "name": "C. Wiener-Pucher",
-      "position": "Goalkeeper",
-      "number": 32,
-      "age": 19,
-      "photo": "https://media.api-sports.io/football/players/409607.png"
-    },
-    {
-      "name": "L. Balbo",
-      "position": "Defender",
-      "number": 27,
-      "age": 19,
-      "photo": "https://media.api-sports.io/football/players/422408.png"
-    },
-    {
-      "name": "N. Geyrhofer",
-      "position": "Defender",
-      "number": 35,
-      "age": 25,
-      "photo": "https://media.api-sports.io/football/players/169498.png"
-    },
-    {
-      "name": "G. Haider",
-      "position": "Defender",
-      "number": 6,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/169525.png"
-    },
-    {
-      "name": "P. Koller",
-      "position": "Defender",
-      "number": 30,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/7701.png"
-    },
-    {
-      "name": "Bastian Tim Maierhofer",
-      "position": "Defender",
-      "number": 5,
-      "age": 19,
-      "photo": "https://media.api-sports.io/football/players/477485.png"
-    },
-    {
-      "name": "A. Malic",
-      "position": "Defender",
-      "number": 23,
-      "age": 20,
-      "photo": "https://media.api-sports.io/football/players/409670.png"
-    },
-    {
-      "name": "Kelechi Nnamdi",
-      "position": "Defender",
-      "number": 19,
-      "age": 19,
-      "photo": "https://media.api-sports.io/football/players/491487.png"
-    },
-    {
-      "name": "P. Petrović",
-      "position": "Defender",
-      "number": 21,
-      "age": 20,
-      "photo": "https://media.api-sports.io/football/players/443800.png"
-    },
-    {
-      "name": "J. Quarshie",
-      "position": "Defender",
-      "number": 2,
-      "age": 21,
-      "photo": "https://media.api-sports.io/football/players/334353.png"
-    },
-    {
-      "name": "E. Roche",
-      "position": "Defender",
-      "number": 15,
-      "age": 17,
-      "photo": "https://media.api-sports.io/football/players/542355.png"
-    },
-    {
-      "name": "E. Soglo",
-      "position": "Defender",
-      "number": 18,
-      "age": 20,
-      "photo": "https://media.api-sports.io/football/players/343211.png"
-    },
-    {
-      "name": "A. Vallci",
-      "position": "Defender",
-      "number": 5,
-      "age": 30,
-      "photo": "https://media.api-sports.io/football/players/1088.png"
-    },
-    {
-      "name": "Jonas Wolf",
-      "position": "Defender",
-      "number": 13,
-      "age": 19,
-      "photo": "https://media.api-sports.io/football/players/432377.png"
-    },
-    {
-      "name": "J. Gorenc Stankovič",
-      "position": "Midfielder",
-      "number": 4,
-      "age": 29,
-      "photo": "https://media.api-sports.io/football/players/19041.png"
-    },
-    {
-      "name": "M. Grgic",
-      "position": "Midfielder",
-      "number": 21,
-      "age": 18,
-      "photo": "https://media.api-sports.io/football/players/656889.png"
-    },
-    {
-      "name": "J. Halwachs",
-      "position": "Midfielder",
-      "number": 8,
-      "age": 22,
-      "photo": "https://media.api-sports.io/football/players/322987.png"
-    },
-    {
-      "name": "J. Heil",
-      "position": "Defender",
-      "number": 28,
-      "age": 28,
-      "photo": "https://media.api-sports.io/football/players/7757.png"
-    },
-    {
-      "name": "Jacob Peter Hödl",
-      "position": "Midfielder",
-      "number": 43,
-      "age": 18,
-      "photo": "https://media.api-sports.io/football/players/451425.png"
-    },
-    {
-      "name": "O. Kiteishvili",
-      "position": "Midfielder",
-      "number": 10,
-      "age": 29,
-      "photo": "https://media.api-sports.io/football/players/7586.png"
-    },
-    {
-      "name": "G. Mamageishvili",
-      "position": "Midfielder",
-      "number": 15,
-      "age": 22,
-      "photo": "https://media.api-sports.io/football/players/273295.png"
-    },
-    {
-      "name": "V. Matoshi",
-      "position": "Midfielder",
-      "number": 78,
-      "age": 22,
-      "photo": "https://media.api-sports.io/football/players/395191.png"
-    },
-    {
-      "name": "J. Petritsch",
-      "position": "Midfielder",
-      "number": 22,
-      "age": 18,
-      "photo": "https://media.api-sports.io/football/players/627386.png"
-    },
-    {
-      "name": "F. Rózga",
-      "position": "Midfielder",
-      "number": 8,
-      "age": 19,
-      "photo": "https://media.api-sports.io/football/players/394955.png"
-    },
-    {
-      "name": "S. Seidl",
-      "position": "Attacker",
-      "number": 19,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/176023.png"
-    },
-    {
-      "name": "Luca Weinhandl",
-      "position": "Midfielder",
-      "number": 39,
-      "age": 16,
-      "photo": "https://media.api-sports.io/football/players/461977.png"
-    },
-    {
-      "name": "B. Beganović",
-      "position": "Attacker",
-      "number": 26,
-      "age": 21,
-      "photo": "https://media.api-sports.io/football/players/357424.png"
-    },
-    {
-      "name": "O. Diakité",
-      "position": "Attacker",
-      "number": 14,
-      "age": 22,
-      "photo": "https://media.api-sports.io/football/players/334429.png"
-    },
-    {
-      "name": "L. Grgić",
-      "position": "Attacker",
-      "number": 25,
-      "age": 19,
-      "photo": "https://media.api-sports.io/football/players/372585.png"
-    },
-    {
-      "name": "S. Jatta",
-      "position": "Attacker",
-      "number": 20,
-      "age": 22,
-      "photo": "https://media.api-sports.io/football/players/216761.png"
-    },
-    {
-      "name": "A. Kayombo",
-      "position": "Attacker",
-      "number": 11,
-      "age": 19,
-      "photo": "https://media.api-sports.io/football/players/427260.png"
-    },
-    {
-      "name": "Jonas Peinhart",
-      "position": "Attacker",
-      "number": 12,
-      "age": 16,
-      "photo": "https://media.api-sports.io/football/players/461976.png"
-    },
-    {
-      "name": "N. Weiper",
-      "position": "Attacker",
-      "number": 44,
-      "age": 20,
-      "photo": "https://media.api-sports.io/football/players/342177.png"
-    },
-    {
-      "name": "S. Włodarczyk",
-      "position": "Attacker",
-      "number": 17,
-      "age": 22,
-      "photo": "https://media.api-sports.io/football/players/158614.png"
     }
   ],
   "club-brugge-kv": [
@@ -10021,6 +8686,1786 @@ const teamSquads = {
       "photo": "https://media.api-sports.io/football/players/491248.png"
     }
   ],
+  "vardar-skopje": [
+    {
+      "name": "D. Dikovski",
+      "position": "Goalkeeper",
+      "number": 1,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/642455.png"
+    },
+    {
+      "name": "D. Taleski",
+      "position": "Goalkeeper",
+      "number": 95,
+      "age": 30,
+      "photo": "https://media.api-sports.io/football/players/26792.png"
+    },
+    {
+      "name": "M. Velkovski",
+      "position": "Goalkeeper",
+      "number": 12,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/302971.png"
+    },
+    {
+      "name": "F. Cvetkovski",
+      "position": "Defender",
+      "number": 27,
+      "age": 16,
+      "photo": "https://media.api-sports.io/football/players/570693.png"
+    },
+    {
+      "name": "S. Diabaté",
+      "position": "Defender",
+      "number": 14,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/344159.png"
+    },
+    {
+      "name": "G. Jankulov",
+      "position": "Defender",
+      "number": 21,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/215946.png"
+    },
+    {
+      "name": "Hristijan Jevtoski",
+      "position": "Defender",
+      "number": 2,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/669794.png"
+    },
+    {
+      "name": "M. Manevski",
+      "position": "Defender",
+      "number": 3,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/109613.png"
+    },
+    {
+      "name": "M. Matić",
+      "position": "Defender",
+      "number": 4,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/68080.png"
+    },
+    {
+      "name": "N. Mishkovski",
+      "position": "Defender",
+      "number": 18,
+      "age": 39,
+      "photo": "https://media.api-sports.io/football/players/109583.png"
+    },
+    {
+      "name": "F. Najdovski",
+      "position": "Defender",
+      "number": 5,
+      "age": 33,
+      "photo": "https://media.api-sports.io/football/players/109588.png"
+    },
+    {
+      "name": "D. Babunski",
+      "position": "Midfielder",
+      "number": 6,
+      "age": 31,
+      "photo": "https://media.api-sports.io/football/players/33484.png"
+    },
+    {
+      "name": "B. Bajrami",
+      "position": "Midfielder",
+      "number": 77,
+      "age": 15,
+      "photo": "https://media.api-sports.io/football/players/656883.png"
+    },
+    {
+      "name": "N. Bosančić",
+      "position": "Midfielder",
+      "number": 88,
+      "age": 30,
+      "photo": "https://media.api-sports.io/football/players/45391.png"
+    },
+    {
+      "name": "F. Duranski",
+      "position": "Midfielder",
+      "number": 23,
+      "age": 34,
+      "photo": "https://media.api-sports.io/football/players/106907.png"
+    },
+    {
+      "name": "Miguel Ângelo Ferreira Pires",
+      "position": "Midfielder",
+      "number": 71,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/107374.png"
+    },
+    {
+      "name": "B. Nikolov",
+      "position": "Midfielder",
+      "number": 8,
+      "age": 31,
+      "photo": "https://media.api-sports.io/football/players/2346.png"
+    },
+    {
+      "name": "D. Todorovski",
+      "position": "Midfielder",
+      "number": 22,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/147853.png"
+    },
+    {
+      "name": "D. Castañeda",
+      "position": "Attacker",
+      "number": 32,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/295470.png"
+    },
+    {
+      "name": "D. Danev",
+      "position": "Attacker",
+      "number": 49,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/423221.png"
+    },
+    {
+      "name": "I. Hasani",
+      "position": "Attacker",
+      "number": 42,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/567940.png"
+    },
+    {
+      "name": "Ognen Jakov",
+      "position": "Attacker",
+      "number": 30,
+      "age": 16,
+      "photo": "https://media.api-sports.io/football/players/669797.png"
+    },
+    {
+      "name": "I. Markovski",
+      "position": "Attacker",
+      "number": 31,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/550307.png"
+    },
+    {
+      "name": "I. Mitanoski",
+      "position": "Attacker",
+      "number": 24,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/550356.png"
+    },
+    {
+      "name": "Matej Nikolov",
+      "position": "Attacker",
+      "number": 19,
+      "age": 16,
+      "photo": "https://media.api-sports.io/football/players/669795.png"
+    },
+    {
+      "name": "A. Omeragikj",
+      "position": "Attacker",
+      "number": 9,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/304331.png"
+    },
+    {
+      "name": "I. Puleio",
+      "position": "Attacker",
+      "number": 34,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/145946.png"
+    },
+    {
+      "name": "E. Spahiu",
+      "position": "Attacker",
+      "number": 17,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/161680.png"
+    },
+    {
+      "name": "J. Torres",
+      "position": "Attacker",
+      "number": 99,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/6355.png"
+    },
+    {
+      "name": "Goran Zakarić",
+      "position": "Attacker",
+      "number": 10,
+      "age": 33,
+      "photo": "https://media.api-sports.io/football/players/9068.png"
+    }
+  ],
+  "aek-athens-fc": [
+    {
+      "name": "Marios Balamotis",
+      "position": "Goalkeeper",
+      "number": 41,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/592903.png"
+    },
+    {
+      "name": "A. Brignoli",
+      "position": "Goalkeeper",
+      "number": 91,
+      "age": 34,
+      "photo": "https://media.api-sports.io/football/players/31538.png"
+    },
+    {
+      "name": "Georgios Sarakasidis",
+      "position": "Goalkeeper",
+      "number": 31,
+      "age": 15,
+      "photo": "https://media.api-sports.io/football/players/682969.png"
+    },
+    {
+      "name": "T. Strakosha",
+      "position": "Goalkeeper",
+      "number": 1,
+      "age": 30,
+      "photo": "https://media.api-sports.io/football/players/1835.png"
+    },
+    {
+      "name": "C. Alexiou",
+      "position": "Defender",
+      "number": 5,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/343345.png"
+    },
+    {
+      "name": "S. Christakopoulos",
+      "position": "Defender",
+      "number": 57,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/669218.png"
+    },
+    {
+      "name": "M. Todorski",
+      "position": "Defender",
+      "number": 15,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/426673.png"
+    },
+    {
+      "name": "C. Lykogiannis",
+      "position": "Defender",
+      "number": 22,
+      "age": 32,
+      "photo": "https://media.api-sports.io/football/players/30553.png"
+    },
+    {
+      "name": "H. Moukoudi",
+      "position": "Defender",
+      "number": 2,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/20689.png"
+    },
+    {
+      "name": "S. Pilios",
+      "position": "Defender",
+      "number": 3,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/26936.png"
+    },
+    {
+      "name": "Filipe Relvas",
+      "position": "Defender",
+      "number": 44,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/141841.png"
+    },
+    {
+      "name": "L. Rota",
+      "position": "Defender",
+      "number": 12,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/61257.png"
+    },
+    {
+      "name": "D. Vida",
+      "position": "Defender",
+      "number": 21,
+      "age": 36,
+      "photo": "https://media.api-sports.io/football/players/1986.png"
+    },
+    {
+      "name": "K. Arriaga",
+      "position": "Midfielder",
+      "number": 16,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/125239.png"
+    },
+    {
+      "name": "M. Gaćinović",
+      "position": "Midfielder",
+      "number": 8,
+      "age": 30,
+      "photo": "https://media.api-sports.io/football/players/1818.png"
+    },
+    {
+      "name": "João Mário",
+      "position": "Midfielder",
+      "number": 23,
+      "age": 33,
+      "photo": "https://media.api-sports.io/football/players/206.png"
+    },
+    {
+      "name": "K. Kairinen",
+      "position": "Midfielder",
+      "number": 6,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/55404.png"
+    },
+    {
+      "name": "Dimitrios Kaloskamis",
+      "position": "Midfielder",
+      "number": 17,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/343313.png"
+    },
+    {
+      "name": "L. Majer",
+      "position": "Midfielder",
+      "number": 14,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/1321.png"
+    },
+    {
+      "name": "P. Mantalos",
+      "position": "Midfielder",
+      "number": 20,
+      "age": 34,
+      "photo": "https://media.api-sports.io/football/players/606.png"
+    },
+    {
+      "name": "R. Marin",
+      "position": "Midfielder",
+      "number": 18,
+      "age": 29,
+      "photo": "https://media.api-sports.io/football/players/2118.png"
+    },
+    {
+      "name": "H. Sahabo",
+      "position": "Midfielder",
+      "number": 80,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/351886.png"
+    },
+    {
+      "name": "M. Vitális",
+      "position": "Midfielder",
+      "number": 27,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/28041.png"
+    },
+    {
+      "name": "Argyris Argyriou",
+      "position": "Attacker",
+      "number": 76,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/678974.png"
+    },
+    {
+      "name": "L. Jović",
+      "position": "Attacker",
+      "number": 9,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/1828.png"
+    },
+    {
+      "name": "A. Koita",
+      "position": "Midfielder",
+      "number": 11,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/8543.png"
+    },
+    {
+      "name": "D. Kutesa",
+      "position": "Midfielder",
+      "number": 7,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/48488.png"
+    },
+    {
+      "name": "B. Varga",
+      "position": "Attacker",
+      "number": 19,
+      "age": 31,
+      "photo": "https://media.api-sports.io/football/players/7398.png"
+    },
+    {
+      "name": "Zini",
+      "position": "Attacker",
+      "number": 90,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/237121.png"
+    },
+    {
+      "name": "O. Zubkov",
+      "position": "Attacker",
+      "number": 10,
+      "age": 29,
+      "photo": "https://media.api-sports.io/football/players/105320.png"
+    }
+  ],
+  "fk-crvena-zvezda": [
+    {
+      "name": "I. Guteša",
+      "position": "Goalkeeper",
+      "number": 77,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/198395.png"
+    },
+    {
+      "name": "Matheus",
+      "position": "Goalkeeper",
+      "number": 1,
+      "age": 34,
+      "photo": "https://media.api-sports.io/football/players/41089.png"
+    },
+    {
+      "name": "S. Radanović",
+      "position": "Goalkeeper",
+      "number": 50,
+      "age": 16,
+      "photo": "https://media.api-sports.io/football/players/496789.png"
+    },
+    {
+      "name": "S. Gudelj",
+      "position": "Defender",
+      "number": 45,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/495936.png"
+    },
+    {
+      "name": "D. Luckassen",
+      "position": "Defender",
+      "number": 32,
+      "age": 30,
+      "photo": "https://media.api-sports.io/football/players/25341.png"
+    },
+    {
+      "name": "Y. Nakayama",
+      "position": "Defender",
+      "number": 3,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/36920.png"
+    },
+    {
+      "name": "M. Ristić",
+      "position": "Defender",
+      "number": 23,
+      "age": 30,
+      "photo": "https://media.api-sports.io/football/players/21584.png"
+    },
+    {
+      "name": "Andrej Sibinovic",
+      "position": "Defender",
+      "number": 66,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/686974.png"
+    },
+    {
+      "name": "M. Strika",
+      "position": "Defender",
+      "number": 27,
+      "age": 16,
+      "photo": "https://media.api-sports.io/football/players/610938.png"
+    },
+    {
+      "name": "F. Tebo Uchenna",
+      "position": "Defender",
+      "number": 30,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/319388.png"
+    },
+    {
+      "name": "M. Veljković",
+      "position": "Defender",
+      "number": 13,
+      "age": 30,
+      "photo": "https://media.api-sports.io/football/players/2821.png"
+    },
+    {
+      "name": "M. Abu Fani",
+      "position": "Midfielder",
+      "number": 15,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/108017.png"
+    },
+    {
+      "name": "M. Bajo",
+      "position": "Midfielder",
+      "number": 6,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/408543.png"
+    },
+    {
+      "name": "M. Cham",
+      "position": "Midfielder",
+      "number": 70,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/146008.png"
+    },
+    {
+      "name": "T. Elšnik",
+      "position": "Midfielder",
+      "number": 21,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/17789.png"
+    },
+    {
+      "name": "M. Gashtarov",
+      "position": "Defender",
+      "number": 60,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/491074.png"
+    },
+    {
+      "name": "Tomás Händel",
+      "position": "Midfielder",
+      "number": 20,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/187926.png"
+    },
+    {
+      "name": "L. Ilić",
+      "position": "Midfielder",
+      "number": 21,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/38699.png"
+    },
+    {
+      "name": "M. Ivanić",
+      "position": "Midfielder",
+      "number": 4,
+      "age": 32,
+      "photo": "https://media.api-sports.io/football/players/353.png"
+    },
+    {
+      "name": "A. Katai",
+      "position": "Midfielder",
+      "number": 10,
+      "age": 34,
+      "photo": "https://media.api-sports.io/football/players/50910.png"
+    },
+    {
+      "name": "Kim Ye-geon",
+      "position": "Midfielder",
+      "number": 19,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/606918.png"
+    },
+    {
+      "name": "V. Kostov",
+      "position": "Midfielder",
+      "number": 22,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/462208.png"
+    },
+    {
+      "name": "R. Krunić",
+      "position": "Midfielder",
+      "number": 33,
+      "age": 32,
+      "photo": "https://media.api-sports.io/football/players/31054.png"
+    },
+    {
+      "name": "M. Arnautović",
+      "position": "Attacker",
+      "number": 7,
+      "age": 36,
+      "photo": "https://media.api-sports.io/football/players/18830.png"
+    },
+    {
+      "name": "K. Balov",
+      "position": "Attacker",
+      "number": 8,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/394173.png"
+    },
+    {
+      "name": "O. Bukari",
+      "position": "Attacker",
+      "number": 14,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/61418.png"
+    },
+    {
+      "name": "B. Dieng",
+      "position": "Attacker",
+      "number": 9,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/284072.png"
+    },
+    {
+      "name": "L. Loizou",
+      "position": "Attacker",
+      "number": 75,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/68106.png"
+    },
+    {
+      "name": "V. Lučić",
+      "position": "Attacker",
+      "number": 37,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/264495.png"
+    },
+    {
+      "name": "D. Saric",
+      "position": "Attacker",
+      "number": 60,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/610569.png"
+    }
+  ],
+  "fenerbahce": [
+    {
+      "name": "T. Çetin",
+      "position": "Goalkeeper",
+      "number": 13,
+      "age": 29,
+      "photo": "https://media.api-sports.io/football/players/62401.png"
+    },
+    {
+      "name": "Ederson",
+      "position": "Goalkeeper",
+      "number": 31,
+      "age": 32,
+      "photo": "https://media.api-sports.io/football/players/617.png"
+    },
+    {
+      "name": "M. Günok",
+      "position": "Goalkeeper",
+      "number": 34,
+      "age": 36,
+      "photo": "https://media.api-sports.io/football/players/49837.png"
+    },
+    {
+      "name": "Kuzey Sapaz",
+      "position": "Goalkeeper",
+      "number": 1,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/673366.png"
+    },
+    {
+      "name": "N. Aké",
+      "position": "Defender",
+      "number": 15,
+      "age": 30,
+      "photo": "https://media.api-sports.io/football/players/18861.png"
+    },
+    {
+      "name": "A. Brown",
+      "position": "Defender",
+      "number": 3,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/161661.png"
+    },
+    {
+      "name": "Y. Demir",
+      "position": "Defender",
+      "number": 14,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/364594.png"
+    },
+    {
+      "name": "L. Mercan",
+      "position": "Defender",
+      "number": 22,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/127609.png"
+    },
+    {
+      "name": "O. MimoviÄ",
+      "position": "Defender",
+      "number": 77,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/340727.png"
+    },
+    {
+      "name": "M. Müldür",
+      "position": "Defender",
+      "number": 18,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/1719.png"
+    },
+    {
+      "name": "J. Oosterwolde",
+      "position": "Defender",
+      "number": 24,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/272721.png"
+    },
+    {
+      "name": "K. Peprah Oppong",
+      "position": "Defender",
+      "number": 21,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/404172.png"
+    },
+    {
+      "name": "Nélson Semedo",
+      "position": "Defender",
+      "number": 27,
+      "age": 32,
+      "photo": "https://media.api-sports.io/football/players/130.png"
+    },
+    {
+      "name": "M. Škriniar",
+      "position": "Defender",
+      "number": 37,
+      "age": 30,
+      "photo": "https://media.api-sports.io/football/players/198.png"
+    },
+    {
+      "name": "Marco Asensio",
+      "position": "Midfielder",
+      "number": 10,
+      "age": 30,
+      "photo": "https://media.api-sports.io/football/players/746.png"
+    },
+    {
+      "name": "Alaettin Ekici",
+      "position": "Midfielder",
+      "number": 17,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/630584.png"
+    },
+    {
+      "name": "B. Elmaz",
+      "position": "Midfielder",
+      "number": 28,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/162004.png"
+    },
+    {
+      "name": "M. Guendouzi",
+      "position": "Midfielder",
+      "number": 6,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/1454.png"
+    },
+    {
+      "name": "N. Kanté",
+      "position": "Midfielder",
+      "number": 91,
+      "age": 34,
+      "photo": "https://media.api-sports.io/football/players/2290.png"
+    },
+    {
+      "name": "M. Yandaş",
+      "position": "Midfielder",
+      "number": 8,
+      "age": 31,
+      "photo": "https://media.api-sports.io/football/players/50097.png"
+    },
+    {
+      "name": "İ. Yüksek",
+      "position": "Midfielder",
+      "number": 5,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/214463.png"
+    },
+    {
+      "name": "K. Aktürkoğlu",
+      "position": "Attacker",
+      "number": 7,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/142959.png"
+    },
+    {
+      "name": "O. Aydın",
+      "position": "Midfielder",
+      "number": 70,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/134590.png"
+    },
+    {
+      "name": "M. Greenwood",
+      "position": "Midfielder",
+      "number": 11,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/897.png"
+    },
+    {
+      "name": "İ. Kahveci",
+      "position": "Midfielder",
+      "number": 17,
+      "age": 30,
+      "photo": "https://media.api-sports.io/football/players/49857.png"
+    },
+    {
+      "name": "R. Lukaku",
+      "position": "Attacker",
+      "number": 9,
+      "age": 32,
+      "photo": "https://media.api-sports.io/football/players/907.png"
+    },
+    {
+      "name": "V. Muriqi",
+      "position": "Attacker",
+      "number": 19,
+      "age": 31,
+      "photo": "https://media.api-sports.io/football/players/50048.png"
+    },
+    {
+      "name": "N. Dorgeles",
+      "position": "Attacker",
+      "number": 45,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/302869.png"
+    }
+  ],
+  "dinamo-zagreb": [
+    {
+      "name": "I. Filipović",
+      "position": "Goalkeeper",
+      "number": 44,
+      "age": 31,
+      "photo": "https://media.api-sports.io/football/players/14406.png"
+    },
+    {
+      "name": "D. Kotarski",
+      "position": "Goalkeeper",
+      "number": 24,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/524.png"
+    },
+    {
+      "name": "I. Nevistić",
+      "position": "Goalkeeper",
+      "number": 33,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/14532.png"
+    },
+    {
+      "name": "D. Zagorac",
+      "position": "Goalkeeper",
+      "number": 1,
+      "age": 38,
+      "photo": "https://media.api-sports.io/football/players/1306.png"
+    },
+    {
+      "name": "T. Znuderl",
+      "position": "Goalkeeper",
+      "number": 1,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/576947.png"
+    },
+    {
+      "name": "Sergi Domínguez",
+      "position": "Defender",
+      "number": 36,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/396624.png"
+    },
+    {
+      "name": "N. Galešić",
+      "position": "Defender",
+      "number": 15,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/263476.png"
+    },
+    {
+      "name": "B. Goda",
+      "position": "Defender",
+      "number": 3,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/14410.png"
+    },
+    {
+      "name": "S. McKenna",
+      "position": "Defender",
+      "number": 26,
+      "age": 29,
+      "photo": "https://media.api-sports.io/football/players/44811.png"
+    },
+    {
+      "name": "N. Mikic",
+      "position": "Defender",
+      "number": 2,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/419622.png"
+    },
+    {
+      "name": "B. OrliÄ",
+      "position": "Defender",
+      "number": 4,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/490480.png"
+    },
+    {
+      "name": "Olof Matteo Perez Vinlöf",
+      "position": "Defender",
+      "number": 22,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/338947.png"
+    },
+    {
+      "name": "S. Radeljić",
+      "position": "Defender",
+      "number": 6,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/14301.png"
+    },
+    {
+      "name": "Paul Bismarck Tabinas",
+      "position": "Defender",
+      "number": 13,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/307952.png"
+    },
+    {
+      "name": "M. Valinčić",
+      "position": "Defender",
+      "number": 25,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/288319.png"
+    },
+    {
+      "name": "P. Zaja",
+      "position": "Defender",
+      "number": 13,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/653226.png"
+    },
+    {
+      "name": "Iker Almena",
+      "position": "Attacker",
+      "number": 23,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/389602.png"
+    },
+    {
+      "name": "L. Ivanušec",
+      "position": "Midfielder",
+      "number": 17,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/14394.png"
+    },
+    {
+      "name": "L. Kačavenda",
+      "position": "Midfielder",
+      "number": 80,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/310135.png"
+    },
+    {
+      "name": "K. Kravtsov",
+      "position": "Midfielder",
+      "number": 5,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/162172.png"
+    },
+    {
+      "name": "J. Mišić",
+      "position": "Midfielder",
+      "number": 27,
+      "age": 32,
+      "photo": "https://media.api-sports.io/football/players/2373.png"
+    },
+    {
+      "name": "E. Molchan",
+      "position": "Midfielder",
+      "number": 34,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/561626.png"
+    },
+    {
+      "name": "R. Mudražija",
+      "position": "Midfielder",
+      "number": 20,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/1297.png"
+    },
+    {
+      "name": "N. Nsoki",
+      "position": "Midfielder",
+      "number": 16,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/567804.png"
+    },
+    {
+      "name": "Dani Rodríguez",
+      "position": "Attacker",
+      "number": 7,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/371912.png"
+    },
+    {
+      "name": "F. Taylor",
+      "position": "Midfielder",
+      "number": 30,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/559133.png"
+    },
+    {
+      "name": "M. Zajc",
+      "position": "Midfielder",
+      "number": 8,
+      "age": 31,
+      "photo": "https://media.api-sports.io/football/players/1369.png"
+    },
+    {
+      "name": "D. Beljo",
+      "position": "Attacker",
+      "number": 9,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/182434.png"
+    },
+    {
+      "name": "P. Horvat",
+      "position": "Attacker",
+      "number": 47,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/583902.png"
+    },
+    {
+      "name": "A. Hoxha",
+      "position": "Attacker",
+      "number": 11,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/105993.png"
+    },
+    {
+      "name": "M. Lisica",
+      "position": "Attacker",
+      "number": 21,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/265491.png"
+    },
+    {
+      "name": "M. Oršić",
+      "position": "Midfielder",
+      "number": 99,
+      "age": 33,
+      "photo": "https://media.api-sports.io/football/players/1330.png"
+    },
+    {
+      "name": "S. Prevljak",
+      "position": "Attacker",
+      "number": 14,
+      "age": 30,
+      "photo": "https://media.api-sports.io/football/players/1102.png"
+    },
+    {
+      "name": "A. StojakoviÄ",
+      "position": "Attacker",
+      "number": 19,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/428414.png"
+    },
+    {
+      "name": "L. Stojković",
+      "position": "Midfielder",
+      "number": 10,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/308814.png"
+    },
+    {
+      "name": "S. Sunta",
+      "position": "Attacker",
+      "number": 10,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/570214.png"
+    },
+    {
+      "name": "F. Topić",
+      "position": "Midfielder",
+      "number": 30,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/339162.png"
+    }
+  ],
+  "sparta-praha": [
+    {
+      "name": "Stepan Dyntar",
+      "position": "Goalkeeper",
+      "number": 65,
+      "age": 16,
+      "photo": "https://media.api-sports.io/football/players/679914.png"
+    },
+    {
+      "name": "L. Franc",
+      "position": "Goalkeeper",
+      "number": 1,
+      "age": 16,
+      "photo": "https://media.api-sports.io/football/players/490796.png"
+    },
+    {
+      "name": "K. Hegyi",
+      "position": "Goalkeeper",
+      "number": 47,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/144723.png"
+    },
+    {
+      "name": "J. Surovčík",
+      "position": "Goalkeeper",
+      "number": 44,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/161864.png"
+    },
+    {
+      "name": "S. Zajac",
+      "position": "Goalkeeper",
+      "number": 66,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/551842.png"
+    },
+    {
+      "name": "T. Guddal",
+      "position": "Defender",
+      "number": 6,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/314257.png"
+    },
+    {
+      "name": "K. Hoever",
+      "position": "Defender",
+      "number": 25,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/285.png"
+    },
+    {
+      "name": "P. Kadeřábek",
+      "position": "Defender",
+      "number": 3,
+      "age": 33,
+      "photo": "https://media.api-sports.io/football/players/709.png"
+    },
+    {
+      "name": "M. Kotisek",
+      "position": "Defender",
+      "number": 2,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/606998.png"
+    },
+    {
+      "name": "J. Martinec",
+      "position": "Defender",
+      "number": 4,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/66425.png"
+    },
+    {
+      "name": "L. Mbe Soh",
+      "position": "Defender",
+      "number": 22,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/279.png"
+    },
+    {
+      "name": "A. Ševínský",
+      "position": "Defender",
+      "number": 19,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/340644.png"
+    },
+    {
+      "name": "M. Suchomel",
+      "position": "Defender",
+      "number": 2,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/323899.png"
+    },
+    {
+      "name": "J. Topic",
+      "position": "Defender",
+      "number": 24,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/555431.png"
+    },
+    {
+      "name": "V. Vitályos",
+      "position": "Defender",
+      "number": 15,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/446115.png"
+    },
+    {
+      "name": "J. Zelený",
+      "position": "Defender",
+      "number": 30,
+      "age": 33,
+      "photo": "https://media.api-sports.io/football/players/1237.png"
+    },
+    {
+      "name": "J. Alcócer",
+      "position": "Attacker",
+      "number": 7,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/323942.png"
+    },
+    {
+      "name": "Santiago Eneme",
+      "position": "Midfielder",
+      "number": 5,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/153717.png"
+    },
+    {
+      "name": "J. Feit",
+      "position": "Midfielder",
+      "number": 8,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/394636.png"
+    },
+    {
+      "name": "A. Irving",
+      "position": "Midfielder",
+      "number": 18,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/68466.png"
+    },
+    {
+      "name": "M. Jurásek",
+      "position": "Midfielder",
+      "number": 31,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/180305.png"
+    },
+    {
+      "name": "A. Karabec",
+      "position": "Midfielder",
+      "number": 10,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/199871.png"
+    },
+    {
+      "name": "R. Macek",
+      "position": "Midfielder",
+      "number": 28,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/48408.png"
+    },
+    {
+      "name": "S. Mannsverk",
+      "position": "Midfielder",
+      "number": 20,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/57443.png"
+    },
+    {
+      "name": "J. Mercado",
+      "position": "Midfielder",
+      "number": 17,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/237122.png"
+    },
+    {
+      "name": "M. Ryneš",
+      "position": "Defender",
+      "number": 11,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/295027.png"
+    },
+    {
+      "name": "H. Sochurek",
+      "position": "Midfielder",
+      "number": 38,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/555437.png"
+    },
+    {
+      "name": "P. Vydra",
+      "position": "Midfielder",
+      "number": 26,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/340646.png"
+    },
+    {
+      "name": "L. Azaka",
+      "position": "Attacker",
+      "number": 20,
+      "age": 16,
+      "photo": "https://media.api-sports.io/football/players/570547.png"
+    },
+    {
+      "name": "J. Braut Brunes",
+      "position": "Attacker",
+      "number": 14,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/95018.png"
+    },
+    {
+      "name": "J. Grimaldo",
+      "position": "Attacker",
+      "number": 21,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/195098.png"
+    },
+    {
+      "name": "E. Singhateh",
+      "position": "Midfielder",
+      "number": 27,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/352525.png"
+    },
+    {
+      "name": "M. Vojta",
+      "position": "Attacker",
+      "number": 29,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/291632.png"
+    }
+  ],
+  "universitatea-craiova": [
+    {
+      "name": "A. Maxim",
+      "position": "Goalkeeper",
+      "number": 1,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/401860.png"
+    },
+    {
+      "name": "L. Popescu",
+      "position": "Goalkeeper",
+      "number": 21,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/43040.png"
+    },
+    {
+      "name": "R. Sava",
+      "position": "Goalkeeper",
+      "number": 90,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/197830.png"
+    },
+    {
+      "name": "N. Bancu",
+      "position": "Midfielder",
+      "number": 11,
+      "age": 33,
+      "photo": "https://media.api-sports.io/football/players/43048.png"
+    },
+    {
+      "name": "O. Romanchuk",
+      "position": "Defender",
+      "number": 3,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/172883.png"
+    },
+    {
+      "name": "B. Roux",
+      "position": "Defender",
+      "number": 5,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/174693.png"
+    },
+    {
+      "name": "A. Rus",
+      "position": "Defender",
+      "number": 28,
+      "age": 29,
+      "photo": "https://media.api-sports.io/football/players/43129.png"
+    },
+    {
+      "name": "V. Screciu",
+      "position": "Defender",
+      "number": 6,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/104481.png"
+    },
+    {
+      "name": "N. Stevanović",
+      "position": "Defender",
+      "number": 24,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/46136.png"
+    },
+    {
+      "name": "R. Webster",
+      "position": "Defender",
+      "number": 31,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/32403.png"
+    },
+    {
+      "name": "T. Băluță",
+      "position": "Midfielder",
+      "number": 8,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/43071.png"
+    },
+    {
+      "name": "L. Băsceanu",
+      "position": "Midfielder",
+      "number": 29,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/450410.png"
+    },
+    {
+      "name": "A. Cicâldău",
+      "position": "Midfielder",
+      "number": 20,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/43050.png"
+    },
+    {
+      "name": "A. Crețu",
+      "position": "Defender",
+      "number": 4,
+      "age": 33,
+      "photo": "https://media.api-sports.io/football/players/104553.png"
+    },
+    {
+      "name": "João Lameira",
+      "position": "Midfielder",
+      "number": 16,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/41727.png"
+    },
+    {
+      "name": "D. Matei",
+      "position": "Attacker",
+      "number": 30,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/409845.png"
+    },
+    {
+      "name": "Sebastian Serban",
+      "position": "Midfielder",
+      "number": 39,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/592907.png"
+    },
+    {
+      "name": "Samuel Teles",
+      "position": "Midfielder",
+      "number": 23,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/142018.png"
+    },
+    {
+      "name": "A. Al Hamlawi",
+      "position": "Attacker",
+      "number": 9,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/190548.png"
+    },
+    {
+      "name": "Ș. Baiaram",
+      "position": "Attacker",
+      "number": 10,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/119077.png"
+    },
+    {
+      "name": "S. Elisor",
+      "position": "Attacker",
+      "number": 22,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/190985.png"
+    },
+    {
+      "name": "M. Etim",
+      "position": "Attacker",
+      "number": 12,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/102823.png"
+    },
+    {
+      "name": "Heriberto Tavares",
+      "position": "Defender",
+      "number": 19,
+      "age": 29,
+      "photo": "https://media.api-sports.io/football/players/41125.png"
+    },
+    {
+      "name": "C. Mora",
+      "position": "Midfielder",
+      "number": 17,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/196480.png"
+    },
+    {
+      "name": "S. Nsimba",
+      "position": "Attacker",
+      "number": 7,
+      "age": 29,
+      "photo": "https://media.api-sports.io/football/players/107426.png"
+    },
+    {
+      "name": "M. Rădulescu",
+      "position": "Attacker",
+      "number": 18,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/367688.png"
+    }
+  ],
+  "sturm-graz": [
+    {
+      "name": "A. Helac",
+      "position": "Goalkeeper",
+      "number": 22,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/7169.png"
+    },
+    {
+      "name": "D. Khudyakov",
+      "position": "Goalkeeper",
+      "number": 53,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/281989.png"
+    },
+    {
+      "name": "E. Lorenz",
+      "position": "Goalkeeper",
+      "number": 41,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/366341.png"
+    },
+    {
+      "name": "A. Stejskal",
+      "position": "Goalkeeper",
+      "number": 1,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/7315.png"
+    },
+    {
+      "name": "C. Wiener-Pucher",
+      "position": "Goalkeeper",
+      "number": 32,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/409607.png"
+    },
+    {
+      "name": "L. Balbo",
+      "position": "Defender",
+      "number": 27,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/422408.png"
+    },
+    {
+      "name": "N. Geyrhofer",
+      "position": "Defender",
+      "number": 35,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/169498.png"
+    },
+    {
+      "name": "G. Haider",
+      "position": "Defender",
+      "number": 6,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/169525.png"
+    },
+    {
+      "name": "P. Koller",
+      "position": "Defender",
+      "number": 30,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/7701.png"
+    },
+    {
+      "name": "Bastian Tim Maierhofer",
+      "position": "Defender",
+      "number": 5,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/477485.png"
+    },
+    {
+      "name": "A. Malic",
+      "position": "Defender",
+      "number": 23,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/409670.png"
+    },
+    {
+      "name": "Kelechi Nnamdi",
+      "position": "Defender",
+      "number": 19,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/491487.png"
+    },
+    {
+      "name": "P. Petrović",
+      "position": "Defender",
+      "number": 21,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/443800.png"
+    },
+    {
+      "name": "J. Quarshie",
+      "position": "Defender",
+      "number": 2,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/334353.png"
+    },
+    {
+      "name": "E. Roche",
+      "position": "Defender",
+      "number": 15,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/542355.png"
+    },
+    {
+      "name": "E. Soglo",
+      "position": "Midfielder",
+      "number": 18,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/343211.png"
+    },
+    {
+      "name": "A. Vallci",
+      "position": "Defender",
+      "number": 5,
+      "age": 30,
+      "photo": "https://media.api-sports.io/football/players/1088.png"
+    },
+    {
+      "name": "Jonas Wolf",
+      "position": "Defender",
+      "number": 13,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/432377.png"
+    },
+    {
+      "name": "J. Gorenc Stankovič",
+      "position": "Midfielder",
+      "number": 4,
+      "age": 29,
+      "photo": "https://media.api-sports.io/football/players/19041.png"
+    },
+    {
+      "name": "M. Grgic",
+      "position": "Midfielder",
+      "number": 21,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/656889.png"
+    },
+    {
+      "name": "J. Halwachs",
+      "position": "Midfielder",
+      "number": 8,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/322987.png"
+    },
+    {
+      "name": "J. Heil",
+      "position": "Midfielder",
+      "number": 28,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/7757.png"
+    },
+    {
+      "name": "Jacob Peter Hödl",
+      "position": "Midfielder",
+      "number": 43,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/451425.png"
+    },
+    {
+      "name": "O. Kiteishvili",
+      "position": "Midfielder",
+      "number": 10,
+      "age": 29,
+      "photo": "https://media.api-sports.io/football/players/7586.png"
+    },
+    {
+      "name": "G. Mamageishvili",
+      "position": "Midfielder",
+      "number": 15,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/273295.png"
+    },
+    {
+      "name": "V. Matoshi",
+      "position": "Midfielder",
+      "number": 78,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/395191.png"
+    },
+    {
+      "name": "J. Petritsch",
+      "position": "Midfielder",
+      "number": 22,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/627386.png"
+    },
+    {
+      "name": "F. Rózga",
+      "position": "Midfielder",
+      "number": 8,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/394955.png"
+    },
+    {
+      "name": "S. Seidl",
+      "position": "Midfielder",
+      "number": 19,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/176023.png"
+    },
+    {
+      "name": "Luca Weinhandl",
+      "position": "Midfielder",
+      "number": 39,
+      "age": 16,
+      "photo": "https://media.api-sports.io/football/players/461977.png"
+    },
+    {
+      "name": "B. Beganović",
+      "position": "Attacker",
+      "number": 26,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/357424.png"
+    },
+    {
+      "name": "O. Diakité",
+      "position": "Attacker",
+      "number": 14,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/334429.png"
+    },
+    {
+      "name": "L. Grgić",
+      "position": "Attacker",
+      "number": 25,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/372585.png"
+    },
+    {
+      "name": "S. Jatta",
+      "position": "Attacker",
+      "number": 20,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/216761.png"
+    },
+    {
+      "name": "A. Kayombo",
+      "position": "Attacker",
+      "number": 11,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/427260.png"
+    },
+    {
+      "name": "Jonas Peinhart",
+      "position": "Attacker",
+      "number": 12,
+      "age": 16,
+      "photo": "https://media.api-sports.io/football/players/461976.png"
+    },
+    {
+      "name": "N. Weiper",
+      "position": "Attacker",
+      "number": 44,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/342177.png"
+    },
+    {
+      "name": "S. Włodarczyk",
+      "position": "Attacker",
+      "number": 17,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/158614.png"
+    }
+  ],
   "galatasaray": [
     {
       "name": "E. E. Buyuk",
@@ -10108,7 +10553,7 @@ const teamSquads = {
     },
     {
       "name": "R. Sallai",
-      "position": "Midfielder",
+      "position": "Defender",
       "number": 7,
       "age": 28,
       "photo": "https://media.api-sports.io/football/players/26252.png"
@@ -10185,7 +10630,7 @@ const teamSquads = {
     },
     {
       "name": "M. Lemina",
-      "position": "Midfielder",
+      "position": "Defender",
       "number": 99,
       "age": 32,
       "photo": "https://media.api-sports.io/football/players/18947.png"
@@ -10262,7 +10707,7 @@ const teamSquads = {
     },
     {
       "name": "B. Yılmaz",
-      "position": "Attacker",
+      "position": "Midfielder",
       "number": 53,
       "age": 25,
       "photo": "https://media.api-sports.io/football/players/63274.png"
@@ -10273,6 +10718,211 @@ const teamSquads = {
       "number": 9,
       "age": 16,
       "photo": "https://media.api-sports.io/football/players/602698.png"
+    }
+  ],
+  "levski-sofia": [
+    {
+      "name": "M. Lukov",
+      "position": "Goalkeeper",
+      "number": 78,
+      "age": 32,
+      "photo": "https://media.api-sports.io/football/players/11255.png"
+    },
+    {
+      "name": "O. Vladimirov",
+      "position": "Goalkeeper",
+      "number": 1,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/477038.png"
+    },
+    {
+      "name": "S. Vutsov",
+      "position": "Goalkeeper",
+      "number": 92,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/11292.png"
+    },
+    {
+      "name": "Álex Centelles",
+      "position": "Defender",
+      "number": 20,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/914.png"
+    },
+    {
+      "name": "K. Dimitrov",
+      "position": "Defender",
+      "number": 50,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/11074.png"
+    },
+    {
+      "name": "Hevertton Santos",
+      "position": "Defender",
+      "number": 2,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/309155.png"
+    },
+    {
+      "name": "P. Hristov",
+      "position": "Defender",
+      "number": 55,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/31258.png"
+    },
+    {
+      "name": "O. Kamdem",
+      "position": "Defender",
+      "number": 71,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/277056.png"
+    },
+    {
+      "name": "Maicon",
+      "position": "Defender",
+      "number": 3,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/367528.png"
+    },
+    {
+      "name": "C. Makoun",
+      "position": "Defender",
+      "number": 4,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/56290.png"
+    },
+    {
+      "name": "Aldair",
+      "position": "Defender",
+      "number": 21,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/286910.png"
+    },
+    {
+      "name": "N. Serafimov",
+      "position": "Defender",
+      "number": 31,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/137072.png"
+    },
+    {
+      "name": "A. Bouras",
+      "position": "Midfielder",
+      "number": 47,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/317375.png"
+    },
+    {
+      "name": "M. Grujić",
+      "position": "Midfielder",
+      "number": 8,
+      "age": 30,
+      "photo": "https://media.api-sports.io/football/players/25350.png"
+    },
+    {
+      "name": "A. Manov",
+      "position": "Midfielder",
+      "number": null,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/670370.png"
+    },
+    {
+      "name": "A. Mitkov",
+      "position": "Midfielder",
+      "number": 10,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/315881.png"
+    },
+    {
+      "name": "E. El Moubarik",
+      "position": "Midfielder",
+      "number": 19,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/194736.png"
+    },
+    {
+      "name": "Serginho",
+      "position": "Midfielder",
+      "number": 35,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/279580.png"
+    },
+    {
+      "name": "M. Soula",
+      "position": "Attacker",
+      "number": 22,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/21157.png"
+    },
+    {
+      "name": "G. Trdin",
+      "position": "Midfielder",
+      "number": 18,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/109864.png"
+    },
+    {
+      "name": "Everton Bala",
+      "position": "Midfielder",
+      "number": 17,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/160077.png"
+    },
+    {
+      "name": "R. Kirilov",
+      "position": "Attacker",
+      "number": 99,
+      "age": 33,
+      "photo": "https://media.api-sports.io/football/players/11249.png"
+    },
+    {
+      "name": "David Kusso",
+      "position": "Attacker",
+      "number": 27,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/480403.png"
+    },
+    {
+      "name": "A. Oko-Flex",
+      "position": "Midfielder",
+      "number": 11,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/1131.png"
+    },
+    {
+      "name": "J. Perea",
+      "position": "Attacker",
+      "number": 9,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/352778.png"
+    },
+    {
+      "name": "A. Raychev",
+      "position": "Attacker",
+      "number": 77,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/394170.png"
+    },
+    {
+      "name": "Reinaldo",
+      "position": "Attacker",
+      "number": 7,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/9650.png"
+    },
+    {
+      "name": "M. Sangaré",
+      "position": "Attacker",
+      "number": 12,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/194236.png"
+    },
+    {
+      "name": "S. Stoyanchov",
+      "position": "Attacker",
+      "number": 28,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/503858.png"
     }
   ],
   "shamrock-rovers": [
@@ -10522,642 +11172,6 @@ const teamSquads = {
       "photo": "https://media.api-sports.io/football/players/458832.png"
     }
   ],
-  "fenerbahce": [
-    {
-      "name": "T. Çetin",
-      "position": "Goalkeeper",
-      "number": 13,
-      "age": 29,
-      "photo": "https://media.api-sports.io/football/players/62401.png"
-    },
-    {
-      "name": "Ederson",
-      "position": "Goalkeeper",
-      "number": 31,
-      "age": 32,
-      "photo": "https://media.api-sports.io/football/players/617.png"
-    },
-    {
-      "name": "M. Günok",
-      "position": "Goalkeeper",
-      "number": 34,
-      "age": 36,
-      "photo": "https://media.api-sports.io/football/players/49837.png"
-    },
-    {
-      "name": "Kuzey Sapaz",
-      "position": "Goalkeeper",
-      "number": 1,
-      "age": 18,
-      "photo": "https://media.api-sports.io/football/players/673366.png"
-    },
-    {
-      "name": "N. Aké",
-      "position": "Defender",
-      "number": 15,
-      "age": 30,
-      "photo": "https://media.api-sports.io/football/players/18861.png"
-    },
-    {
-      "name": "A. Brown",
-      "position": "Defender",
-      "number": 3,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/161661.png"
-    },
-    {
-      "name": "Y. Demir",
-      "position": "Defender",
-      "number": 14,
-      "age": 21,
-      "photo": "https://media.api-sports.io/football/players/364594.png"
-    },
-    {
-      "name": "L. Mercan",
-      "position": "Defender",
-      "number": 22,
-      "age": 25,
-      "photo": "https://media.api-sports.io/football/players/127609.png"
-    },
-    {
-      "name": "O. MimoviÄ",
-      "position": "Defender",
-      "number": 77,
-      "age": 21,
-      "photo": "https://media.api-sports.io/football/players/340727.png"
-    },
-    {
-      "name": "M. Müldür",
-      "position": "Defender",
-      "number": 18,
-      "age": 26,
-      "photo": "https://media.api-sports.io/football/players/1719.png"
-    },
-    {
-      "name": "J. Oosterwolde",
-      "position": "Defender",
-      "number": 24,
-      "age": 24,
-      "photo": "https://media.api-sports.io/football/players/272721.png"
-    },
-    {
-      "name": "K. Peprah Oppong",
-      "position": "Defender",
-      "number": 21,
-      "age": 21,
-      "photo": "https://media.api-sports.io/football/players/404172.png"
-    },
-    {
-      "name": "Nélson Semedo",
-      "position": "Defender",
-      "number": 27,
-      "age": 32,
-      "photo": "https://media.api-sports.io/football/players/130.png"
-    },
-    {
-      "name": "M. Škriniar",
-      "position": "Defender",
-      "number": 37,
-      "age": 30,
-      "photo": "https://media.api-sports.io/football/players/198.png"
-    },
-    {
-      "name": "Marco Asensio",
-      "position": "Midfielder",
-      "number": 10,
-      "age": 30,
-      "photo": "https://media.api-sports.io/football/players/746.png"
-    },
-    {
-      "name": "Alaettin Ekici",
-      "position": "Midfielder",
-      "number": 17,
-      "age": 17,
-      "photo": "https://media.api-sports.io/football/players/630584.png"
-    },
-    {
-      "name": "B. Elmaz",
-      "position": "Midfielder",
-      "number": 28,
-      "age": 22,
-      "photo": "https://media.api-sports.io/football/players/162004.png"
-    },
-    {
-      "name": "M. Guendouzi",
-      "position": "Midfielder",
-      "number": 6,
-      "age": 26,
-      "photo": "https://media.api-sports.io/football/players/1454.png"
-    },
-    {
-      "name": "N. Kanté",
-      "position": "Midfielder",
-      "number": 91,
-      "age": 34,
-      "photo": "https://media.api-sports.io/football/players/2290.png"
-    },
-    {
-      "name": "M. Yandaş",
-      "position": "Midfielder",
-      "number": 8,
-      "age": 31,
-      "photo": "https://media.api-sports.io/football/players/50097.png"
-    },
-    {
-      "name": "İ. Yüksek",
-      "position": "Midfielder",
-      "number": 5,
-      "age": 27,
-      "photo": "https://media.api-sports.io/football/players/214463.png"
-    },
-    {
-      "name": "K. Aktürkoğlu",
-      "position": "Attacker",
-      "number": 7,
-      "age": 27,
-      "photo": "https://media.api-sports.io/football/players/142959.png"
-    },
-    {
-      "name": "O. Aydın",
-      "position": "Attacker",
-      "number": 70,
-      "age": 25,
-      "photo": "https://media.api-sports.io/football/players/134590.png"
-    },
-    {
-      "name": "M. Greenwood",
-      "position": "Attacker",
-      "number": 11,
-      "age": 24,
-      "photo": "https://media.api-sports.io/football/players/897.png"
-    },
-    {
-      "name": "İ. Kahveci",
-      "position": "Midfielder",
-      "number": 17,
-      "age": 30,
-      "photo": "https://media.api-sports.io/football/players/49857.png"
-    },
-    {
-      "name": "R. Lukaku",
-      "position": "Attacker",
-      "number": 9,
-      "age": 32,
-      "photo": "https://media.api-sports.io/football/players/907.png"
-    },
-    {
-      "name": "V. Muriqi",
-      "position": "Attacker",
-      "number": 19,
-      "age": 31,
-      "photo": "https://media.api-sports.io/football/players/50048.png"
-    },
-    {
-      "name": "N. Dorgeles",
-      "position": "Attacker",
-      "number": 45,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/302869.png"
-    }
-  ],
-  "levski-sofia": [
-    {
-      "name": "M. Lukov",
-      "position": "Goalkeeper",
-      "number": 78,
-      "age": 32,
-      "photo": "https://media.api-sports.io/football/players/11255.png"
-    },
-    {
-      "name": "O. Vladimirov",
-      "position": "Goalkeeper",
-      "number": 1,
-      "age": 17,
-      "photo": "https://media.api-sports.io/football/players/477038.png"
-    },
-    {
-      "name": "S. Vutsov",
-      "position": "Goalkeeper",
-      "number": 92,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/11292.png"
-    },
-    {
-      "name": "Álex Centelles",
-      "position": "Defender",
-      "number": 20,
-      "age": 26,
-      "photo": "https://media.api-sports.io/football/players/914.png"
-    },
-    {
-      "name": "K. Dimitrov",
-      "position": "Defender",
-      "number": 50,
-      "age": 28,
-      "photo": "https://media.api-sports.io/football/players/11074.png"
-    },
-    {
-      "name": "Hevertton Santos",
-      "position": "Defender",
-      "number": 2,
-      "age": 25,
-      "photo": "https://media.api-sports.io/football/players/309155.png"
-    },
-    {
-      "name": "P. Hristov",
-      "position": "Defender",
-      "number": 55,
-      "age": 26,
-      "photo": "https://media.api-sports.io/football/players/31258.png"
-    },
-    {
-      "name": "O. Kamdem",
-      "position": "Defender",
-      "number": 71,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/277056.png"
-    },
-    {
-      "name": "Maicon",
-      "position": "Defender",
-      "number": 3,
-      "age": 25,
-      "photo": "https://media.api-sports.io/football/players/367528.png"
-    },
-    {
-      "name": "C. Makoun",
-      "position": "Defender",
-      "number": 4,
-      "age": 25,
-      "photo": "https://media.api-sports.io/football/players/56290.png"
-    },
-    {
-      "name": "Aldair",
-      "position": "Defender",
-      "number": 21,
-      "age": 26,
-      "photo": "https://media.api-sports.io/football/players/286910.png"
-    },
-    {
-      "name": "N. Serafimov",
-      "position": "Defender",
-      "number": 31,
-      "age": 26,
-      "photo": "https://media.api-sports.io/football/players/137072.png"
-    },
-    {
-      "name": "A. Bouras",
-      "position": "Midfielder",
-      "number": 47,
-      "age": 24,
-      "photo": "https://media.api-sports.io/football/players/317375.png"
-    },
-    {
-      "name": "M. Grujić",
-      "position": "Midfielder",
-      "number": 8,
-      "age": 30,
-      "photo": "https://media.api-sports.io/football/players/25350.png"
-    },
-    {
-      "name": "A. Manov",
-      "position": "Midfielder",
-      "number": null,
-      "age": 17,
-      "photo": "https://media.api-sports.io/football/players/670370.png"
-    },
-    {
-      "name": "A. Mitkov",
-      "position": "Midfielder",
-      "number": 10,
-      "age": 20,
-      "photo": "https://media.api-sports.io/football/players/315881.png"
-    },
-    {
-      "name": "E. El Moubarik",
-      "position": "Midfielder",
-      "number": 19,
-      "age": 24,
-      "photo": "https://media.api-sports.io/football/players/194736.png"
-    },
-    {
-      "name": "Serginho",
-      "position": "Midfielder",
-      "number": 35,
-      "age": 26,
-      "photo": "https://media.api-sports.io/football/players/279580.png"
-    },
-    {
-      "name": "M. Soula",
-      "position": "Attacker",
-      "number": 22,
-      "age": 27,
-      "photo": "https://media.api-sports.io/football/players/21157.png"
-    },
-    {
-      "name": "G. Trdin",
-      "position": "Midfielder",
-      "number": 18,
-      "age": 27,
-      "photo": "https://media.api-sports.io/football/players/109864.png"
-    },
-    {
-      "name": "Everton Bala",
-      "position": "Midfielder",
-      "number": 17,
-      "age": 26,
-      "photo": "https://media.api-sports.io/football/players/160077.png"
-    },
-    {
-      "name": "R. Kirilov",
-      "position": "Attacker",
-      "number": 99,
-      "age": 33,
-      "photo": "https://media.api-sports.io/football/players/11249.png"
-    },
-    {
-      "name": "David Kusso",
-      "position": "Attacker",
-      "number": 27,
-      "age": 21,
-      "photo": "https://media.api-sports.io/football/players/480403.png"
-    },
-    {
-      "name": "A. Oko-Flex",
-      "position": "Midfielder",
-      "number": 11,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/1131.png"
-    },
-    {
-      "name": "J. Perea",
-      "position": "Attacker",
-      "number": 9,
-      "age": 26,
-      "photo": "https://media.api-sports.io/football/players/352778.png"
-    },
-    {
-      "name": "A. Raychev",
-      "position": "Midfielder",
-      "number": 77,
-      "age": 19,
-      "photo": "https://media.api-sports.io/football/players/394170.png"
-    },
-    {
-      "name": "Reinaldo",
-      "position": "Attacker",
-      "number": 7,
-      "age": 24,
-      "photo": "https://media.api-sports.io/football/players/9650.png"
-    },
-    {
-      "name": "M. Sangaré",
-      "position": "Attacker",
-      "number": 12,
-      "age": 27,
-      "photo": "https://media.api-sports.io/football/players/194236.png"
-    },
-    {
-      "name": "S. Stoyanchov",
-      "position": "Attacker",
-      "number": 28,
-      "age": 18,
-      "photo": "https://media.api-sports.io/football/players/503858.png"
-    }
-  ],
-  "sparta-praha": [
-    {
-      "name": "Stepan Dyntar",
-      "position": "Goalkeeper",
-      "number": 65,
-      "age": 16,
-      "photo": "https://media.api-sports.io/football/players/679914.png"
-    },
-    {
-      "name": "L. Franc",
-      "position": "Goalkeeper",
-      "number": 1,
-      "age": 16,
-      "photo": "https://media.api-sports.io/football/players/490796.png"
-    },
-    {
-      "name": "K. Hegyi",
-      "position": "Goalkeeper",
-      "number": 47,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/144723.png"
-    },
-    {
-      "name": "J. Surovčík",
-      "position": "Goalkeeper",
-      "number": 44,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/161864.png"
-    },
-    {
-      "name": "S. Zajac",
-      "position": "Goalkeeper",
-      "number": 66,
-      "age": 17,
-      "photo": "https://media.api-sports.io/football/players/551842.png"
-    },
-    {
-      "name": "T. Guddal",
-      "position": "Defender",
-      "number": 6,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/314257.png"
-    },
-    {
-      "name": "K. Hoever",
-      "position": "Defender",
-      "number": 25,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/285.png"
-    },
-    {
-      "name": "P. Kadeřábek",
-      "position": "Defender",
-      "number": 3,
-      "age": 33,
-      "photo": "https://media.api-sports.io/football/players/709.png"
-    },
-    {
-      "name": "M. Kotisek",
-      "position": "Defender",
-      "number": 2,
-      "age": 17,
-      "photo": "https://media.api-sports.io/football/players/606998.png"
-    },
-    {
-      "name": "J. Martinec",
-      "position": "Defender",
-      "number": 4,
-      "age": 27,
-      "photo": "https://media.api-sports.io/football/players/66425.png"
-    },
-    {
-      "name": "L. Mbe Soh",
-      "position": "Defender",
-      "number": 22,
-      "age": 24,
-      "photo": "https://media.api-sports.io/football/players/279.png"
-    },
-    {
-      "name": "A. Ševínský",
-      "position": "Defender",
-      "number": 19,
-      "age": 21,
-      "photo": "https://media.api-sports.io/football/players/340644.png"
-    },
-    {
-      "name": "M. Suchomel",
-      "position": "Defender",
-      "number": 2,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/323899.png"
-    },
-    {
-      "name": "J. Topic",
-      "position": "Defender",
-      "number": 24,
-      "age": 17,
-      "photo": "https://media.api-sports.io/football/players/555431.png"
-    },
-    {
-      "name": "V. Vitályos",
-      "position": "Defender",
-      "number": 15,
-      "age": 18,
-      "photo": "https://media.api-sports.io/football/players/446115.png"
-    },
-    {
-      "name": "J. Zelený",
-      "position": "Defender",
-      "number": 30,
-      "age": 33,
-      "photo": "https://media.api-sports.io/football/players/1237.png"
-    },
-    {
-      "name": "J. Alcócer",
-      "position": "Attacker",
-      "number": 7,
-      "age": 21,
-      "photo": "https://media.api-sports.io/football/players/323942.png"
-    },
-    {
-      "name": "Santiago Eneme",
-      "position": "Midfielder",
-      "number": 5,
-      "age": 25,
-      "photo": "https://media.api-sports.io/football/players/153717.png"
-    },
-    {
-      "name": "J. Feit",
-      "position": "Midfielder",
-      "number": 8,
-      "age": 19,
-      "photo": "https://media.api-sports.io/football/players/394636.png"
-    },
-    {
-      "name": "A. Irving",
-      "position": "Midfielder",
-      "number": 18,
-      "age": 25,
-      "photo": "https://media.api-sports.io/football/players/68466.png"
-    },
-    {
-      "name": "M. Jurásek",
-      "position": "Attacker",
-      "number": 31,
-      "age": 22,
-      "photo": "https://media.api-sports.io/football/players/180305.png"
-    },
-    {
-      "name": "A. Karabec",
-      "position": "Midfielder",
-      "number": 10,
-      "age": 22,
-      "photo": "https://media.api-sports.io/football/players/199871.png"
-    },
-    {
-      "name": "R. Macek",
-      "position": "Midfielder",
-      "number": 28,
-      "age": 28,
-      "photo": "https://media.api-sports.io/football/players/48408.png"
-    },
-    {
-      "name": "S. Mannsverk",
-      "position": "Midfielder",
-      "number": 20,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/57443.png"
-    },
-    {
-      "name": "J. Mercado",
-      "position": "Midfielder",
-      "number": 17,
-      "age": 24,
-      "photo": "https://media.api-sports.io/football/players/237122.png"
-    },
-    {
-      "name": "M. Ryneš",
-      "position": "Defender",
-      "number": 11,
-      "age": 24,
-      "photo": "https://media.api-sports.io/football/players/295027.png"
-    },
-    {
-      "name": "H. Sochurek",
-      "position": "Midfielder",
-      "number": 38,
-      "age": 17,
-      "photo": "https://media.api-sports.io/football/players/555437.png"
-    },
-    {
-      "name": "P. Vydra",
-      "position": "Midfielder",
-      "number": 26,
-      "age": 22,
-      "photo": "https://media.api-sports.io/football/players/340646.png"
-    },
-    {
-      "name": "L. Azaka",
-      "position": "Attacker",
-      "number": 20,
-      "age": 16,
-      "photo": "https://media.api-sports.io/football/players/570547.png"
-    },
-    {
-      "name": "J. Braut Brunes",
-      "position": "Attacker",
-      "number": 14,
-      "age": 25,
-      "photo": "https://media.api-sports.io/football/players/95018.png"
-    },
-    {
-      "name": "J. Grimaldo",
-      "position": "Attacker",
-      "number": 21,
-      "age": 22,
-      "photo": "https://media.api-sports.io/football/players/195098.png"
-    },
-    {
-      "name": "E. Singhateh",
-      "position": "Midfielder",
-      "number": 27,
-      "age": 22,
-      "photo": "https://media.api-sports.io/football/players/352525.png"
-    },
-    {
-      "name": "M. Vojta",
-      "position": "Attacker",
-      "number": 29,
-      "age": 21,
-      "photo": "https://media.api-sports.io/football/players/291632.png"
-    }
-  ],
   "slovan-bratislava": [
     {
       "name": "D. Balog",
@@ -11308,7 +11322,7 @@ const teamSquads = {
     },
     {
       "name": "D. Matsuoka",
-      "position": "Defender",
+      "position": "Midfielder",
       "number": 88,
       "age": 24,
       "photo": "https://media.api-sports.io/football/players/33402.png"
@@ -11336,7 +11350,7 @@ const teamSquads = {
     },
     {
       "name": "Suleiman Camara",
-      "position": "Midfielder",
+      "position": "Attacker",
       "number": 21,
       "age": 24,
       "photo": "https://media.api-sports.io/football/players/286075.png"
@@ -11396,197 +11410,6 @@ const teamSquads = {
       "number": 14,
       "age": 21,
       "photo": "https://media.api-sports.io/football/players/457339.png"
-    }
-  ],
-  "kairat-almaty": [
-    {
-      "name": "T. Anarbekov",
-      "position": "Goalkeeper",
-      "number": 1,
-      "age": 22,
-      "photo": "https://media.api-sports.io/football/players/265533.png"
-    },
-    {
-      "name": "D. Buch",
-      "position": "Goalkeeper",
-      "number": 30,
-      "age": 17,
-      "photo": "https://media.api-sports.io/football/players/532218.png"
-    },
-    {
-      "name": "S. Kalmurza",
-      "position": "Goalkeeper",
-      "number": 82,
-      "age": 18,
-      "photo": "https://media.api-sports.io/football/players/445524.png"
-    },
-    {
-      "name": "L. Kurgin",
-      "position": "Defender",
-      "number": 5,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/324709.png"
-    },
-    {
-      "name": "Lucas Áfrico",
-      "position": "Defender",
-      "number": 44,
-      "age": 31,
-      "photo": "https://media.api-sports.io/football/players/41265.png"
-    },
-    {
-      "name": "Luís Mata",
-      "position": "Midfielder",
-      "number": 3,
-      "age": 28,
-      "photo": "https://media.api-sports.io/football/players/96329.png"
-    },
-    {
-      "name": "A. Martynovich",
-      "position": "Defender",
-      "number": 14,
-      "age": 38,
-      "photo": "https://media.api-sports.io/football/players/2074.png"
-    },
-    {
-      "name": "A. Mrynskiy",
-      "position": "Midfielder",
-      "number": 24,
-      "age": 21,
-      "photo": "https://media.api-sports.io/football/players/323820.png"
-    },
-    {
-      "name": "A. Nurgaliev",
-      "position": "Defender",
-      "number": 32,
-      "age": 18,
-      "photo": "https://media.api-sports.io/football/players/445534.png"
-    },
-    {
-      "name": "A. Sadybekov",
-      "position": "Midfielder",
-      "number": 6,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/319495.png"
-    },
-    {
-      "name": "A. Shirobokov",
-      "position": "Defender",
-      "number": 25,
-      "age": 22,
-      "photo": "https://media.api-sports.io/football/players/265528.png"
-    },
-    {
-      "name": "E. Tapalov",
-      "position": "Defender",
-      "number": 20,
-      "age": 32,
-      "photo": "https://media.api-sports.io/football/players/111532.png"
-    },
-    {
-      "name": "D. Tashpulatov",
-      "position": "Defender",
-      "number": 59,
-      "age": 18,
-      "photo": "https://media.api-sports.io/football/players/445473.png"
-    },
-    {
-      "name": "M. Abish",
-      "position": "Midfielder",
-      "number": 27,
-      "age": 17,
-      "photo": "https://media.api-sports.io/football/players/529982.png"
-    },
-    {
-      "name": "O. Baybek",
-      "position": "Midfielder",
-      "number": 8,
-      "age": 20,
-      "photo": "https://media.api-sports.io/football/players/345422.png"
-    },
-    {
-      "name": "D. Kasabulat",
-      "position": "Defender",
-      "number": 4,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/322050.png"
-    },
-    {
-      "name": "K. Makhametzhan",
-      "position": "Midfielder",
-      "number": 71,
-      "age": 18,
-      "photo": "https://media.api-sports.io/football/players/445529.png"
-    },
-    {
-      "name": "Gustavo Mendonça",
-      "position": "Midfielder",
-      "number": 22,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/381634.png"
-    },
-    {
-      "name": "J. Oksanen",
-      "position": "Midfielder",
-      "number": 13,
-      "age": 25,
-      "photo": "https://media.api-sports.io/football/players/19349.png"
-    },
-    {
-      "name": "A. Tuyakbayev",
-      "position": "Midfielder",
-      "number": 17,
-      "age": 18,
-      "photo": "https://media.api-sports.io/football/players/490788.png"
-    },
-    {
-      "name": "R. Bagdat",
-      "position": "Attacker",
-      "number": 29,
-      "age": 19,
-      "photo": "https://media.api-sports.io/football/players/453725.png"
-    },
-    {
-      "name": "I. Bekbolat",
-      "position": "Attacker",
-      "number": 81,
-      "age": 17,
-      "photo": "https://media.api-sports.io/football/players/453670.png"
-    },
-    {
-      "name": "M. Birkurmanov",
-      "position": "Attacker",
-      "number": 15,
-      "age": 18,
-      "photo": "https://media.api-sports.io/football/players/532067.png"
-    },
-    {
-      "name": "Edmilson",
-      "position": "Attacker",
-      "number": 9,
-      "age": 28,
-      "photo": "https://media.api-sports.io/football/players/301363.png"
-    },
-    {
-      "name": "Marc Gual",
-      "position": "Midfielder",
-      "number": 28,
-      "age": 30,
-      "photo": "https://media.api-sports.io/football/players/47067.png"
-    },
-    {
-      "name": "Jorginho",
-      "position": "Attacker",
-      "number": 7,
-      "age": 28,
-      "photo": "https://media.api-sports.io/football/players/142620.png"
-    },
-    {
-      "name": "O. Jukkola",
-      "position": "Midfielder",
-      "number": 19,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/264531.png"
     }
   ],
   "lincoln-red-imps-fc": [
@@ -11732,7 +11555,7 @@ const teamSquads = {
     },
     {
       "name": "Toni García",
-      "position": "Attacker",
+      "position": "Midfielder",
       "number": 18,
       "age": 34,
       "photo": "https://media.api-sports.io/football/players/105684.png"
@@ -12232,190 +12055,6 @@ const teamSquads = {
       "photo": "https://media.api-sports.io/football/players/55916.png"
     }
   ],
-  "ki-klaksvik": [
-    {
-      "name": "Nicolai Christensen",
-      "position": "Goalkeeper",
-      "number": 12,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/586371.png"
-    },
-    {
-      "name": "M. Fabricius Jensen",
-      "position": "Goalkeeper",
-      "number": 96,
-      "age": 29,
-      "photo": "https://media.api-sports.io/football/players/107416.png"
-    },
-    {
-      "name": "R. Josephsen",
-      "position": "Goalkeeper",
-      "number": 16,
-      "age": 18,
-      "photo": "https://media.api-sports.io/football/players/546603.png"
-    },
-    {
-      "name": "J. Danielsen",
-      "position": "Defender",
-      "number": 23,
-      "age": 28,
-      "photo": "https://media.api-sports.io/football/players/72943.png"
-    },
-    {
-      "name": "O. Færø",
-      "position": "Defender",
-      "number": 22,
-      "age": 36,
-      "photo": "https://media.api-sports.io/football/players/55993.png"
-    },
-    {
-      "name": "Jean Carlos",
-      "position": "Defender",
-      "number": 36,
-      "age": 30,
-      "photo": "https://media.api-sports.io/football/players/48116.png"
-    },
-    {
-      "name": "D. Johansen",
-      "position": "Defender",
-      "number": 6,
-      "age": 27,
-      "photo": "https://media.api-sports.io/football/players/73028.png"
-    },
-    {
-      "name": "S. Kalsø",
-      "position": "Defender",
-      "number": 29,
-      "age": 22,
-      "photo": "https://media.api-sports.io/football/players/321405.png"
-    },
-    {
-      "name": "H. Näsström",
-      "position": "Defender",
-      "number": 25,
-      "age": 31,
-      "photo": "https://media.api-sports.io/football/players/226377.png"
-    },
-    {
-      "name": "G. Rólantsson",
-      "position": "Defender",
-      "number": 26,
-      "age": 33,
-      "photo": "https://media.api-sports.io/football/players/39225.png"
-    },
-    {
-      "name": "G. Tellechea",
-      "position": "Defender",
-      "number": 2,
-      "age": 26,
-      "photo": "https://media.api-sports.io/football/players/148018.png"
-    },
-    {
-      "name": "R. Williams",
-      "position": "Defender",
-      "number": 3,
-      "age": 25,
-      "photo": "https://media.api-sports.io/football/players/544815.png"
-    },
-    {
-      "name": "O. Ali",
-      "position": "Midfielder",
-      "number": 28,
-      "age": 25,
-      "photo": "https://media.api-sports.io/football/players/268536.png"
-    },
-    {
-      "name": "J. Andreasen",
-      "position": "Midfielder",
-      "number": 8,
-      "age": 27,
-      "photo": "https://media.api-sports.io/football/players/70357.png"
-    },
-    {
-      "name": "M. González",
-      "position": "Midfielder",
-      "number": 24,
-      "age": 22,
-      "photo": "https://media.api-sports.io/football/players/465138.png"
-    },
-    {
-      "name": "J. Joensen",
-      "position": "Midfielder",
-      "number": 33,
-      "age": 16,
-      "photo": "https://media.api-sports.io/football/players/570618.png"
-    },
-    {
-      "name": "R. Joensen",
-      "position": "Midfielder",
-      "number": 14,
-      "age": 32,
-      "photo": "https://media.api-sports.io/football/players/28908.png"
-    },
-    {
-      "name": "D. Pavlović",
-      "position": "Midfielder",
-      "number": 5,
-      "age": 32,
-      "photo": "https://media.api-sports.io/football/players/72939.png"
-    },
-    {
-      "name": "M. Sinyan",
-      "position": "Midfielder",
-      "number": 4,
-      "age": 26,
-      "photo": "https://media.api-sports.io/football/players/138714.png"
-    },
-    {
-      "name": "F. Brattbakk",
-      "position": "Attacker",
-      "number": 17,
-      "age": 25,
-      "photo": "https://media.api-sports.io/football/players/127599.png"
-    },
-    {
-      "name": "Á. Frederiksberg",
-      "position": "Attacker",
-      "number": 7,
-      "age": 33,
-      "photo": "https://media.api-sports.io/football/players/55997.png"
-    },
-    {
-      "name": "E. Hustad",
-      "position": "Attacker",
-      "number": 20,
-      "age": 28,
-      "photo": "https://media.api-sports.io/football/players/57470.png"
-    },
-    {
-      "name": "J. Johannessen",
-      "position": "Attacker",
-      "number": 11,
-      "age": 24,
-      "photo": "https://media.api-sports.io/football/players/72945.png"
-    },
-    {
-      "name": "P. Klettskarð",
-      "position": "Attacker",
-      "number": 9,
-      "age": 35,
-      "photo": "https://media.api-sports.io/football/players/83055.png"
-    },
-    {
-      "name": "E. Lukama",
-      "position": "Attacker",
-      "number": 39,
-      "age": 17,
-      "photo": "https://media.api-sports.io/football/players/550079.png"
-    },
-    {
-      "name": "D. Reynheim",
-      "position": "Attacker",
-      "number": 27,
-      "age": 17,
-      "photo": "https://media.api-sports.io/football/players/448450.png"
-    }
-  ],
   "viking": [
     {
       "name": "Ľ. Belko",
@@ -12614,6 +12253,444 @@ const teamSquads = {
       "photo": "https://media.api-sports.io/football/players/39145.png"
     }
   ],
+  "ki-klaksvik": [
+    {
+      "name": "Nicolai Christensen",
+      "position": "Goalkeeper",
+      "number": 12,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/586371.png"
+    },
+    {
+      "name": "M. Fabricius Jensen",
+      "position": "Goalkeeper",
+      "number": 96,
+      "age": 29,
+      "photo": "https://media.api-sports.io/football/players/107416.png"
+    },
+    {
+      "name": "R. Josephsen",
+      "position": "Goalkeeper",
+      "number": 16,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/546603.png"
+    },
+    {
+      "name": "J. Danielsen",
+      "position": "Defender",
+      "number": 23,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/72943.png"
+    },
+    {
+      "name": "O. Færø",
+      "position": "Defender",
+      "number": 22,
+      "age": 36,
+      "photo": "https://media.api-sports.io/football/players/55993.png"
+    },
+    {
+      "name": "Jean Carlos",
+      "position": "Defender",
+      "number": 36,
+      "age": 30,
+      "photo": "https://media.api-sports.io/football/players/48116.png"
+    },
+    {
+      "name": "D. Johansen",
+      "position": "Defender",
+      "number": 6,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/73028.png"
+    },
+    {
+      "name": "S. Kalsø",
+      "position": "Defender",
+      "number": 29,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/321405.png"
+    },
+    {
+      "name": "H. Näsström",
+      "position": "Defender",
+      "number": 25,
+      "age": 31,
+      "photo": "https://media.api-sports.io/football/players/226377.png"
+    },
+    {
+      "name": "G. Rólantsson",
+      "position": "Defender",
+      "number": 26,
+      "age": 33,
+      "photo": "https://media.api-sports.io/football/players/39225.png"
+    },
+    {
+      "name": "G. Tellechea",
+      "position": "Defender",
+      "number": 2,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/148018.png"
+    },
+    {
+      "name": "R. Williams",
+      "position": "Defender",
+      "number": 3,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/544815.png"
+    },
+    {
+      "name": "O. Ali",
+      "position": "Midfielder",
+      "number": 28,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/268536.png"
+    },
+    {
+      "name": "J. Andreasen",
+      "position": "Midfielder",
+      "number": 8,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/70357.png"
+    },
+    {
+      "name": "M. González",
+      "position": "Midfielder",
+      "number": 24,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/465138.png"
+    },
+    {
+      "name": "J. Joensen",
+      "position": "Midfielder",
+      "number": 33,
+      "age": 16,
+      "photo": "https://media.api-sports.io/football/players/570618.png"
+    },
+    {
+      "name": "R. Joensen",
+      "position": "Midfielder",
+      "number": 14,
+      "age": 32,
+      "photo": "https://media.api-sports.io/football/players/28908.png"
+    },
+    {
+      "name": "D. Pavlović",
+      "position": "Midfielder",
+      "number": 5,
+      "age": 32,
+      "photo": "https://media.api-sports.io/football/players/72939.png"
+    },
+    {
+      "name": "M. Sinyan",
+      "position": "Midfielder",
+      "number": 4,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/138714.png"
+    },
+    {
+      "name": "F. Brattbakk",
+      "position": "Attacker",
+      "number": 17,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/127599.png"
+    },
+    {
+      "name": "Á. Frederiksberg",
+      "position": "Attacker",
+      "number": 7,
+      "age": 33,
+      "photo": "https://media.api-sports.io/football/players/55997.png"
+    },
+    {
+      "name": "E. Hustad",
+      "position": "Attacker",
+      "number": 20,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/57470.png"
+    },
+    {
+      "name": "J. Johannessen",
+      "position": "Attacker",
+      "number": 11,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/72945.png"
+    },
+    {
+      "name": "P. Klettskarð",
+      "position": "Attacker",
+      "number": 9,
+      "age": 35,
+      "photo": "https://media.api-sports.io/football/players/83055.png"
+    },
+    {
+      "name": "E. Lukama",
+      "position": "Attacker",
+      "number": 39,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/550079.png"
+    },
+    {
+      "name": "D. Reynheim",
+      "position": "Attacker",
+      "number": 27,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/448450.png"
+    }
+  ],
+  "como": [
+    {
+      "name": "J. Butez",
+      "position": "Goalkeeper",
+      "number": 1,
+      "age": 30,
+      "photo": "https://media.api-sports.io/football/players/8574.png"
+    },
+    {
+      "name": "L. Ginelli",
+      "position": "Goalkeeper",
+      "number": 12,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/681919.png"
+    },
+    {
+      "name": "Robert Sánchez",
+      "position": "Goalkeeper",
+      "number": 97,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/18959.png"
+    },
+    {
+      "name": "M. Vigorito",
+      "position": "Goalkeeper",
+      "number": 22,
+      "age": 35,
+      "photo": "https://media.api-sports.io/football/players/31719.png"
+    },
+    {
+      "name": "E. Broggian",
+      "position": "Defender",
+      "number": 2,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/566889.png"
+    },
+    {
+      "name": "T. Chalobah",
+      "position": "Defender",
+      "number": 99,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/19720.png"
+    },
+    {
+      "name": "Yan Couto",
+      "position": "Defender",
+      "number": 27,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/197448.png"
+    },
+    {
+      "name": "C. De Paoli",
+      "position": "Defender",
+      "number": 5,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/506554.png"
+    },
+    {
+      "name": "A. Dossena",
+      "position": "Defender",
+      "number": 13,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/32034.png"
+    },
+    {
+      "name": "E. Goldaniga",
+      "position": "Defender",
+      "number": 18,
+      "age": 32,
+      "photo": "https://media.api-sports.io/football/players/31073.png"
+    },
+    {
+      "name": "F. Grilli",
+      "position": "Defender",
+      "number": 6,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/625123.png"
+    },
+    {
+      "name": "Kaiki",
+      "position": "Defender",
+      "number": 16,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/309792.png"
+    },
+    {
+      "name": "Willy Kambwala Ndengushi",
+      "position": "Defender",
+      "number": 53,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/288112.png"
+    },
+    {
+      "name": "M. Kempf",
+      "position": "Defender",
+      "number": 2,
+      "age": 30,
+      "photo": "https://media.api-sports.io/football/players/26301.png"
+    },
+    {
+      "name": "Jacobo Ramón Naveros",
+      "position": "Defender",
+      "number": 4,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/386305.png"
+    },
+    {
+      "name": "I. Smolčić",
+      "position": "Defender",
+      "number": 28,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/14266.png"
+    },
+    {
+      "name": "Álex Valle",
+      "position": "Defender",
+      "number": 3,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/336560.png"
+    },
+    {
+      "name": "M. Baturina",
+      "position": "Midfielder",
+      "number": 20,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/295026.png"
+    },
+    {
+      "name": "M. Caqueret",
+      "position": "Midfielder",
+      "number": 8,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/659.png"
+    },
+    {
+      "name": "R. Cassano",
+      "position": "Midfielder",
+      "number": 49,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/662278.png"
+    },
+    {
+      "name": "L. da Cunha",
+      "position": "Midfielder",
+      "number": 7,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/162266.png"
+    },
+    {
+      "name": "A. Lahdo",
+      "position": "Midfielder",
+      "number": 15,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/459029.png"
+    },
+    {
+      "name": "M. Liberali",
+      "position": "Midfielder",
+      "number": 30,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/410396.png"
+    },
+    {
+      "name": "C. A. Mazzara",
+      "position": "Midfielder",
+      "number": 10,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/567665.png"
+    },
+    {
+      "name": "Luis Milla",
+      "position": "Midfielder",
+      "number": 6,
+      "age": 31,
+      "photo": "https://media.api-sports.io/football/players/47085.png"
+    },
+    {
+      "name": "Matteo Papaccioli",
+      "position": "Midfielder",
+      "number": 54,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/592736.png"
+    },
+    {
+      "name": "N. Paz",
+      "position": "Midfielder",
+      "number": 10,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/350037.png"
+    },
+    {
+      "name": "M. Perrone",
+      "position": "Midfielder",
+      "number": 5,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/288699.png"
+    },
+    {
+      "name": "S. Ricci",
+      "position": "Midfielder",
+      "number": 21,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/31056.png"
+    },
+    {
+      "name": "J. Addai",
+      "position": "Midfielder",
+      "number": 42,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/354533.png"
+    },
+    {
+      "name": "Assane Diao",
+      "position": "Attacker",
+      "number": 11,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/400948.png"
+    },
+    {
+      "name": "T. Douvikas",
+      "position": "Attacker",
+      "number": 9,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/26845.png"
+    },
+    {
+      "name": "K. Fustini",
+      "position": "Attacker",
+      "number": 9,
+      "age": 16,
+      "photo": "https://media.api-sports.io/football/players/650499.png"
+    },
+    {
+      "name": "M. Kean",
+      "position": "Attacker",
+      "number": 90,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/877.png"
+    },
+    {
+      "name": "Z. Kennedy",
+      "position": "Attacker",
+      "number": 58,
+      "age": 16,
+      "photo": "https://media.api-sports.io/football/players/638259.png"
+    },
+    {
+      "name": "Jesús Rodríguez",
+      "position": "Attacker",
+      "number": 17,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/443162.png"
+    }
+  ],
   "fc-thun": [
     {
       "name": "T. Spycher",
@@ -12698,6 +12775,13 @@ const teamSquads = {
       "number": 54,
       "age": 20,
       "photo": "https://media.api-sports.io/football/players/660753.png"
+    },
+    {
+      "name": "Mats Seiler",
+      "position": "Defender",
+      "number": 24,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/670266.png"
     },
     {
       "name": "D. Derbaci",
@@ -12826,258 +12910,209 @@ const teamSquads = {
       "photo": "https://media.api-sports.io/football/players/685066.png"
     }
   ],
-  "como": [
+  "lask-linz": [
     {
-      "name": "J. Butez",
+      "name": "L. Jungwirth",
       "position": "Goalkeeper",
       "number": 1,
-      "age": 30,
-      "photo": "https://media.api-sports.io/football/players/8574.png"
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/263057.png"
     },
     {
-      "name": "L. Ginelli",
+      "name": "C. Katzmayr",
       "position": "Goalkeeper",
-      "number": 12,
+      "number": 39,
       "age": 17,
-      "photo": "https://media.api-sports.io/football/players/681919.png"
+      "photo": "https://media.api-sports.io/football/players/585743.png"
     },
     {
-      "name": "Robert Sánchez",
+      "name": "Fabian Schillinger",
       "position": "Goalkeeper",
-      "number": 97,
+      "number": 50,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/472147.png"
+    },
+    {
+      "name": "T. Schützenauer",
+      "position": "Goalkeeper",
+      "number": 33,
       "age": 28,
-      "photo": "https://media.api-sports.io/football/players/18959.png"
+      "photo": "https://media.api-sports.io/football/players/7573.png"
     },
     {
-      "name": "M. Vigorito",
-      "position": "Goalkeeper",
-      "number": 22,
-      "age": 35,
-      "photo": "https://media.api-sports.io/football/players/31719.png"
-    },
-    {
-      "name": "E. Broggian",
-      "position": "Attacker",
-      "number": 76,
-      "age": 17,
-      "photo": "https://media.api-sports.io/football/players/566889.png"
-    },
-    {
-      "name": "T. Chalobah",
-      "position": "Defender",
-      "number": 99,
-      "age": 26,
-      "photo": "https://media.api-sports.io/football/players/19720.png"
-    },
-    {
-      "name": "Yan Couto",
-      "position": "Defender",
-      "number": 27,
-      "age": 24,
-      "photo": "https://media.api-sports.io/football/players/197448.png"
-    },
-    {
-      "name": "C. De Paoli",
-      "position": "Defender",
-      "number": 55,
-      "age": 17,
-      "photo": "https://media.api-sports.io/football/players/506554.png"
-    },
-    {
-      "name": "A. Dossena",
-      "position": "Defender",
-      "number": 13,
-      "age": 27,
-      "photo": "https://media.api-sports.io/football/players/32034.png"
-    },
-    {
-      "name": "E. Goldaniga",
-      "position": "Defender",
-      "number": 18,
-      "age": 32,
-      "photo": "https://media.api-sports.io/football/players/31073.png"
-    },
-    {
-      "name": "F. Grilli",
-      "position": "Defender",
-      "number": 6,
-      "age": 19,
-      "photo": "https://media.api-sports.io/football/players/625123.png"
-    },
-    {
-      "name": "Kaiki",
+      "name": "A. Andrade",
       "position": "Defender",
       "number": 16,
-      "age": 22,
-      "photo": "https://media.api-sports.io/football/players/309792.png"
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/7197.png"
     },
     {
-      "name": "Willy Kambwala Ndengushi",
-      "position": "Defender",
-      "number": 53,
-      "age": 21,
-      "photo": "https://media.api-sports.io/football/players/288112.png"
-    },
-    {
-      "name": "M. Kempf",
+      "name": "G. Bello",
       "position": "Defender",
       "number": 2,
-      "age": 30,
-      "photo": "https://media.api-sports.io/football/players/26301.png"
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/50873.png"
     },
     {
-      "name": "Jacobo Ramón Naveros",
+      "name": "K. Cheikne",
       "position": "Defender",
-      "number": 4,
-      "age": 20,
-      "photo": "https://media.api-sports.io/football/players/386305.png"
+      "number": 52,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/558335.png"
     },
     {
-      "name": "I. Smolčić",
+      "name": "Y. Dibango",
       "position": "Defender",
-      "number": 28,
-      "age": 25,
-      "photo": "https://media.api-sports.io/football/players/14266.png"
+      "number": 25,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/303684.png"
     },
     {
-      "name": "Álex Valle",
+      "name": "M. Freckleton",
       "position": "Defender",
       "number": 3,
-      "age": 21,
-      "photo": "https://media.api-sports.io/football/players/336560.png"
-    },
-    {
-      "name": "M. Baturina",
-      "position": "Midfielder",
-      "number": 20,
       "age": 22,
-      "photo": "https://media.api-sports.io/football/players/295026.png"
+      "photo": "https://media.api-sports.io/football/players/400054.png"
     },
     {
-      "name": "M. Caqueret",
-      "position": "Midfielder",
-      "number": 8,
-      "age": 25,
-      "photo": "https://media.api-sports.io/football/players/659.png"
+      "name": "A. Ibrahim",
+      "position": "Defender",
+      "number": 6,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/644875.png"
     },
     {
-      "name": "R. Cassano",
-      "position": "Midfielder",
-      "number": 49,
-      "age": 17,
-      "photo": "https://media.api-sports.io/football/players/662278.png"
-    },
-    {
-      "name": "L. da Cunha",
-      "position": "Midfielder",
-      "number": 7,
+      "name": "X. Mbuyamba",
+      "position": "Defender",
+      "number": 4,
       "age": 24,
-      "photo": "https://media.api-sports.io/football/players/162266.png"
+      "photo": "https://media.api-sports.io/football/players/38781.png"
     },
     {
-      "name": "A. Lahdo",
-      "position": "Midfielder",
-      "number": 15,
-      "age": 18,
-      "photo": "https://media.api-sports.io/football/players/459029.png"
+      "name": "K. Jørgensen",
+      "position": "Defender",
+      "number": 20,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/15876.png"
     },
     {
-      "name": "M. Liberali",
-      "position": "Midfielder",
-      "number": 30,
-      "age": 18,
-      "photo": "https://media.api-sports.io/football/players/410396.png"
+      "name": "Alemão",
+      "position": "Defender",
+      "number": 43,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/363691.png"
     },
     {
-      "name": "C. A. Mazzara",
-      "position": "Midfielder",
-      "number": 57,
-      "age": 19,
-      "photo": "https://media.api-sports.io/football/players/567665.png"
+      "name": "M. Verhaeghe",
+      "position": "Defender",
+      "number": 47,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/551281.png"
     },
     {
-      "name": "Luis Milla",
+      "name": "M. Bogarde",
       "position": "Midfielder",
       "number": 6,
-      "age": 31,
-      "photo": "https://media.api-sports.io/football/players/47085.png"
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/162718.png"
     },
     {
-      "name": "Matteo Papaccioli",
+      "name": "K. Daněk",
       "position": "Midfielder",
-      "number": 54,
-      "age": 17,
-      "photo": "https://media.api-sports.io/football/players/592736.png"
+      "number": 9,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/181786.png"
     },
     {
-      "name": "N. Paz",
+      "name": "Daniel Elfadli",
+      "position": "Midfielder",
+      "number": 23,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/324019.png"
+    },
+    {
+      "name": "F. Flecker",
+      "position": "Attacker",
+      "number": 29,
+      "age": 30,
+      "photo": "https://media.api-sports.io/football/players/7756.png"
+    },
+    {
+      "name": "S. Horvath",
+      "position": "Midfielder",
+      "number": 30,
+      "age": 29,
+      "photo": "https://media.api-sports.io/football/players/7738.png"
+    },
+    {
+      "name": "J. Ilk",
+      "position": "Defender",
+      "number": 47,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/576920.png"
+    },
+    {
+      "name": "C. Lang",
+      "position": "Attacker",
+      "number": 27,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/271327.png"
+    },
+    {
+      "name": "R. Ljubičić",
       "position": "Midfielder",
       "number": 10,
-      "age": 21,
-      "photo": "https://media.api-sports.io/football/players/350037.png"
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/7627.png"
     },
     {
-      "name": "M. Perrone",
+      "name": "A. Schöpf",
+      "position": "Midfielder",
+      "number": 18,
+      "age": 31,
+      "photo": "https://media.api-sports.io/football/players/417.png"
+    },
+    {
+      "name": "A. Smakaj",
       "position": "Midfielder",
       "number": 5,
       "age": 22,
-      "photo": "https://media.api-sports.io/football/players/288699.png"
+      "photo": "https://media.api-sports.io/football/players/348168.png"
     },
     {
-      "name": "S. Ricci",
-      "position": "Midfielder",
-      "number": 21,
-      "age": 24,
-      "photo": "https://media.api-sports.io/football/players/31056.png"
+      "name": "S. Adeniran",
+      "position": "Attacker",
+      "number": 7,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/107151.png"
     },
     {
-      "name": "J. Addai",
-      "position": "Midfielder",
-      "number": 42,
-      "age": 20,
-      "photo": "https://media.api-sports.io/football/players/354533.png"
+      "name": "R. Harakaté",
+      "position": "Attacker",
+      "number": 22,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/329612.png"
     },
     {
-      "name": "Assane Diao",
+      "name": "S. Kalajdzic",
       "position": "Attacker",
       "number": 11,
-      "age": 20,
-      "photo": "https://media.api-sports.io/football/players/400948.png"
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/7722.png"
     },
     {
-      "name": "T. Douvikas",
-      "position": "Attacker",
-      "number": 9,
-      "age": 26,
-      "photo": "https://media.api-sports.io/football/players/26845.png"
+      "name": "N. Kane",
+      "position": "Midfielder",
+      "number": 45,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/511959.png"
     },
     {
-      "name": "K. Fustini",
+      "name": "M. Usor",
       "position": "Attacker",
-      "number": 56,
-      "age": 16,
-      "photo": "https://media.api-sports.io/football/players/650499.png"
-    },
-    {
-      "name": "M. Kean",
-      "position": "Attacker",
-      "number": 90,
-      "age": 25,
-      "photo": "https://media.api-sports.io/football/players/877.png"
-    },
-    {
-      "name": "Z. Kennedy",
-      "position": "Attacker",
-      "number": 58,
-      "age": 16,
-      "photo": "https://media.api-sports.io/football/players/638259.png"
-    },
-    {
-      "name": "Jesús Rodríguez",
-      "position": "Attacker",
-      "number": 17,
-      "age": 20,
-      "photo": "https://media.api-sports.io/football/players/443162.png"
+      "number": 8,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/367672.png"
     }
   ],
   "kups": [
@@ -13160,7 +13195,7 @@ const teamSquads = {
     },
     {
       "name": "S. Savolainen",
-      "position": "Attacker",
+      "position": "Defender",
       "number": 6,
       "age": 29,
       "photo": "https://media.api-sports.io/football/players/55388.png"
@@ -13174,7 +13209,7 @@ const teamSquads = {
     },
     {
       "name": "J. Eskesen",
-      "position": "Attacker",
+      "position": "Midfielder",
       "number": 34,
       "age": 26,
       "photo": "https://media.api-sports.io/football/players/15857.png"
@@ -13237,7 +13272,7 @@ const teamSquads = {
     },
     {
       "name": "A. Aiki",
-      "position": "Attacker",
+      "position": "Midfielder",
       "number": 15,
       "age": 20,
       "photo": "https://media.api-sports.io/football/players/339601.png"
@@ -13329,6 +13364,13 @@ const teamSquads = {
       "photo": "https://media.api-sports.io/football/players/22220.png"
     },
     {
+      "name": "Mathis Roete",
+      "position": "Goalkeeper",
+      "number": 91,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/697629.png"
+    },
+    {
       "name": "N. Chibani",
       "position": "Defender",
       "number": 4,
@@ -13337,7 +13379,7 @@ const teamSquads = {
     },
     {
       "name": "D. De Roeve",
-      "position": "Defender",
+      "position": "Midfielder",
       "number": 21,
       "age": 21,
       "photo": "https://media.api-sports.io/football/players/304373.png"
@@ -13365,7 +13407,7 @@ const teamSquads = {
     },
     {
       "name": "L. Patris",
-      "position": "Midfielder",
+      "position": "Defender",
       "number": 27,
       "age": 24,
       "photo": "https://media.api-sports.io/football/players/271875.png"
@@ -13442,7 +13484,7 @@ const teamSquads = {
     },
     {
       "name": "B. Zeneli",
-      "position": "Midfielder",
+      "position": "Attacker",
       "number": 23,
       "age": 23,
       "photo": "https://media.api-sports.io/football/players/350850.png"
@@ -13498,7 +13540,7 @@ const teamSquads = {
     },
     {
       "name": "R. Mofokeng",
-      "position": "Midfielder",
+      "position": "Attacker",
       "number": 38,
       "age": 21,
       "photo": "https://media.api-sports.io/football/players/414149.png"
@@ -13509,211 +13551,6 @@ const teamSquads = {
       "number": 13,
       "age": 25,
       "photo": "https://media.api-sports.io/football/players/361966.png"
-    }
-  ],
-  "lask-linz": [
-    {
-      "name": "L. Jungwirth",
-      "position": "Goalkeeper",
-      "number": 1,
-      "age": 21,
-      "photo": "https://media.api-sports.io/football/players/263057.png"
-    },
-    {
-      "name": "C. Katzmayr",
-      "position": "Goalkeeper",
-      "number": 39,
-      "age": 17,
-      "photo": "https://media.api-sports.io/football/players/585743.png"
-    },
-    {
-      "name": "Fabian Schillinger",
-      "position": "Goalkeeper",
-      "number": 50,
-      "age": 18,
-      "photo": "https://media.api-sports.io/football/players/472147.png"
-    },
-    {
-      "name": "T. Schützenauer",
-      "position": "Goalkeeper",
-      "number": 33,
-      "age": 28,
-      "photo": "https://media.api-sports.io/football/players/7573.png"
-    },
-    {
-      "name": "A. Andrade",
-      "position": "Defender",
-      "number": 16,
-      "age": 27,
-      "photo": "https://media.api-sports.io/football/players/7197.png"
-    },
-    {
-      "name": "G. Bello",
-      "position": "Defender",
-      "number": 2,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/50873.png"
-    },
-    {
-      "name": "K. Cheikne",
-      "position": "Defender",
-      "number": 52,
-      "age": 19,
-      "photo": "https://media.api-sports.io/football/players/558335.png"
-    },
-    {
-      "name": "Y. Dibango",
-      "position": "Midfielder",
-      "number": 25,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/303684.png"
-    },
-    {
-      "name": "M. Freckleton",
-      "position": "Defender",
-      "number": 3,
-      "age": 22,
-      "photo": "https://media.api-sports.io/football/players/400054.png"
-    },
-    {
-      "name": "A. Ibrahim",
-      "position": "Defender",
-      "number": 6,
-      "age": 18,
-      "photo": "https://media.api-sports.io/football/players/644875.png"
-    },
-    {
-      "name": "X. Mbuyamba",
-      "position": "Defender",
-      "number": 4,
-      "age": 24,
-      "photo": "https://media.api-sports.io/football/players/38781.png"
-    },
-    {
-      "name": "K. Jørgensen",
-      "position": "Defender",
-      "number": 20,
-      "age": 26,
-      "photo": "https://media.api-sports.io/football/players/15876.png"
-    },
-    {
-      "name": "Alemão",
-      "position": "Defender",
-      "number": 43,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/363691.png"
-    },
-    {
-      "name": "M. Verhaeghe",
-      "position": "Defender",
-      "number": 21,
-      "age": 17,
-      "photo": "https://media.api-sports.io/football/players/551281.png"
-    },
-    {
-      "name": "M. Bogarde",
-      "position": "Midfielder",
-      "number": 6,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/162718.png"
-    },
-    {
-      "name": "K. Daněk",
-      "position": "Midfielder",
-      "number": 9,
-      "age": 22,
-      "photo": "https://media.api-sports.io/football/players/181786.png"
-    },
-    {
-      "name": "Daniel Elfadli",
-      "position": "Midfielder",
-      "number": 23,
-      "age": 28,
-      "photo": "https://media.api-sports.io/football/players/324019.png"
-    },
-    {
-      "name": "F. Flecker",
-      "position": "Attacker",
-      "number": 29,
-      "age": 30,
-      "photo": "https://media.api-sports.io/football/players/7756.png"
-    },
-    {
-      "name": "S. Horvath",
-      "position": "Midfielder",
-      "number": 30,
-      "age": 29,
-      "photo": "https://media.api-sports.io/football/players/7738.png"
-    },
-    {
-      "name": "J. Ilk",
-      "position": "Defender",
-      "number": 47,
-      "age": 19,
-      "photo": "https://media.api-sports.io/football/players/576920.png"
-    },
-    {
-      "name": "C. Lang",
-      "position": "Midfielder",
-      "number": 27,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/271327.png"
-    },
-    {
-      "name": "R. Ljubičić",
-      "position": "Midfielder",
-      "number": 10,
-      "age": 26,
-      "photo": "https://media.api-sports.io/football/players/7627.png"
-    },
-    {
-      "name": "A. Schöpf",
-      "position": "Midfielder",
-      "number": 18,
-      "age": 31,
-      "photo": "https://media.api-sports.io/football/players/417.png"
-    },
-    {
-      "name": "A. Smakaj",
-      "position": "Midfielder",
-      "number": 5,
-      "age": 22,
-      "photo": "https://media.api-sports.io/football/players/348168.png"
-    },
-    {
-      "name": "S. Adeniran",
-      "position": "Attacker",
-      "number": 7,
-      "age": 27,
-      "photo": "https://media.api-sports.io/football/players/107151.png"
-    },
-    {
-      "name": "R. Harakaté",
-      "position": "Attacker",
-      "number": 22,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/329612.png"
-    },
-    {
-      "name": "S. Kalajdzic",
-      "position": "Attacker",
-      "number": 11,
-      "age": 28,
-      "photo": "https://media.api-sports.io/football/players/7722.png"
-    },
-    {
-      "name": "N. Kane",
-      "position": "Attacker",
-      "number": 45,
-      "age": 19,
-      "photo": "https://media.api-sports.io/football/players/511959.png"
-    },
-    {
-      "name": "M. Usor",
-      "position": "Attacker",
-      "number": 8,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/367672.png"
     }
   ],
   "mjallby-aif": [
@@ -13758,6 +13595,13 @@ const teamSquads = {
       "number": 31,
       "age": 17,
       "photo": "https://media.api-sports.io/football/players/651165.png"
+    },
+    {
+      "name": "I. Hoffmann",
+      "position": "Defender",
+      "number": 26,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/202850.png"
     },
     {
       "name": "Abdullah Iqbal",
@@ -13935,167 +13779,195 @@ const teamSquads = {
       "photo": "https://media.api-sports.io/football/players/48027.png"
     }
   ],
-  "petrocub": [
+  "kairat-almaty": [
     {
-      "name": "M. Ciocan",
-      "position": "Goalkeeper",
-      "number": 12,
-      "age": null,
-      "photo": "https://media.api-sports.io/football/players/687966.png"
-    },
-    {
-      "name": "V. Dodon",
-      "position": "Goalkeeper",
-      "number": 31,
-      "age": 21,
-      "photo": "https://media.api-sports.io/football/players/287948.png"
-    },
-    {
-      "name": "Silviu Șmalenea",
+      "name": "T. Anarbekov",
       "position": "Goalkeeper",
       "number": 1,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/131465.png"
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/265533.png"
     },
     {
-      "name": "C. Cucoș",
+      "name": "D. Buch",
+      "position": "Goalkeeper",
+      "number": 30,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/532218.png"
+    },
+    {
+      "name": "S. Kalmurza",
+      "position": "Goalkeeper",
+      "number": 82,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/445524.png"
+    },
+    {
+      "name": "L. Kurgin",
+      "position": "Defender",
+      "number": 5,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/324709.png"
+    },
+    {
+      "name": "Lucas Áfrico",
+      "position": "Defender",
+      "number": 44,
+      "age": 31,
+      "photo": "https://media.api-sports.io/football/players/41265.png"
+    },
+    {
+      "name": "Luís Mata",
       "position": "Defender",
       "number": 3,
-      "age": 22,
-      "photo": "https://media.api-sports.io/football/players/411741.png"
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/96329.png"
     },
     {
-      "name": "I. Jardan",
+      "name": "A. Martynovich",
       "position": "Defender",
-      "number": 90,
-      "age": 35,
-      "photo": "https://media.api-sports.io/football/players/56062.png"
+      "number": 14,
+      "age": 38,
+      "photo": "https://media.api-sports.io/football/players/2074.png"
     },
     {
-      "name": "V. Mudrac",
-      "position": "Defender",
-      "number": 4,
-      "age": 31,
-      "photo": "https://media.api-sports.io/football/players/112862.png"
-    },
-    {
-      "name": "V. Pascari",
-      "position": "Defender",
-      "number": 2,
-      "age": 19,
-      "photo": "https://media.api-sports.io/football/players/394745.png"
-    },
-    {
-      "name": "I. Revenco",
-      "position": "Defender",
-      "number": 21,
-      "age": 25,
-      "photo": "https://media.api-sports.io/football/players/92107.png"
-    },
-    {
-      "name": "V. Bogaciuc",
-      "position": "Midfielder",
-      "number": 79,
-      "age": 26,
-      "photo": "https://media.api-sports.io/football/players/112891.png"
-    },
-    {
-      "name": "I. Borș",
-      "position": "Midfielder",
-      "number": 66,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/215799.png"
-    },
-    {
-      "name": "I. Botnari",
-      "position": "Midfielder",
-      "number": 25,
-      "age": 22,
-      "photo": "https://media.api-sports.io/football/players/305954.png"
-    },
-    {
-      "name": "S. Cojocari",
-      "position": "Midfielder",
-      "number": 77,
-      "age": 24,
-      "photo": "https://media.api-sports.io/football/players/131469.png"
-    },
-    {
-      "name": "O. David",
+      "name": "A. Mrynskiy",
       "position": "Midfielder",
       "number": 24,
-      "age": 18,
-      "photo": "https://media.api-sports.io/football/players/554371.png"
-    },
-    {
-      "name": "M. Lupan",
-      "position": "Midfielder",
-      "number": 23,
       "age": 21,
-      "photo": "https://media.api-sports.io/football/players/373449.png"
+      "photo": "https://media.api-sports.io/football/players/323820.png"
     },
     {
-      "name": "B. Musteata",
+      "name": "A. Nurgaliev",
+      "position": "Defender",
+      "number": 32,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/445534.png"
+    },
+    {
+      "name": "A. Sadybekov",
       "position": "Midfielder",
-      "number": 10,
+      "number": 6,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/319495.png"
+    },
+    {
+      "name": "A. Shirobokov",
+      "position": "Defender",
+      "number": 25,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/265528.png"
+    },
+    {
+      "name": "E. Tapalov",
+      "position": "Defender",
+      "number": 20,
+      "age": 32,
+      "photo": "https://media.api-sports.io/football/players/111532.png"
+    },
+    {
+      "name": "D. Tashpulatov",
+      "position": "Defender",
+      "number": 59,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/445473.png"
+    },
+    {
+      "name": "M. Abish",
+      "position": "Midfielder",
+      "number": 27,
       "age": 17,
-      "photo": "https://media.api-sports.io/football/players/552893.png"
+      "photo": "https://media.api-sports.io/football/players/529982.png"
     },
     {
-      "name": "P. Nazari",
+      "name": "O. Baybek",
       "position": "Midfielder",
-      "number": 92,
+      "number": 8,
       "age": 20,
-      "photo": "https://media.api-sports.io/football/players/430927.png"
+      "photo": "https://media.api-sports.io/football/players/345422.png"
     },
     {
-      "name": "M. Cojocaru",
-      "position": "Attacker",
+      "name": "D. Kasabulat",
+      "position": "Defender",
+      "number": 4,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/322050.png"
+    },
+    {
+      "name": "K. Makhametzhan",
+      "position": "Midfielder",
+      "number": 71,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/445529.png"
+    },
+    {
+      "name": "Gustavo Mendonça",
+      "position": "Midfielder",
+      "number": 22,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/381634.png"
+    },
+    {
+      "name": "J. Oksanen",
+      "position": "Midfielder",
       "number": 13,
-      "age": 27,
-      "photo": "https://media.api-sports.io/football/players/92073.png"
-    },
-    {
-      "name": "M. Iosipoi",
-      "position": "Attacker",
-      "number": 7,
       "age": 25,
-      "photo": "https://media.api-sports.io/football/players/216948.png"
+      "photo": "https://media.api-sports.io/football/players/19349.png"
     },
     {
-      "name": "Petru Popescu",
+      "name": "A. Tuyakbayev",
+      "position": "Midfielder",
+      "number": 17,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/490788.png"
+    },
+    {
+      "name": "R. Bagdat",
+      "position": "Attacker",
+      "number": 29,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/453725.png"
+    },
+    {
+      "name": "I. Bekbolat",
+      "position": "Attacker",
+      "number": 81,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/453670.png"
+    },
+    {
+      "name": "M. Birkurmanov",
       "position": "Attacker",
       "number": 15,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/276435.png"
-    },
-    {
-      "name": "D. Pușcaș",
-      "position": "Attacker",
-      "number": 37,
-      "age": 24,
-      "photo": "https://media.api-sports.io/football/players/204081.png"
-    },
-    {
-      "name": "M. Sava",
-      "position": "Attacker",
-      "number": 27,
       "age": 18,
-      "photo": "https://media.api-sports.io/football/players/646387.png"
+      "photo": "https://media.api-sports.io/football/players/532067.png"
     },
     {
-      "name": "S. Svet",
+      "name": "Edmilson",
       "position": "Attacker",
-      "number": 20,
-      "age": 16,
-      "photo": "https://media.api-sports.io/football/players/670827.png"
+      "number": 9,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/301363.png"
     },
     {
-      "name": "D. Tugulea",
+      "name": "Marc Gual",
+      "position": "Midfielder",
+      "number": 28,
+      "age": 30,
+      "photo": "https://media.api-sports.io/football/players/47067.png"
+    },
+    {
+      "name": "Jorginho",
       "position": "Attacker",
-      "number": 50,
-      "age": 19,
-      "photo": "https://media.api-sports.io/football/players/646389.png"
+      "number": 7,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/142620.png"
+    },
+    {
+      "name": "O. Jukkola",
+      "position": "Attacker",
+      "number": 19,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/264531.png"
     }
   ],
   "tre-fiori": [
@@ -14289,6 +14161,169 @@ const teamSquads = {
       "photo": "https://media.api-sports.io/football/players/672557.png"
     }
   ],
+  "petrocub": [
+    {
+      "name": "M. Ciocan",
+      "position": "Goalkeeper",
+      "number": 12,
+      "age": null,
+      "photo": "https://media.api-sports.io/football/players/687966.png"
+    },
+    {
+      "name": "V. Dodon",
+      "position": "Goalkeeper",
+      "number": 31,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/287948.png"
+    },
+    {
+      "name": "Silviu Șmalenea",
+      "position": "Goalkeeper",
+      "number": 1,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/131465.png"
+    },
+    {
+      "name": "C. Cucoș",
+      "position": "Defender",
+      "number": 3,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/411741.png"
+    },
+    {
+      "name": "I. Jardan",
+      "position": "Defender",
+      "number": 90,
+      "age": 35,
+      "photo": "https://media.api-sports.io/football/players/56062.png"
+    },
+    {
+      "name": "V. Mudrac",
+      "position": "Defender",
+      "number": 4,
+      "age": 31,
+      "photo": "https://media.api-sports.io/football/players/112862.png"
+    },
+    {
+      "name": "V. Pascari",
+      "position": "Defender",
+      "number": 2,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/394745.png"
+    },
+    {
+      "name": "I. Revenco",
+      "position": "Defender",
+      "number": 21,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/92107.png"
+    },
+    {
+      "name": "V. Bogaciuc",
+      "position": "Midfielder",
+      "number": 79,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/112891.png"
+    },
+    {
+      "name": "I. Borș",
+      "position": "Midfielder",
+      "number": 66,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/215799.png"
+    },
+    {
+      "name": "I. Botnari",
+      "position": "Midfielder",
+      "number": 25,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/305954.png"
+    },
+    {
+      "name": "S. Cojocari",
+      "position": "Midfielder",
+      "number": 77,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/131469.png"
+    },
+    {
+      "name": "O. David",
+      "position": "Midfielder",
+      "number": 24,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/554371.png"
+    },
+    {
+      "name": "M. Lupan",
+      "position": "Midfielder",
+      "number": 23,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/373449.png"
+    },
+    {
+      "name": "B. Musteata",
+      "position": "Midfielder",
+      "number": 10,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/552893.png"
+    },
+    {
+      "name": "P. Nazari",
+      "position": "Midfielder",
+      "number": 92,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/430927.png"
+    },
+    {
+      "name": "M. Cojocaru",
+      "position": "Attacker",
+      "number": 13,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/92073.png"
+    },
+    {
+      "name": "M. Iosipoi",
+      "position": "Attacker",
+      "number": 7,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/216948.png"
+    },
+    {
+      "name": "Petru Popescu",
+      "position": "Attacker",
+      "number": 15,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/276435.png"
+    },
+    {
+      "name": "D. Pușcaș",
+      "position": "Attacker",
+      "number": 37,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/204081.png"
+    },
+    {
+      "name": "M. Sava",
+      "position": "Attacker",
+      "number": 27,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/646387.png"
+    },
+    {
+      "name": "S. Svet",
+      "position": "Attacker",
+      "number": 20,
+      "age": 16,
+      "photo": "https://media.api-sports.io/football/players/670827.png"
+    },
+    {
+      "name": "D. Tugulea",
+      "position": "Attacker",
+      "number": 50,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/646389.png"
+    }
+  ],
   "gyori-eto-fc": [
     {
       "name": "D. Brecska",
@@ -14453,7 +14488,7 @@ const teamSquads = {
     },
     {
       "name": "J. Bennette",
-      "position": "Defender",
+      "position": "Attacker",
       "number": 19,
       "age": 21,
       "photo": "https://media.api-sports.io/football/players/325293.png"
@@ -14658,7 +14693,7 @@ const teamSquads = {
     },
     {
       "name": "A. Albanese",
-      "position": "Attacker",
+      "position": "Midfielder",
       "number": 10,
       "age": 25,
       "photo": "https://media.api-sports.io/football/players/260819.png"
@@ -14693,7 +14728,7 @@ const teamSquads = {
     },
     {
       "name": "K. Loukili",
-      "position": "Attacker",
+      "position": "Midfielder",
       "number": 20,
       "age": 28,
       "photo": "https://media.api-sports.io/football/players/93030.png"
@@ -14786,7 +14821,7 @@ const teamSquads = {
     },
     {
       "name": "J. Torres",
-      "position": "Midfielder",
+      "position": "Defender",
       "number": 3,
       "age": 31,
       "photo": "https://media.api-sports.io/football/players/122740.png"
@@ -14849,7 +14884,7 @@ const teamSquads = {
     },
     {
       "name": "Pablo Serafín",
-      "position": "Attacker",
+      "position": "Midfielder",
       "number": 19,
       "age": 23,
       "photo": "https://media.api-sports.io/football/players/332316.png"
@@ -14870,7 +14905,7 @@ const teamSquads = {
     },
     {
       "name": "Domi Berlanga",
-      "position": "Attacker",
+      "position": "Midfielder",
       "number": 11,
       "age": 30,
       "photo": "https://media.api-sports.io/football/players/183974.png"
@@ -14891,14 +14926,14 @@ const teamSquads = {
     },
     {
       "name": "Rafinha",
-      "position": "Attacker",
+      "position": "Midfielder",
       "number": 99,
       "age": 28,
       "photo": "https://media.api-sports.io/football/players/187206.png"
     },
     {
       "name": "M. Pochettino",
-      "position": "Midfielder",
+      "position": "Defender",
       "number": 24,
       "age": 24,
       "photo": "https://media.api-sports.io/football/players/154802.png"
@@ -14916,444 +14951,6 @@ const teamSquads = {
       "number": 31,
       "age": 26,
       "photo": "https://media.api-sports.io/football/players/188205.png"
-    }
-  ],
-  "borac-banja-luka": [
-    {
-      "name": "N. Ćetković",
-      "position": "Goalkeeper",
-      "number": 21,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/318344.png"
-    },
-    {
-      "name": "M. Jurkas",
-      "position": "Goalkeeper",
-      "number": 72,
-      "age": 18,
-      "photo": "https://media.api-sports.io/football/players/446130.png"
-    },
-    {
-      "name": "D. Shishkovski",
-      "position": "Goalkeeper",
-      "number": 1,
-      "age": 30,
-      "photo": "https://media.api-sports.io/football/players/55515.png"
-    },
-    {
-      "name": "J. Carolina",
-      "position": "Defender",
-      "number": 24,
-      "age": 27,
-      "photo": "https://media.api-sports.io/football/players/37450.png"
-    },
-    {
-      "name": "B. Cipetić",
-      "position": "Defender",
-      "number": 4,
-      "age": 30,
-      "photo": "https://media.api-sports.io/football/players/125692.png"
-    },
-    {
-      "name": "S. Herrera",
-      "position": "Defender",
-      "number": 16,
-      "age": 30,
-      "photo": "https://media.api-sports.io/football/players/109542.png"
-    },
-    {
-      "name": "N. Jakšić",
-      "position": "Defender",
-      "number": 30,
-      "age": 30,
-      "photo": "https://media.api-sports.io/football/players/109751.png"
-    },
-    {
-      "name": "B. Meijers",
-      "position": "Defender",
-      "number": 2,
-      "age": 28,
-      "photo": "https://media.api-sports.io/football/players/37578.png"
-    },
-    {
-      "name": "Abel Pascual",
-      "position": "Defender",
-      "number": 3,
-      "age": 29,
-      "photo": "https://media.api-sports.io/football/players/137447.png"
-    },
-    {
-      "name": "E. Ridjan",
-      "position": "Defender",
-      "number": 20,
-      "age": 20,
-      "photo": "https://media.api-sports.io/football/players/550633.png"
-    },
-    {
-      "name": "V. Rogan",
-      "position": "Defender",
-      "number": 19,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/286376.png"
-    },
-    {
-      "name": "S. Saničanin",
-      "position": "Defender",
-      "number": 6,
-      "age": 30,
-      "photo": "https://media.api-sports.io/football/players/45936.png"
-    },
-    {
-      "name": "A. Esiti",
-      "position": "Midfielder",
-      "number": 13,
-      "age": 31,
-      "photo": "https://media.api-sports.io/football/players/8484.png"
-    },
-    {
-      "name": "S. Grahovac",
-      "position": "Midfielder",
-      "number": 15,
-      "age": 33,
-      "photo": "https://media.api-sports.io/football/players/1723.png"
-    },
-    {
-      "name": "M. Jojić",
-      "position": "Midfielder",
-      "number": 18,
-      "age": 33,
-      "photo": "https://media.api-sports.io/football/players/49855.png"
-    },
-    {
-      "name": "I. Kukavica",
-      "position": "Defender",
-      "number": 22,
-      "age": 21,
-      "photo": "https://media.api-sports.io/football/players/534470.png"
-    },
-    {
-      "name": "S. Ogrinec",
-      "position": "Midfielder",
-      "number": 98,
-      "age": 27,
-      "photo": "https://media.api-sports.io/football/players/105633.png"
-    },
-    {
-      "name": "A. Roguljić",
-      "position": "Midfielder",
-      "number": 44,
-      "age": 29,
-      "photo": "https://media.api-sports.io/football/players/61413.png"
-    },
-    {
-      "name": "S. Savić",
-      "position": "Midfielder",
-      "number": 77,
-      "age": 31,
-      "photo": "https://media.api-sports.io/football/players/80207.png"
-    },
-    {
-      "name": "S. Vranješ",
-      "position": "Midfielder",
-      "number": 23,
-      "age": 39,
-      "photo": "https://media.api-sports.io/football/players/76932.png"
-    },
-    {
-      "name": "A. Curcio",
-      "position": "Attacker",
-      "number": 11,
-      "age": 35,
-      "photo": "https://media.api-sports.io/football/players/31593.png"
-    },
-    {
-      "name": "M. Deket",
-      "position": "Attacker",
-      "number": 89,
-      "age": 16,
-      "photo": "https://media.api-sports.io/football/players/567431.png"
-    },
-    {
-      "name": "Pavle Đajić",
-      "position": "Attacker",
-      "number": 14,
-      "age": 19,
-      "photo": "https://media.api-sports.io/football/players/471874.png"
-    },
-    {
-      "name": "A. Hiroš",
-      "position": "Midfielder",
-      "number": 12,
-      "age": 29,
-      "photo": "https://media.api-sports.io/football/players/77040.png"
-    },
-    {
-      "name": "L. Juričić",
-      "position": "Attacker",
-      "number": 7,
-      "age": 29,
-      "photo": "https://media.api-sports.io/football/players/128717.png"
-    },
-    {
-      "name": "P. Kunić",
-      "position": "Attacker",
-      "number": 93,
-      "age": 32,
-      "photo": "https://media.api-sports.io/football/players/26815.png"
-    },
-    {
-      "name": "A. Milak",
-      "position": "Attacker",
-      "number": 47,
-      "age": 19,
-      "photo": "https://media.api-sports.io/football/players/421789.png"
-    },
-    {
-      "name": "Mak Morankic",
-      "position": "Midfielder",
-      "number": 73,
-      "age": 18,
-      "photo": "https://media.api-sports.io/football/players/679437.png"
-    },
-    {
-      "name": "K. Perić",
-      "position": "Attacker",
-      "number": 9,
-      "age": 24,
-      "photo": "https://media.api-sports.io/football/players/134720.png"
-    },
-    {
-      "name": "Dani Romera",
-      "position": "Attacker",
-      "number": 99,
-      "age": 30,
-      "photo": "https://media.api-sports.io/football/players/47118.png"
-    },
-    {
-      "name": "O. Sijarić",
-      "position": "Attacker",
-      "number": 17,
-      "age": 24,
-      "photo": "https://media.api-sports.io/football/players/202722.png"
-    },
-    {
-      "name": "D. VukoviÄ",
-      "position": "Midfielder",
-      "number": 10,
-      "age": 22,
-      "photo": "https://media.api-sports.io/football/players/316338.png"
-    }
-  ],
-  "omonia-nicosia": [
-    {
-      "name": "Fabiano",
-      "position": "Goalkeeper",
-      "number": 40,
-      "age": 38,
-      "photo": "https://media.api-sports.io/football/players/370.png"
-    },
-    {
-      "name": "T. Kaminski",
-      "position": "Goalkeeper",
-      "number": 1,
-      "age": 33,
-      "photo": "https://media.api-sports.io/football/players/8471.png"
-    },
-    {
-      "name": "P. Michael",
-      "position": "Goalkeeper",
-      "number": 78,
-      "age": 20,
-      "photo": "https://media.api-sports.io/football/players/455561.png"
-    },
-    {
-      "name": "J. Balkovec",
-      "position": "Defender",
-      "number": 29,
-      "age": 31,
-      "photo": "https://media.api-sports.io/football/players/30918.png"
-    },
-    {
-      "name": "C. Panagiotis",
-      "position": "Midfielder",
-      "number": 92,
-      "age": 17,
-      "photo": "https://media.api-sports.io/football/players/647802.png"
-    },
-    {
-      "name": "A. Christou",
-      "position": "Defender",
-      "number": 82,
-      "age": 20,
-      "photo": "https://media.api-sports.io/football/players/561359.png"
-    },
-    {
-      "name": "S. Coulibaly",
-      "position": "Defender",
-      "number": 5,
-      "age": 31,
-      "photo": "https://media.api-sports.io/football/players/21699.png"
-    },
-    {
-      "name": "J. Duverne",
-      "position": "Defender",
-      "number": 93,
-      "age": 28,
-      "photo": "https://media.api-sports.io/football/players/20655.png"
-    },
-    {
-      "name": "C. Konstantinidis",
-      "position": "Defender",
-      "number": 90,
-      "age": 17,
-      "photo": "https://media.api-sports.io/football/players/497685.png"
-    },
-    {
-      "name": "Athos Kounounis",
-      "position": "Defender",
-      "number": 96,
-      "age": 16,
-      "photo": "https://media.api-sports.io/football/players/689476.png"
-    },
-    {
-      "name": "L. Négo",
-      "position": "Defender",
-      "number": 77,
-      "age": 34,
-      "photo": "https://media.api-sports.io/football/players/2336.png"
-    },
-    {
-      "name": "M. Odubajo",
-      "position": "Defender",
-      "number": 28,
-      "age": 32,
-      "photo": "https://media.api-sports.io/football/players/19348.png"
-    },
-    {
-      "name": "Ľ. Šatka",
-      "position": "Defender",
-      "number": 37,
-      "age": 30,
-      "photo": "https://media.api-sports.io/football/players/55949.png"
-    },
-    {
-      "name": "S. Simič",
-      "position": "Defender",
-      "number": 27,
-      "age": 30,
-      "photo": "https://media.api-sports.io/football/players/31077.png"
-    },
-    {
-      "name": "G. Viktoros",
-      "position": "Defender",
-      "number": 44,
-      "age": 20,
-      "photo": "https://media.api-sports.io/football/players/383524.png"
-    },
-    {
-      "name": "P. Andreou",
-      "position": "Midfielder",
-      "number": 74,
-      "age": 19,
-      "photo": "https://media.api-sports.io/football/players/388757.png"
-    },
-    {
-      "name": "L. Brouwers",
-      "position": "Midfielder",
-      "number": 20,
-      "age": 27,
-      "photo": "https://media.api-sports.io/football/players/37460.png"
-    },
-    {
-      "name": "Ewandro",
-      "position": "Midfielder",
-      "number": 11,
-      "age": 30,
-      "photo": "https://media.api-sports.io/football/players/10325.png"
-    },
-    {
-      "name": "C. Eiting",
-      "position": "Midfielder",
-      "number": 6,
-      "age": 27,
-      "photo": "https://media.api-sports.io/football/players/540.png"
-    },
-    {
-      "name": "Theos Kazakeos",
-      "position": "Midfielder",
-      "number": 94,
-      "age": 16,
-      "photo": "https://media.api-sports.io/football/players/669028.png"
-    },
-    {
-      "name": "M. Marić",
-      "position": "Midfielder",
-      "number": 14,
-      "age": 27,
-      "photo": "https://media.api-sports.io/football/players/76868.png"
-    },
-    {
-      "name": "F. Tănase",
-      "position": "Midfielder",
-      "number": 17,
-      "age": 31,
-      "photo": "https://media.api-sports.io/football/players/43038.png"
-    },
-    {
-      "name": "M. Tankovic",
-      "position": "Midfielder",
-      "number": 22,
-      "age": 30,
-      "photo": "https://media.api-sports.io/football/players/48132.png"
-    },
-    {
-      "name": "D. Akintola",
-      "position": "Attacker",
-      "number": 8,
-      "age": 30,
-      "photo": "https://media.api-sports.io/football/players/1186.png"
-    },
-    {
-      "name": "L. Diony",
-      "position": "Attacker",
-      "number": 99,
-      "age": 33,
-      "photo": "https://media.api-sports.io/football/players/22100.png"
-    },
-    {
-      "name": "A. Kakoullis",
-      "position": "Attacker",
-      "number": 9,
-      "age": 24,
-      "photo": "https://media.api-sports.io/football/players/15392.png"
-    },
-    {
-      "name": "M. Mayambela",
-      "position": "Attacker",
-      "number": 21,
-      "age": 29,
-      "photo": "https://media.api-sports.io/football/players/41900.png"
-    },
-    {
-      "name": "J. Montnor",
-      "position": "Midfielder",
-      "number": 7,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/347681.png"
-    },
-    {
-      "name": "A. Neophytou",
-      "position": "Attacker",
-      "number": 85,
-      "age": 20,
-      "photo": "https://media.api-sports.io/football/players/343302.png"
-    },
-    {
-      "name": "Konstantinos Panagi",
-      "position": "Attacker",
-      "number": 91,
-      "age": 18,
-      "photo": "https://media.api-sports.io/football/players/531313.png"
     }
   ],
   "fc-iberia-1999": [
@@ -15520,7 +15117,7 @@ const teamSquads = {
     },
     {
       "name": "Lucas Brune",
-      "position": "Midfielder",
+      "position": "Attacker",
       "number": 18,
       "age": 22,
       "photo": "https://media.api-sports.io/football/players/292336.png"
@@ -15590,215 +15187,10 @@ const teamSquads = {
     },
     {
       "name": "Z. Natchkebia",
-      "position": "Defender",
+      "position": "Midfielder",
       "number": 10,
       "age": 26,
       "photo": "https://media.api-sports.io/football/players/87729.png"
-    }
-  ],
-  "kauno-zalgiris": [
-    {
-      "name": "Joris Aliukonis",
-      "position": "Goalkeeper",
-      "number": 1,
-      "age": 19,
-      "photo": "https://media.api-sports.io/football/players/388944.png"
-    },
-    {
-      "name": "D. Mikelionis",
-      "position": "Goalkeeper",
-      "number": 22,
-      "age": 30,
-      "photo": "https://media.api-sports.io/football/players/69926.png"
-    },
-    {
-      "name": "T. Švedkauskas",
-      "position": "Goalkeeper",
-      "number": 55,
-      "age": 31,
-      "photo": "https://media.api-sports.io/football/players/69948.png"
-    },
-    {
-      "name": "T. Burdzilauskas",
-      "position": "Defender",
-      "number": 2,
-      "age": 20,
-      "photo": "https://media.api-sports.io/football/players/357742.png"
-    },
-    {
-      "name": "A. Hernández",
-      "position": "Defender",
-      "number": 23,
-      "age": 30,
-      "photo": "https://media.api-sports.io/football/players/55714.png"
-    },
-    {
-      "name": "N. Edokpolor",
-      "position": "Defender",
-      "number": 37,
-      "age": 29,
-      "photo": "https://media.api-sports.io/football/players/7183.png"
-    },
-    {
-      "name": "L. Kastrati",
-      "position": "Defender",
-      "number": 62,
-      "age": 26,
-      "photo": "https://media.api-sports.io/football/players/80109.png"
-    },
-    {
-      "name": "M. Konatar",
-      "position": "Defender",
-      "number": 33,
-      "age": 25,
-      "photo": "https://media.api-sports.io/football/players/133392.png"
-    },
-    {
-      "name": "R. Lekiatas",
-      "position": "Defender",
-      "number": 77,
-      "age": 27,
-      "photo": "https://media.api-sports.io/football/players/128737.png"
-    },
-    {
-      "name": "J. Moutachy",
-      "position": "Midfielder",
-      "number": 45,
-      "age": 28,
-      "photo": "https://media.api-sports.io/football/players/174815.png"
-    },
-    {
-      "name": "L. Račić",
-      "position": "Defender",
-      "number": 4,
-      "age": 26,
-      "photo": "https://media.api-sports.io/football/players/19350.png"
-    },
-    {
-      "name": "A. Tolordava",
-      "position": "Defender",
-      "number": 3,
-      "age": 29,
-      "photo": "https://media.api-sports.io/football/players/24362.png"
-    },
-    {
-      "name": "F. Baldassarra",
-      "position": "Midfielder",
-      "number": 32,
-      "age": 27,
-      "photo": "https://media.api-sports.io/football/players/5297.png"
-    },
-    {
-      "name": "A. Benchaib",
-      "position": "Midfielder",
-      "number": 7,
-      "age": 27,
-      "photo": "https://media.api-sports.io/football/players/8752.png"
-    },
-    {
-      "name": "I. Fiolić",
-      "position": "Midfielder",
-      "number": 17,
-      "age": 29,
-      "photo": "https://media.api-sports.io/football/players/1936.png"
-    },
-    {
-      "name": "A. Kalik",
-      "position": "Midfielder",
-      "number": 20,
-      "age": 28,
-      "photo": "https://media.api-sports.io/football/players/14342.png"
-    },
-    {
-      "name": "Y. Karashima",
-      "position": "Midfielder",
-      "number": 8,
-      "age": 28,
-      "photo": "https://media.api-sports.io/football/players/281035.png"
-    },
-    {
-      "name": "G. Sirgedas",
-      "position": "Midfielder",
-      "number": 10,
-      "age": 31,
-      "photo": "https://media.api-sports.io/football/players/69899.png"
-    },
-    {
-      "name": "V. Slivka",
-      "position": "Midfielder",
-      "number": 14,
-      "age": 30,
-      "photo": "https://media.api-sports.io/football/players/44850.png"
-    },
-    {
-      "name": "A. Uzkurnys",
-      "position": "Midfielder",
-      "number": 74,
-      "age": 17,
-      "photo": "https://media.api-sports.io/football/players/557798.png"
-    },
-    {
-      "name": "M. Burba",
-      "position": "Midfielder",
-      "number": 24,
-      "age": 22,
-      "photo": "https://media.api-sports.io/football/players/210027.png"
-    },
-    {
-      "name": "F. Černych",
-      "position": "Attacker",
-      "number": 11,
-      "age": 34,
-      "photo": "https://media.api-sports.io/football/players/53655.png"
-    },
-    {
-      "name": "G. Debeljuh",
-      "position": "Attacker",
-      "number": 27,
-      "age": 29,
-      "photo": "https://media.api-sports.io/football/players/119277.png"
-    },
-    {
-      "name": "L. Kreković",
-      "position": "Attacker",
-      "number": 9,
-      "age": 25,
-      "photo": "https://media.api-sports.io/football/players/14603.png"
-    },
-    {
-      "name": "Leonardo",
-      "position": "Attacker",
-      "number": 15,
-      "age": 31,
-      "photo": "https://media.api-sports.io/football/players/237770.png"
-    },
-    {
-      "name": "F. Ourega",
-      "position": "Attacker",
-      "number": 70,
-      "age": 33,
-      "photo": "https://media.api-sports.io/football/players/20610.png"
-    },
-    {
-      "name": "V. Pocius",
-      "position": "Attacker",
-      "number": 47,
-      "age": 16,
-      "photo": "https://media.api-sports.io/football/players/557766.png"
-    },
-    {
-      "name": "Renan Oliveira",
-      "position": "Attacker",
-      "number": 19,
-      "age": 29,
-      "photo": "https://media.api-sports.io/football/players/112386.png"
-    },
-    {
-      "name": "T. Stelmokas",
-      "position": "Attacker",
-      "number": 48,
-      "age": 20,
-      "photo": "https://media.api-sports.io/football/players/540163.png"
     }
   ],
   "ararat-armenia": [
@@ -16025,6 +15417,423 @@ const teamSquads = {
       "number": 7,
       "age": 24,
       "photo": "https://media.api-sports.io/football/players/65374.png"
+    }
+  ],
+  "kauno-zalgiris": [
+    {
+      "name": "Joris Aliukonis",
+      "position": "Goalkeeper",
+      "number": 1,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/388944.png"
+    },
+    {
+      "name": "D. Mikelionis",
+      "position": "Goalkeeper",
+      "number": 22,
+      "age": 30,
+      "photo": "https://media.api-sports.io/football/players/69926.png"
+    },
+    {
+      "name": "T. Švedkauskas",
+      "position": "Goalkeeper",
+      "number": 55,
+      "age": 31,
+      "photo": "https://media.api-sports.io/football/players/69948.png"
+    },
+    {
+      "name": "T. Burdzilauskas",
+      "position": "Defender",
+      "number": 2,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/357742.png"
+    },
+    {
+      "name": "A. Hernández",
+      "position": "Defender",
+      "number": 23,
+      "age": 30,
+      "photo": "https://media.api-sports.io/football/players/55714.png"
+    },
+    {
+      "name": "N. Edokpolor",
+      "position": "Defender",
+      "number": 37,
+      "age": 29,
+      "photo": "https://media.api-sports.io/football/players/7183.png"
+    },
+    {
+      "name": "L. Kastrati",
+      "position": "Defender",
+      "number": 62,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/80109.png"
+    },
+    {
+      "name": "M. Konatar",
+      "position": "Defender",
+      "number": 33,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/133392.png"
+    },
+    {
+      "name": "R. Lekiatas",
+      "position": "Defender",
+      "number": 77,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/128737.png"
+    },
+    {
+      "name": "J. Moutachy",
+      "position": "Defender",
+      "number": 45,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/174815.png"
+    },
+    {
+      "name": "L. Račić",
+      "position": "Defender",
+      "number": 4,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/19350.png"
+    },
+    {
+      "name": "A. Tolordava",
+      "position": "Defender",
+      "number": 3,
+      "age": 29,
+      "photo": "https://media.api-sports.io/football/players/24362.png"
+    },
+    {
+      "name": "F. Baldassarra",
+      "position": "Midfielder",
+      "number": 32,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/5297.png"
+    },
+    {
+      "name": "A. Benchaib",
+      "position": "Midfielder",
+      "number": 7,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/8752.png"
+    },
+    {
+      "name": "I. Fiolić",
+      "position": "Midfielder",
+      "number": 17,
+      "age": 29,
+      "photo": "https://media.api-sports.io/football/players/1936.png"
+    },
+    {
+      "name": "A. Kalik",
+      "position": "Midfielder",
+      "number": 20,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/14342.png"
+    },
+    {
+      "name": "Y. Karashima",
+      "position": "Midfielder",
+      "number": 8,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/281035.png"
+    },
+    {
+      "name": "G. Sirgedas",
+      "position": "Midfielder",
+      "number": 10,
+      "age": 31,
+      "photo": "https://media.api-sports.io/football/players/69899.png"
+    },
+    {
+      "name": "V. Slivka",
+      "position": "Midfielder",
+      "number": 14,
+      "age": 30,
+      "photo": "https://media.api-sports.io/football/players/44850.png"
+    },
+    {
+      "name": "A. Uzkurnys",
+      "position": "Midfielder",
+      "number": 74,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/557798.png"
+    },
+    {
+      "name": "M. Burba",
+      "position": "Midfielder",
+      "number": 24,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/210027.png"
+    },
+    {
+      "name": "F. Černych",
+      "position": "Attacker",
+      "number": 11,
+      "age": 34,
+      "photo": "https://media.api-sports.io/football/players/53655.png"
+    },
+    {
+      "name": "G. Debeljuh",
+      "position": "Attacker",
+      "number": 27,
+      "age": 29,
+      "photo": "https://media.api-sports.io/football/players/119277.png"
+    },
+    {
+      "name": "L. Kreković",
+      "position": "Attacker",
+      "number": 9,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/14603.png"
+    },
+    {
+      "name": "Leonardo",
+      "position": "Attacker",
+      "number": 15,
+      "age": 31,
+      "photo": "https://media.api-sports.io/football/players/237770.png"
+    },
+    {
+      "name": "F. Ourega",
+      "position": "Attacker",
+      "number": 70,
+      "age": 33,
+      "photo": "https://media.api-sports.io/football/players/20610.png"
+    },
+    {
+      "name": "V. Pocius",
+      "position": "Midfielder",
+      "number": 47,
+      "age": 16,
+      "photo": "https://media.api-sports.io/football/players/557766.png"
+    },
+    {
+      "name": "Renan Oliveira",
+      "position": "Attacker",
+      "number": 19,
+      "age": 29,
+      "photo": "https://media.api-sports.io/football/players/112386.png"
+    },
+    {
+      "name": "T. Stelmokas",
+      "position": "Attacker",
+      "number": 48,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/540163.png"
+    }
+  ],
+  "celje": [
+    {
+      "name": "Ž. Frelih",
+      "position": "Goalkeeper",
+      "number": 23,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/108460.png"
+    },
+    {
+      "name": "L. Kolar",
+      "position": "Goalkeeper",
+      "number": 12,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/348848.png"
+    },
+    {
+      "name": "Žan-Luk Leban",
+      "position": "Goalkeeper",
+      "number": 1,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/284326.png"
+    },
+    {
+      "name": "S. Sluga",
+      "position": "Goalkeeper",
+      "number": 21,
+      "age": 32,
+      "photo": "https://media.api-sports.io/football/players/2759.png"
+    },
+    {
+      "name": "Ł. Bejger",
+      "position": "Defender",
+      "number": 44,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/163053.png"
+    },
+    {
+      "name": "A. Dionkou",
+      "position": "Defender",
+      "number": 20,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/144730.png"
+    },
+    {
+      "name": "L. Koútris",
+      "position": "Defender",
+      "number": 33,
+      "age": 30,
+      "photo": "https://media.api-sports.io/football/players/1595.png"
+    },
+    {
+      "name": "P. Širvys",
+      "position": "Defender",
+      "number": 2,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/69932.png"
+    },
+    {
+      "name": "A. Tutyškinas",
+      "position": "Defender",
+      "number": 6,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/325384.png"
+    },
+    {
+      "name": "D. Vukliševič",
+      "position": "Defender",
+      "number": 3,
+      "age": 30,
+      "photo": "https://media.api-sports.io/football/players/66040.png"
+    },
+    {
+      "name": "M. Zabukovnik",
+      "position": "Midfielder",
+      "number": 19,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/131343.png"
+    },
+    {
+      "name": "Ž. Žužek",
+      "position": "Defender",
+      "number": 15,
+      "age": 29,
+      "photo": "https://media.api-sports.io/football/players/105871.png"
+    },
+    {
+      "name": "I. Ćalušić",
+      "position": "Midfielder",
+      "number": 27,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/126314.png"
+    },
+    {
+      "name": "Papa Mustapha Daniel",
+      "position": "Midfielder",
+      "number": 13,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/301642.png"
+    },
+    {
+      "name": "D. Hrka",
+      "position": "Midfielder",
+      "number": 4,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/110057.png"
+    },
+    {
+      "name": "A. Kotnik",
+      "position": "Midfielder",
+      "number": 17,
+      "age": 30,
+      "photo": "https://media.api-sports.io/football/players/91447.png"
+    },
+    {
+      "name": "M. Kvesić",
+      "position": "Midfielder",
+      "number": 8,
+      "age": 33,
+      "photo": "https://media.api-sports.io/football/players/25102.png"
+    },
+    {
+      "name": "T. Letonja",
+      "position": "Midfielder",
+      "number": 32,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/652706.png"
+    },
+    {
+      "name": "R. Požeg",
+      "position": "Midfielder",
+      "number": 94,
+      "age": 31,
+      "photo": "https://media.api-sports.io/football/players/109685.png"
+    },
+    {
+      "name": "S. Sešlar",
+      "position": "Midfielder",
+      "number": 10,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/109987.png"
+    },
+    {
+      "name": "L. Tičić",
+      "position": "Midfielder",
+      "number": 14,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/128029.png"
+    },
+    {
+      "name": "M. Avdyli",
+      "position": "Defender",
+      "number": 11,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/278810.png"
+    },
+    {
+      "name": "Y. Dukuly",
+      "position": "Attacker",
+      "number": 91,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/6917.png"
+    },
+    {
+      "name": "M. Ivanšek",
+      "position": "Defender",
+      "number": 77,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/360349.png"
+    },
+    {
+      "name": "B. Kramer",
+      "position": "Attacker",
+      "number": 9,
+      "age": 29,
+      "photo": "https://media.api-sports.io/football/players/119780.png"
+    },
+    {
+      "name": "Z. Kranjc",
+      "position": "Attacker",
+      "number": 99,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/652632.png"
+    },
+    {
+      "name": "A. Kučys",
+      "position": "Attacker",
+      "number": 47,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/70044.png"
+    },
+    {
+      "name": "D. Suhovrsnik",
+      "position": "Attacker",
+      "number": 31,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/638308.png"
+    },
+    {
+      "name": "V. Tusha",
+      "position": "Attacker",
+      "number": 25,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/215855.png"
+    },
+    {
+      "name": "B. Verbič",
+      "position": "Attacker",
+      "number": 7,
+      "age": 32,
+      "photo": "https://media.api-sports.io/football/players/2183.png"
     }
   ],
   "floriana": [
@@ -16256,7 +16065,7 @@ const teamSquads = {
     },
     {
       "name": "T. Cosgrove",
-      "position": "Defender",
+      "position": "Midfielder",
       "number": 23,
       "age": 33,
       "photo": "https://media.api-sports.io/football/players/128106.png"
@@ -16312,7 +16121,7 @@ const teamSquads = {
     },
     {
       "name": "D. Bent",
-      "position": "Midfielder",
+      "position": "Defender",
       "number": 26,
       "age": 29,
       "photo": "https://media.api-sports.io/football/players/321076.png"
@@ -16854,174 +16663,442 @@ const teamSquads = {
       "photo": "https://media.api-sports.io/football/players/567842.png"
     }
   ],
-  "drita": [
+  "borac-banja-luka": [
     {
-      "name": "L. Behluli",
+      "name": "N. Ćetković",
       "position": "Goalkeeper",
-      "number": 22,
-      "age": 25,
-      "photo": "https://media.api-sports.io/football/players/270697.png"
+      "number": 21,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/318344.png"
     },
     {
-      "name": "E. Isufi",
+      "name": "M. Jurkas",
       "position": "Goalkeeper",
-      "number": 74,
+      "number": 72,
       "age": 18,
-      "photo": "https://media.api-sports.io/football/players/562421.png"
+      "photo": "https://media.api-sports.io/football/players/446130.png"
     },
     {
-      "name": "F. Maloku",
+      "name": "D. Shishkovski",
       "position": "Goalkeeper",
       "number": 1,
-      "age": 34,
-      "photo": "https://media.api-sports.io/football/players/3487.png"
+      "age": 30,
+      "photo": "https://media.api-sports.io/football/players/55515.png"
     },
     {
-      "name": "A. Bytyçi",
+      "name": "J. Carolina",
       "position": "Defender",
-      "number": 25,
-      "age": 24,
-      "photo": "https://media.api-sports.io/football/players/74667.png"
+      "number": 24,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/37450.png"
     },
     {
-      "name": "Besnik Krasniqi",
+      "name": "B. Cipetić",
+      "position": "Defender",
+      "number": 4,
+      "age": 30,
+      "photo": "https://media.api-sports.io/football/players/125692.png"
+    },
+    {
+      "name": "S. Herrera",
+      "position": "Defender",
+      "number": 16,
+      "age": 30,
+      "photo": "https://media.api-sports.io/football/players/109542.png"
+    },
+    {
+      "name": "N. Jakšić",
+      "position": "Defender",
+      "number": 30,
+      "age": 30,
+      "photo": "https://media.api-sports.io/football/players/109751.png"
+    },
+    {
+      "name": "B. Meijers",
       "position": "Defender",
       "number": 2,
-      "age": 35,
-      "photo": "https://media.api-sports.io/football/players/74563.png"
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/37578.png"
     },
     {
-      "name": "A. Mjaki",
-      "position": "Defender",
-      "number": 28,
-      "age": 22,
-      "photo": "https://media.api-sports.io/football/players/438171.png"
-    },
-    {
-      "name": "R. Ovouka",
-      "position": "Defender",
-      "number": 26,
-      "age": 26,
-      "photo": "https://media.api-sports.io/football/players/317018.png"
-    },
-    {
-      "name": "J. Pëllumbi",
-      "position": "Defender",
-      "number": 32,
-      "age": 25,
-      "photo": "https://media.api-sports.io/football/players/3605.png"
-    },
-    {
-      "name": "H. Salihu",
-      "position": "Defender",
-      "number": 55,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/215959.png"
-    },
-    {
-      "name": "B. Sheji",
+      "name": "Abel Pascual",
       "position": "Defender",
       "number": 3,
-      "age": 25,
-      "photo": "https://media.api-sports.io/football/players/154896.png"
-    },
-    {
-      "name": "William Guido Baeten",
-      "position": "Midfielder",
-      "number": 24,
-      "age": 28,
-      "photo": "https://media.api-sports.io/football/players/131603.png"
-    },
-    {
-      "name": "L. Balaj",
-      "position": "Midfielder",
-      "number": 10,
-      "age": 26,
-      "photo": "https://media.api-sports.io/football/players/127596.png"
-    },
-    {
-      "name": "R. Broja",
-      "position": "Midfielder",
-      "number": 4,
       "age": 29,
-      "photo": "https://media.api-sports.io/football/players/105664.png"
+      "photo": "https://media.api-sports.io/football/players/137447.png"
     },
     {
-      "name": "A. Dabiqaj",
-      "position": "Midfielder",
-      "number": 14,
-      "age": 29,
-      "photo": "https://media.api-sports.io/football/players/113566.png"
-    },
-    {
-      "name": "B. Halimi",
-      "position": "Midfielder",
-      "number": 30,
-      "age": 31,
-      "photo": "https://media.api-sports.io/football/players/15882.png"
-    },
-    {
-      "name": "I. Jashari",
-      "position": "Midfielder",
-      "number": 7,
+      "name": "E. Ridjan",
+      "position": "Defender",
+      "number": 20,
       "age": 20,
-      "photo": "https://media.api-sports.io/football/players/576962.png"
+      "photo": "https://media.api-sports.io/football/players/550633.png"
     },
     {
-      "name": "V. Limaj",
+      "name": "V. Rogan",
+      "position": "Defender",
+      "number": 19,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/286376.png"
+    },
+    {
+      "name": "S. Saničanin",
+      "position": "Defender",
+      "number": 6,
+      "age": 30,
+      "photo": "https://media.api-sports.io/football/players/45936.png"
+    },
+    {
+      "name": "A. Esiti",
       "position": "Midfielder",
-      "number": 8,
+      "number": 13,
+      "age": 31,
+      "photo": "https://media.api-sports.io/football/players/8484.png"
+    },
+    {
+      "name": "S. Grahovac",
+      "position": "Midfielder",
+      "number": 15,
+      "age": 33,
+      "photo": "https://media.api-sports.io/football/players/1723.png"
+    },
+    {
+      "name": "M. Jojić",
+      "position": "Midfielder",
+      "number": 18,
+      "age": 33,
+      "photo": "https://media.api-sports.io/football/players/49855.png"
+    },
+    {
+      "name": "I. Kukavica",
+      "position": "Defender",
+      "number": 22,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/534470.png"
+    },
+    {
+      "name": "S. Ogrinec",
+      "position": "Midfielder",
+      "number": 98,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/105633.png"
+    },
+    {
+      "name": "A. Roguljić",
+      "position": "Midfielder",
+      "number": 44,
       "age": 29,
-      "photo": "https://media.api-sports.io/football/players/3502.png"
+      "photo": "https://media.api-sports.io/football/players/61413.png"
     },
     {
-      "name": "K. Nguena",
+      "name": "S. Savić",
       "position": "Midfielder",
-      "number": 93,
-      "age": 25,
-      "photo": "https://media.api-sports.io/football/players/191185.png"
+      "number": 77,
+      "age": 31,
+      "photo": "https://media.api-sports.io/football/players/80207.png"
     },
     {
-      "name": "Eduart Rroca",
+      "name": "S. Vranješ",
       "position": "Midfielder",
       "number": 23,
-      "age": 33,
-      "photo": "https://media.api-sports.io/football/players/694845.png"
+      "age": 39,
+      "photo": "https://media.api-sports.io/football/players/76932.png"
     },
     {
-      "name": "K. Abazaj",
+      "name": "A. Curcio",
       "position": "Attacker",
-      "number": 77,
+      "number": 11,
+      "age": 35,
+      "photo": "https://media.api-sports.io/football/players/31593.png"
+    },
+    {
+      "name": "M. Deket",
+      "position": "Attacker",
+      "number": 89,
+      "age": 16,
+      "photo": "https://media.api-sports.io/football/players/567431.png"
+    },
+    {
+      "name": "Pavle Đajić",
+      "position": "Attacker",
+      "number": 14,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/471874.png"
+    },
+    {
+      "name": "A. Hiroš",
+      "position": "Midfielder",
+      "number": 12,
       "age": 29,
-      "photo": "https://media.api-sports.io/football/players/14317.png"
+      "photo": "https://media.api-sports.io/football/players/77040.png"
     },
     {
-      "name": "M. Arthur",
+      "name": "L. Juričić",
       "position": "Attacker",
-      "number": 99,
-      "age": 18,
-      "photo": "https://media.api-sports.io/football/players/608266.png"
-    },
-    {
-      "name": "O. Grezda",
-      "position": "Attacker",
-      "number": 17,
-      "age": 18,
-      "photo": "https://media.api-sports.io/football/players/577171.png"
-    },
-    {
-      "name": "Blerim Krasniqi",
-      "position": "Attacker",
-      "number": 19,
+      "number": 7,
       "age": 29,
-      "photo": "https://media.api-sports.io/football/players/3613.png"
+      "photo": "https://media.api-sports.io/football/players/128717.png"
     },
     {
-      "name": "A. Manaj",
+      "name": "P. Kunić",
+      "position": "Attacker",
+      "number": 93,
+      "age": 32,
+      "photo": "https://media.api-sports.io/football/players/26815.png"
+    },
+    {
+      "name": "A. Milak",
+      "position": "Attacker",
+      "number": 47,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/421789.png"
+    },
+    {
+      "name": "Mak Morankic",
+      "position": "Midfielder",
+      "number": 75,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/679437.png"
+    },
+    {
+      "name": "K. Perić",
       "position": "Attacker",
       "number": 9,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/134720.png"
+    },
+    {
+      "name": "Dani Romera",
+      "position": "Attacker",
+      "number": 99,
+      "age": 30,
+      "photo": "https://media.api-sports.io/football/players/47118.png"
+    },
+    {
+      "name": "O. Sijarić",
+      "position": "Attacker",
+      "number": 17,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/202722.png"
+    },
+    {
+      "name": "D. VukoviÄ",
+      "position": "Attacker",
+      "number": 10,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/316338.png"
+    }
+  ],
+  "omonia-nicosia": [
+    {
+      "name": "Fabiano",
+      "position": "Goalkeeper",
+      "number": 40,
+      "age": 38,
+      "photo": "https://media.api-sports.io/football/players/370.png"
+    },
+    {
+      "name": "T. Kaminski",
+      "position": "Goalkeeper",
+      "number": 1,
+      "age": 33,
+      "photo": "https://media.api-sports.io/football/players/8471.png"
+    },
+    {
+      "name": "P. Michael",
+      "position": "Goalkeeper",
+      "number": 78,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/455561.png"
+    },
+    {
+      "name": "J. Balkovec",
+      "position": "Defender",
+      "number": 29,
+      "age": 31,
+      "photo": "https://media.api-sports.io/football/players/30918.png"
+    },
+    {
+      "name": "C. Panagiotis",
+      "position": "Defender",
+      "number": 92,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/647802.png"
+    },
+    {
+      "name": "A. Christou",
+      "position": "Defender",
+      "number": 82,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/561359.png"
+    },
+    {
+      "name": "S. Coulibaly",
+      "position": "Defender",
+      "number": 5,
+      "age": 31,
+      "photo": "https://media.api-sports.io/football/players/21699.png"
+    },
+    {
+      "name": "J. Duverne",
+      "position": "Defender",
+      "number": 93,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/20655.png"
+    },
+    {
+      "name": "C. Konstantinidis",
+      "position": "Defender",
+      "number": 90,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/497685.png"
+    },
+    {
+      "name": "Athos Kounounis",
+      "position": "Defender",
+      "number": 96,
+      "age": 16,
+      "photo": "https://media.api-sports.io/football/players/689476.png"
+    },
+    {
+      "name": "L. Négo",
+      "position": "Defender",
+      "number": 77,
+      "age": 34,
+      "photo": "https://media.api-sports.io/football/players/2336.png"
+    },
+    {
+      "name": "M. Odubajo",
+      "position": "Defender",
+      "number": 28,
+      "age": 32,
+      "photo": "https://media.api-sports.io/football/players/19348.png"
+    },
+    {
+      "name": "Ľ. Šatka",
+      "position": "Defender",
+      "number": 37,
+      "age": 30,
+      "photo": "https://media.api-sports.io/football/players/55949.png"
+    },
+    {
+      "name": "S. Simič",
+      "position": "Defender",
+      "number": 27,
+      "age": 30,
+      "photo": "https://media.api-sports.io/football/players/31077.png"
+    },
+    {
+      "name": "G. Viktoros",
+      "position": "Defender",
+      "number": 44,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/383524.png"
+    },
+    {
+      "name": "P. Andreou",
+      "position": "Midfielder",
+      "number": 74,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/388757.png"
+    },
+    {
+      "name": "L. Brouwers",
+      "position": "Midfielder",
+      "number": 20,
       "age": 27,
-      "photo": "https://media.api-sports.io/football/players/194539.png"
+      "photo": "https://media.api-sports.io/football/players/37460.png"
+    },
+    {
+      "name": "Ewandro",
+      "position": "Midfielder",
+      "number": 11,
+      "age": 30,
+      "photo": "https://media.api-sports.io/football/players/10325.png"
+    },
+    {
+      "name": "C. Eiting",
+      "position": "Midfielder",
+      "number": 6,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/540.png"
+    },
+    {
+      "name": "Theos Kazakeos",
+      "position": "Midfielder",
+      "number": 94,
+      "age": 16,
+      "photo": "https://media.api-sports.io/football/players/669028.png"
+    },
+    {
+      "name": "M. Marić",
+      "position": "Midfielder",
+      "number": 14,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/76868.png"
+    },
+    {
+      "name": "F. Tănase",
+      "position": "Midfielder",
+      "number": 17,
+      "age": 31,
+      "photo": "https://media.api-sports.io/football/players/43038.png"
+    },
+    {
+      "name": "M. Tankovic",
+      "position": "Midfielder",
+      "number": 22,
+      "age": 30,
+      "photo": "https://media.api-sports.io/football/players/48132.png"
+    },
+    {
+      "name": "D. Akintola",
+      "position": "Attacker",
+      "number": 8,
+      "age": 30,
+      "photo": "https://media.api-sports.io/football/players/1186.png"
+    },
+    {
+      "name": "L. Diony",
+      "position": "Attacker",
+      "number": 99,
+      "age": 33,
+      "photo": "https://media.api-sports.io/football/players/22100.png"
+    },
+    {
+      "name": "A. Kakoullis",
+      "position": "Attacker",
+      "number": 9,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/15392.png"
+    },
+    {
+      "name": "M. Mayambela",
+      "position": "Midfielder",
+      "number": 21,
+      "age": 29,
+      "photo": "https://media.api-sports.io/football/players/41900.png"
+    },
+    {
+      "name": "J. Montnor",
+      "position": "Midfielder",
+      "number": 7,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/347681.png"
+    },
+    {
+      "name": "A. Neophytou",
+      "position": "Attacker",
+      "number": 85,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/343302.png"
+    },
+    {
+      "name": "Konstantinos Panagi",
+      "position": "Attacker",
+      "number": 91,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/531313.png"
     }
   ],
   "sabah-fa": [
@@ -17236,6 +17313,176 @@ const teamSquads = {
       "photo": "https://media.api-sports.io/football/players/360.png"
     }
   ],
+  "drita": [
+    {
+      "name": "L. Behluli",
+      "position": "Goalkeeper",
+      "number": 22,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/270697.png"
+    },
+    {
+      "name": "E. Isufi",
+      "position": "Goalkeeper",
+      "number": 74,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/562421.png"
+    },
+    {
+      "name": "F. Maloku",
+      "position": "Goalkeeper",
+      "number": 1,
+      "age": 34,
+      "photo": "https://media.api-sports.io/football/players/3487.png"
+    },
+    {
+      "name": "A. Bytyçi",
+      "position": "Defender",
+      "number": 25,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/74667.png"
+    },
+    {
+      "name": "Besnik Krasniqi",
+      "position": "Defender",
+      "number": 2,
+      "age": 35,
+      "photo": "https://media.api-sports.io/football/players/74563.png"
+    },
+    {
+      "name": "A. Mjaki",
+      "position": "Defender",
+      "number": 28,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/438171.png"
+    },
+    {
+      "name": "R. Ovouka",
+      "position": "Defender",
+      "number": 26,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/317018.png"
+    },
+    {
+      "name": "J. Pëllumbi",
+      "position": "Defender",
+      "number": 32,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/3605.png"
+    },
+    {
+      "name": "H. Salihu",
+      "position": "Defender",
+      "number": 55,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/215959.png"
+    },
+    {
+      "name": "B. Sheji",
+      "position": "Defender",
+      "number": 3,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/154896.png"
+    },
+    {
+      "name": "William Guido Baeten",
+      "position": "Midfielder",
+      "number": 24,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/131603.png"
+    },
+    {
+      "name": "L. Balaj",
+      "position": "Midfielder",
+      "number": 10,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/127596.png"
+    },
+    {
+      "name": "R. Broja",
+      "position": "Midfielder",
+      "number": 4,
+      "age": 29,
+      "photo": "https://media.api-sports.io/football/players/105664.png"
+    },
+    {
+      "name": "A. Dabiqaj",
+      "position": "Midfielder",
+      "number": 14,
+      "age": 29,
+      "photo": "https://media.api-sports.io/football/players/113566.png"
+    },
+    {
+      "name": "B. Halimi",
+      "position": "Midfielder",
+      "number": 30,
+      "age": 31,
+      "photo": "https://media.api-sports.io/football/players/15882.png"
+    },
+    {
+      "name": "I. Jashari",
+      "position": "Midfielder",
+      "number": 7,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/576962.png"
+    },
+    {
+      "name": "V. Limaj",
+      "position": "Midfielder",
+      "number": 8,
+      "age": 29,
+      "photo": "https://media.api-sports.io/football/players/3502.png"
+    },
+    {
+      "name": "K. Nguena",
+      "position": "Midfielder",
+      "number": 93,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/191185.png"
+    },
+    {
+      "name": "Eduart Rroca",
+      "position": "Midfielder",
+      "number": 23,
+      "age": 33,
+      "photo": "https://media.api-sports.io/football/players/694845.png"
+    },
+    {
+      "name": "K. Abazaj",
+      "position": "Attacker",
+      "number": 77,
+      "age": 29,
+      "photo": "https://media.api-sports.io/football/players/14317.png"
+    },
+    {
+      "name": "M. Arthur",
+      "position": "Attacker",
+      "number": 99,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/608266.png"
+    },
+    {
+      "name": "O. Grezda",
+      "position": "Attacker",
+      "number": 17,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/577171.png"
+    },
+    {
+      "name": "Blerim Krasniqi",
+      "position": "Attacker",
+      "number": 19,
+      "age": 29,
+      "photo": "https://media.api-sports.io/football/players/3613.png"
+    },
+    {
+      "name": "A. Manaj",
+      "position": "Attacker",
+      "number": 9,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/194539.png"
+    }
+  ],
   "atert-bissen": [
     {
       "name": "G. Dupire",
@@ -17399,274 +17646,6 @@ const teamSquads = {
       "photo": "https://media.api-sports.io/football/players/593466.png"
     }
   ],
-  "crystal-palace": [
-    {
-      "name": "L. Benetton",
-      "position": "Goalkeeper",
-      "number": 81,
-      "age": 15,
-      "photo": "https://media.api-sports.io/football/players/646915.png"
-    },
-    {
-      "name": "W. Benítez",
-      "position": "Goalkeeper",
-      "number": 44,
-      "age": 32,
-      "photo": "https://media.api-sports.io/football/players/22157.png"
-    },
-    {
-      "name": "D. Henderson",
-      "position": "Goalkeeper",
-      "number": 1,
-      "age": 28,
-      "photo": "https://media.api-sports.io/football/players/19088.png"
-    },
-    {
-      "name": "R. Matthews",
-      "position": "Goalkeeper",
-      "number": 31,
-      "age": 31,
-      "photo": "https://media.api-sports.io/football/players/19684.png"
-    },
-    {
-      "name": "H. Ahanor",
-      "position": "Defender",
-      "number": 21,
-      "age": 17,
-      "photo": "https://media.api-sports.io/football/players/453906.png"
-    },
-    {
-      "name": "D. Benamar",
-      "position": "Defender",
-      "number": 54,
-      "age": 17,
-      "photo": "https://media.api-sports.io/football/players/557414.png"
-    },
-    {
-      "name": "J. Canvot",
-      "position": "Defender",
-      "number": 6,
-      "age": 19,
-      "photo": "https://media.api-sports.io/football/players/412759.png"
-    },
-    {
-      "name": "B. Chilwell",
-      "position": "Midfielder",
-      "number": 33,
-      "age": 29,
-      "photo": "https://media.api-sports.io/football/players/2933.png"
-    },
-    {
-      "name": "A. Disasi",
-      "position": "Defender",
-      "number": 5,
-      "age": 27,
-      "photo": "https://media.api-sports.io/football/players/21998.png"
-    },
-    {
-      "name": "G. King",
-      "position": "Defender",
-      "number": 4,
-      "age": 18,
-      "photo": "https://media.api-sports.io/football/players/557584.png"
-    },
-    {
-      "name": "Óscar Mingueza",
-      "position": "Defender",
-      "number": 30,
-      "age": 26,
-      "photo": "https://media.api-sports.io/football/players/162712.png"
-    },
-    {
-      "name": "T. Mitchell",
-      "position": "Midfielder",
-      "number": 3,
-      "age": 26,
-      "photo": "https://media.api-sports.io/football/players/182201.png"
-    },
-    {
-      "name": "C. Riad",
-      "position": "Defender",
-      "number": 4,
-      "age": 22,
-      "photo": "https://media.api-sports.io/football/players/278898.png"
-    },
-    {
-      "name": "C. Richards",
-      "position": "Defender",
-      "number": 26,
-      "age": 25,
-      "photo": "https://media.api-sports.io/football/players/126949.png"
-    },
-    {
-      "name": "T. Tomiyasu",
-      "position": "Defender",
-      "number": 17,
-      "age": 27,
-      "photo": "https://media.api-sports.io/football/players/2597.png"
-    },
-    {
-      "name": "C. Smith",
-      "position": "Defender",
-      "number": 56,
-      "age": 18,
-      "photo": "https://media.api-sports.io/football/players/442046.png"
-    },
-    {
-      "name": "C. Doucouré",
-      "position": "Midfielder",
-      "number": 28,
-      "age": 25,
-      "photo": "https://media.api-sports.io/football/players/3339.png"
-    },
-    {
-      "name": "J. Drakes-Thomas",
-      "position": "Midfielder",
-      "number": 14,
-      "age": 16,
-      "photo": "https://media.api-sports.io/football/players/557413.png"
-    },
-    {
-      "name": "W. Hughes",
-      "position": "Midfielder",
-      "number": 19,
-      "age": 30,
-      "photo": "https://media.api-sports.io/football/players/18806.png"
-    },
-    {
-      "name": "N. Kalembo",
-      "position": "Midfielder",
-      "number": 3,
-      "age": 16,
-      "photo": "https://media.api-sports.io/football/players/682326.png"
-    },
-    {
-      "name": "D. Kamada",
-      "position": "Midfielder",
-      "number": 18,
-      "age": 29,
-      "photo": "https://media.api-sports.io/football/players/2601.png"
-    },
-    {
-      "name": "C. Kporha",
-      "position": "Midfielder",
-      "number": 2,
-      "age": 19,
-      "photo": "https://media.api-sports.io/football/players/380679.png"
-    },
-    {
-      "name": "J. Lerma",
-      "position": "Midfielder",
-      "number": 8,
-      "age": 31,
-      "photo": "https://media.api-sports.io/football/players/2490.png"
-    },
-    {
-      "name": "D. McNeil",
-      "position": "Midfielder",
-      "number": 11,
-      "age": 26,
-      "photo": "https://media.api-sports.io/football/players/18929.png"
-    },
-    {
-      "name": "C. Okoli",
-      "position": "Midfielder",
-      "number": 6,
-      "age": 18,
-      "photo": "https://media.api-sports.io/football/players/683137.png"
-    },
-    {
-      "name": "Q. Timber",
-      "position": "Midfielder",
-      "number": 23,
-      "age": 24,
-      "photo": "https://media.api-sports.io/football/players/38747.png"
-    },
-    {
-      "name": "A. Wharton",
-      "position": "Midfielder",
-      "number": 20,
-      "age": 21,
-      "photo": "https://media.api-sports.io/football/players/288102.png"
-    },
-    {
-      "name": "S. Williams",
-      "position": "Midfielder",
-      "number": 43,
-      "age": 18,
-      "photo": "https://media.api-sports.io/football/players/405534.png"
-    },
-    {
-      "name": "Z. Gozo",
-      "position": "Attacker",
-      "number": 12,
-      "age": 18,
-      "photo": "https://media.api-sports.io/football/players/412227.png"
-    },
-    {
-      "name": "E. Guessand",
-      "position": "Attacker",
-      "number": 29,
-      "age": 24,
-      "photo": "https://media.api-sports.io/football/players/137303.png"
-    },
-    {
-      "name": "A. Khalaili",
-      "position": "Midfielder",
-      "number": 25,
-      "age": 21,
-      "photo": "https://media.api-sports.io/football/players/338735.png"
-    },
-    {
-      "name": "J. Strand Larsen",
-      "position": "Attacker",
-      "number": 22,
-      "age": 25,
-      "photo": "https://media.api-sports.io/football/players/2032.png"
-    },
-    {
-      "name": "J. Mateta",
-      "position": "Attacker",
-      "number": 14,
-      "age": 28,
-      "photo": "https://media.api-sports.io/football/players/25927.png"
-    },
-    {
-      "name": "Adler Nascimento",
-      "position": "Attacker",
-      "number": 10,
-      "age": 21,
-      "photo": "https://media.api-sports.io/football/players/313636.png"
-    },
-    {
-      "name": "E. Nketiah",
-      "position": "Midfielder",
-      "number": 9,
-      "age": 26,
-      "photo": "https://media.api-sports.io/football/players/1468.png"
-    },
-    {
-      "name": "D. Osorio",
-      "position": "Midfielder",
-      "number": 24,
-      "age": 21,
-      "photo": "https://media.api-sports.io/football/players/307117.png"
-    },
-    {
-      "name": "Yeremy Pino",
-      "position": "Attacker",
-      "number": 10,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/184226.png"
-    },
-    {
-      "name": "I. Sarr",
-      "position": "Attacker",
-      "number": 7,
-      "age": 27,
-      "photo": "https://media.api-sports.io/football/players/2218.png"
-    }
-  ],
   "bournemouth": [
     {
       "name": "M. Allan",
@@ -17774,6 +17753,13 @@ const teamSquads = {
       "photo": "https://media.api-sports.io/football/players/162267.png"
     },
     {
+      "name": "Harold William",
+      "position": "Defender",
+      "number": 56,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/580814.png"
+    },
+    {
       "name": "T. Adams",
       "position": "Midfielder",
       "number": 12,
@@ -17782,7 +17768,7 @@ const teamSquads = {
     },
     {
       "name": "A. Adli",
-      "position": "Midfielder",
+      "position": "Attacker",
       "number": 21,
       "age": 25,
       "photo": "https://media.api-sports.io/football/players/129682.png"
@@ -17880,14 +17866,14 @@ const teamSquads = {
     },
     {
       "name": "E. Kroupi",
-      "position": "Attacker",
+      "position": "Midfielder",
       "number": 22,
       "age": 19,
       "photo": "https://media.api-sports.io/football/players/368030.png"
     },
     {
       "name": "Rayan",
-      "position": "Attacker",
+      "position": "Midfielder",
       "number": 37,
       "age": 19,
       "photo": "https://media.api-sports.io/football/players/407806.png"
@@ -17900,11 +17886,279 @@ const teamSquads = {
       "photo": "https://media.api-sports.io/football/players/343202.png"
     }
   ],
+  "crystal-palace": [
+    {
+      "name": "L. Benetton",
+      "position": "Goalkeeper",
+      "number": 81,
+      "age": 15,
+      "photo": "https://media.api-sports.io/football/players/646915.png"
+    },
+    {
+      "name": "W. Benítez",
+      "position": "Goalkeeper",
+      "number": 44,
+      "age": 32,
+      "photo": "https://media.api-sports.io/football/players/22157.png"
+    },
+    {
+      "name": "D. Henderson",
+      "position": "Goalkeeper",
+      "number": 1,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/19088.png"
+    },
+    {
+      "name": "R. Matthews",
+      "position": "Goalkeeper",
+      "number": 31,
+      "age": 31,
+      "photo": "https://media.api-sports.io/football/players/19684.png"
+    },
+    {
+      "name": "H. Ahanor",
+      "position": "Defender",
+      "number": 21,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/453906.png"
+    },
+    {
+      "name": "D. Benamar",
+      "position": "Defender",
+      "number": 54,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/557414.png"
+    },
+    {
+      "name": "J. Canvot",
+      "position": "Defender",
+      "number": 6,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/412759.png"
+    },
+    {
+      "name": "B. Chilwell",
+      "position": "Defender",
+      "number": 33,
+      "age": 29,
+      "photo": "https://media.api-sports.io/football/players/2933.png"
+    },
+    {
+      "name": "A. Disasi",
+      "position": "Defender",
+      "number": 5,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/21998.png"
+    },
+    {
+      "name": "G. King",
+      "position": "Defender",
+      "number": 4,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/557584.png"
+    },
+    {
+      "name": "Óscar Mingueza",
+      "position": "Defender",
+      "number": 30,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/162712.png"
+    },
+    {
+      "name": "T. Mitchell",
+      "position": "Defender",
+      "number": 3,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/182201.png"
+    },
+    {
+      "name": "C. Riad",
+      "position": "Defender",
+      "number": 4,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/278898.png"
+    },
+    {
+      "name": "C. Richards",
+      "position": "Defender",
+      "number": 26,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/126949.png"
+    },
+    {
+      "name": "T. Tomiyasu",
+      "position": "Defender",
+      "number": 17,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/2597.png"
+    },
+    {
+      "name": "C. Smith",
+      "position": "Defender",
+      "number": 56,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/442046.png"
+    },
+    {
+      "name": "C. Doucouré",
+      "position": "Midfielder",
+      "number": 28,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/3339.png"
+    },
+    {
+      "name": "J. Drakes-Thomas",
+      "position": "Midfielder",
+      "number": 14,
+      "age": 16,
+      "photo": "https://media.api-sports.io/football/players/557413.png"
+    },
+    {
+      "name": "W. Hughes",
+      "position": "Midfielder",
+      "number": 19,
+      "age": 30,
+      "photo": "https://media.api-sports.io/football/players/18806.png"
+    },
+    {
+      "name": "N. Kalembo",
+      "position": "Midfielder",
+      "number": 3,
+      "age": 16,
+      "photo": "https://media.api-sports.io/football/players/682326.png"
+    },
+    {
+      "name": "D. Kamada",
+      "position": "Midfielder",
+      "number": 18,
+      "age": 29,
+      "photo": "https://media.api-sports.io/football/players/2601.png"
+    },
+    {
+      "name": "C. Kporha",
+      "position": "Midfielder",
+      "number": 2,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/380679.png"
+    },
+    {
+      "name": "J. Lerma",
+      "position": "Defender",
+      "number": 8,
+      "age": 31,
+      "photo": "https://media.api-sports.io/football/players/2490.png"
+    },
+    {
+      "name": "D. McNeil",
+      "position": "Midfielder",
+      "number": 11,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/18929.png"
+    },
+    {
+      "name": "C. Okoli",
+      "position": "Midfielder",
+      "number": 6,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/683137.png"
+    },
+    {
+      "name": "Q. Timber",
+      "position": "Midfielder",
+      "number": 23,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/38747.png"
+    },
+    {
+      "name": "A. Wharton",
+      "position": "Midfielder",
+      "number": 20,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/288102.png"
+    },
+    {
+      "name": "S. Williams",
+      "position": "Midfielder",
+      "number": 43,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/405534.png"
+    },
+    {
+      "name": "Z. Gozo",
+      "position": "Attacker",
+      "number": 12,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/412227.png"
+    },
+    {
+      "name": "E. Guessand",
+      "position": "Midfielder",
+      "number": 29,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/137303.png"
+    },
+    {
+      "name": "A. Khalaili",
+      "position": "Midfielder",
+      "number": 25,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/338735.png"
+    },
+    {
+      "name": "J. Strand Larsen",
+      "position": "Attacker",
+      "number": 22,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/2032.png"
+    },
+    {
+      "name": "J. Mateta",
+      "position": "Attacker",
+      "number": 14,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/25927.png"
+    },
+    {
+      "name": "Adler Nascimento",
+      "position": "Attacker",
+      "number": 10,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/313636.png"
+    },
+    {
+      "name": "E. Nketiah",
+      "position": "Midfielder",
+      "number": 9,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/1468.png"
+    },
+    {
+      "name": "D. Osorio",
+      "position": "Midfielder",
+      "number": 24,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/307117.png"
+    },
+    {
+      "name": "Yeremy Pino",
+      "position": "Midfielder",
+      "number": 10,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/184226.png"
+    },
+    {
+      "name": "I. Sarr",
+      "position": "Attacker",
+      "number": 7,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/2218.png"
+    }
+  ],
   "marseille": [
     {
       "name": "J. de Lange",
       "position": "Goalkeeper",
-      "number": 12,
+      "number": 1,
       "age": 27,
       "photo": "https://media.api-sports.io/football/players/36827.png"
     },
@@ -17994,14 +18248,14 @@ const teamSquads = {
     },
     {
       "name": "B. Meité",
-      "position": "Midfielder",
+      "position": "Defender",
       "number": 18,
       "age": 24,
       "photo": "https://media.api-sports.io/football/players/193501.png"
     },
     {
       "name": "T. Weah",
-      "position": "Attacker",
+      "position": "Defender",
       "number": 22,
       "age": 25,
       "photo": "https://media.api-sports.io/football/players/1138.png"
@@ -18050,7 +18304,7 @@ const teamSquads = {
     },
     {
       "name": "K. Abdallah",
-      "position": "Midfielder",
+      "position": "Attacker",
       "number": 48,
       "age": 19,
       "photo": "https://media.api-sports.io/football/players/449158.png"
@@ -18099,7 +18353,7 @@ const teamSquads = {
     },
     {
       "name": "Igor Paixão",
-      "position": "Attacker",
+      "position": "Midfielder",
       "number": 14,
       "age": 25,
       "photo": "https://media.api-sports.io/football/players/9363.png"
@@ -18112,216 +18366,230 @@ const teamSquads = {
       "photo": "https://media.api-sports.io/football/players/529528.png"
     }
   ],
-  "celje": [
+  "rennes": [
     {
-      "name": "Ž. Frelih",
+      "name": "Kilian Belazzoug",
       "position": "Goalkeeper",
-      "number": 23,
+      "number": 60,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/601332.png"
+    },
+    {
+      "name": "Noé Le Page",
+      "position": "Goalkeeper",
+      "number": 80,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/697415.png"
+    },
+    {
+      "name": "N. Lemaître",
+      "position": "Goalkeeper",
+      "number": 16,
       "age": 28,
-      "photo": "https://media.api-sports.io/football/players/108460.png"
+      "photo": "https://media.api-sports.io/football/players/21995.png"
     },
     {
-      "name": "L. Kolar",
+      "name": "T. Mouapa",
       "position": "Goalkeeper",
-      "number": 12,
-      "age": 20,
-      "photo": "https://media.api-sports.io/football/players/348848.png"
+      "number": null,
+      "age": 16,
+      "photo": "https://media.api-sports.io/football/players/650569.png"
     },
     {
-      "name": "Žan-Luk Leban",
+      "name": "B. Samba",
       "position": "Goalkeeper",
-      "number": 1,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/284326.png"
+      "number": 30,
+      "age": 31,
+      "photo": "https://media.api-sports.io/football/players/21628.png"
     },
     {
-      "name": "S. Sluga",
-      "position": "Goalkeeper",
-      "number": 21,
-      "age": 32,
-      "photo": "https://media.api-sports.io/football/players/2759.png"
-    },
-    {
-      "name": "Ł. Bejger",
+      "name": "A. Ait Boudlal",
       "position": "Defender",
-      "number": 44,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/163053.png"
+      "number": 48,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/417830.png"
     },
     {
-      "name": "A. Dionkou",
+      "name": "C. Cresswell",
       "position": "Defender",
-      "number": 20,
-      "age": 24,
-      "photo": "https://media.api-sports.io/football/players/144730.png"
-    },
-    {
-      "name": "L. Koútris",
-      "position": "Defender",
-      "number": 33,
-      "age": 30,
-      "photo": "https://media.api-sports.io/football/players/1595.png"
-    },
-    {
-      "name": "P. Širvys",
-      "position": "Defender",
-      "number": 2,
-      "age": 27,
-      "photo": "https://media.api-sports.io/football/players/69932.png"
-    },
-    {
-      "name": "A. Tutyškinas",
-      "position": "Defender",
-      "number": 6,
-      "age": 22,
-      "photo": "https://media.api-sports.io/football/players/325384.png"
-    },
-    {
-      "name": "D. Vukliševič",
-      "position": "Defender",
-      "number": 3,
-      "age": 30,
-      "photo": "https://media.api-sports.io/football/players/66040.png"
-    },
-    {
-      "name": "M. Zabukovnik",
-      "position": "Midfielder",
-      "number": 19,
-      "age": 25,
-      "photo": "https://media.api-sports.io/football/players/131343.png"
-    },
-    {
-      "name": "Ž. Žužek",
-      "position": "Defender",
-      "number": 15,
-      "age": 29,
-      "photo": "https://media.api-sports.io/football/players/105871.png"
-    },
-    {
-      "name": "I. Ćalušić",
-      "position": "Midfielder",
-      "number": 27,
-      "age": 26,
-      "photo": "https://media.api-sports.io/football/players/126314.png"
-    },
-    {
-      "name": "Papa Mustapha Daniel",
-      "position": "Midfielder",
-      "number": 13,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/301642.png"
-    },
-    {
-      "name": "D. Hrka",
-      "position": "Midfielder",
       "number": 4,
-      "age": 26,
-      "photo": "https://media.api-sports.io/football/players/110057.png"
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/278392.png"
     },
     {
-      "name": "A. Kotnik",
+      "name": "P. Frankowski",
+      "position": "Defender",
+      "number": 95,
+      "age": 30,
+      "photo": "https://media.api-sports.io/football/players/3007.png"
+    },
+    {
+      "name": "R. Lomet",
+      "position": "Defender",
+      "number": 78,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/607073.png"
+    },
+    {
+      "name": "Q. Merlin",
+      "position": "Defender",
+      "number": 26,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/272460.png"
+    },
+    {
+      "name": "M. Nagida",
+      "position": "Defender",
+      "number": 18,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/438281.png"
+    },
+    {
+      "name": "Gonçalo Oliveira",
+      "position": "Defender",
+      "number": 5,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/400525.png"
+    },
+    {
+      "name": "B. Reynolds",
+      "position": "Defender",
+      "number": 14,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/51144.png"
+    },
+    {
+      "name": "A. Rouault",
+      "position": "Defender",
+      "number": 24,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/129681.png"
+    },
+    {
+      "name": "F. Thetiot",
+      "position": "Defender",
+      "number": null,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/570587.png"
+    },
+    {
+      "name": "M. Camara",
+      "position": "Midfielder",
+      "number": 45,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/24147.png"
+    },
+    {
+      "name": "D. Cissé",
+      "position": "Midfielder",
+      "number": 6,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/343792.png"
+    },
+    {
+      "name": "V. Rongier",
+      "position": "Midfielder",
+      "number": 21,
+      "age": 31,
+      "photo": "https://media.api-sports.io/football/players/21102.png"
+    },
+    {
+      "name": "S. Szymański",
       "position": "Midfielder",
       "number": 17,
-      "age": 30,
-      "photo": "https://media.api-sports.io/football/players/91447.png"
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/40403.png"
     },
     {
-      "name": "M. Kvesić",
+      "name": "A. Thomasson",
       "position": "Midfielder",
-      "number": 8,
-      "age": 33,
-      "photo": "https://media.api-sports.io/football/players/25102.png"
+      "number": 28,
+      "age": 32,
+      "photo": "https://media.api-sports.io/football/players/22261.png"
     },
     {
-      "name": "T. Letonja",
+      "name": "Florian Truffert",
       "position": "Midfielder",
-      "number": 32,
-      "age": 17,
-      "photo": "https://media.api-sports.io/football/players/652706.png"
+      "number": 68,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/697416.png"
     },
     {
-      "name": "R. Požeg",
-      "position": "Midfielder",
-      "number": 94,
-      "age": 31,
-      "photo": "https://media.api-sports.io/football/players/109685.png"
-    },
-    {
-      "name": "S. Sešlar",
-      "position": "Midfielder",
-      "number": 10,
-      "age": 24,
-      "photo": "https://media.api-sports.io/football/players/109987.png"
-    },
-    {
-      "name": "L. Tičić",
-      "position": "Midfielder",
-      "number": 14,
-      "age": 25,
-      "photo": "https://media.api-sports.io/football/players/128029.png"
-    },
-    {
-      "name": "M. Avdyli",
-      "position": "Defender",
-      "number": 11,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/278810.png"
-    },
-    {
-      "name": "Y. Dukuly",
+      "name": "L. Blas",
       "position": "Attacker",
-      "number": 91,
-      "age": 22,
-      "photo": "https://media.api-sports.io/football/players/6917.png"
+      "number": 10,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/21497.png"
     },
     {
-      "name": "M. Ivanšek",
-      "position": "Defender",
-      "number": 77,
-      "age": 21,
-      "photo": "https://media.api-sports.io/football/players/360349.png"
+      "name": "B. Coulibaly",
+      "position": "Attacker",
+      "number": null,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/685037.png"
     },
     {
-      "name": "B. Kramer",
+      "name": "B. Dia",
+      "position": "Attacker",
+      "number": 22,
+      "age": 29,
+      "photo": "https://media.api-sports.io/football/players/22015.png"
+    },
+    {
+      "name": "H. Do Marcolino",
+      "position": "Attacker",
+      "number": 65,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/456765.png"
+    },
+    {
+      "name": "K. Dongopandji",
+      "position": "Attacker",
+      "number": null,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/685038.png"
+    },
+    {
+      "name": "Elias Legendre Quiñonez",
+      "position": "Attacker",
+      "number": 35,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/625629.png"
+    },
+    {
+      "name": "E. Lepaul",
       "position": "Attacker",
       "number": 9,
-      "age": 29,
-      "photo": "https://media.api-sports.io/football/players/119780.png"
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/163004.png"
     },
     {
-      "name": "Z. Kranjc",
+      "name": "Eliezer Mayenda",
       "position": "Attacker",
-      "number": 99,
-      "age": 18,
-      "photo": "https://media.api-sports.io/football/players/652632.png"
+      "number": 12,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/349799.png"
     },
     {
-      "name": "A. Kučys",
+      "name": "A. Nordin",
       "position": "Attacker",
-      "number": 47,
-      "age": 22,
-      "photo": "https://media.api-sports.io/football/players/70044.png"
+      "number": 70,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/22097.png"
     },
     {
-      "name": "D. Suhovrsnik",
+      "name": "I. Soumaré",
       "position": "Attacker",
-      "number": 31,
-      "age": 18,
-      "photo": "https://media.api-sports.io/football/players/638308.png"
+      "number": 90,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/156465.png"
     },
     {
-      "name": "V. Tusha",
+      "name": "Mousa Tamari",
       "position": "Attacker",
-      "number": 25,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/215855.png"
-    },
-    {
-      "name": "B. Verbič",
-      "position": "Attacker",
-      "number": 7,
-      "age": 32,
-      "photo": "https://media.api-sports.io/football/players/2183.png"
+      "number": 11,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/15286.png"
     }
   ],
   "1899-hoffenheim": [
@@ -18424,6 +18692,13 @@ const teamSquads = {
       "photo": "https://media.api-sports.io/football/players/408853.png"
     },
     {
+      "name": "Tristan Spranger",
+      "position": "Defender",
+      "number": 40,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/468966.png"
+    },
+    {
       "name": "L. Avdullahu",
       "position": "Midfielder",
       "number": 7,
@@ -18461,7 +18736,7 @@ const teamSquads = {
     {
       "name": "K. Gjasula",
       "position": "Midfielder",
-      "number": 52,
+      "number": 5,
       "age": 36,
       "photo": "https://media.api-sports.io/football/players/24823.png"
     },
@@ -18471,6 +18746,13 @@ const teamSquads = {
       "number": 32,
       "age": 19,
       "photo": "https://media.api-sports.io/football/players/418888.png"
+    },
+    {
+      "name": "Juan Tiago Esteban Poller",
+      "position": "Midfielder",
+      "number": 45,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/419804.png"
     },
     {
       "name": "A. Prass",
@@ -18502,8 +18784,8 @@ const teamSquads = {
     },
     {
       "name": "O. Hencke",
-      "position": "Midfielder",
-      "number": 41,
+      "position": "Attacker",
+      "number": 7,
       "age": 18,
       "photo": "https://media.api-sports.io/football/players/548549.png"
     },
@@ -18538,7 +18820,7 @@ const teamSquads = {
     {
       "name": "L. Wagenbach",
       "position": "Attacker",
-      "number": 18,
+      "number": 11,
       "age": 19,
       "photo": "https://media.api-sports.io/football/players/621889.png"
     },
@@ -18555,211 +18837,6 @@ const teamSquads = {
       "number": 10,
       "age": 20,
       "photo": "https://media.api-sports.io/football/players/548529.png"
-    }
-  ],
-  "rennes": [
-    {
-      "name": "Kilian Belazzoug",
-      "position": "Goalkeeper",
-      "number": 60,
-      "age": 19,
-      "photo": "https://media.api-sports.io/football/players/601332.png"
-    },
-    {
-      "name": "N. Lemaître",
-      "position": "Goalkeeper",
-      "number": 16,
-      "age": 28,
-      "photo": "https://media.api-sports.io/football/players/21995.png"
-    },
-    {
-      "name": "T. Mouapa",
-      "position": "Goalkeeper",
-      "number": null,
-      "age": 16,
-      "photo": "https://media.api-sports.io/football/players/650569.png"
-    },
-    {
-      "name": "B. Samba",
-      "position": "Goalkeeper",
-      "number": 30,
-      "age": 31,
-      "photo": "https://media.api-sports.io/football/players/21628.png"
-    },
-    {
-      "name": "A. Ait Boudlal",
-      "position": "Defender",
-      "number": 48,
-      "age": 19,
-      "photo": "https://media.api-sports.io/football/players/417830.png"
-    },
-    {
-      "name": "C. Cresswell",
-      "position": "Defender",
-      "number": 4,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/278392.png"
-    },
-    {
-      "name": "P. Frankowski",
-      "position": "Midfielder",
-      "number": 95,
-      "age": 30,
-      "photo": "https://media.api-sports.io/football/players/3007.png"
-    },
-    {
-      "name": "Q. Merlin",
-      "position": "Defender",
-      "number": 26,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/272460.png"
-    },
-    {
-      "name": "M. Nagida",
-      "position": "Defender",
-      "number": 18,
-      "age": 20,
-      "photo": "https://media.api-sports.io/football/players/438281.png"
-    },
-    {
-      "name": "Gonçalo Oliveira",
-      "position": "Defender",
-      "number": 5,
-      "age": 20,
-      "photo": "https://media.api-sports.io/football/players/400525.png"
-    },
-    {
-      "name": "B. Reynolds",
-      "position": "Defender",
-      "number": 14,
-      "age": 24,
-      "photo": "https://media.api-sports.io/football/players/51144.png"
-    },
-    {
-      "name": "A. Rouault",
-      "position": "Defender",
-      "number": 24,
-      "age": 24,
-      "photo": "https://media.api-sports.io/football/players/129681.png"
-    },
-    {
-      "name": "F. Thetiot",
-      "position": "Defender",
-      "number": null,
-      "age": 17,
-      "photo": "https://media.api-sports.io/football/players/570587.png"
-    },
-    {
-      "name": "M. Camara",
-      "position": "Midfielder",
-      "number": 45,
-      "age": 27,
-      "photo": "https://media.api-sports.io/football/players/24147.png"
-    },
-    {
-      "name": "D. Cissé",
-      "position": "Midfielder",
-      "number": 6,
-      "age": 21,
-      "photo": "https://media.api-sports.io/football/players/343792.png"
-    },
-    {
-      "name": "V. Rongier",
-      "position": "Midfielder",
-      "number": 21,
-      "age": 31,
-      "photo": "https://media.api-sports.io/football/players/21102.png"
-    },
-    {
-      "name": "S. Szymański",
-      "position": "Midfielder",
-      "number": 17,
-      "age": 26,
-      "photo": "https://media.api-sports.io/football/players/40403.png"
-    },
-    {
-      "name": "A. Thomasson",
-      "position": "Midfielder",
-      "number": 28,
-      "age": 32,
-      "photo": "https://media.api-sports.io/football/players/22261.png"
-    },
-    {
-      "name": "L. Blas",
-      "position": "Attacker",
-      "number": 10,
-      "age": 28,
-      "photo": "https://media.api-sports.io/football/players/21497.png"
-    },
-    {
-      "name": "B. Coulibaly",
-      "position": "Attacker",
-      "number": null,
-      "age": 18,
-      "photo": "https://media.api-sports.io/football/players/685037.png"
-    },
-    {
-      "name": "B. Dia",
-      "position": "Attacker",
-      "number": 22,
-      "age": 29,
-      "photo": "https://media.api-sports.io/football/players/22015.png"
-    },
-    {
-      "name": "H. Do Marcolino",
-      "position": "Attacker",
-      "number": 65,
-      "age": 19,
-      "photo": "https://media.api-sports.io/football/players/456765.png"
-    },
-    {
-      "name": "K. Dongopandji",
-      "position": "Attacker",
-      "number": null,
-      "age": 19,
-      "photo": "https://media.api-sports.io/football/players/685038.png"
-    },
-    {
-      "name": "Elias Legendre Quiñonez",
-      "position": "Attacker",
-      "number": 35,
-      "age": 17,
-      "photo": "https://media.api-sports.io/football/players/625629.png"
-    },
-    {
-      "name": "E. Lepaul",
-      "position": "Attacker",
-      "number": 9,
-      "age": 25,
-      "photo": "https://media.api-sports.io/football/players/163004.png"
-    },
-    {
-      "name": "Eliezer Mayenda",
-      "position": "Attacker",
-      "number": 12,
-      "age": 20,
-      "photo": "https://media.api-sports.io/football/players/349799.png"
-    },
-    {
-      "name": "A. Nordin",
-      "position": "Attacker",
-      "number": 70,
-      "age": 27,
-      "photo": "https://media.api-sports.io/football/players/22097.png"
-    },
-    {
-      "name": "I. Soumaré",
-      "position": "Attacker",
-      "number": 90,
-      "age": 25,
-      "photo": "https://media.api-sports.io/football/players/156465.png"
-    },
-    {
-      "name": "Mousa Tamari",
-      "position": "Attacker",
-      "number": 11,
-      "age": 28,
-      "photo": "https://media.api-sports.io/football/players/15286.png"
     }
   ],
   "bayer-leverkusen": [
@@ -18898,7 +18975,7 @@ const teamSquads = {
     },
     {
       "name": "N. Tella",
-      "position": "Midfielder",
+      "position": "Attacker",
       "number": 23,
       "age": 26,
       "photo": "https://media.api-sports.io/football/players/231029.png"
@@ -18940,7 +19017,7 @@ const teamSquads = {
     },
     {
       "name": "M. Diaby",
-      "position": "Attacker",
+      "position": "Midfielder",
       "number": 19,
       "age": 26,
       "photo": "https://media.api-sports.io/football/players/277.png"
@@ -18985,7 +19062,7 @@ const teamSquads = {
     {
       "name": "I. Ka",
       "position": "Goalkeeper",
-      "number": 16,
+      "number": 1,
       "age": 19,
       "photo": "https://media.api-sports.io/football/players/441274.png"
     },
@@ -19005,14 +19082,14 @@ const teamSquads = {
     },
     {
       "name": "M. Chávez",
-      "position": "Defender",
+      "position": "Midfielder",
       "number": 5,
       "age": 21,
       "photo": "https://media.api-sports.io/football/players/390002.png"
     },
     {
       "name": "E. Dijkstra",
-      "position": "Defender",
+      "position": "Midfielder",
       "number": 22,
       "age": 19,
       "photo": "https://media.api-sports.io/football/players/370475.png"
@@ -19095,16 +19172,23 @@ const teamSquads = {
       "photo": "https://media.api-sports.io/football/players/340597.png"
     },
     {
+      "name": "E. Mastoras",
+      "position": "Midfielder",
+      "number": 50,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/340710.png"
+    },
+    {
       "name": "J. Oerip",
       "position": "Midfielder",
-      "number": 7,
+      "number": 8,
       "age": 19,
       "photo": "https://media.api-sports.io/football/players/379882.png"
     },
     {
       "name": "R. Robbemond",
       "position": "Midfielder",
-      "number": 9,
+      "number": 6,
       "age": 20,
       "photo": "https://media.api-sports.io/football/players/446259.png"
     },
@@ -19118,7 +19202,7 @@ const teamSquads = {
     {
       "name": "H. de Wit",
       "position": "Midfielder",
-      "number": 10,
+      "number": 75,
       "age": 18,
       "photo": "https://media.api-sports.io/football/players/496879.png"
     },
@@ -19152,7 +19236,7 @@ const teamSquads = {
     },
     {
       "name": "J. Hartog",
-      "position": "Attacker",
+      "position": "Midfielder",
       "number": 63,
       "age": 19,
       "photo": "https://media.api-sports.io/football/players/381129.png"
@@ -19187,7 +19271,7 @@ const teamSquads = {
     },
     {
       "name": "C. Stengs",
-      "position": "Midfielder",
+      "position": "Attacker",
       "number": 14,
       "age": 27,
       "photo": "https://media.api-sports.io/football/players/36910.png"
@@ -19198,6 +19282,239 @@ const teamSquads = {
       "number": 7,
       "age": 22,
       "photo": "https://media.api-sports.io/football/players/335633.png"
+    },
+    {
+      "name": "T. de Wit",
+      "position": "Attacker",
+      "number": 51,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/610515.png"
+    }
+  ],
+  "benfica": [
+    {
+      "name": "Diogo Ferreira",
+      "position": "Goalkeeper",
+      "number": 1,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/386314.png"
+    },
+    {
+      "name": "Samuel Soares",
+      "position": "Goalkeeper",
+      "number": 24,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/162595.png"
+    },
+    {
+      "name": "A. Trubin",
+      "position": "Goalkeeper",
+      "number": 1,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/675.png"
+    },
+    {
+      "name": "Tomás Araújo",
+      "position": "Defender",
+      "number": 44,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/161939.png"
+    },
+    {
+      "name": "A. Bah",
+      "position": "Defender",
+      "number": 6,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/15623.png"
+    },
+    {
+      "name": "Daniel Banjaqui",
+      "position": "Defender",
+      "number": 58,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/514215.png"
+    },
+    {
+      "name": "A. Circati",
+      "position": "Defender",
+      "number": 3,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/348568.png"
+    },
+    {
+      "name": "S. Dahl",
+      "position": "Defender",
+      "number": 26,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/135505.png"
+    },
+    {
+      "name": "S. El Karouani",
+      "position": "Defender",
+      "number": 34,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/127803.png"
+    },
+    {
+      "name": "João Carvalho Fonseca",
+      "position": "Defender",
+      "number": 55,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/397929.png"
+    },
+    {
+      "name": "Gabriel Indio",
+      "position": "Defender",
+      "number": 4,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/630903.png"
+    },
+    {
+      "name": "C. Lenglet",
+      "position": "Defender",
+      "number": 2,
+      "age": 31,
+      "photo": "https://media.api-sports.io/football/players/133.png"
+    },
+    {
+      "name": "J. Neto",
+      "position": "Defender",
+      "number": 5,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/567694.png"
+    },
+    {
+      "name": "Rui Silva",
+      "position": "Defender",
+      "number": 3,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/449639.png"
+    },
+    {
+      "name": "F. Aursnes",
+      "position": "Midfielder",
+      "number": 8,
+      "age": 30,
+      "photo": "https://media.api-sports.io/football/players/39043.png"
+    },
+    {
+      "name": "L. Barreiro",
+      "position": "Midfielder",
+      "number": 18,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/25918.png"
+    },
+    {
+      "name": "E. Barrenechea",
+      "position": "Midfielder",
+      "number": 5,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/158378.png"
+    },
+    {
+      "name": "C. Echeverri",
+      "position": "Midfielder",
+      "number": 30,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/414385.png"
+    },
+    {
+      "name": "Miguel Figueiredo",
+      "position": "Midfielder",
+      "number": 73,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/525901.png"
+    },
+    {
+      "name": "A. Chemong",
+      "position": "Midfielder",
+      "number": 88,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/397737.png"
+    },
+    {
+      "name": "Manu",
+      "position": "Midfielder",
+      "number": 16,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/287592.png"
+    },
+    {
+      "name": "Gonçalo Carvalho Moreira",
+      "position": "Midfielder",
+      "number": 77,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/400513.png"
+    },
+    {
+      "name": "João Palhinha",
+      "position": "Midfielder",
+      "number": 36,
+      "age": 31,
+      "photo": "https://media.api-sports.io/football/players/41104.png"
+    },
+    {
+      "name": "H. Sudakov",
+      "position": "Midfielder",
+      "number": 10,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/161945.png"
+    },
+    {
+      "name": "A. Cabral",
+      "position": "Attacker",
+      "number": 72,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/567695.png"
+    },
+    {
+      "name": "J. Durán",
+      "position": "Attacker",
+      "number": 22,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/13489.png"
+    },
+    {
+      "name": "J. Kamiński",
+      "position": "Midfielder",
+      "number": 13,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/40560.png"
+    },
+    {
+      "name": "D. Lukebakio",
+      "position": "Midfielder",
+      "number": 11,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/25458.png"
+    },
+    {
+      "name": "V. Pavlidis",
+      "position": "Attacker",
+      "number": 14,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/36798.png"
+    },
+    {
+      "name": "G. Prestianni",
+      "position": "Attacker",
+      "number": 25,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/362755.png"
+    },
+    {
+      "name": "Rafa",
+      "position": "Midfielder",
+      "number": 27,
+      "age": 33,
+      "photo": "https://media.api-sports.io/football/players/573.png"
+    },
+    {
+      "name": "A. Schjelderup",
+      "position": "Midfielder",
+      "number": 21,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/301528.png"
     }
   ],
   "rangers": [
@@ -19287,7 +19604,7 @@ const teamSquads = {
     },
     {
       "name": "Findlay Curtis",
-      "position": "Attacker",
+      "position": "Midfielder",
       "number": 52,
       "age": 19,
       "photo": "https://media.api-sports.io/football/players/433272.png"
@@ -19322,7 +19639,7 @@ const teamSquads = {
     },
     {
       "name": "B. Bouanani",
-      "position": "Midfielder",
+      "position": "Attacker",
       "number": 26,
       "age": 21,
       "photo": "https://media.api-sports.io/football/players/334879.png"
@@ -19336,7 +19653,7 @@ const teamSquads = {
     },
     {
       "name": "D. Gassama",
-      "position": "Midfielder",
+      "position": "Attacker",
       "number": 23,
       "age": 22,
       "photo": "https://media.api-sports.io/football/players/336563.png"
@@ -19357,7 +19674,7 @@ const teamSquads = {
     },
     {
       "name": "Minsu Kim",
-      "position": "Midfielder",
+      "position": "Attacker",
       "number": 10,
       "age": 19,
       "photo": "https://media.api-sports.io/football/players/397941.png"
@@ -19477,6 +19794,13 @@ const teamSquads = {
       "photo": "https://media.api-sports.io/football/players/39148.png"
     },
     {
+      "name": "I. Jallow",
+      "position": "Midfielder",
+      "number": 36,
+      "age": 16,
+      "photo": "https://media.api-sports.io/football/players/614383.png"
+    },
+    {
       "name": "E. Kitolano",
       "position": "Midfielder",
       "number": 17,
@@ -19534,7 +19858,7 @@ const teamSquads = {
     },
     {
       "name": "L. Alperud",
-      "position": "Midfielder",
+      "position": "Attacker",
       "number": 7,
       "age": 20,
       "photo": "https://media.api-sports.io/football/players/458514.png"
@@ -19594,6 +19918,472 @@ const teamSquads = {
       "number": 10,
       "age": 34,
       "photo": "https://media.api-sports.io/football/players/39323.png"
+    }
+  ],
+  "tromso": [
+    {
+      "name": "J. Haugaard",
+      "position": "Goalkeeper",
+      "number": 1,
+      "age": 33,
+      "photo": "https://media.api-sports.io/football/players/19492.png"
+    },
+    {
+      "name": "O. Lauvli",
+      "position": "Goalkeeper",
+      "number": 12,
+      "age": 31,
+      "photo": "https://media.api-sports.io/football/players/57265.png"
+    },
+    {
+      "name": "L. Hien",
+      "position": "Attacker",
+      "number": 21,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/198683.png"
+    },
+    {
+      "name": "S. Innvær",
+      "position": "Defender",
+      "number": 37,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/362570.png"
+    },
+    {
+      "name": "M. Jatta",
+      "position": "Defender",
+      "number": 33,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/369046.png"
+    },
+    {
+      "name": "M. Mikkelsen",
+      "position": "Midfielder",
+      "number": 27,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/521591.png"
+    },
+    {
+      "name": "V. Osuji",
+      "position": "Defender",
+      "number": 24,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/474741.png"
+    },
+    {
+      "name": "C. Øyvann",
+      "position": "Defender",
+      "number": 25,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/39063.png"
+    },
+    {
+      "name": "V. Skjærvik",
+      "position": "Defender",
+      "number": 4,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/216765.png"
+    },
+    {
+      "name": "A. Warneryd",
+      "position": "Defender",
+      "number": 29,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/408480.png"
+    },
+    {
+      "name": "M. Tønnessen",
+      "position": "Defender",
+      "number": 3,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/375606.png"
+    },
+    {
+      "name": "I. Vådebu",
+      "position": "Defender",
+      "number": 30,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/282651.png"
+    },
+    {
+      "name": "M. Bjørlo",
+      "position": "Midfielder",
+      "number": 70,
+      "age": 30,
+      "photo": "https://media.api-sports.io/football/players/94576.png"
+    },
+    {
+      "name": "D. Edvardsson",
+      "position": "Midfielder",
+      "number": 5,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/198962.png"
+    },
+    {
+      "name": "J. Grundt",
+      "position": "Midfielder",
+      "number": 8,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/268109.png"
+    },
+    {
+      "name": "R. Jenssen",
+      "position": "Midfielder",
+      "number": 11,
+      "age": 37,
+      "photo": "https://media.api-sports.io/football/players/39218.png"
+    },
+    {
+      "name": "H. Larsen",
+      "position": "Attacker",
+      "number": 22,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/334630.png"
+    },
+    {
+      "name": "E. Molund",
+      "position": "Midfielder",
+      "number": 40,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/612647.png"
+    },
+    {
+      "name": "T. Nyhammer",
+      "position": "Midfielder",
+      "number": 10,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/544497.png"
+    },
+    {
+      "name": "S. Prestmo",
+      "position": "Midfielder",
+      "number": 14,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/544521.png"
+    },
+    {
+      "name": "D. Braut",
+      "position": "Attacker",
+      "number": 9,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/359472.png"
+    },
+    {
+      "name": "I. Dahlqvist",
+      "position": "Midfielder",
+      "number": 17,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/264435.png"
+    },
+    {
+      "name": "Viktor Ekblom",
+      "position": "Attacker",
+      "number": 32,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/239760.png"
+    },
+    {
+      "name": "Lilletun Elvebu Aleksander",
+      "position": "Midfielder",
+      "number": 19,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/570211.png"
+    },
+    {
+      "name": "V. Erlien",
+      "position": "Attacker",
+      "number": 15,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/57296.png"
+    },
+    {
+      "name": "N. Hristov",
+      "position": "Attacker",
+      "number": 18,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/138757.png"
+    },
+    {
+      "name": "L. Olden Larsen",
+      "position": "Attacker",
+      "number": 7,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/57224.png"
+    },
+    {
+      "name": "Jakob Soltun",
+      "position": "Attacker",
+      "number": null,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/679211.png"
+    }
+  ],
+  "jagiellonia": [
+    {
+      "name": "S. Abramowicz",
+      "position": "Goalkeeper",
+      "number": 50,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/341375.png"
+    },
+    {
+      "name": "A. Damasiewicz",
+      "position": "Goalkeeper",
+      "number": 66,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/492602.png"
+    },
+    {
+      "name": "M. Perchel",
+      "position": "Goalkeeper",
+      "number": 1,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/473713.png"
+    },
+    {
+      "name": "Jakub Rabiczko",
+      "position": "Goalkeeper",
+      "number": 67,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/681751.png"
+    },
+    {
+      "name": "Rodrigo Conceição",
+      "position": "Defender",
+      "number": 27,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/41566.png"
+    },
+    {
+      "name": "Y. Kobayashi",
+      "position": "Defender",
+      "number": 4,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/33236.png"
+    },
+    {
+      "name": "A. Konstantopoulos",
+      "position": "Defender",
+      "number": 44,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/264407.png"
+    },
+    {
+      "name": "B. Krasiewicz",
+      "position": "Defender",
+      "number": 61,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/476106.png"
+    },
+    {
+      "name": "Guilherme Manuel Serrão Montóia",
+      "position": "Defender",
+      "number": 23,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/386310.png"
+    },
+    {
+      "name": "S. Pankiewicz",
+      "position": "Defender",
+      "number": 62,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/290644.png"
+    },
+    {
+      "name": "C. Polak",
+      "position": "Defender",
+      "number": 2,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/330247.png"
+    },
+    {
+      "name": "D. Stojinović",
+      "position": "Defender",
+      "number": 3,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/109762.png"
+    },
+    {
+      "name": "Bernardo Vital",
+      "position": "Defender",
+      "number": 5,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/277166.png"
+    },
+    {
+      "name": "B. Wdowik",
+      "position": "Defender",
+      "number": 20,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/122259.png"
+    },
+    {
+      "name": "N. Wojtuszek",
+      "position": "Defender",
+      "number": 15,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/148676.png"
+    },
+    {
+      "name": "D. Drachal",
+      "position": "Midfielder",
+      "number": 8,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/364659.png"
+    },
+    {
+      "name": "H. Finndell",
+      "position": "Midfielder",
+      "number": 14,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/48046.png"
+    },
+    {
+      "name": "Jesús Imaz",
+      "position": "Attacker",
+      "number": 11,
+      "age": 35,
+      "photo": "https://media.api-sports.io/football/players/40485.png"
+    },
+    {
+      "name": "A. Klynge",
+      "position": "Midfielder",
+      "number": 19,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/264692.png"
+    },
+    {
+      "name": "Eryk Kozlowski",
+      "position": "Midfielder",
+      "number": 85,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/491470.png"
+    },
+    {
+      "name": "J. Kucharski",
+      "position": "Midfielder",
+      "number": 70,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/510484.png"
+    },
+    {
+      "name": "Sergio Lozano",
+      "position": "Midfielder",
+      "number": 21,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/182150.png"
+    },
+    {
+      "name": "O. Pankiewicz",
+      "position": "Midfielder",
+      "number": null,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/668630.png"
+    },
+    {
+      "name": "O. Pawelczyk",
+      "position": "Midfielder",
+      "number": 58,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/640751.png"
+    },
+    {
+      "name": "T. Romanczuk",
+      "position": "Midfielder",
+      "number": 6,
+      "age": 34,
+      "photo": "https://media.api-sports.io/football/players/40482.png"
+    },
+    {
+      "name": "J. Agbonifo",
+      "position": "Attacker",
+      "number": 10,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/386852.png"
+    },
+    {
+      "name": "A. Ćirković",
+      "position": "Attacker",
+      "number": 32,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/152786.png"
+    },
+    {
+      "name": "K. Jóźwiak",
+      "position": "Midfielder",
+      "number": 72,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/40559.png"
+    },
+    {
+      "name": "Maksim Kononov",
+      "position": "Attacker",
+      "number": null,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/670267.png"
+    },
+    {
+      "name": "M. Kuczynski",
+      "position": "Attacker",
+      "number": 90,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/599282.png"
+    },
+    {
+      "name": "R. Abizal",
+      "position": "Attacker",
+      "number": null,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/536548.png"
+    },
+    {
+      "name": "N. Prelec",
+      "position": "Attacker",
+      "number": 99,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/204054.png"
+    },
+    {
+      "name": "Dimitris Rallis",
+      "position": "Attacker",
+      "number": 9,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/480855.png"
+    },
+    {
+      "name": "O. Sow",
+      "position": "Midfielder",
+      "number": 30,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/394784.png"
+    },
+    {
+      "name": "Y. Sylla",
+      "position": "Attacker",
+      "number": 17,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/297520.png"
+    },
+    {
+      "name": "K. Szmyt",
+      "position": "Midfielder",
+      "number": 7,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/40858.png"
+    },
+    {
+      "name": "J. Wolosik",
+      "position": "Attacker",
+      "number": 66,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/549595.png"
+    },
+    {
+      "name": "Z. Zalewski",
+      "position": "Midfielder",
+      "number": 80,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/574681.png"
     }
   ],
   "hammarby-ff": [
@@ -19808,225 +20598,6 @@ const teamSquads = {
       "photo": "https://media.api-sports.io/football/players/571433.png"
     }
   ],
-  "fc-midtjylland": [
-    {
-      "name": "N. Bakker",
-      "position": "Goalkeeper",
-      "number": 25,
-      "age": 28,
-      "photo": "https://media.api-sports.io/football/players/37729.png"
-    },
-    {
-      "name": "O. Ejeheri",
-      "position": "Goalkeeper",
-      "number": 30,
-      "age": 22,
-      "photo": "https://media.api-sports.io/football/players/284543.png"
-    },
-    {
-      "name": "E. Ólafsson",
-      "position": "Goalkeeper",
-      "number": 1,
-      "age": 25,
-      "photo": "https://media.api-sports.io/football/players/89754.png"
-    },
-    {
-      "name": "M. Ugboh",
-      "position": "Goalkeeper",
-      "number": 60,
-      "age": 21,
-      "photo": "https://media.api-sports.io/football/players/374525.png"
-    },
-    {
-      "name": "V. Bak Jensen",
-      "position": "Midfielder",
-      "number": 55,
-      "age": 22,
-      "photo": "https://media.api-sports.io/football/players/162218.png"
-    },
-    {
-      "name": "B. Dje Bi Dje",
-      "position": "Defender",
-      "number": 15,
-      "age": 20,
-      "photo": "https://media.api-sports.io/football/players/435266.png"
-    },
-    {
-      "name": "O. Diao",
-      "position": "Defender",
-      "number": 4,
-      "age": 21,
-      "photo": "https://media.api-sports.io/football/players/404026.png"
-    },
-    {
-      "name": "M. Erlić",
-      "position": "Defender",
-      "number": 6,
-      "age": 27,
-      "photo": "https://media.api-sports.io/football/players/30827.png"
-    },
-    {
-      "name": "M. Jensen",
-      "position": "Defender",
-      "number": 3,
-      "age": 29,
-      "photo": "https://media.api-sports.io/football/players/81132.png"
-    },
-    {
-      "name": "R. Kristensen",
-      "position": "Defender",
-      "number": 5,
-      "age": 28,
-      "photo": "https://media.api-sports.io/football/players/533.png"
-    },
-    {
-      "name": "A. Maxsø",
-      "position": "Defender",
-      "number": 2,
-      "age": 31,
-      "photo": "https://media.api-sports.io/football/players/997.png"
-    },
-    {
-      "name": "N. A. Aziz",
-      "position": "Defender",
-      "number": 34,
-      "age": 20,
-      "photo": "https://media.api-sports.io/football/players/634852.png"
-    },
-    {
-      "name": "M. Bech",
-      "position": "Defender",
-      "number": 22,
-      "age": 26,
-      "photo": "https://media.api-sports.io/football/players/19345.png"
-    },
-    {
-      "name": "P. Billing",
-      "position": "Midfielder",
-      "number": 8,
-      "age": 29,
-      "photo": "https://media.api-sports.io/football/players/2734.png"
-    },
-    {
-      "name": "P. Bravo",
-      "position": "Midfielder",
-      "number": 19,
-      "age": 21,
-      "photo": "https://media.api-sports.io/football/players/311432.png"
-    },
-    {
-      "name": "D. Castillo",
-      "position": "Midfielder",
-      "number": 21,
-      "age": 21,
-      "photo": "https://media.api-sports.io/football/players/338045.png"
-    },
-    {
-      "name": "A. Djabi",
-      "position": "Midfielder",
-      "number": 33,
-      "age": 19,
-      "photo": "https://media.api-sports.io/football/players/544622.png"
-    },
-    {
-      "name": "Hong Hyun-Seok",
-      "position": "Midfielder",
-      "number": 20,
-      "age": 26,
-      "photo": "https://media.api-sports.io/football/players/26519.png"
-    },
-    {
-      "name": "S. Johannesen",
-      "position": "Midfielder",
-      "number": 27,
-      "age": 18,
-      "photo": "https://media.api-sports.io/football/players/443703.png"
-    },
-    {
-      "name": "Joseph Okuaghare",
-      "position": "Midfielder",
-      "number": 39,
-      "age": 18,
-      "photo": "https://media.api-sports.io/football/players/686982.png"
-    },
-    {
-      "name": "F. Vestergaard",
-      "position": "Midfielder",
-      "number": 42,
-      "age": 17,
-      "photo": "https://media.api-sports.io/football/players/570165.png"
-    },
-    {
-      "name": "K. WÃ¤tjen",
-      "position": "Midfielder",
-      "number": 29,
-      "age": 35,
-      "photo": "https://media.api-sports.io/football/players/397740.png"
-    },
-    {
-      "name": "Cho Gue-Sung",
-      "position": "Attacker",
-      "number": 10,
-      "age": 28,
-      "photo": "https://media.api-sports.io/football/players/34211.png"
-    },
-    {
-      "name": "J. Emefile",
-      "position": "Midfielder",
-      "number": 38,
-      "age": 17,
-      "photo": "https://media.api-sports.io/football/players/496782.png"
-    },
-    {
-      "name": "F. Etim",
-      "position": "Attacker",
-      "number": 90,
-      "age": 24,
-      "photo": "https://media.api-sports.io/football/players/351146.png"
-    },
-    {
-      "name": "Mikel Johan Gogorza Krüger-Johnsen",
-      "position": "Attacker",
-      "number": 41,
-      "age": 19,
-      "photo": "https://media.api-sports.io/football/players/435061.png"
-    },
-    {
-      "name": "S. Iheanacho",
-      "position": "Attacker",
-      "number": 18,
-      "age": 20,
-      "photo": "https://media.api-sports.io/football/players/438628.png"
-    },
-    {
-      "name": "Júnior Brumado",
-      "position": "Attacker",
-      "number": 74,
-      "age": 26,
-      "photo": "https://media.api-sports.io/football/players/15810.png"
-    },
-    {
-      "name": "D. Martínez",
-      "position": "Attacker",
-      "number": 98,
-      "age": 19,
-      "photo": "https://media.api-sports.io/football/players/356814.png"
-    },
-    {
-      "name": "M. Rajović",
-      "position": "Attacker",
-      "number": 9,
-      "age": 26,
-      "photo": "https://media.api-sports.io/football/players/16126.png"
-    },
-    {
-      "name": "M. Uhre",
-      "position": "Attacker",
-      "number": 17,
-      "age": 31,
-      "photo": "https://media.api-sports.io/football/players/15894.png"
-    }
-  ],
   "twente": [
     {
       "name": "J. Drommel",
@@ -20191,7 +20762,7 @@ const teamSquads = {
     },
     {
       "name": "M. Pjaca",
-      "position": "Attacker",
+      "position": "Midfielder",
       "number": 7,
       "age": 30,
       "photo": "https://media.api-sports.io/football/players/30413.png"
@@ -20239,6 +20810,225 @@ const teamSquads = {
       "photo": "https://media.api-sports.io/football/players/25416.png"
     }
   ],
+  "fc-midtjylland": [
+    {
+      "name": "N. Bakker",
+      "position": "Goalkeeper",
+      "number": 25,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/37729.png"
+    },
+    {
+      "name": "O. Ejeheri",
+      "position": "Goalkeeper",
+      "number": 30,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/284543.png"
+    },
+    {
+      "name": "E. Ólafsson",
+      "position": "Goalkeeper",
+      "number": 1,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/89754.png"
+    },
+    {
+      "name": "M. Ugboh",
+      "position": "Goalkeeper",
+      "number": 60,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/374525.png"
+    },
+    {
+      "name": "V. Bak Jensen",
+      "position": "Midfielder",
+      "number": 55,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/162218.png"
+    },
+    {
+      "name": "B. Dje Bi Dje",
+      "position": "Defender",
+      "number": 15,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/435266.png"
+    },
+    {
+      "name": "O. Diao",
+      "position": "Defender",
+      "number": 4,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/404026.png"
+    },
+    {
+      "name": "M. Erlić",
+      "position": "Defender",
+      "number": 6,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/30827.png"
+    },
+    {
+      "name": "M. Jensen",
+      "position": "Defender",
+      "number": 3,
+      "age": 29,
+      "photo": "https://media.api-sports.io/football/players/81132.png"
+    },
+    {
+      "name": "R. Kristensen",
+      "position": "Midfielder",
+      "number": 5,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/533.png"
+    },
+    {
+      "name": "A. Maxsø",
+      "position": "Defender",
+      "number": 2,
+      "age": 31,
+      "photo": "https://media.api-sports.io/football/players/997.png"
+    },
+    {
+      "name": "N. A. Aziz",
+      "position": "Defender",
+      "number": 34,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/634852.png"
+    },
+    {
+      "name": "M. Bech",
+      "position": "Defender",
+      "number": 22,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/19345.png"
+    },
+    {
+      "name": "P. Billing",
+      "position": "Midfielder",
+      "number": 8,
+      "age": 29,
+      "photo": "https://media.api-sports.io/football/players/2734.png"
+    },
+    {
+      "name": "P. Bravo",
+      "position": "Midfielder",
+      "number": 19,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/311432.png"
+    },
+    {
+      "name": "D. Castillo",
+      "position": "Midfielder",
+      "number": 21,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/338045.png"
+    },
+    {
+      "name": "A. Djabi",
+      "position": "Midfielder",
+      "number": 33,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/544622.png"
+    },
+    {
+      "name": "Hong Hyun-Seok",
+      "position": "Midfielder",
+      "number": 20,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/26519.png"
+    },
+    {
+      "name": "S. Johannesen",
+      "position": "Midfielder",
+      "number": 27,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/443703.png"
+    },
+    {
+      "name": "Joseph Okuaghare",
+      "position": "Midfielder",
+      "number": 39,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/686982.png"
+    },
+    {
+      "name": "F. Vestergaard",
+      "position": "Midfielder",
+      "number": 42,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/570165.png"
+    },
+    {
+      "name": "K. WÃ¤tjen",
+      "position": "Attacker",
+      "number": 29,
+      "age": 35,
+      "photo": "https://media.api-sports.io/football/players/397740.png"
+    },
+    {
+      "name": "Cho Gue-Sung",
+      "position": "Attacker",
+      "number": 10,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/34211.png"
+    },
+    {
+      "name": "J. Emefile",
+      "position": "Midfielder",
+      "number": 38,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/496782.png"
+    },
+    {
+      "name": "F. Etim",
+      "position": "Attacker",
+      "number": 90,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/351146.png"
+    },
+    {
+      "name": "Mikel Johan Gogorza Krüger-Johnsen",
+      "position": "Midfielder",
+      "number": 41,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/435061.png"
+    },
+    {
+      "name": "S. Iheanacho",
+      "position": "Attacker",
+      "number": 18,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/438628.png"
+    },
+    {
+      "name": "Júnior Brumado",
+      "position": "Attacker",
+      "number": 74,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/15810.png"
+    },
+    {
+      "name": "D. Martínez",
+      "position": "Attacker",
+      "number": 98,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/356814.png"
+    },
+    {
+      "name": "M. Rajović",
+      "position": "Attacker",
+      "number": 9,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/16126.png"
+    },
+    {
+      "name": "M. Uhre",
+      "position": "Attacker",
+      "number": 17,
+      "age": 31,
+      "photo": "https://media.api-sports.io/football/players/15894.png"
+    }
+  ],
   "ac-milan": [
     {
       "name": "L. P. Bouyer",
@@ -20277,7 +21067,7 @@ const teamSquads = {
     },
     {
       "name": "D. Bartesaghi",
-      "position": "Midfielder",
+      "position": "Defender",
       "number": 33,
       "age": 20,
       "photo": "https://media.api-sports.io/football/players/374359.png"
@@ -20347,7 +21137,7 @@ const teamSquads = {
     },
     {
       "name": "F. Tomori",
-      "position": "Defender",
+      "position": "Midfielder",
       "number": 23,
       "age": 28,
       "photo": "https://media.api-sports.io/football/players/19209.png"
@@ -20403,7 +21193,7 @@ const teamSquads = {
     },
     {
       "name": "Diego Moreira",
-      "position": "Attacker",
+      "position": "Midfielder",
       "number": 22,
       "age": 22,
       "photo": "https://media.api-sports.io/football/players/335056.png"
@@ -20459,7 +21249,7 @@ const teamSquads = {
     },
     {
       "name": "O. Hutchinson",
-      "position": "Midfielder",
+      "position": "Attacker",
       "number": 20,
       "age": 22,
       "photo": "https://media.api-sports.io/football/players/284428.png"
@@ -20473,546 +21263,17 @@ const teamSquads = {
     },
     {
       "name": "C. Pulišić",
-      "position": "Midfielder",
+      "position": "Attacker",
       "number": 11,
       "age": 27,
       "photo": "https://media.api-sports.io/football/players/17.png"
     },
     {
       "name": "Gonçalo Ramos",
-      "position": "Midfielder",
+      "position": "Attacker",
       "number": 9,
       "age": 25,
       "photo": "https://media.api-sports.io/football/players/41585.png"
-    }
-  ],
-  "juventus": [
-    {
-      "name": "K. Grabara",
-      "position": "Goalkeeper",
-      "number": 1,
-      "age": 26,
-      "photo": "https://media.api-sports.io/football/players/15573.png"
-    },
-    {
-      "name": "S. Mangiapoco",
-      "position": "Goalkeeper",
-      "number": 22,
-      "age": 21,
-      "photo": "https://media.api-sports.io/football/players/476231.png"
-    },
-    {
-      "name": "Neto",
-      "position": "Goalkeeper",
-      "number": 33,
-      "age": 36,
-      "photo": "https://media.api-sports.io/football/players/912.png"
-    },
-    {
-      "name": "C. Pinsoglio",
-      "position": "Goalkeeper",
-      "number": 23,
-      "age": 35,
-      "photo": "https://media.api-sports.io/football/players/850.png"
-    },
-    {
-      "name": "R. Radu",
-      "position": "Goalkeeper",
-      "number": 40,
-      "age": 18,
-      "photo": "https://media.api-sports.io/football/players/597936.png"
-    },
-    {
-      "name": "G. Vicario",
-      "position": "Goalkeeper",
-      "number": 25,
-      "age": 29,
-      "photo": "https://media.api-sports.io/football/players/31354.png"
-    },
-    {
-      "name": "Bremer",
-      "position": "Defender",
-      "number": 3,
-      "age": 28,
-      "photo": "https://media.api-sports.io/football/players/30497.png"
-    },
-    {
-      "name": "J. Cabal",
-      "position": "Defender",
-      "number": 32,
-      "age": 24,
-      "photo": "https://media.api-sports.io/football/players/125674.png"
-    },
-    {
-      "name": "A. Cambiaso",
-      "position": "Midfielder",
-      "number": 20,
-      "age": 25,
-      "photo": "https://media.api-sports.io/football/players/127011.png"
-    },
-    {
-      "name": "Z. Çelik",
-      "position": "Midfielder",
-      "number": 2,
-      "age": 28,
-      "photo": "https://media.api-sports.io/football/players/22222.png"
-    },
-    {
-      "name": "C. Corradi",
-      "position": "Defender",
-      "number": 38,
-      "age": 20,
-      "photo": "https://media.api-sports.io/football/players/379068.png"
-    },
-    {
-      "name": "F. Gatti",
-      "position": "Defender",
-      "number": 4,
-      "age": 27,
-      "photo": "https://media.api-sports.io/football/players/268341.png"
-    },
-    {
-      "name": "P. Kalulu",
-      "position": "Defender",
-      "number": 15,
-      "age": 25,
-      "photo": "https://media.api-sports.io/football/players/162188.png"
-    },
-    {
-      "name": "L. Kelly",
-      "position": "Defender",
-      "number": 6,
-      "age": 27,
-      "photo": "https://media.api-sports.io/football/players/19263.png"
-    },
-    {
-      "name": "J. Lucumí",
-      "position": "Defender",
-      "number": 26,
-      "age": 27,
-      "photo": "https://media.api-sports.io/football/players/1929.png"
-    },
-    {
-      "name": "N. Rizzo",
-      "position": "Defender",
-      "number": 2,
-      "age": 18,
-      "photo": "https://media.api-sports.io/football/players/405298.png"
-    },
-    {
-      "name": "D. Rugani",
-      "position": "Defender",
-      "number": 24,
-      "age": 31,
-      "photo": "https://media.api-sports.io/football/players/861.png"
-    },
-    {
-      "name": "Douglas Luiz",
-      "position": "Midfielder",
-      "number": 12,
-      "age": 27,
-      "photo": "https://media.api-sports.io/football/players/47522.png"
-    },
-    {
-      "name": "T. Koopmeiners",
-      "position": "Midfielder",
-      "number": 8,
-      "age": 27,
-      "photo": "https://media.api-sports.io/football/players/36899.png"
-    },
-    {
-      "name": "M. Locatelli",
-      "position": "Midfielder",
-      "number": 5,
-      "age": 27,
-      "photo": "https://media.api-sports.io/football/players/30533.png"
-    },
-    {
-      "name": "G. Makiobo",
-      "position": "Midfielder",
-      "number": 6,
-      "age": 18,
-      "photo": "https://media.api-sports.io/football/players/498792.png"
-    },
-    {
-      "name": "W. McKennie",
-      "position": "Midfielder",
-      "number": 22,
-      "age": 27,
-      "photo": "https://media.api-sports.io/football/players/415.png"
-    },
-    {
-      "name": "A. Owusu",
-      "position": "Midfielder",
-      "number": 8,
-      "age": 20,
-      "photo": "https://media.api-sports.io/football/players/436927.png"
-    },
-    {
-      "name": "F. Pagnucco",
-      "position": "Midfielder",
-      "number": 43,
-      "age": 19,
-      "photo": "https://media.api-sports.io/football/players/410399.png"
-    },
-    {
-      "name": "P. Sarr",
-      "position": "Midfielder",
-      "number": 29,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/237129.png"
-    },
-    {
-      "name": "K. Thuram",
-      "position": "Midfielder",
-      "number": 19,
-      "age": 24,
-      "photo": "https://media.api-sports.io/football/players/116.png"
-    },
-    {
-      "name": "S. Turco",
-      "position": "Midfielder",
-      "number": 52,
-      "age": 20,
-      "photo": "https://media.api-sports.io/football/players/557038.png"
-    },
-    {
-      "name": "Kerim-Sam Alajbegović",
-      "position": "Attacker",
-      "number": 17,
-      "age": 18,
-      "photo": "https://media.api-sports.io/football/players/395559.png"
-    },
-    {
-      "name": "J. Boga",
-      "position": "Attacker",
-      "number": 13,
-      "age": 28,
-      "photo": "https://media.api-sports.io/football/players/30531.png"
-    },
-    {
-      "name": "Francisco Conceição",
-      "position": "Attacker",
-      "number": 7,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/161585.png"
-    },
-    {
-      "name": "A. Durmiši",
-      "position": "Attacker",
-      "number": 9,
-      "age": 17,
-      "photo": "https://media.api-sports.io/football/players/445447.png"
-    },
-    {
-      "name": "J. Ekhator",
-      "position": "Attacker",
-      "number": 18,
-      "age": 19,
-      "photo": "https://media.api-sports.io/football/players/451504.png"
-    },
-    {
-      "name": "D. Elimoghale",
-      "position": "Attacker",
-      "number": 14,
-      "age": 16,
-      "photo": "https://media.api-sports.io/football/players/561568.png"
-    },
-    {
-      "name": "N. González",
-      "position": "Attacker",
-      "number": 31,
-      "age": 27,
-      "photo": "https://media.api-sports.io/football/players/26315.png"
-    },
-    {
-      "name": "R. Kolo Muani",
-      "position": "Attacker",
-      "number": 9,
-      "age": 27,
-      "photo": "https://media.api-sports.io/football/players/21104.png"
-    },
-    {
-      "name": "A. Merola",
-      "position": "Attacker",
-      "number": 21,
-      "age": 18,
-      "photo": "https://media.api-sports.io/football/players/503461.png"
-    },
-    {
-      "name": "A. Milik",
-      "position": "Attacker",
-      "number": 14,
-      "age": 31,
-      "photo": "https://media.api-sports.io/football/players/333.png"
-    },
-    {
-      "name": "J. Oboavwoduo",
-      "position": "Attacker",
-      "number": 7,
-      "age": 19,
-      "photo": "https://media.api-sports.io/football/players/337941.png"
-    },
-    {
-      "name": "N. Woltemade",
-      "position": "Attacker",
-      "number": 27,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/158054.png"
-    },
-    {
-      "name": "K. Yıldız",
-      "position": "Attacker",
-      "number": 10,
-      "age": 20,
-      "photo": "https://media.api-sports.io/football/players/339883.png"
-    },
-    {
-      "name": "E. Zhegrova",
-      "position": "Attacker",
-      "number": 11,
-      "age": 26,
-      "photo": "https://media.api-sports.io/football/players/48392.png"
-    }
-  ],
-  "celta-vigo": [
-    {
-      "name": "A. Bayındır",
-      "position": "Goalkeeper",
-      "number": 1,
-      "age": 27,
-      "photo": "https://media.api-sports.io/football/players/50132.png"
-    },
-    {
-      "name": "Coke Carrillo",
-      "position": "Goalkeeper",
-      "number": 1,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/286623.png"
-    },
-    {
-      "name": "M. Gonzalez",
-      "position": "Goalkeeper",
-      "number": 25,
-      "age": 19,
-      "photo": "https://media.api-sports.io/football/players/561066.png"
-    },
-    {
-      "name": "I. Radu",
-      "position": "Goalkeeper",
-      "number": 13,
-      "age": 28,
-      "photo": "https://media.api-sports.io/football/players/30765.png"
-    },
-    {
-      "name": "Iván Villar",
-      "position": "Goalkeeper",
-      "number": 25,
-      "age": 28,
-      "photo": "https://media.api-sports.io/football/players/47427.png"
-    },
-    {
-      "name": "Marcos Alonso",
-      "position": "Defender",
-      "number": 3,
-      "age": 35,
-      "photo": "https://media.api-sports.io/football/players/2278.png"
-    },
-    {
-      "name": "S. Cáceres",
-      "position": "Defender",
-      "number": 21,
-      "age": 26,
-      "photo": "https://media.api-sports.io/football/players/51535.png"
-    },
-    {
-      "name": "Sergio Carreira",
-      "position": "Midfielder",
-      "number": 5,
-      "age": 25,
-      "photo": "https://media.api-sports.io/football/players/157988.png"
-    },
-    {
-      "name": "A. Faye",
-      "position": "Defender",
-      "number": 4,
-      "age": 21,
-      "photo": "https://media.api-sports.io/football/players/437776.png"
-    },
-    {
-      "name": "Javi Galán",
-      "position": "Midfielder",
-      "number": 22,
-      "age": 31,
-      "photo": "https://media.api-sports.io/football/players/47566.png"
-    },
-    {
-      "name": "Yoel Lago",
-      "position": "Defender",
-      "number": 18,
-      "age": 21,
-      "photo": "https://media.api-sports.io/football/players/329722.png"
-    },
-    {
-      "name": "Joel López",
-      "position": "Defender",
-      "number": 18,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/284057.png"
-    },
-    {
-      "name": "Álvaro Núñez",
-      "position": "Midfielder",
-      "number": 15,
-      "age": 25,
-      "photo": "https://media.api-sports.io/football/players/182661.png"
-    },
-    {
-      "name": "K. Ribes",
-      "position": "Defender",
-      "number": 3,
-      "age": 21,
-      "photo": "https://media.api-sports.io/football/players/585415.png"
-    },
-    {
-      "name": "Javi Rodríguez",
-      "position": "Defender",
-      "number": 20,
-      "age": 22,
-      "photo": "https://media.api-sports.io/football/players/384135.png"
-    },
-    {
-      "name": "Javi Rueda",
-      "position": "Defender",
-      "number": 17,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/179955.png"
-    },
-    {
-      "name": "C. Starfelt",
-      "position": "Defender",
-      "number": 2,
-      "age": 30,
-      "photo": "https://media.api-sports.io/football/players/47988.png"
-    },
-    {
-      "name": "Andrés Antañón",
-      "position": "Midfielder",
-      "number": 28,
-      "age": 18,
-      "photo": "https://media.api-sports.io/football/players/481678.png"
-    },
-    {
-      "name": "H. Burcio",
-      "position": "Midfielder",
-      "number": 30,
-      "age": 18,
-      "photo": "https://media.api-sports.io/football/players/560930.png"
-    },
-    {
-      "name": "Aleix Febas",
-      "position": "Midfielder",
-      "number": 14,
-      "age": 29,
-      "photo": "https://media.api-sports.io/football/players/46711.png"
-    },
-    {
-      "name": "I. Moriba",
-      "position": "Midfielder",
-      "number": 6,
-      "age": 22,
-      "photo": "https://media.api-sports.io/football/players/162123.png"
-    },
-    {
-      "name": "Miguel Román",
-      "position": "Midfielder",
-      "number": 8,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/333502.png"
-    },
-    {
-      "name": "Hugo Álvarez",
-      "position": "Midfielder",
-      "number": 23,
-      "age": 22,
-      "photo": "https://media.api-sports.io/football/players/329720.png"
-    },
-    {
-      "name": "Ángel Arcos",
-      "position": "Attacker",
-      "number": 31,
-      "age": 19,
-      "photo": "https://media.api-sports.io/football/players/462992.png"
-    },
-    {
-      "name": "Iago Aspas",
-      "position": "Attacker",
-      "number": 10,
-      "age": 38,
-      "photo": "https://media.api-sports.io/football/players/47445.png"
-    },
-    {
-      "name": "C. Driouech",
-      "position": "Attacker",
-      "number": 24,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/272543.png"
-    },
-    {
-      "name": "Pablo Durán",
-      "position": "Attacker",
-      "number": 11,
-      "age": 24,
-      "photo": "https://media.api-sports.io/football/players/320517.png"
-    },
-    {
-      "name": "J. El Abdellaoui",
-      "position": "Attacker",
-      "number": 39,
-      "age": 19,
-      "photo": "https://media.api-sports.io/football/players/351913.png"
-    },
-    {
-      "name": "Hugo González",
-      "position": "Attacker",
-      "number": 16,
-      "age": 22,
-      "photo": "https://media.api-sports.io/football/players/161875.png"
-    },
-    {
-      "name": "Borja Iglesias",
-      "position": "Attacker",
-      "number": 7,
-      "age": 32,
-      "photo": "https://media.api-sports.io/football/players/47348.png"
-    },
-    {
-      "name": "Ferran Jutglà",
-      "position": "Attacker",
-      "number": 9,
-      "age": 26,
-      "photo": "https://media.api-sports.io/football/players/122734.png"
-    },
-    {
-      "name": "G. Miller",
-      "position": "Defender",
-      "number": 35,
-      "age": 19,
-      "photo": "https://media.api-sports.io/football/players/560932.png"
-    },
-    {
-      "name": "W. Swedberg",
-      "position": "Attacker",
-      "number": 19,
-      "age": 21,
-      "photo": "https://media.api-sports.io/football/players/269163.png"
-    },
-    {
-      "name": "Vladimir Silva",
-      "position": "Attacker",
-      "number": 38,
-      "age": 16,
-      "photo": "https://media.api-sports.io/football/players/527401.png"
     }
   ],
   "real-sociedad": [
@@ -21201,27 +21462,27 @@ const teamSquads = {
     {
       "name": "Gorka Carrera",
       "position": "Attacker",
-      "number": 27,
+      "number": 18,
       "age": 20,
       "photo": "https://media.api-sports.io/football/players/403561.png"
     },
     {
       "name": "Dani Díaz",
-      "position": "Attacker",
+      "position": "Midfielder",
       "number": 30,
       "age": 19,
       "photo": "https://media.api-sports.io/football/players/412738.png"
     },
     {
       "name": "Gonçalo Guedes",
-      "position": "Midfielder",
+      "position": "Attacker",
       "number": 11,
       "age": 29,
       "photo": "https://media.api-sports.io/football/players/925.png"
     },
     {
       "name": "T. Kubo",
-      "position": "Midfielder",
+      "position": "Attacker",
       "number": 14,
       "age": 24,
       "photo": "https://media.api-sports.io/football/players/32862.png"
@@ -21253,6 +21514,218 @@ const teamSquads = {
       "number": 10,
       "age": 28,
       "photo": "https://media.api-sports.io/football/players/47323.png"
+    }
+  ],
+  "celta-vigo": [
+    {
+      "name": "A. Bayındır",
+      "position": "Goalkeeper",
+      "number": 1,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/50132.png"
+    },
+    {
+      "name": "I. Radu",
+      "position": "Goalkeeper",
+      "number": 13,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/30765.png"
+    },
+    {
+      "name": "Iván Villar",
+      "position": "Goalkeeper",
+      "number": 25,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/47427.png"
+    },
+    {
+      "name": "Marcos Alonso",
+      "position": "Defender",
+      "number": 3,
+      "age": 35,
+      "photo": "https://media.api-sports.io/football/players/2278.png"
+    },
+    {
+      "name": "S. Cáceres",
+      "position": "Defender",
+      "number": 21,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/51535.png"
+    },
+    {
+      "name": "Sergio Carreira",
+      "position": "Defender",
+      "number": 5,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/157988.png"
+    },
+    {
+      "name": "A. Faye",
+      "position": "Defender",
+      "number": 4,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/437776.png"
+    },
+    {
+      "name": "Javi Galán",
+      "position": "Midfielder",
+      "number": 22,
+      "age": 31,
+      "photo": "https://media.api-sports.io/football/players/47566.png"
+    },
+    {
+      "name": "Yoel Lago",
+      "position": "Defender",
+      "number": 18,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/329722.png"
+    },
+    {
+      "name": "Álvaro Núñez",
+      "position": "Defender",
+      "number": 15,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/182661.png"
+    },
+    {
+      "name": "Javi Rodríguez",
+      "position": "Defender",
+      "number": 20,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/384135.png"
+    },
+    {
+      "name": "Javi Rueda",
+      "position": "Midfielder",
+      "number": 17,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/179955.png"
+    },
+    {
+      "name": "C. Starfelt",
+      "position": "Defender",
+      "number": 2,
+      "age": 30,
+      "photo": "https://media.api-sports.io/football/players/47988.png"
+    },
+    {
+      "name": "Andrés Antañón",
+      "position": "Midfielder",
+      "number": 28,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/481678.png"
+    },
+    {
+      "name": "H. Burcio",
+      "position": "Midfielder",
+      "number": 30,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/560930.png"
+    },
+    {
+      "name": "Aleix Febas",
+      "position": "Midfielder",
+      "number": 14,
+      "age": 29,
+      "photo": "https://media.api-sports.io/football/players/46711.png"
+    },
+    {
+      "name": "I. Moriba",
+      "position": "Midfielder",
+      "number": 6,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/162123.png"
+    },
+    {
+      "name": "Miguel Román",
+      "position": "Midfielder",
+      "number": 8,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/333502.png"
+    },
+    {
+      "name": "Hugo Álvarez",
+      "position": "Attacker",
+      "number": 23,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/329720.png"
+    },
+    {
+      "name": "Ángel Arcos",
+      "position": "Attacker",
+      "number": 31,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/462992.png"
+    },
+    {
+      "name": "Iago Aspas",
+      "position": "Attacker",
+      "number": 10,
+      "age": 38,
+      "photo": "https://media.api-sports.io/football/players/47445.png"
+    },
+    {
+      "name": "C. Driouech",
+      "position": "Attacker",
+      "number": 24,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/272543.png"
+    },
+    {
+      "name": "Pablo Durán",
+      "position": "Attacker",
+      "number": 11,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/320517.png"
+    },
+    {
+      "name": "J. El Abdellaoui",
+      "position": "Attacker",
+      "number": 39,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/351913.png"
+    },
+    {
+      "name": "Hugo González",
+      "position": "Attacker",
+      "number": 16,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/161875.png"
+    },
+    {
+      "name": "Borja Iglesias",
+      "position": "Attacker",
+      "number": 7,
+      "age": 32,
+      "photo": "https://media.api-sports.io/football/players/47348.png"
+    },
+    {
+      "name": "Ferran Jutglà",
+      "position": "Attacker",
+      "number": 9,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/122734.png"
+    },
+    {
+      "name": "G. Miller",
+      "position": "Attacker",
+      "number": 23,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/560932.png"
+    },
+    {
+      "name": "W. Swedberg",
+      "position": "Attacker",
+      "number": 19,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/269163.png"
+    },
+    {
+      "name": "Vladimir Silva",
+      "position": "Attacker",
+      "number": 28,
+      "age": 16,
+      "photo": "https://media.api-sports.io/football/players/527401.png"
     }
   ],
   "besiktas": [
@@ -21398,14 +21871,14 @@ const teamSquads = {
     },
     {
       "name": "V. Černý",
-      "position": "Attacker",
+      "position": "Midfielder",
       "number": 18,
       "age": 28,
       "photo": "https://media.api-sports.io/football/players/549.png"
     },
     {
       "name": "I. Fakili",
-      "position": "Attacker",
+      "position": "Midfielder",
       "number": 29,
       "age": 19,
       "photo": "https://media.api-sports.io/football/players/446824.png"
@@ -21474,498 +21947,216 @@ const teamSquads = {
       "photo": "https://media.api-sports.io/football/players/30415.png"
     }
   ],
-  "benfica": [
+  "anderlecht": [
     {
-      "name": "Diogo Ferreira",
+      "name": "C. Coosemans",
       "position": "Goalkeeper",
-      "number": 50,
-      "age": 19,
-      "photo": "https://media.api-sports.io/football/players/386314.png"
+      "number": 26,
+      "age": 33,
+      "photo": "https://media.api-sports.io/football/players/8469.png"
     },
     {
-      "name": "Samuel Soares",
+      "name": "J. Heekeren",
       "position": "Goalkeeper",
-      "number": 24,
-      "age": 24,
-      "photo": "https://media.api-sports.io/football/players/162595.png"
-    },
-    {
-      "name": "A. Trubin",
-      "position": "Goalkeeper",
-      "number": 1,
+      "number": 32,
       "age": 25,
-      "photo": "https://media.api-sports.io/football/players/675.png"
+      "photo": "https://media.api-sports.io/football/players/106792.png"
     },
     {
-      "name": "Tomás Araújo",
-      "position": "Defender",
-      "number": 44,
-      "age": 24,
-      "photo": "https://media.api-sports.io/football/players/161939.png"
+      "name": "M. Seghers",
+      "position": "Goalkeeper",
+      "number": 33,
+      "age": 16,
+      "photo": "https://media.api-sports.io/football/players/626145.png"
     },
     {
-      "name": "A. Bah",
+      "name": "L. Augustinsson",
       "position": "Defender",
       "number": 6,
-      "age": 28,
-      "photo": "https://media.api-sports.io/football/players/15623.png"
-    },
-    {
-      "name": "Daniel Banjaqui",
-      "position": "Defender",
-      "number": 58,
-      "age": 17,
-      "photo": "https://media.api-sports.io/football/players/514215.png"
-    },
-    {
-      "name": "A. Circati",
-      "position": "Defender",
-      "number": 3,
-      "age": 22,
-      "photo": "https://media.api-sports.io/football/players/348568.png"
-    },
-    {
-      "name": "S. Dahl",
-      "position": "Defender",
-      "number": 26,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/135505.png"
-    },
-    {
-      "name": "S. El Karouani",
-      "position": "Defender",
-      "number": 34,
-      "age": 25,
-      "photo": "https://media.api-sports.io/football/players/127803.png"
-    },
-    {
-      "name": "João Carvalho Fonseca",
-      "position": "Defender",
-      "number": 55,
-      "age": 19,
-      "photo": "https://media.api-sports.io/football/players/397929.png"
-    },
-    {
-      "name": "Gabriel Indio",
-      "position": "Defender",
-      "number": 33,
-      "age": 17,
-      "photo": "https://media.api-sports.io/football/players/630903.png"
-    },
-    {
-      "name": "C. Lenglet",
-      "position": "Defender",
-      "number": 2,
       "age": 31,
-      "photo": "https://media.api-sports.io/football/players/133.png"
+      "photo": "https://media.api-sports.io/football/players/2852.png"
     },
     {
-      "name": "J. Neto",
+      "name": "K. Barry",
       "position": "Defender",
-      "number": 62,
-      "age": 17,
-      "photo": "https://media.api-sports.io/football/players/567694.png"
-    },
-    {
-      "name": "Rui Silva",
-      "position": "Defender",
-      "number": 94,
-      "age": 18,
-      "photo": "https://media.api-sports.io/football/players/449639.png"
-    },
-    {
-      "name": "F. Aursnes",
-      "position": "Midfielder",
-      "number": 8,
-      "age": 30,
-      "photo": "https://media.api-sports.io/football/players/39043.png"
-    },
-    {
-      "name": "L. Barreiro",
-      "position": "Midfielder",
-      "number": 18,
-      "age": 26,
-      "photo": "https://media.api-sports.io/football/players/25918.png"
-    },
-    {
-      "name": "E. Barrenechea",
-      "position": "Midfielder",
-      "number": 5,
-      "age": 25,
-      "photo": "https://media.api-sports.io/football/players/158378.png"
-    },
-    {
-      "name": "C. Echeverri",
-      "position": "Midfielder",
-      "number": 30,
-      "age": 19,
-      "photo": "https://media.api-sports.io/football/players/414385.png"
-    },
-    {
-      "name": "Miguel Figueiredo",
-      "position": "Midfielder",
-      "number": 73,
-      "age": 17,
-      "photo": "https://media.api-sports.io/football/players/525901.png"
-    },
-    {
-      "name": "A. Chemong",
-      "position": "Midfielder",
-      "number": 88,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/397737.png"
-    },
-    {
-      "name": "Manu",
-      "position": "Midfielder",
-      "number": 16,
-      "age": 25,
-      "photo": "https://media.api-sports.io/football/players/287592.png"
-    },
-    {
-      "name": "Gonçalo Carvalho Moreira",
-      "position": "Midfielder",
-      "number": 77,
-      "age": 20,
-      "photo": "https://media.api-sports.io/football/players/400513.png"
-    },
-    {
-      "name": "João Palhinha",
-      "position": "Midfielder",
-      "number": 36,
-      "age": 31,
-      "photo": "https://media.api-sports.io/football/players/41104.png"
-    },
-    {
-      "name": "H. Sudakov",
-      "position": "Midfielder",
-      "number": 10,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/161945.png"
-    },
-    {
-      "name": "A. Cabral",
-      "position": "Attacker",
-      "number": 72,
-      "age": 18,
-      "photo": "https://media.api-sports.io/football/players/567695.png"
-    },
-    {
-      "name": "J. Durán",
-      "position": "Attacker",
-      "number": 22,
-      "age": 22,
-      "photo": "https://media.api-sports.io/football/players/13489.png"
-    },
-    {
-      "name": "J. Kamiński",
-      "position": "Attacker",
-      "number": 13,
-      "age": 24,
-      "photo": "https://media.api-sports.io/football/players/40560.png"
-    },
-    {
-      "name": "D. Lukebakio",
-      "position": "Attacker",
-      "number": 11,
-      "age": 28,
-      "photo": "https://media.api-sports.io/football/players/25458.png"
-    },
-    {
-      "name": "V. Pavlidis",
-      "position": "Attacker",
-      "number": 14,
-      "age": 27,
-      "photo": "https://media.api-sports.io/football/players/36798.png"
-    },
-    {
-      "name": "G. Prestianni",
-      "position": "Midfielder",
-      "number": 25,
-      "age": 20,
-      "photo": "https://media.api-sports.io/football/players/362755.png"
-    },
-    {
-      "name": "Rafa",
-      "position": "Midfielder",
-      "number": 27,
-      "age": 33,
-      "photo": "https://media.api-sports.io/football/players/573.png"
-    },
-    {
-      "name": "A. Schjelderup",
-      "position": "Midfielder",
-      "number": 21,
-      "age": 22,
-      "photo": "https://media.api-sports.io/football/players/301528.png"
-    }
-  ],
-  "jagiellonia": [
-    {
-      "name": "S. Abramowicz",
-      "position": "Goalkeeper",
       "number": 50,
-      "age": 21,
-      "photo": "https://media.api-sports.io/football/players/341375.png"
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/396220.png"
     },
     {
-      "name": "A. Damasiewicz",
-      "position": "Goalkeeper",
-      "number": 66,
-      "age": 17,
-      "photo": "https://media.api-sports.io/football/players/492602.png"
-    },
-    {
-      "name": "M. Perchel",
-      "position": "Goalkeeper",
-      "number": 1,
-      "age": 18,
-      "photo": "https://media.api-sports.io/football/players/473713.png"
-    },
-    {
-      "name": "Jakub Rabiczko",
-      "position": "Goalkeeper",
-      "number": 67,
-      "age": 18,
-      "photo": "https://media.api-sports.io/football/players/681751.png"
-    },
-    {
-      "name": "Rodrigo Conceição",
-      "position": "Defender",
-      "number": 27,
-      "age": 26,
-      "photo": "https://media.api-sports.io/football/players/41566.png"
-    },
-    {
-      "name": "Y. Kobayashi",
+      "name": "G. Biancone",
       "position": "Defender",
       "number": 4,
       "age": 25,
-      "photo": "https://media.api-sports.io/football/players/33236.png"
+      "photo": "https://media.api-sports.io/football/players/84081.png"
     },
     {
-      "name": "A. Konstantopoulos",
-      "position": "Defender",
-      "number": 44,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/264407.png"
-    },
-    {
-      "name": "B. Krasiewicz",
-      "position": "Defender",
-      "number": 61,
-      "age": 20,
-      "photo": "https://media.api-sports.io/football/players/476106.png"
-    },
-    {
-      "name": "Guilherme Manuel Serrão Montóia",
-      "position": "Defender",
-      "number": 23,
-      "age": 22,
-      "photo": "https://media.api-sports.io/football/players/386310.png"
-    },
-    {
-      "name": "S. Pankiewicz",
-      "position": "Defender",
-      "number": 62,
-      "age": 24,
-      "photo": "https://media.api-sports.io/football/players/290644.png"
-    },
-    {
-      "name": "C. Polak",
+      "name": "Zoumana Keita",
       "position": "Defender",
       "number": 2,
-      "age": 22,
-      "photo": "https://media.api-sports.io/football/players/330247.png"
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/392147.png"
     },
     {
-      "name": "D. Stojinović",
+      "name": "A. Maamar",
       "position": "Defender",
-      "number": 3,
-      "age": 25,
-      "photo": "https://media.api-sports.io/football/players/109762.png"
+      "number": 79,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/401367.png"
     },
     {
-      "name": "Bernardo Vital",
+      "name": "A. Omobamidele",
+      "position": "Defender",
+      "number": 12,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/147835.png"
+    },
+    {
+      "name": "L. Pétrot",
+      "position": "Defender",
+      "number": 27,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/157146.png"
+    },
+    {
+      "name": "O. Reabciuk",
       "position": "Defender",
       "number": 5,
-      "age": 25,
-      "photo": "https://media.api-sports.io/football/players/277166.png"
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/41724.png"
     },
     {
-      "name": "B. Wdowik",
+      "name": "K. Sardella",
       "position": "Defender",
-      "number": 20,
-      "age": 25,
-      "photo": "https://media.api-sports.io/football/players/122259.png"
+      "number": 54,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/127418.png"
     },
     {
-      "name": "N. Wojtuszek",
-      "position": "Defender",
-      "number": 15,
-      "age": 24,
-      "photo": "https://media.api-sports.io/football/players/148676.png"
-    },
-    {
-      "name": "D. Drachal",
-      "position": "Midfielder",
-      "number": 8,
-      "age": 20,
-      "photo": "https://media.api-sports.io/football/players/364659.png"
-    },
-    {
-      "name": "H. Finndell",
-      "position": "Midfielder",
-      "number": 14,
-      "age": 25,
-      "photo": "https://media.api-sports.io/football/players/48046.png"
-    },
-    {
-      "name": "Jesús Imaz",
-      "position": "Midfielder",
-      "number": 11,
-      "age": 35,
-      "photo": "https://media.api-sports.io/football/players/40485.png"
-    },
-    {
-      "name": "A. Klynge",
+      "name": "T. Aasgaard",
       "position": "Midfielder",
       "number": 19,
-      "age": 25,
-      "photo": "https://media.api-sports.io/football/players/264692.png"
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/277930.png"
     },
     {
-      "name": "Eryk Kozlowski",
+      "name": "R. Amané",
       "position": "Midfielder",
-      "number": 85,
-      "age": 19,
-      "photo": "https://media.api-sports.io/football/players/491470.png"
+      "number": 8,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/350854.png"
     },
     {
-      "name": "J. Kucharski",
+      "name": "L. Ambros",
       "position": "Midfielder",
-      "number": 70,
-      "age": 17,
-      "photo": "https://media.api-sports.io/football/players/510484.png"
+      "number": 18,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/327641.png"
     },
     {
-      "name": "Sergio Lozano",
+      "name": "N. Kalonji Kafumpata",
       "position": "Midfielder",
+      "number": 68,
+      "age": 16,
+      "photo": "https://media.api-sports.io/football/players/650475.png"
+    },
+    {
+      "name": "M. Kana",
+      "position": "Midfielder",
+      "number": 55,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/127417.png"
+    },
+    {
+      "name": "I. Koutsoupias",
+      "position": "Midfielder",
+      "number": 30,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/204088.png"
+    },
+    {
+      "name": "E. Llansana",
+      "position": "Midfielder",
+      "number": 24,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/38745.png"
+    },
+    {
+      "name": "M. Stroeykens",
+      "position": "Midfielder",
+      "number": 29,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/296455.png"
+    },
+    {
+      "name": "O. Antman",
+      "position": "Attacker",
+      "number": 11,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/15906.png"
+    },
+    {
+      "name": "T. Bentayeb",
+      "position": "Attacker",
       "number": 21,
-      "age": 26,
-      "photo": "https://media.api-sports.io/football/players/182150.png"
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/303485.png"
     },
     {
-      "name": "O. Pankiewicz",
-      "position": "Midfielder",
-      "number": null,
-      "age": 19,
-      "photo": "https://media.api-sports.io/football/players/668630.png"
-    },
-    {
-      "name": "O. Pawelczyk",
-      "position": "Midfielder",
-      "number": 58,
-      "age": 20,
-      "photo": "https://media.api-sports.io/football/players/640751.png"
-    },
-    {
-      "name": "T. Romanczuk",
-      "position": "Midfielder",
-      "number": 6,
-      "age": 34,
-      "photo": "https://media.api-sports.io/football/players/40482.png"
-    },
-    {
-      "name": "J. Agbonifo",
+      "name": "A. Bertaccini",
       "position": "Attacker",
-      "number": 10,
-      "age": 20,
-      "photo": "https://media.api-sports.io/football/players/386852.png"
+      "number": 91,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/129126.png"
     },
     {
-      "name": "A. Ćirković",
-      "position": "Attacker",
-      "number": 32,
-      "age": 24,
-      "photo": "https://media.api-sports.io/football/players/152786.png"
-    },
-    {
-      "name": "K. Jóźwiak",
-      "position": "Midfielder",
-      "number": 72,
-      "age": 27,
-      "photo": "https://media.api-sports.io/football/players/40559.png"
-    },
-    {
-      "name": "Maksim Kononov",
-      "position": "Attacker",
-      "number": null,
-      "age": 20,
-      "photo": "https://media.api-sports.io/football/players/670267.png"
-    },
-    {
-      "name": "M. Kuczynski",
-      "position": "Attacker",
-      "number": 90,
-      "age": 19,
-      "photo": "https://media.api-sports.io/football/players/599282.png"
-    },
-    {
-      "name": "R. Abizal",
-      "position": "Attacker",
-      "number": null,
-      "age": 26,
-      "photo": "https://media.api-sports.io/football/players/536548.png"
-    },
-    {
-      "name": "N. Prelec",
-      "position": "Attacker",
-      "number": 99,
-      "age": 24,
-      "photo": "https://media.api-sports.io/football/players/204054.png"
-    },
-    {
-      "name": "Dimitris Rallis",
+      "name": "M. CvetkoviÄ",
       "position": "Attacker",
       "number": 9,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/398190.png"
+    },
+    {
+      "name": "T. Degreef",
+      "position": "Midfielder",
+      "number": 83,
       "age": 20,
-      "photo": "https://media.api-sports.io/football/players/480855.png"
+      "photo": "https://media.api-sports.io/football/players/400844.png"
     },
     {
-      "name": "O. Sow",
+      "name": "J. Bethume",
       "position": "Attacker",
-      "number": 30,
-      "age": 25,
-      "photo": "https://media.api-sports.io/football/players/394784.png"
+      "number": 61,
+      "age": 16,
+      "photo": "https://media.api-sports.io/football/players/502374.png"
     },
     {
-      "name": "Y. Sylla",
+      "name": "N. Cobiella",
       "position": "Attacker",
-      "number": 17,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/297520.png"
+      "number": 53,
+      "age": 16,
+      "photo": "https://media.api-sports.io/football/players/655011.png"
     },
     {
-      "name": "K. Szmyt",
+      "name": "Jayden Onia Seke",
       "position": "Midfielder",
-      "number": 7,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/40858.png"
+      "number": 49,
+      "age": 16,
+      "photo": "https://media.api-sports.io/football/players/482300.png"
     },
     {
-      "name": "J. Wolosik",
+      "name": "D. Sikan",
       "position": "Attacker",
-      "number": 66,
-      "age": 21,
-      "photo": "https://media.api-sports.io/football/players/549595.png"
+      "number": 14,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/107303.png"
     },
     {
-      "name": "Z. Zalewski",
-      "position": "Midfielder",
-      "number": 80,
-      "age": 17,
-      "photo": "https://media.api-sports.io/football/players/574681.png"
+      "name": "M. Winkler",
+      "position": "Attacker",
+      "number": 10,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/202614.png"
     }
   ],
   "qarabag": [
@@ -22187,197 +22378,6 @@ const teamSquads = {
       "photo": "https://media.api-sports.io/football/players/161120.png"
     }
   ],
-  "tromso": [
-    {
-      "name": "J. Haugaard",
-      "position": "Goalkeeper",
-      "number": 1,
-      "age": 33,
-      "photo": "https://media.api-sports.io/football/players/19492.png"
-    },
-    {
-      "name": "O. Lauvli",
-      "position": "Goalkeeper",
-      "number": 12,
-      "age": 31,
-      "photo": "https://media.api-sports.io/football/players/57265.png"
-    },
-    {
-      "name": "L. Hien",
-      "position": "Defender",
-      "number": 21,
-      "age": 24,
-      "photo": "https://media.api-sports.io/football/players/198683.png"
-    },
-    {
-      "name": "S. Innvær",
-      "position": "Defender",
-      "number": 37,
-      "age": 21,
-      "photo": "https://media.api-sports.io/football/players/362570.png"
-    },
-    {
-      "name": "M. Jatta",
-      "position": "Defender",
-      "number": 33,
-      "age": 21,
-      "photo": "https://media.api-sports.io/football/players/369046.png"
-    },
-    {
-      "name": "M. Mikkelsen",
-      "position": "Defender",
-      "number": 27,
-      "age": 17,
-      "photo": "https://media.api-sports.io/football/players/521591.png"
-    },
-    {
-      "name": "V. Osuji",
-      "position": "Defender",
-      "number": 24,
-      "age": 19,
-      "photo": "https://media.api-sports.io/football/players/474741.png"
-    },
-    {
-      "name": "C. Øyvann",
-      "position": "Defender",
-      "number": 25,
-      "age": 26,
-      "photo": "https://media.api-sports.io/football/players/39063.png"
-    },
-    {
-      "name": "V. Skjærvik",
-      "position": "Defender",
-      "number": 4,
-      "age": 25,
-      "photo": "https://media.api-sports.io/football/players/216765.png"
-    },
-    {
-      "name": "A. Warneryd",
-      "position": "Defender",
-      "number": 29,
-      "age": 20,
-      "photo": "https://media.api-sports.io/football/players/408480.png"
-    },
-    {
-      "name": "M. Tønnessen",
-      "position": "Defender",
-      "number": 3,
-      "age": 22,
-      "photo": "https://media.api-sports.io/football/players/375606.png"
-    },
-    {
-      "name": "I. Vådebu",
-      "position": "Defender",
-      "number": 30,
-      "age": 22,
-      "photo": "https://media.api-sports.io/football/players/282651.png"
-    },
-    {
-      "name": "M. Bjørlo",
-      "position": "Midfielder",
-      "number": 70,
-      "age": 30,
-      "photo": "https://media.api-sports.io/football/players/94576.png"
-    },
-    {
-      "name": "D. Edvardsson",
-      "position": "Midfielder",
-      "number": 5,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/198962.png"
-    },
-    {
-      "name": "J. Grundt",
-      "position": "Midfielder",
-      "number": 8,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/268109.png"
-    },
-    {
-      "name": "R. Jenssen",
-      "position": "Midfielder",
-      "number": 11,
-      "age": 37,
-      "photo": "https://media.api-sports.io/football/players/39218.png"
-    },
-    {
-      "name": "H. Larsen",
-      "position": "Attacker",
-      "number": 22,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/334630.png"
-    },
-    {
-      "name": "E. Molund",
-      "position": "Midfielder",
-      "number": 40,
-      "age": 19,
-      "photo": "https://media.api-sports.io/football/players/612647.png"
-    },
-    {
-      "name": "T. Nyhammer",
-      "position": "Midfielder",
-      "number": 10,
-      "age": 19,
-      "photo": "https://media.api-sports.io/football/players/544497.png"
-    },
-    {
-      "name": "S. Prestmo",
-      "position": "Midfielder",
-      "number": 14,
-      "age": 19,
-      "photo": "https://media.api-sports.io/football/players/544521.png"
-    },
-    {
-      "name": "D. Braut",
-      "position": "Attacker",
-      "number": 9,
-      "age": 20,
-      "photo": "https://media.api-sports.io/football/players/359472.png"
-    },
-    {
-      "name": "I. Dahlqvist",
-      "position": "Midfielder",
-      "number": 17,
-      "age": 24,
-      "photo": "https://media.api-sports.io/football/players/264435.png"
-    },
-    {
-      "name": "Lilletun Elvebu Aleksander",
-      "position": "Midfielder",
-      "number": 19,
-      "age": 17,
-      "photo": "https://media.api-sports.io/football/players/570211.png"
-    },
-    {
-      "name": "V. Erlien",
-      "position": "Attacker",
-      "number": 15,
-      "age": 27,
-      "photo": "https://media.api-sports.io/football/players/57296.png"
-    },
-    {
-      "name": "N. Hristov",
-      "position": "Attacker",
-      "number": 18,
-      "age": 25,
-      "photo": "https://media.api-sports.io/football/players/138757.png"
-    },
-    {
-      "name": "L. Olden Larsen",
-      "position": "Attacker",
-      "number": 7,
-      "age": 27,
-      "photo": "https://media.api-sports.io/football/players/57224.png"
-    },
-    {
-      "name": "Jakob Soltun",
-      "position": "Attacker",
-      "number": null,
-      "age": 22,
-      "photo": "https://media.api-sports.io/football/players/679211.png"
-    }
-  ],
   "plzen": [
     {
       "name": "V. Baier",
@@ -22486,7 +22486,7 @@ const teamSquads = {
     },
     {
       "name": "T. Ladra",
-      "position": "Attacker",
+      "position": "Midfielder",
       "number": 18,
       "age": 28,
       "photo": "https://media.api-sports.io/football/players/66253.png"
@@ -22769,7 +22769,7 @@ const teamSquads = {
     {
       "name": "M. Corotcov",
       "position": "Attacker",
-      "number": 33,
+      "number": 23,
       "age": 17,
       "photo": "https://media.api-sports.io/football/players/496951.png"
     },
@@ -22816,407 +22816,230 @@ const teamSquads = {
       "photo": "https://media.api-sports.io/football/players/415630.png"
     }
   ],
-  "anderlecht": [
+  "red-bull-salzburg": [
     {
-      "name": "C. Coosemans",
-      "position": "Goalkeeper",
-      "number": 26,
-      "age": 33,
-      "photo": "https://media.api-sports.io/football/players/8469.png"
-    },
-    {
-      "name": "J. Heekeren",
-      "position": "Goalkeeper",
-      "number": 32,
-      "age": 25,
-      "photo": "https://media.api-sports.io/football/players/106792.png"
-    },
-    {
-      "name": "M. Seghers",
-      "position": "Goalkeeper",
-      "number": 33,
-      "age": 16,
-      "photo": "https://media.api-sports.io/football/players/626145.png"
-    },
-    {
-      "name": "L. Augustinsson",
-      "position": "Defender",
-      "number": 6,
-      "age": 31,
-      "photo": "https://media.api-sports.io/football/players/2852.png"
-    },
-    {
-      "name": "K. Barry",
-      "position": "Defender",
-      "number": 50,
-      "age": 19,
-      "photo": "https://media.api-sports.io/football/players/396220.png"
-    },
-    {
-      "name": "G. Biancone",
-      "position": "Defender",
-      "number": 4,
-      "age": 25,
-      "photo": "https://media.api-sports.io/football/players/84081.png"
-    },
-    {
-      "name": "Zoumana Keita",
-      "position": "Defender",
-      "number": 2,
-      "age": 20,
-      "photo": "https://media.api-sports.io/football/players/392147.png"
-    },
-    {
-      "name": "A. Maamar",
-      "position": "Defender",
-      "number": 79,
-      "age": 20,
-      "photo": "https://media.api-sports.io/football/players/401367.png"
-    },
-    {
-      "name": "A. Omobamidele",
-      "position": "Defender",
-      "number": 12,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/147835.png"
-    },
-    {
-      "name": "L. Pétrot",
-      "position": "Defender",
-      "number": 27,
-      "age": 28,
-      "photo": "https://media.api-sports.io/football/players/157146.png"
-    },
-    {
-      "name": "O. Reabciuk",
-      "position": "Defender",
-      "number": 5,
-      "age": 28,
-      "photo": "https://media.api-sports.io/football/players/41724.png"
-    },
-    {
-      "name": "K. Sardella",
-      "position": "Defender",
-      "number": 54,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/127418.png"
-    },
-    {
-      "name": "T. Aasgaard",
-      "position": "Midfielder",
-      "number": 19,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/277930.png"
-    },
-    {
-      "name": "R. Amané",
-      "position": "Midfielder",
-      "number": 8,
-      "age": 22,
-      "photo": "https://media.api-sports.io/football/players/350854.png"
-    },
-    {
-      "name": "L. Ambros",
-      "position": "Midfielder",
-      "number": 18,
-      "age": 21,
-      "photo": "https://media.api-sports.io/football/players/327641.png"
-    },
-    {
-      "name": "N. Kalonji Kafumpata",
-      "position": "Midfielder",
-      "number": 68,
-      "age": 16,
-      "photo": "https://media.api-sports.io/football/players/650475.png"
-    },
-    {
-      "name": "M. Kana",
-      "position": "Midfielder",
-      "number": 55,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/127417.png"
-    },
-    {
-      "name": "I. Koutsoupias",
-      "position": "Midfielder",
-      "number": 30,
-      "age": 24,
-      "photo": "https://media.api-sports.io/football/players/204088.png"
-    },
-    {
-      "name": "E. Llansana",
-      "position": "Midfielder",
-      "number": 24,
-      "age": 24,
-      "photo": "https://media.api-sports.io/football/players/38745.png"
-    },
-    {
-      "name": "M. Stroeykens",
-      "position": "Midfielder",
-      "number": 29,
-      "age": 21,
-      "photo": "https://media.api-sports.io/football/players/296455.png"
-    },
-    {
-      "name": "O. Antman",
-      "position": "Attacker",
-      "number": 11,
-      "age": 24,
-      "photo": "https://media.api-sports.io/football/players/15906.png"
-    },
-    {
-      "name": "T. Bentayeb",
-      "position": "Attacker",
-      "number": 21,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/303485.png"
-    },
-    {
-      "name": "A. Bertaccini",
-      "position": "Attacker",
-      "number": 91,
-      "age": 25,
-      "photo": "https://media.api-sports.io/football/players/129126.png"
-    },
-    {
-      "name": "M. CvetkoviÄ",
-      "position": "Attacker",
-      "number": 9,
-      "age": 18,
-      "photo": "https://media.api-sports.io/football/players/398190.png"
-    },
-    {
-      "name": "T. Degreef",
-      "position": "Midfielder",
-      "number": 83,
-      "age": 20,
-      "photo": "https://media.api-sports.io/football/players/400844.png"
-    },
-    {
-      "name": "J. Bethume",
-      "position": "Attacker",
-      "number": 61,
-      "age": 16,
-      "photo": "https://media.api-sports.io/football/players/502374.png"
-    },
-    {
-      "name": "N. Cobiella",
-      "position": "Attacker",
-      "number": 53,
-      "age": 16,
-      "photo": "https://media.api-sports.io/football/players/655011.png"
-    },
-    {
-      "name": "Jayden Onia Seke",
-      "position": "Attacker",
-      "number": 49,
-      "age": 16,
-      "photo": "https://media.api-sports.io/football/players/482300.png"
-    },
-    {
-      "name": "D. Sikan",
-      "position": "Attacker",
-      "number": 14,
-      "age": 24,
-      "photo": "https://media.api-sports.io/football/players/107303.png"
-    },
-    {
-      "name": "M. Winkler",
-      "position": "Attacker",
-      "number": 10,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/202614.png"
-    }
-  ],
-  "maccabi-tel-aviv": [
-    {
-      "name": "O. Melika",
+      "name": "C. Früchtl",
       "position": "Goalkeeper",
       "number": 1,
-      "age": 20,
-      "photo": "https://media.api-sports.io/football/players/360150.png"
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/495.png"
     },
     {
-      "name": "R. Mishpati",
-      "position": "Goalkeeper",
-      "number": 90,
-      "age": 33,
-      "photo": "https://media.api-sports.io/football/players/111003.png"
-    },
-    {
-      "name": "S. Saadia",
-      "position": "Goalkeeper",
-      "number": 51,
-      "age": 19,
-      "photo": "https://media.api-sports.io/football/players/442327.png"
-    },
-    {
-      "name": "Idan Trau",
+      "name": "T. Hupfauf",
       "position": "Goalkeeper",
       "number": 1,
-      "age": 18,
-      "photo": "https://media.api-sports.io/football/players/507526.png"
+      "age": 16,
+      "photo": "https://media.api-sports.io/football/players/570767.png"
     },
     {
-      "name": "T. Asante",
-      "position": "Defender",
-      "number": 6,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/274199.png"
-    },
-    {
-      "name": "I. Ben Hamo",
-      "position": "Defender",
+      "name": "Nikola Šarčević",
+      "position": "Goalkeeper",
       "number": 41,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/271833.png"
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/428304.png"
     },
     {
-      "name": "N. Ben Harush",
-      "position": "Defender",
-      "number": 22,
-      "age": 20,
-      "photo": "https://media.api-sports.io/football/players/371920.png"
-    },
-    {
-      "name": "M. Camara",
-      "position": "Defender",
-      "number": 5,
-      "age": 28,
-      "photo": "https://media.api-sports.io/football/players/942.png"
-    },
-    {
-      "name": "N. Levi",
-      "position": "Defender",
-      "number": 4,
+      "name": "Christian Zawieschitzky",
+      "position": "Goalkeeper",
+      "number": 52,
       "age": 18,
-      "photo": "https://media.api-sports.io/football/players/652671.png"
+      "photo": "https://media.api-sports.io/football/players/445566.png"
     },
     {
-      "name": "S. Rosen",
+      "name": "K. Boma",
       "position": "Defender",
-      "number": 25,
+      "number": 44,
       "age": 23,
-      "photo": "https://media.api-sports.io/football/players/329703.png"
+      "photo": "https://media.api-sports.io/football/players/174774.png"
     },
     {
-      "name": "R. Shlomo",
+      "name": "A. Chase",
+      "position": "Defender",
+      "number": 91,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/361981.png"
+    },
+    {
+      "name": "T. Drexler",
+      "position": "Defender",
+      "number": 21,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/327861.png"
+    },
+    {
+      "name": "F. Krätzig",
       "position": "Defender",
       "number": 13,
-      "age": 26,
-      "photo": "https://media.api-sports.io/football/players/111016.png"
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/280335.png"
     },
     {
-      "name": "J. Tavernier",
+      "name": "S. Lainer",
       "position": "Defender",
-      "number": 2,
-      "age": 34,
-      "photo": "https://media.api-sports.io/football/players/1744.png"
+      "number": 22,
+      "age": 33,
+      "photo": "https://media.api-sports.io/football/players/1082.png"
     },
     {
-      "name": "K. Belić",
-      "position": "Midfielder",
-      "number": 17,
-      "age": 24,
-      "photo": "https://media.api-sports.io/football/players/161956.png"
+      "name": "J. Mellberg",
+      "position": "Defender",
+      "number": 4,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/394986.png"
     },
     {
-      "name": "D. Glazer",
-      "position": "Midfielder",
+      "name": "L. Morgalla",
+      "position": "Defender",
+      "number": 39,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/329265.png"
+    },
+    {
+      "name": "D. Schmid",
+      "position": "Defender",
+      "number": 31,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/48722.png"
+    },
+    {
+      "name": "L. Traoré",
+      "position": "Defender",
+      "number": 48,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/418214.png"
+    },
+    {
+      "name": "N. Veratschnig",
+      "position": "Defender",
       "number": 18,
-      "age": 29,
-      "photo": "https://media.api-sports.io/football/players/56009.png"
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/283753.png"
     },
     {
-      "name": "G. Kanichowsky",
-      "position": "Midfielder",
-      "number": 16,
-      "age": 28,
-      "photo": "https://media.api-sports.io/football/players/111148.png"
+      "name": "Valentin Zabransky",
+      "position": "Defender",
+      "number": 47,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/444437.png"
     },
     {
-      "name": "N. Levy",
+      "name": "A. Barry",
       "position": "Midfielder",
-      "number": 45,
+      "number": 32,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/136154.png"
+    },
+    {
+      "name": "S. Diabaté",
+      "position": "Midfielder",
+      "number": 5,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/403326.png"
+    },
+    {
+      "name": "S. Kitano",
+      "position": "Attacker",
+      "number": 8,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/288073.png"
+    },
+    {
+      "name": "J. Lindstrøm",
+      "position": "Midfielder",
+      "number": 35,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/15884.png"
+    },
+    {
+      "name": "F. Matijašević",
+      "position": "Midfielder",
+      "number": 40,
       "age": 17,
-      "photo": "https://media.api-sports.io/football/players/610584.png"
+      "photo": "https://media.api-sports.io/football/players/498282.png"
     },
     {
-      "name": "I. Noy",
+      "name": "B. Mazurek",
       "position": "Midfielder",
-      "number": 30,
-      "age": 24,
-      "photo": "https://media.api-sports.io/football/players/161826.png"
+      "number": 15,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/442544.png"
     },
     {
-      "name": "Dor Peretz",
+      "name": "U. Tohumcu",
       "position": "Midfielder",
-      "number": 42,
-      "age": 30,
-      "photo": "https://media.api-sports.io/football/players/56011.png"
+      "number": 7,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/279907.png"
     },
     {
-      "name": "I. Shahar",
-      "position": "Midfielder",
-      "number": 36,
-      "age": 24,
-      "photo": "https://media.api-sports.io/football/players/137531.png"
-    },
-    {
-      "name": "I. Sissokho",
-      "position": "Midfielder",
-      "number": 28,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/206361.png"
-    },
-    {
-      "name": "I. Ben Simon",
+      "name": "Oghenetejiri Kenneth Adejenughure",
       "position": "Attacker",
-      "number": 60,
-      "age": 16,
-      "photo": "https://media.api-sports.io/football/players/576889.png"
-    },
-    {
-      "name": "O. Davida",
-      "position": "Attacker",
-      "number": 77,
-      "age": 24,
-      "photo": "https://media.api-sports.io/football/players/126969.png"
-    },
-    {
-      "name": "S. Yehezkel",
-      "position": "Midfielder",
       "number": 11,
-      "age": 30,
-      "photo": "https://media.api-sports.io/football/players/111284.png"
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/444446.png"
     },
     {
-      "name": "H. Layous",
+      "name": "E. Aguilar",
+      "position": "Attacker",
+      "number": 43,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/444468.png"
+    },
+    {
+      "name": "E. Baidoo",
+      "position": "Midfielder",
+      "number": 20,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/464055.png"
+    },
+    {
+      "name": "A. Camara",
       "position": "Midfielder",
       "number": 33,
-      "age": 25,
-      "photo": "https://media.api-sports.io/football/players/126701.png"
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/418198.png"
     },
     {
-      "name": "E. Madmon",
+      "name": "G. Diakité",
+      "position": "Attacker",
+      "number": 30,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/457023.png"
+    },
+    {
+      "name": "K. Konaté",
       "position": "Attacker",
       "number": 19,
       "age": 21,
-      "photo": "https://media.api-sports.io/football/players/400496.png"
+      "photo": "https://media.api-sports.io/football/players/331865.png"
     },
     {
-      "name": "E. Sokler",
+      "name": "D. Redzic",
+      "position": "Midfielder",
+      "number": 23,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/286784.png"
+    },
+    {
+      "name": "Y. Sulbarán",
+      "position": "Attacker",
+      "number": 7,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/474991.png"
+    },
+    {
+      "name": "H. Tabaković",
       "position": "Attacker",
       "number": 9,
-      "age": 26,
-      "photo": "https://media.api-sports.io/football/players/109712.png"
+      "age": 31,
+      "photo": "https://media.api-sports.io/football/players/28382.png"
     },
     {
-      "name": "Hélio Varela",
+      "name": "Y. Vertessen",
       "position": "Midfielder",
-      "number": 29,
+      "number": 11,
       "age": 24,
-      "photo": "https://media.api-sports.io/football/players/291024.png"
+      "photo": "https://media.api-sports.io/football/players/129072.png"
     }
   ],
   "dynamo-kyiv": [
@@ -23501,230 +23324,414 @@ const teamSquads = {
       "photo": "https://media.api-sports.io/football/players/18834.png"
     }
   ],
-  "red-bull-salzburg": [
+  "maccabi-tel-aviv": [
     {
-      "name": "C. Früchtl",
+      "name": "O. Melika",
       "position": "Goalkeeper",
       "number": 1,
-      "age": 25,
-      "photo": "https://media.api-sports.io/football/players/495.png"
-    },
-    {
-      "name": "T. Hupfauf",
-      "position": "Goalkeeper",
-      "number": 1,
-      "age": 16,
-      "photo": "https://media.api-sports.io/football/players/570767.png"
-    },
-    {
-      "name": "Nikola Šarčević",
-      "position": "Goalkeeper",
-      "number": 41,
-      "age": 19,
-      "photo": "https://media.api-sports.io/football/players/428304.png"
-    },
-    {
-      "name": "Christian Zawieschitzky",
-      "position": "Goalkeeper",
-      "number": 52,
-      "age": 18,
-      "photo": "https://media.api-sports.io/football/players/445566.png"
-    },
-    {
-      "name": "K. Boma",
-      "position": "Defender",
-      "number": 44,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/174774.png"
-    },
-    {
-      "name": "A. Chase",
-      "position": "Defender",
-      "number": 91,
-      "age": 21,
-      "photo": "https://media.api-sports.io/football/players/361981.png"
-    },
-    {
-      "name": "T. Drexler",
-      "position": "Defender",
-      "number": 21,
       "age": 20,
-      "photo": "https://media.api-sports.io/football/players/327861.png"
+      "photo": "https://media.api-sports.io/football/players/360150.png"
     },
     {
-      "name": "F. Krätzig",
+      "name": "R. Mishpati",
+      "position": "Goalkeeper",
+      "number": 90,
+      "age": 33,
+      "photo": "https://media.api-sports.io/football/players/111003.png"
+    },
+    {
+      "name": "S. Saadia",
+      "position": "Goalkeeper",
+      "number": 51,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/442327.png"
+    },
+    {
+      "name": "Idan Trau",
+      "position": "Goalkeeper",
+      "number": 1,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/507526.png"
+    },
+    {
+      "name": "T. Asante",
       "position": "Defender",
-      "number": 13,
-      "age": 22,
-      "photo": "https://media.api-sports.io/football/players/280335.png"
+      "number": 6,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/274199.png"
     },
     {
-      "name": "S. Lainer",
+      "name": "I. Ben Hamo",
+      "position": "Defender",
+      "number": 41,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/271833.png"
+    },
+    {
+      "name": "N. Ben Harush",
       "position": "Defender",
       "number": 22,
-      "age": 33,
-      "photo": "https://media.api-sports.io/football/players/1082.png"
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/371920.png"
     },
     {
-      "name": "J. Mellberg",
+      "name": "M. Camara",
+      "position": "Defender",
+      "number": 5,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/942.png"
+    },
+    {
+      "name": "N. Levi",
       "position": "Defender",
       "number": 4,
-      "age": 19,
-      "photo": "https://media.api-sports.io/football/players/394986.png"
-    },
-    {
-      "name": "L. Morgalla",
-      "position": "Defender",
-      "number": 39,
-      "age": 21,
-      "photo": "https://media.api-sports.io/football/players/329265.png"
-    },
-    {
-      "name": "D. Schmid",
-      "position": "Defender",
-      "number": 31,
-      "age": 27,
-      "photo": "https://media.api-sports.io/football/players/48722.png"
-    },
-    {
-      "name": "L. Traoré",
-      "position": "Defender",
-      "number": 48,
       "age": 18,
-      "photo": "https://media.api-sports.io/football/players/418214.png"
+      "photo": "https://media.api-sports.io/football/players/652671.png"
     },
     {
-      "name": "N. Veratschnig",
+      "name": "S. Rosen",
       "position": "Defender",
+      "number": 25,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/329703.png"
+    },
+    {
+      "name": "R. Shlomo",
+      "position": "Defender",
+      "number": 13,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/111016.png"
+    },
+    {
+      "name": "J. Tavernier",
+      "position": "Defender",
+      "number": 2,
+      "age": 34,
+      "photo": "https://media.api-sports.io/football/players/1744.png"
+    },
+    {
+      "name": "K. Belić",
+      "position": "Midfielder",
+      "number": 17,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/161956.png"
+    },
+    {
+      "name": "D. Glazer",
+      "position": "Midfielder",
       "number": 18,
-      "age": 22,
-      "photo": "https://media.api-sports.io/football/players/283753.png"
+      "age": 29,
+      "photo": "https://media.api-sports.io/football/players/56009.png"
     },
     {
-      "name": "Valentin Zabransky",
-      "position": "Defender",
-      "number": 47,
-      "age": 18,
-      "photo": "https://media.api-sports.io/football/players/444437.png"
-    },
-    {
-      "name": "A. Barry",
+      "name": "G. Kanichowsky",
       "position": "Midfielder",
-      "number": 32,
-      "age": 25,
-      "photo": "https://media.api-sports.io/football/players/136154.png"
+      "number": 16,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/111148.png"
     },
     {
-      "name": "S. Diabaté",
+      "name": "N. Levy",
       "position": "Midfielder",
-      "number": 5,
-      "age": 21,
-      "photo": "https://media.api-sports.io/football/players/403326.png"
-    },
-    {
-      "name": "S. Kitano",
-      "position": "Attacker",
-      "number": 8,
-      "age": 21,
-      "photo": "https://media.api-sports.io/football/players/288073.png"
-    },
-    {
-      "name": "J. Lindstrøm",
-      "position": "Midfielder",
-      "number": 35,
-      "age": 25,
-      "photo": "https://media.api-sports.io/football/players/15884.png"
-    },
-    {
-      "name": "F. Matijašević",
-      "position": "Midfielder",
-      "number": 40,
+      "number": 45,
       "age": 17,
-      "photo": "https://media.api-sports.io/football/players/498282.png"
+      "photo": "https://media.api-sports.io/football/players/610584.png"
     },
     {
-      "name": "B. Mazurek",
+      "name": "I. Noy",
       "position": "Midfielder",
-      "number": 15,
-      "age": 18,
-      "photo": "https://media.api-sports.io/football/players/442544.png"
+      "number": 30,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/161826.png"
     },
     {
-      "name": "U. Tohumcu",
+      "name": "Dor Peretz",
       "position": "Midfielder",
-      "number": 7,
-      "age": 21,
-      "photo": "https://media.api-sports.io/football/players/279907.png"
+      "number": 42,
+      "age": 30,
+      "photo": "https://media.api-sports.io/football/players/56011.png"
     },
     {
-      "name": "Oghenetejiri Kenneth Adejenughure",
+      "name": "I. Shahar",
+      "position": "Midfielder",
+      "number": 36,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/137531.png"
+    },
+    {
+      "name": "I. Sissokho",
+      "position": "Midfielder",
+      "number": 28,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/206361.png"
+    },
+    {
+      "name": "I. Ben Simon",
       "position": "Attacker",
-      "number": 49,
-      "age": 18,
-      "photo": "https://media.api-sports.io/football/players/444446.png"
+      "number": 60,
+      "age": 16,
+      "photo": "https://media.api-sports.io/football/players/576889.png"
     },
     {
-      "name": "E. Aguilar",
+      "name": "O. Davida",
       "position": "Attacker",
-      "number": 43,
-      "age": 18,
-      "photo": "https://media.api-sports.io/football/players/444468.png"
+      "number": 77,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/126969.png"
     },
     {
-      "name": "E. Baidoo",
+      "name": "S. Yehezkel",
       "position": "Midfielder",
-      "number": 20,
-      "age": 19,
-      "photo": "https://media.api-sports.io/football/players/464055.png"
+      "number": 11,
+      "age": 30,
+      "photo": "https://media.api-sports.io/football/players/111284.png"
     },
     {
-      "name": "A. Camara",
+      "name": "H. Layous",
       "position": "Midfielder",
       "number": 33,
-      "age": 19,
-      "photo": "https://media.api-sports.io/football/players/418198.png"
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/126701.png"
     },
     {
-      "name": "G. Diakité",
-      "position": "Attacker",
-      "number": 30,
-      "age": 20,
-      "photo": "https://media.api-sports.io/football/players/457023.png"
-    },
-    {
-      "name": "K. Konaté",
+      "name": "E. Madmon",
       "position": "Attacker",
       "number": 19,
       "age": 21,
-      "photo": "https://media.api-sports.io/football/players/331865.png"
+      "photo": "https://media.api-sports.io/football/players/400496.png"
     },
     {
-      "name": "D. Redzic",
-      "position": "Midfielder",
-      "number": 23,
-      "age": 22,
-      "photo": "https://media.api-sports.io/football/players/286784.png"
-    },
-    {
-      "name": "Y. Sulbarán",
-      "position": "Attacker",
-      "number": 7,
-      "age": 17,
-      "photo": "https://media.api-sports.io/football/players/474991.png"
-    },
-    {
-      "name": "H. Tabaković",
+      "name": "E. Sokler",
       "position": "Attacker",
       "number": 9,
-      "age": 31,
-      "photo": "https://media.api-sports.io/football/players/28382.png"
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/109712.png"
     },
     {
-      "name": "Y. Vertessen",
-      "position": "Midfielder",
-      "number": 11,
+      "name": "Hélio Varela",
+      "position": "Attacker",
+      "number": 29,
       "age": 24,
-      "photo": "https://media.api-sports.io/football/players/129072.png"
+      "photo": "https://media.api-sports.io/football/players/291024.png"
+    }
+  ],
+  "hnk-hajduk-split": [
+    {
+      "name": "D. Fesyuk",
+      "position": "Goalkeeper",
+      "number": 99,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/381480.png"
+    },
+    {
+      "name": "I. Ivušić",
+      "position": "Goalkeeper",
+      "number": 1,
+      "age": 30,
+      "photo": "https://media.api-sports.io/football/players/14297.png"
+    },
+    {
+      "name": "T. Silić",
+      "position": "Goalkeeper",
+      "number": 33,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/292514.png"
+    },
+    {
+      "name": "D. Stipica",
+      "position": "Goalkeeper",
+      "number": 44,
+      "age": 32,
+      "photo": "https://media.api-sports.io/football/players/10990.png"
+    },
+    {
+      "name": "M. Acapandié",
+      "position": "Defender",
+      "number": 22,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/386438.png"
+    },
+    {
+      "name": "Roko Gabrić",
+      "position": "Defender",
+      "number": 3,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/629354.png"
+    },
+    {
+      "name": "D. Hadžikadunić",
+      "position": "Defender",
+      "number": 6,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/53517.png"
+    },
+    {
+      "name": "L. Hodak",
+      "position": "Defender",
+      "number": 38,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/449608.png"
+    },
+    {
+      "name": "Š. Hrgović",
+      "position": "Defender",
+      "number": 32,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/340566.png"
+    },
+    {
+      "name": "D. Marešić",
+      "position": "Defender",
+      "number": 15,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/7577.png"
+    },
+    {
+      "name": "D. Melnjak",
+      "position": "Midfielder",
+      "number": 17,
+      "age": 33,
+      "photo": "https://media.api-sports.io/football/players/50027.png"
+    },
+    {
+      "name": "R. Raci",
+      "position": "Defender",
+      "number": 14,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/544629.png"
+    },
+    {
+      "name": "M. Skelin",
+      "position": "Defender",
+      "number": 36,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/412892.png"
+    },
+    {
+      "name": "A. Van Hoorenbeeck",
+      "position": "Defender",
+      "number": 5,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/8935.png"
+    },
+    {
+      "name": "E. Brruti",
+      "position": "Midfielder",
+      "number": 19,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/278834.png"
+    },
+    {
+      "name": "L. Dendoncker",
+      "position": "Defender",
+      "number": 18,
+      "age": 30,
+      "photo": "https://media.api-sports.io/football/players/2922.png"
+    },
+    {
+      "name": "K. Fayad",
+      "position": "Midfielder",
+      "number": 8,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/326088.png"
+    },
+    {
+      "name": "A. Guram",
+      "position": "Midfielder",
+      "number": 26,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/640441.png"
+    },
+    {
+      "name": "I. Kutia",
+      "position": "Midfielder",
+      "number": 39,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/634182.png"
+    },
+    {
+      "name": "Carlos Martín",
+      "position": "Midfielder",
+      "number": 77,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/324750.png"
+    },
+    {
+      "name": "A. Pajaziti",
+      "position": "Midfielder",
+      "number": 4,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/278059.png"
+    },
+    {
+      "name": "A. Sutalo",
+      "position": "Midfielder",
+      "number": 16,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/602741.png"
+    },
+    {
+      "name": "Alberto del Moral",
+      "position": "Midfielder",
+      "number": 20,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/181474.png"
+    },
+    {
+      "name": "Dominik Babic",
+      "position": "Attacker",
+      "number": 41,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/593455.png"
+    },
+    {
+      "name": "R. Brajković",
+      "position": "Attacker",
+      "number": 28,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/364812.png"
+    },
+    {
+      "name": "M. Livaja",
+      "position": "Attacker",
+      "number": 10,
+      "age": 32,
+      "photo": "https://media.api-sports.io/football/players/611.png"
+    },
+    {
+      "name": "A. Sanyang",
+      "position": "Attacker",
+      "number": 7,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/111386.png"
+    },
+    {
+      "name": "M. Šego",
+      "position": "Attacker",
+      "number": 11,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/14352.png"
+    },
+    {
+      "name": "M. Šotiček",
+      "position": "Attacker",
+      "number": 23,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/375290.png"
+    },
+    {
+      "name": "P. Ugwuodo",
+      "position": "Attacker",
+      "number": 42,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/532455.png"
+    },
+    {
+      "name": "Dali",
+      "position": "Midfielder",
+      "number": 9,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/181394.png"
     }
   ],
   "paok": [
@@ -23787,7 +23794,7 @@ const teamSquads = {
     {
       "name": "B. Dunga",
       "position": "Defender",
-      "number": 37,
+      "number": 7,
       "age": 18,
       "photo": "https://media.api-sports.io/football/players/610833.png"
     },
@@ -23842,7 +23849,7 @@ const teamSquads = {
     },
     {
       "name": "G. Taylor",
-      "position": "Defender",
+      "position": "Midfielder",
       "number": 32,
       "age": 28,
       "photo": "https://media.api-sports.io/football/players/44784.png"
@@ -23947,7 +23954,7 @@ const teamSquads = {
     },
     {
       "name": "S. Banza",
-      "position": "Attacker",
+      "position": "Midfielder",
       "number": 24,
       "age": 29,
       "photo": "https://media.api-sports.io/football/players/20674.png"
@@ -23968,7 +23975,7 @@ const teamSquads = {
     },
     {
       "name": "A. Mythou",
-      "position": "Midfielder",
+      "position": "Attacker",
       "number": 56,
       "age": 18,
       "photo": "https://media.api-sports.io/football/players/446029.png"
@@ -23982,7 +23989,7 @@ const teamSquads = {
     },
     {
       "name": "S. Shoretire",
-      "position": "Attacker",
+      "position": "Midfielder",
       "number": 47,
       "age": 21,
       "photo": "https://media.api-sports.io/football/players/163054.png"
@@ -23993,6 +24000,535 @@ const teamSquads = {
       "number": 80,
       "age": 19,
       "photo": "https://media.api-sports.io/football/players/625352.png"
+    }
+  ],
+  "juventus": [
+    {
+      "name": "K. Grabara",
+      "position": "Goalkeeper",
+      "number": 1,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/15573.png"
+    },
+    {
+      "name": "S. Mangiapoco",
+      "position": "Goalkeeper",
+      "number": 22,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/476231.png"
+    },
+    {
+      "name": "Neto",
+      "position": "Goalkeeper",
+      "number": 33,
+      "age": 36,
+      "photo": "https://media.api-sports.io/football/players/912.png"
+    },
+    {
+      "name": "C. Pinsoglio",
+      "position": "Goalkeeper",
+      "number": 23,
+      "age": 35,
+      "photo": "https://media.api-sports.io/football/players/850.png"
+    },
+    {
+      "name": "R. Radu",
+      "position": "Goalkeeper",
+      "number": 40,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/597936.png"
+    },
+    {
+      "name": "G. Vicario",
+      "position": "Goalkeeper",
+      "number": 25,
+      "age": 29,
+      "photo": "https://media.api-sports.io/football/players/31354.png"
+    },
+    {
+      "name": "Bremer",
+      "position": "Defender",
+      "number": 3,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/30497.png"
+    },
+    {
+      "name": "J. Cabal",
+      "position": "Defender",
+      "number": 32,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/125674.png"
+    },
+    {
+      "name": "A. Cambiaso",
+      "position": "Midfielder",
+      "number": 20,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/127011.png"
+    },
+    {
+      "name": "Z. Çelik",
+      "position": "Midfielder",
+      "number": 2,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/22222.png"
+    },
+    {
+      "name": "C. Corradi",
+      "position": "Defender",
+      "number": 38,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/379068.png"
+    },
+    {
+      "name": "F. Gatti",
+      "position": "Defender",
+      "number": 4,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/268341.png"
+    },
+    {
+      "name": "P. Kalulu",
+      "position": "Defender",
+      "number": 15,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/162188.png"
+    },
+    {
+      "name": "L. Kelly",
+      "position": "Defender",
+      "number": 6,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/19263.png"
+    },
+    {
+      "name": "J. Lucumí",
+      "position": "Defender",
+      "number": 26,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/1929.png"
+    },
+    {
+      "name": "N. Rizzo",
+      "position": "Defender",
+      "number": 2,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/405298.png"
+    },
+    {
+      "name": "D. Rugani",
+      "position": "Defender",
+      "number": 24,
+      "age": 31,
+      "photo": "https://media.api-sports.io/football/players/861.png"
+    },
+    {
+      "name": "Douglas Luiz",
+      "position": "Midfielder",
+      "number": 12,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/47522.png"
+    },
+    {
+      "name": "T. Koopmeiners",
+      "position": "Midfielder",
+      "number": 8,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/36899.png"
+    },
+    {
+      "name": "M. Locatelli",
+      "position": "Midfielder",
+      "number": 5,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/30533.png"
+    },
+    {
+      "name": "G. Makiobo",
+      "position": "Midfielder",
+      "number": 6,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/498792.png"
+    },
+    {
+      "name": "W. McKennie",
+      "position": "Midfielder",
+      "number": 22,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/415.png"
+    },
+    {
+      "name": "A. Owusu",
+      "position": "Midfielder",
+      "number": 8,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/436927.png"
+    },
+    {
+      "name": "F. Pagnucco",
+      "position": "Midfielder",
+      "number": 43,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/410399.png"
+    },
+    {
+      "name": "P. Sarr",
+      "position": "Midfielder",
+      "number": 29,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/237129.png"
+    },
+    {
+      "name": "K. Thuram",
+      "position": "Midfielder",
+      "number": 19,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/116.png"
+    },
+    {
+      "name": "S. Turco",
+      "position": "Midfielder",
+      "number": 52,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/557038.png"
+    },
+    {
+      "name": "Kerim-Sam Alajbegović",
+      "position": "Midfielder",
+      "number": 17,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/395559.png"
+    },
+    {
+      "name": "J. Boga",
+      "position": "Attacker",
+      "number": 13,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/30531.png"
+    },
+    {
+      "name": "Francisco Conceição",
+      "position": "Midfielder",
+      "number": 7,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/161585.png"
+    },
+    {
+      "name": "A. Durmiši",
+      "position": "Attacker",
+      "number": 9,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/445447.png"
+    },
+    {
+      "name": "J. Ekhator",
+      "position": "Attacker",
+      "number": 18,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/451504.png"
+    },
+    {
+      "name": "D. Elimoghale",
+      "position": "Attacker",
+      "number": 14,
+      "age": 16,
+      "photo": "https://media.api-sports.io/football/players/561568.png"
+    },
+    {
+      "name": "N. González",
+      "position": "Attacker",
+      "number": 31,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/26315.png"
+    },
+    {
+      "name": "R. Kolo Muani",
+      "position": "Attacker",
+      "number": 9,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/21104.png"
+    },
+    {
+      "name": "A. Merola",
+      "position": "Attacker",
+      "number": 21,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/503461.png"
+    },
+    {
+      "name": "A. Milik",
+      "position": "Attacker",
+      "number": 14,
+      "age": 31,
+      "photo": "https://media.api-sports.io/football/players/333.png"
+    },
+    {
+      "name": "J. Oboavwoduo",
+      "position": "Attacker",
+      "number": 7,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/337941.png"
+    },
+    {
+      "name": "N. Woltemade",
+      "position": "Attacker",
+      "number": 27,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/158054.png"
+    },
+    {
+      "name": "K. Yıldız",
+      "position": "Attacker",
+      "number": 10,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/339883.png"
+    },
+    {
+      "name": "E. Zhegrova",
+      "position": "Attacker",
+      "number": 11,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/48392.png"
+    }
+  ],
+  "ferencvarosi-tc": [
+    {
+      "name": "D. Dibusz",
+      "position": "Goalkeeper",
+      "number": 90,
+      "age": 35,
+      "photo": "https://media.api-sports.io/football/players/28322.png"
+    },
+    {
+      "name": "L. Őri",
+      "position": "Goalkeeper",
+      "number": 33,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/290057.png"
+    },
+    {
+      "name": "Dániel István Radnóti",
+      "position": "Goalkeeper",
+      "number": 33,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/424461.png"
+    },
+    {
+      "name": "G. Szécsi",
+      "position": "Goalkeeper",
+      "number": 29,
+      "age": 36,
+      "photo": "https://media.api-sports.io/football/players/28209.png"
+    },
+    {
+      "name": "Á. Varga",
+      "position": "Goalkeeper",
+      "number": 1,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/28324.png"
+    },
+    {
+      "name": "E. Botka",
+      "position": "Defender",
+      "number": 21,
+      "age": 31,
+      "photo": "https://media.api-sports.io/football/players/28326.png"
+    },
+    {
+      "name": "M. Gómez",
+      "position": "Defender",
+      "number": 4,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/76109.png"
+    },
+    {
+      "name": "C. Lakatos",
+      "position": "Defender",
+      "number": 71,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/478483.png"
+    },
+    {
+      "name": "B. Nagy",
+      "position": "Defender",
+      "number": 77,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/127657.png"
+    },
+    {
+      "name": "O. Nagy",
+      "position": "Defender",
+      "number": 54,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/325356.png"
+    },
+    {
+      "name": "A. Osváth",
+      "position": "Defender",
+      "number": 14,
+      "age": 30,
+      "photo": "https://media.api-sports.io/football/players/28467.png"
+    },
+    {
+      "name": "T. Raemaekers",
+      "position": "Defender",
+      "number": 28,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/153287.png"
+    },
+    {
+      "name": "G. Zohoré",
+      "position": "Defender",
+      "number": 5,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/128993.png"
+    },
+    {
+      "name": "Á. Bagi",
+      "position": "Midfielder",
+      "number": 18,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/397433.png"
+    },
+    {
+      "name": "M. Bero",
+      "position": "Midfielder",
+      "number": 22,
+      "age": 30,
+      "photo": "https://media.api-sports.io/football/players/37122.png"
+    },
+    {
+      "name": "Cadu",
+      "position": "Defender",
+      "number": 20,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/216553.png"
+    },
+    {
+      "name": "M. Corbu",
+      "position": "Midfielder",
+      "number": 17,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/130148.png"
+    },
+    {
+      "name": "N. Keïta",
+      "position": "Midfielder",
+      "number": 8,
+      "age": 30,
+      "photo": "https://media.api-sports.io/football/players/294.png"
+    },
+    {
+      "name": "K. Lisztes",
+      "position": "Attacker",
+      "number": 76,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/342442.png"
+    },
+    {
+      "name": "A. Madarasz",
+      "position": "Midfielder",
+      "number": 72,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/544042.png"
+    },
+    {
+      "name": "H. Maïga",
+      "position": "Midfielder",
+      "number": 80,
+      "age": 29,
+      "photo": "https://media.api-sports.io/football/players/20531.png"
+    },
+    {
+      "name": "Á. Nagy",
+      "position": "Midfielder",
+      "number": 6,
+      "age": 30,
+      "photo": "https://media.api-sports.io/football/players/30481.png"
+    },
+    {
+      "name": "C. O&apos;Dowda",
+      "position": "Midfielder",
+      "number": 47,
+      "age": 30,
+      "photo": "https://media.api-sports.io/football/players/19272.png"
+    },
+    {
+      "name": "I. Pappoe",
+      "position": "Midfielder",
+      "number": 70,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/369411.png"
+    },
+    {
+      "name": "P. Rommens",
+      "position": "Midfielder",
+      "number": 88,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/37833.png"
+    },
+    {
+      "name": "K. Zachariassen",
+      "position": "Midfielder",
+      "number": 16,
+      "age": 31,
+      "photo": "https://media.api-sports.io/football/players/2027.png"
+    },
+    {
+      "name": "D. Arzani",
+      "position": "Attacker",
+      "number": 15,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/1121.png"
+    },
+    {
+      "name": "V. Birmančević",
+      "position": "Attacker",
+      "number": 7,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/45804.png"
+    },
+    {
+      "name": "B. Yusuf",
+      "position": "Midfielder",
+      "number": 11,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/199779.png"
+    },
+    {
+      "name": "L. Joseph",
+      "position": "Attacker",
+      "number": 75,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/21613.png"
+    },
+    {
+      "name": "F. Kovačević",
+      "position": "Attacker",
+      "number": 19,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/14517.png"
+    },
+    {
+      "name": "D. Kovacs",
+      "position": "Attacker",
+      "number": 30,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/691430.png"
+    },
+    {
+      "name": "J. Levi",
+      "position": "Attacker",
+      "number": 10,
+      "age": 29,
+      "photo": "https://media.api-sports.io/football/players/48072.png"
+    },
+    {
+      "name": "Szilárd Szabó",
+      "position": "Attacker",
+      "number": 13,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/419576.png"
     }
   ],
   "derry-city": [
@@ -24221,465 +24757,6 @@ const teamSquads = {
       "photo": "https://media.api-sports.io/football/players/20129.png"
     }
   ],
-  "hnk-hajduk-split": [
-    {
-      "name": "D. Fesyuk",
-      "position": "Goalkeeper",
-      "number": 99,
-      "age": 20,
-      "photo": "https://media.api-sports.io/football/players/381480.png"
-    },
-    {
-      "name": "I. Ivušić",
-      "position": "Goalkeeper",
-      "number": 1,
-      "age": 30,
-      "photo": "https://media.api-sports.io/football/players/14297.png"
-    },
-    {
-      "name": "T. Silić",
-      "position": "Goalkeeper",
-      "number": 33,
-      "age": 21,
-      "photo": "https://media.api-sports.io/football/players/292514.png"
-    },
-    {
-      "name": "D. Stipica",
-      "position": "Goalkeeper",
-      "number": 44,
-      "age": 32,
-      "photo": "https://media.api-sports.io/football/players/10990.png"
-    },
-    {
-      "name": "M. Acapandié",
-      "position": "Defender",
-      "number": 22,
-      "age": 21,
-      "photo": "https://media.api-sports.io/football/players/386438.png"
-    },
-    {
-      "name": "Roko Gabrić",
-      "position": "Defender",
-      "number": 3,
-      "age": 18,
-      "photo": "https://media.api-sports.io/football/players/629354.png"
-    },
-    {
-      "name": "D. Hadžikadunić",
-      "position": "Defender",
-      "number": 6,
-      "age": 27,
-      "photo": "https://media.api-sports.io/football/players/53517.png"
-    },
-    {
-      "name": "L. Hodak",
-      "position": "Defender",
-      "number": 38,
-      "age": 19,
-      "photo": "https://media.api-sports.io/football/players/449608.png"
-    },
-    {
-      "name": "Š. Hrgović",
-      "position": "Defender",
-      "number": 32,
-      "age": 21,
-      "photo": "https://media.api-sports.io/football/players/340566.png"
-    },
-    {
-      "name": "D. Marešić",
-      "position": "Defender",
-      "number": 15,
-      "age": 26,
-      "photo": "https://media.api-sports.io/football/players/7577.png"
-    },
-    {
-      "name": "D. Melnjak",
-      "position": "Defender",
-      "number": 17,
-      "age": 33,
-      "photo": "https://media.api-sports.io/football/players/50027.png"
-    },
-    {
-      "name": "R. Raci",
-      "position": "Defender",
-      "number": 14,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/544629.png"
-    },
-    {
-      "name": "M. Skelin",
-      "position": "Defender",
-      "number": 36,
-      "age": 19,
-      "photo": "https://media.api-sports.io/football/players/412892.png"
-    },
-    {
-      "name": "A. Van Hoorenbeeck",
-      "position": "Defender",
-      "number": 5,
-      "age": 27,
-      "photo": "https://media.api-sports.io/football/players/8935.png"
-    },
-    {
-      "name": "E. Brruti",
-      "position": "Midfielder",
-      "number": 19,
-      "age": 21,
-      "photo": "https://media.api-sports.io/football/players/278834.png"
-    },
-    {
-      "name": "L. Dendoncker",
-      "position": "Midfielder",
-      "number": 18,
-      "age": 30,
-      "photo": "https://media.api-sports.io/football/players/2922.png"
-    },
-    {
-      "name": "K. Fayad",
-      "position": "Midfielder",
-      "number": 8,
-      "age": 21,
-      "photo": "https://media.api-sports.io/football/players/326088.png"
-    },
-    {
-      "name": "A. Guram",
-      "position": "Midfielder",
-      "number": 26,
-      "age": 17,
-      "photo": "https://media.api-sports.io/football/players/640441.png"
-    },
-    {
-      "name": "I. Kutia",
-      "position": "Midfielder",
-      "number": 39,
-      "age": 18,
-      "photo": "https://media.api-sports.io/football/players/634182.png"
-    },
-    {
-      "name": "Carlos Martín",
-      "position": "Attacker",
-      "number": 77,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/324750.png"
-    },
-    {
-      "name": "A. Pajaziti",
-      "position": "Midfielder",
-      "number": 4,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/278059.png"
-    },
-    {
-      "name": "A. Sutalo",
-      "position": "Midfielder",
-      "number": 16,
-      "age": 19,
-      "photo": "https://media.api-sports.io/football/players/602741.png"
-    },
-    {
-      "name": "Alberto del Moral",
-      "position": "Midfielder",
-      "number": 20,
-      "age": 25,
-      "photo": "https://media.api-sports.io/football/players/181474.png"
-    },
-    {
-      "name": "Dominik Babic",
-      "position": "Attacker",
-      "number": 41,
-      "age": 19,
-      "photo": "https://media.api-sports.io/football/players/593455.png"
-    },
-    {
-      "name": "R. Brajković",
-      "position": "Attacker",
-      "number": 28,
-      "age": 20,
-      "photo": "https://media.api-sports.io/football/players/364812.png"
-    },
-    {
-      "name": "M. Livaja",
-      "position": "Attacker",
-      "number": 10,
-      "age": 32,
-      "photo": "https://media.api-sports.io/football/players/611.png"
-    },
-    {
-      "name": "A. Sanyang",
-      "position": "Midfielder",
-      "number": 7,
-      "age": 26,
-      "photo": "https://media.api-sports.io/football/players/111386.png"
-    },
-    {
-      "name": "M. Šego",
-      "position": "Attacker",
-      "number": 11,
-      "age": 25,
-      "photo": "https://media.api-sports.io/football/players/14352.png"
-    },
-    {
-      "name": "M. Šotiček",
-      "position": "Attacker",
-      "number": 23,
-      "age": 21,
-      "photo": "https://media.api-sports.io/football/players/375290.png"
-    },
-    {
-      "name": "P. Ugwuodo",
-      "position": "Attacker",
-      "number": 42,
-      "age": 19,
-      "photo": "https://media.api-sports.io/football/players/532455.png"
-    },
-    {
-      "name": "Dali",
-      "position": "Midfielder",
-      "number": 9,
-      "age": 25,
-      "photo": "https://media.api-sports.io/football/players/181394.png"
-    }
-  ],
-  "ferencvarosi-tc": [
-    {
-      "name": "D. Dibusz",
-      "position": "Goalkeeper",
-      "number": 90,
-      "age": 35,
-      "photo": "https://media.api-sports.io/football/players/28322.png"
-    },
-    {
-      "name": "L. Őri",
-      "position": "Goalkeeper",
-      "number": 33,
-      "age": 22,
-      "photo": "https://media.api-sports.io/football/players/290057.png"
-    },
-    {
-      "name": "Dániel István Radnóti",
-      "position": "Goalkeeper",
-      "number": 33,
-      "age": 19,
-      "photo": "https://media.api-sports.io/football/players/424461.png"
-    },
-    {
-      "name": "G. Szécsi",
-      "position": "Goalkeeper",
-      "number": 29,
-      "age": 36,
-      "photo": "https://media.api-sports.io/football/players/28209.png"
-    },
-    {
-      "name": "Á. Varga",
-      "position": "Goalkeeper",
-      "number": 1,
-      "age": 26,
-      "photo": "https://media.api-sports.io/football/players/28324.png"
-    },
-    {
-      "name": "E. Botka",
-      "position": "Defender",
-      "number": 21,
-      "age": 31,
-      "photo": "https://media.api-sports.io/football/players/28326.png"
-    },
-    {
-      "name": "M. Gómez",
-      "position": "Defender",
-      "number": 4,
-      "age": 26,
-      "photo": "https://media.api-sports.io/football/players/76109.png"
-    },
-    {
-      "name": "C. Lakatos",
-      "position": "Defender",
-      "number": 71,
-      "age": 19,
-      "photo": "https://media.api-sports.io/football/players/478483.png"
-    },
-    {
-      "name": "B. Nagy",
-      "position": "Defender",
-      "number": 77,
-      "age": 25,
-      "photo": "https://media.api-sports.io/football/players/127657.png"
-    },
-    {
-      "name": "O. Nagy",
-      "position": "Defender",
-      "number": 54,
-      "age": 22,
-      "photo": "https://media.api-sports.io/football/players/325356.png"
-    },
-    {
-      "name": "A. Osváth",
-      "position": "Defender",
-      "number": 14,
-      "age": 30,
-      "photo": "https://media.api-sports.io/football/players/28467.png"
-    },
-    {
-      "name": "T. Raemaekers",
-      "position": "Defender",
-      "number": 28,
-      "age": 25,
-      "photo": "https://media.api-sports.io/football/players/153287.png"
-    },
-    {
-      "name": "G. Zohoré",
-      "position": "Defender",
-      "number": 5,
-      "age": 25,
-      "photo": "https://media.api-sports.io/football/players/128993.png"
-    },
-    {
-      "name": "Á. Bagi",
-      "position": "Midfielder",
-      "number": 18,
-      "age": 19,
-      "photo": "https://media.api-sports.io/football/players/397433.png"
-    },
-    {
-      "name": "M. Bero",
-      "position": "Midfielder",
-      "number": 22,
-      "age": 30,
-      "photo": "https://media.api-sports.io/football/players/37122.png"
-    },
-    {
-      "name": "Cadu",
-      "position": "Defender",
-      "number": 20,
-      "age": 28,
-      "photo": "https://media.api-sports.io/football/players/216553.png"
-    },
-    {
-      "name": "M. Corbu",
-      "position": "Midfielder",
-      "number": 17,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/130148.png"
-    },
-    {
-      "name": "N. Keïta",
-      "position": "Midfielder",
-      "number": 8,
-      "age": 30,
-      "photo": "https://media.api-sports.io/football/players/294.png"
-    },
-    {
-      "name": "K. Lisztes",
-      "position": "Attacker",
-      "number": 76,
-      "age": 20,
-      "photo": "https://media.api-sports.io/football/players/342442.png"
-    },
-    {
-      "name": "A. Madarasz",
-      "position": "Midfielder",
-      "number": 72,
-      "age": 18,
-      "photo": "https://media.api-sports.io/football/players/544042.png"
-    },
-    {
-      "name": "H. Maïga",
-      "position": "Midfielder",
-      "number": 80,
-      "age": 29,
-      "photo": "https://media.api-sports.io/football/players/20531.png"
-    },
-    {
-      "name": "Á. Nagy",
-      "position": "Midfielder",
-      "number": 6,
-      "age": 30,
-      "photo": "https://media.api-sports.io/football/players/30481.png"
-    },
-    {
-      "name": "C. O&apos;Dowda",
-      "position": "Midfielder",
-      "number": 47,
-      "age": 30,
-      "photo": "https://media.api-sports.io/football/players/19272.png"
-    },
-    {
-      "name": "I. Pappoe",
-      "position": "Midfielder",
-      "number": 70,
-      "age": 22,
-      "photo": "https://media.api-sports.io/football/players/369411.png"
-    },
-    {
-      "name": "P. Rommens",
-      "position": "Midfielder",
-      "number": 88,
-      "age": 28,
-      "photo": "https://media.api-sports.io/football/players/37833.png"
-    },
-    {
-      "name": "K. Zachariassen",
-      "position": "Attacker",
-      "number": 16,
-      "age": 31,
-      "photo": "https://media.api-sports.io/football/players/2027.png"
-    },
-    {
-      "name": "D. Arzani",
-      "position": "Attacker",
-      "number": 15,
-      "age": 26,
-      "photo": "https://media.api-sports.io/football/players/1121.png"
-    },
-    {
-      "name": "V. Birmančević",
-      "position": "Attacker",
-      "number": 7,
-      "age": 27,
-      "photo": "https://media.api-sports.io/football/players/45804.png"
-    },
-    {
-      "name": "B. Yusuf",
-      "position": "Midfielder",
-      "number": 11,
-      "age": 25,
-      "photo": "https://media.api-sports.io/football/players/199779.png"
-    },
-    {
-      "name": "L. Joseph",
-      "position": "Attacker",
-      "number": 75,
-      "age": 25,
-      "photo": "https://media.api-sports.io/football/players/21613.png"
-    },
-    {
-      "name": "F. Kovačević",
-      "position": "Attacker",
-      "number": 19,
-      "age": 26,
-      "photo": "https://media.api-sports.io/football/players/14517.png"
-    },
-    {
-      "name": "D. Kovacs",
-      "position": "Attacker",
-      "number": 30,
-      "age": 19,
-      "photo": "https://media.api-sports.io/football/players/691430.png"
-    },
-    {
-      "name": "J. Levi",
-      "position": "Attacker",
-      "number": 10,
-      "age": 29,
-      "photo": "https://media.api-sports.io/football/players/48072.png"
-    },
-    {
-      "name": "Szilárd Szabó",
-      "position": "Attacker",
-      "number": 13,
-      "age": 19,
-      "photo": "https://media.api-sports.io/football/players/419576.png"
-    }
-  ],
   "vojvodina": [
     {
       "name": "B. Bogdanovic",
@@ -24788,7 +24865,7 @@ const teamSquads = {
     },
     {
       "name": "D. Milovanovic",
-      "position": "Attacker",
+      "position": "Midfielder",
       "number": 32,
       "age": 18,
       "photo": "https://media.api-sports.io/football/players/667300.png"
@@ -24837,7 +24914,7 @@ const teamSquads = {
     },
     {
       "name": "M. Kolarevic",
-      "position": "Midfielder",
+      "position": "Attacker",
       "number": 21,
       "age": 21,
       "photo": "https://media.api-sports.io/football/players/455476.png"
@@ -24858,7 +24935,7 @@ const teamSquads = {
     },
     {
       "name": "L. Ranđelović",
-      "position": "Midfielder",
+      "position": "Attacker",
       "number": 77,
       "age": 28,
       "photo": "https://media.api-sports.io/football/players/45792.png"
@@ -24872,7 +24949,7 @@ const teamSquads = {
     },
     {
       "name": "P. Sukacev",
-      "position": "Defender",
+      "position": "Attacker",
       "number": 27,
       "age": 20,
       "photo": "https://media.api-sports.io/football/players/456997.png"
@@ -25035,14 +25112,14 @@ const teamSquads = {
     },
     {
       "name": "N. Mbuku",
-      "position": "Midfielder",
+      "position": "Attacker",
       "number": 11,
       "age": 23,
       "photo": "https://media.api-sports.io/football/players/129670.png"
     },
     {
       "name": "A. Muja",
-      "position": "Attacker",
+      "position": "Midfielder",
       "number": 7,
       "age": 27,
       "photo": "https://media.api-sports.io/football/players/137403.png"
@@ -25071,7 +25148,7 @@ const teamSquads = {
     {
       "name": "M. Vandegaer",
       "position": "Attacker",
-      "number": null,
+      "number": 40,
       "age": 18,
       "photo": "https://media.api-sports.io/football/players/668452.png"
     },
@@ -25081,197 +25158,6 @@ const teamSquads = {
       "number": 60,
       "age": 23,
       "photo": "https://media.api-sports.io/football/players/381316.png"
-    }
-  ],
-  "cska-sofia": [
-    {
-      "name": "D. Evtimov",
-      "position": "Goalkeeper",
-      "number": 25,
-      "age": 32,
-      "photo": "https://media.api-sports.io/football/players/20162.png"
-    },
-    {
-      "name": "F. Lapoukhov",
-      "position": "Goalkeeper",
-      "number": 21,
-      "age": 22,
-      "photo": "https://media.api-sports.io/football/players/325077.png"
-    },
-    {
-      "name": "D. Nikolov",
-      "position": "Goalkeeper",
-      "number": 31,
-      "age": 19,
-      "photo": "https://media.api-sports.io/football/players/549108.png"
-    },
-    {
-      "name": "Dinis Almeida",
-      "position": "Defender",
-      "number": 4,
-      "age": 30,
-      "photo": "https://media.api-sports.io/football/players/26856.png"
-    },
-    {
-      "name": "B. Cotter",
-      "position": "Defender",
-      "number": 37,
-      "age": 27,
-      "photo": "https://media.api-sports.io/football/players/82007.png"
-    },
-    {
-      "name": "J. Gbamin",
-      "position": "Defender",
-      "number": 5,
-      "age": 30,
-      "photo": "https://media.api-sports.io/football/players/3240.png"
-    },
-    {
-      "name": "T. Ivanov",
-      "position": "Defender",
-      "number": 14,
-      "age": 21,
-      "photo": "https://media.api-sports.io/football/players/375004.png"
-    },
-    {
-      "name": "Á. Martino",
-      "position": "Defender",
-      "number": 17,
-      "age": 27,
-      "photo": "https://media.api-sports.io/football/players/5641.png"
-    },
-    {
-      "name": "Pastor",
-      "position": "Defender",
-      "number": 2,
-      "age": 26,
-      "photo": "https://media.api-sports.io/football/players/197253.png"
-    },
-    {
-      "name": "Facundo Santiago Rodríguez",
-      "position": "Defender",
-      "number": 32,
-      "age": 25,
-      "photo": "https://media.api-sports.io/football/players/6302.png"
-    },
-    {
-      "name": "A. Tunchev",
-      "position": "Defender",
-      "number": 91,
-      "age": 16,
-      "photo": "https://media.api-sports.io/football/players/546210.png"
-    },
-    {
-      "name": "A. Yordanov",
-      "position": "Defender",
-      "number": 19,
-      "age": 24,
-      "photo": "https://media.api-sports.io/football/players/11007.png"
-    },
-    {
-      "name": "G. Chorbadzhiyski",
-      "position": "Midfielder",
-      "number": 80,
-      "age": 21,
-      "photo": "https://media.api-sports.io/football/players/349211.png"
-    },
-    {
-      "name": "M. Ebong",
-      "position": "Midfielder",
-      "number": 7,
-      "age": 26,
-      "photo": "https://media.api-sports.io/football/players/7782.png"
-    },
-    {
-      "name": "J. Eto&apos;o",
-      "position": "Midfielder",
-      "number": 99,
-      "age": 25,
-      "photo": "https://media.api-sports.io/football/players/174834.png"
-    },
-    {
-      "name": "Bruno Jordão",
-      "position": "Midfielder",
-      "number": 6,
-      "age": 27,
-      "photo": "https://media.api-sports.io/football/players/1853.png"
-    },
-    {
-      "name": "V. Kaymakanov",
-      "position": "Midfielder",
-      "number": 34,
-      "age": 18,
-      "photo": "https://media.api-sports.io/football/players/546221.png"
-    },
-    {
-      "name": "Tamimou Ouorou",
-      "position": "Defender",
-      "number": 3,
-      "age": 22,
-      "photo": "https://media.api-sports.io/football/players/381024.png"
-    },
-    {
-      "name": "P. Panayotov",
-      "position": "Midfielder",
-      "number": 30,
-      "age": 20,
-      "photo": "https://media.api-sports.io/football/players/471581.png"
-    },
-    {
-      "name": "S. Sensi",
-      "position": "Midfielder",
-      "number": 8,
-      "age": 30,
-      "photo": "https://media.api-sports.io/football/players/30535.png"
-    },
-    {
-      "name": "I. Solet Bomawoko",
-      "position": "Midfielder",
-      "number": 94,
-      "age": 24,
-      "photo": "https://media.api-sports.io/football/players/174609.png"
-    },
-    {
-      "name": "M. Brahimi",
-      "position": "Midfielder",
-      "number": 11,
-      "age": 27,
-      "photo": "https://media.api-sports.io/football/players/85416.png"
-    },
-    {
-      "name": "S. Godoy",
-      "position": "Attacker",
-      "number": 9,
-      "age": 24,
-      "photo": "https://media.api-sports.io/football/players/278358.png"
-    },
-    {
-      "name": "C. Itu",
-      "position": "Midfielder",
-      "number": 67,
-      "age": 26,
-      "photo": "https://media.api-sports.io/football/players/42996.png"
-    },
-    {
-      "name": "Léo Pereira",
-      "position": "Attacker",
-      "number": 38,
-      "age": 26,
-      "photo": "https://media.api-sports.io/football/players/159774.png"
-    },
-    {
-      "name": "I. Pittas",
-      "position": "Attacker",
-      "number": 28,
-      "age": 29,
-      "photo": "https://media.api-sports.io/football/players/15518.png"
-    },
-    {
-      "name": "J. Zwarts",
-      "position": "Attacker",
-      "number": 10,
-      "age": 26,
-      "photo": "https://media.api-sports.io/football/players/37728.png"
     }
   ],
   "sunderland": [
@@ -25368,14 +25254,14 @@ const teamSquads = {
     },
     {
       "name": "D. Methalie",
-      "position": "Defender",
+      "position": "Midfielder",
       "number": 6,
       "age": 19,
       "photo": "https://media.api-sports.io/football/players/452697.png"
     },
     {
       "name": "T. Meunier",
-      "position": "Defender",
+      "position": "Midfielder",
       "number": 12,
       "age": 34,
       "photo": "https://media.api-sports.io/football/players/264.png"
@@ -25459,7 +25345,7 @@ const teamSquads = {
     },
     {
       "name": "J. Bi",
-      "position": "Attacker",
+      "position": "Midfielder",
       "number": 37,
       "age": 20,
       "photo": "https://media.api-sports.io/football/players/492528.png"
@@ -25487,7 +25373,7 @@ const teamSquads = {
     },
     {
       "name": "N. Angulo",
-      "position": "Midfielder",
+      "position": "Attacker",
       "number": 10,
       "age": 22,
       "photo": "https://media.api-sports.io/football/players/311543.png"
@@ -25556,6 +25442,430 @@ const teamSquads = {
       "photo": "https://media.api-sports.io/football/players/400033.png"
     }
   ],
+  "cska-sofia": [
+    {
+      "name": "D. Evtimov",
+      "position": "Goalkeeper",
+      "number": 25,
+      "age": 32,
+      "photo": "https://media.api-sports.io/football/players/20162.png"
+    },
+    {
+      "name": "F. Lapoukhov",
+      "position": "Goalkeeper",
+      "number": 21,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/325077.png"
+    },
+    {
+      "name": "D. Nikolov",
+      "position": "Goalkeeper",
+      "number": 31,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/549108.png"
+    },
+    {
+      "name": "Dinis Almeida",
+      "position": "Defender",
+      "number": 4,
+      "age": 30,
+      "photo": "https://media.api-sports.io/football/players/26856.png"
+    },
+    {
+      "name": "B. Cotter",
+      "position": "Defender",
+      "number": 37,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/82007.png"
+    },
+    {
+      "name": "J. Gbamin",
+      "position": "Midfielder",
+      "number": 5,
+      "age": 30,
+      "photo": "https://media.api-sports.io/football/players/3240.png"
+    },
+    {
+      "name": "T. Ivanov",
+      "position": "Defender",
+      "number": 14,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/375004.png"
+    },
+    {
+      "name": "Á. Martino",
+      "position": "Defender",
+      "number": 17,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/5641.png"
+    },
+    {
+      "name": "Pastor",
+      "position": "Defender",
+      "number": 2,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/197253.png"
+    },
+    {
+      "name": "Facundo Santiago Rodríguez",
+      "position": "Defender",
+      "number": 32,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/6302.png"
+    },
+    {
+      "name": "A. Tunchev",
+      "position": "Defender",
+      "number": 91,
+      "age": 16,
+      "photo": "https://media.api-sports.io/football/players/546210.png"
+    },
+    {
+      "name": "A. Yordanov",
+      "position": "Defender",
+      "number": 19,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/11007.png"
+    },
+    {
+      "name": "G. Chorbadzhiyski",
+      "position": "Midfielder",
+      "number": 80,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/349211.png"
+    },
+    {
+      "name": "M. Ebong",
+      "position": "Midfielder",
+      "number": 7,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/7782.png"
+    },
+    {
+      "name": "J. Eto&apos;o",
+      "position": "Midfielder",
+      "number": 99,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/174834.png"
+    },
+    {
+      "name": "Bruno Jordão",
+      "position": "Midfielder",
+      "number": 6,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/1853.png"
+    },
+    {
+      "name": "V. Kaymakanov",
+      "position": "Attacker",
+      "number": 34,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/546221.png"
+    },
+    {
+      "name": "Tamimou Ouorou",
+      "position": "Defender",
+      "number": 3,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/381024.png"
+    },
+    {
+      "name": "P. Panayotov",
+      "position": "Midfielder",
+      "number": 30,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/471581.png"
+    },
+    {
+      "name": "S. Sensi",
+      "position": "Midfielder",
+      "number": 8,
+      "age": 30,
+      "photo": "https://media.api-sports.io/football/players/30535.png"
+    },
+    {
+      "name": "I. Solet Bomawoko",
+      "position": "Midfielder",
+      "number": 94,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/174609.png"
+    },
+    {
+      "name": "M. Brahimi",
+      "position": "Midfielder",
+      "number": 11,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/85416.png"
+    },
+    {
+      "name": "S. Godoy",
+      "position": "Attacker",
+      "number": 9,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/278358.png"
+    },
+    {
+      "name": "C. Itu",
+      "position": "Midfielder",
+      "number": 67,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/42996.png"
+    },
+    {
+      "name": "Léo Pereira",
+      "position": "Attacker",
+      "number": 38,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/159774.png"
+    },
+    {
+      "name": "I. Pittas",
+      "position": "Attacker",
+      "number": 28,
+      "age": 29,
+      "photo": "https://media.api-sports.io/football/players/15518.png"
+    },
+    {
+      "name": "J. Zwarts",
+      "position": "Attacker",
+      "number": 10,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/37728.png"
+    }
+  ],
+  "trabzonspor": [
+    {
+      "name": "O. Çevikkan",
+      "position": "Goalkeeper",
+      "number": 25,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/394215.png"
+    },
+    {
+      "name": "Erol Colak",
+      "position": "Goalkeeper",
+      "number": 96,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/593479.png"
+    },
+    {
+      "name": "A. Onana",
+      "position": "Goalkeeper",
+      "number": 24,
+      "age": 29,
+      "photo": "https://media.api-sports.io/football/players/526.png"
+    },
+    {
+      "name": "A. Yıldırım",
+      "position": "Goalkeeper",
+      "number": 1,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/479721.png"
+    },
+    {
+      "name": "S. Akaydin",
+      "position": "Defender",
+      "number": 4,
+      "age": 31,
+      "photo": "https://media.api-sports.io/football/players/62490.png"
+    },
+    {
+      "name": "K. Akcay",
+      "position": "Defender",
+      "number": 81,
+      "age": 16,
+      "photo": "https://media.api-sports.io/football/players/671502.png"
+    },
+    {
+      "name": "M. Eskihellaç",
+      "position": "Attacker",
+      "number": 19,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/62323.png"
+    },
+    {
+      "name": "S. Lopes Cabral",
+      "position": "Defender",
+      "number": 55,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/308689.png"
+    },
+    {
+      "name": "C. Nwaiwu",
+      "position": "Defender",
+      "number": 27,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/371027.png"
+    },
+    {
+      "name": "C. Özkacar",
+      "position": "Defender",
+      "number": 39,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/72048.png"
+    },
+    {
+      "name": "Wagner Pina",
+      "position": "Defender",
+      "number": 20,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/332056.png"
+    },
+    {
+      "name": "S. Savić",
+      "position": "Defender",
+      "number": 15,
+      "age": 35,
+      "photo": "https://media.api-sports.io/football/players/39.png"
+    },
+    {
+      "name": "A. Tekke",
+      "position": "Defender",
+      "number": 94,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/610902.png"
+    },
+    {
+      "name": "B. Bouchouari",
+      "position": "Midfielder",
+      "number": 8,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/274355.png"
+    },
+    {
+      "name": "Yigithan Cubukcu",
+      "position": "Midfielder",
+      "number": 82,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/593482.png"
+    },
+    {
+      "name": "O. Ertem",
+      "position": "Midfielder",
+      "number": 90,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/498679.png"
+    },
+    {
+      "name": "Fabinho",
+      "position": "Midfielder",
+      "number": 6,
+      "age": 32,
+      "photo": "https://media.api-sports.io/football/players/299.png"
+    },
+    {
+      "name": "T. Jabol-Folcarelli",
+      "position": "Midfielder",
+      "number": 26,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/22408.png"
+    },
+    {
+      "name": "M. Kabasakal",
+      "position": "Midfielder",
+      "number": 57,
+      "age": 29,
+      "photo": "https://media.api-sports.io/football/players/158431.png"
+    },
+    {
+      "name": "R. Malinovskyi",
+      "position": "Midfielder",
+      "number": 17,
+      "age": 32,
+      "photo": "https://media.api-sports.io/football/players/1938.png"
+    },
+    {
+      "name": "B. Mendy",
+      "position": "Midfielder",
+      "number": 3,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/21087.png"
+    },
+    {
+      "name": "E. Muçi",
+      "position": "Midfielder",
+      "number": 7,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/3638.png"
+    },
+    {
+      "name": "O. Tufan",
+      "position": "Midfielder",
+      "number": 11,
+      "age": 30,
+      "photo": "https://media.api-sports.io/football/players/49942.png"
+    },
+    {
+      "name": "C. Çanak",
+      "position": "Attacker",
+      "number": 61,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/319514.png"
+    },
+    {
+      "name": "Franculino Djú",
+      "position": "Attacker",
+      "number": 9,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/340625.png"
+    },
+    {
+      "name": "A. Guren",
+      "position": "Attacker",
+      "number": 89,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/610667.png"
+    },
+    {
+      "name": "A. Habeşoğlu",
+      "position": "Attacker",
+      "number": 99,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/410454.png"
+    },
+    {
+      "name": "M. Mimaroğlu",
+      "position": "Attacker",
+      "number": 77,
+      "age": 31,
+      "photo": "https://media.api-sports.io/football/players/107660.png"
+    },
+    {
+      "name": "U. Nayir",
+      "position": "Attacker",
+      "number": 14,
+      "age": 32,
+      "photo": "https://media.api-sports.io/football/players/50246.png"
+    },
+    {
+      "name": "P. Onuachu",
+      "position": "Attacker",
+      "number": 30,
+      "age": 31,
+      "photo": "https://media.api-sports.io/football/players/15812.png"
+    },
+    {
+      "name": "Mohamed Salah",
+      "position": "Attacker",
+      "number": 10,
+      "age": 33,
+      "photo": "https://media.api-sports.io/football/players/306.png"
+    },
+    {
+      "name": "N. Saviolo",
+      "position": "Attacker",
+      "number": 70,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/454973.png"
+    },
+    {
+      "name": "A. Şimşir",
+      "position": "Attacker",
+      "number": 58,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/161790.png"
+    }
+  ],
   "fc-st-gallen": [
     {
       "name": "L. Zigi",
@@ -25615,7 +25925,7 @@ const teamSquads = {
     },
     {
       "name": "C. Okoroji",
-      "position": "Midfielder",
+      "position": "Defender",
       "number": 36,
       "age": 28,
       "photo": "https://media.api-sports.io/football/players/26241.png"
@@ -25643,7 +25953,7 @@ const teamSquads = {
     },
     {
       "name": "C. Boukhalfa",
-      "position": "Midfielder",
+      "position": "Attacker",
       "number": 11,
       "age": 26,
       "photo": "https://media.api-sports.io/football/players/178146.png"
@@ -25699,7 +26009,7 @@ const teamSquads = {
     },
     {
       "name": "A. Balde",
-      "position": "Attacker",
+      "position": "Midfielder",
       "number": 14,
       "age": 23,
       "photo": "https://media.api-sports.io/football/players/237068.png"
@@ -25713,7 +26023,7 @@ const teamSquads = {
     },
     {
       "name": "K. Csoboth",
-      "position": "Attacker",
+      "position": "Midfielder",
       "number": 27,
       "age": 25,
       "photo": "https://media.api-sports.io/football/players/41590.png"
@@ -25734,7 +26044,7 @@ const teamSquads = {
     },
     {
       "name": "E. Owusu",
-      "position": "Attacker",
+      "position": "Midfielder",
       "number": 47,
       "age": 19,
       "photo": "https://media.api-sports.io/football/players/336631.png"
@@ -25813,7 +26123,7 @@ const teamSquads = {
     },
     {
       "name": "K. Kostoulas",
-      "position": "Midfielder",
+      "position": "Defender",
       "number": 5,
       "age": 21,
       "photo": "https://media.api-sports.io/football/players/417556.png"
@@ -25890,7 +26200,7 @@ const teamSquads = {
     },
     {
       "name": "Aitor Cantalapiedra",
-      "position": "Midfielder",
+      "position": "Attacker",
       "number": 10,
       "age": 29,
       "photo": "https://media.api-sports.io/football/players/36848.png"
@@ -25911,7 +26221,7 @@ const teamSquads = {
     },
     {
       "name": "Z. Karachalios",
-      "position": "Defender",
+      "position": "Midfielder",
       "number": 6,
       "age": 29,
       "photo": "https://media.api-sports.io/football/players/26952.png"
@@ -25925,7 +26235,7 @@ const teamSquads = {
     },
     {
       "name": "T. Chatzigiovanis",
-      "position": "Midfielder",
+      "position": "Attacker",
       "number": 7,
       "age": 28,
       "photo": "https://media.api-sports.io/football/players/26748.png"
@@ -25953,7 +26263,7 @@ const teamSquads = {
     },
     {
       "name": "T. Nuss",
-      "position": "Midfielder",
+      "position": "Attacker",
       "number": 18,
       "age": 24,
       "photo": "https://media.api-sports.io/football/players/170077.png"
@@ -26178,239 +26488,6 @@ const teamSquads = {
       "photo": "https://media.api-sports.io/football/players/119278.png"
     }
   ],
-  "trabzonspor": [
-    {
-      "name": "O. Çevikkan",
-      "position": "Goalkeeper",
-      "number": 25,
-      "age": 19,
-      "photo": "https://media.api-sports.io/football/players/394215.png"
-    },
-    {
-      "name": "Erol Colak",
-      "position": "Goalkeeper",
-      "number": 96,
-      "age": 20,
-      "photo": "https://media.api-sports.io/football/players/593479.png"
-    },
-    {
-      "name": "A. Onana",
-      "position": "Goalkeeper",
-      "number": 24,
-      "age": 29,
-      "photo": "https://media.api-sports.io/football/players/526.png"
-    },
-    {
-      "name": "A. Yıldırım",
-      "position": "Goalkeeper",
-      "number": 1,
-      "age": 19,
-      "photo": "https://media.api-sports.io/football/players/479721.png"
-    },
-    {
-      "name": "S. Akaydin",
-      "position": "Defender",
-      "number": 4,
-      "age": 31,
-      "photo": "https://media.api-sports.io/football/players/62490.png"
-    },
-    {
-      "name": "K. Akcay",
-      "position": "Defender",
-      "number": 81,
-      "age": 16,
-      "photo": "https://media.api-sports.io/football/players/671502.png"
-    },
-    {
-      "name": "M. Eskihellaç",
-      "position": "Defender",
-      "number": 19,
-      "age": 28,
-      "photo": "https://media.api-sports.io/football/players/62323.png"
-    },
-    {
-      "name": "S. Lopes Cabral",
-      "position": "Defender",
-      "number": 55,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/308689.png"
-    },
-    {
-      "name": "C. Nwaiwu",
-      "position": "Defender",
-      "number": 27,
-      "age": 22,
-      "photo": "https://media.api-sports.io/football/players/371027.png"
-    },
-    {
-      "name": "C. Özkacar",
-      "position": "Defender",
-      "number": 39,
-      "age": 25,
-      "photo": "https://media.api-sports.io/football/players/72048.png"
-    },
-    {
-      "name": "Wagner Pina",
-      "position": "Defender",
-      "number": 20,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/332056.png"
-    },
-    {
-      "name": "S. Savić",
-      "position": "Defender",
-      "number": 15,
-      "age": 35,
-      "photo": "https://media.api-sports.io/football/players/39.png"
-    },
-    {
-      "name": "A. Tekke",
-      "position": "Defender",
-      "number": 94,
-      "age": 17,
-      "photo": "https://media.api-sports.io/football/players/610902.png"
-    },
-    {
-      "name": "B. Bouchouari",
-      "position": "Midfielder",
-      "number": 8,
-      "age": 24,
-      "photo": "https://media.api-sports.io/football/players/274355.png"
-    },
-    {
-      "name": "Yigithan Cubukcu",
-      "position": "Midfielder",
-      "number": 82,
-      "age": 17,
-      "photo": "https://media.api-sports.io/football/players/593482.png"
-    },
-    {
-      "name": "O. Ertem",
-      "position": "Midfielder",
-      "number": 90,
-      "age": 17,
-      "photo": "https://media.api-sports.io/football/players/498679.png"
-    },
-    {
-      "name": "Fabinho",
-      "position": "Midfielder",
-      "number": 6,
-      "age": 32,
-      "photo": "https://media.api-sports.io/football/players/299.png"
-    },
-    {
-      "name": "T. Jabol-Folcarelli",
-      "position": "Midfielder",
-      "number": 26,
-      "age": 26,
-      "photo": "https://media.api-sports.io/football/players/22408.png"
-    },
-    {
-      "name": "M. Kabasakal",
-      "position": "Midfielder",
-      "number": 57,
-      "age": 29,
-      "photo": "https://media.api-sports.io/football/players/158431.png"
-    },
-    {
-      "name": "R. Malinovskyi",
-      "position": "Midfielder",
-      "number": 17,
-      "age": 32,
-      "photo": "https://media.api-sports.io/football/players/1938.png"
-    },
-    {
-      "name": "B. Mendy",
-      "position": "Midfielder",
-      "number": 3,
-      "age": 26,
-      "photo": "https://media.api-sports.io/football/players/21087.png"
-    },
-    {
-      "name": "E. Muçi",
-      "position": "Midfielder",
-      "number": 7,
-      "age": 24,
-      "photo": "https://media.api-sports.io/football/players/3638.png"
-    },
-    {
-      "name": "O. Tufan",
-      "position": "Midfielder",
-      "number": 11,
-      "age": 30,
-      "photo": "https://media.api-sports.io/football/players/49942.png"
-    },
-    {
-      "name": "C. Çanak",
-      "position": "Attacker",
-      "number": 61,
-      "age": 21,
-      "photo": "https://media.api-sports.io/football/players/319514.png"
-    },
-    {
-      "name": "Franculino Djú",
-      "position": "Attacker",
-      "number": 9,
-      "age": 21,
-      "photo": "https://media.api-sports.io/football/players/340625.png"
-    },
-    {
-      "name": "A. Guren",
-      "position": "Attacker",
-      "number": 89,
-      "age": 18,
-      "photo": "https://media.api-sports.io/football/players/610667.png"
-    },
-    {
-      "name": "A. Habeşoğlu",
-      "position": "Attacker",
-      "number": 99,
-      "age": 21,
-      "photo": "https://media.api-sports.io/football/players/410454.png"
-    },
-    {
-      "name": "M. Mimaroğlu",
-      "position": "Attacker",
-      "number": 77,
-      "age": 31,
-      "photo": "https://media.api-sports.io/football/players/107660.png"
-    },
-    {
-      "name": "U. Nayir",
-      "position": "Attacker",
-      "number": 14,
-      "age": 32,
-      "photo": "https://media.api-sports.io/football/players/50246.png"
-    },
-    {
-      "name": "P. Onuachu",
-      "position": "Attacker",
-      "number": 30,
-      "age": 31,
-      "photo": "https://media.api-sports.io/football/players/15812.png"
-    },
-    {
-      "name": "Mohamed Salah",
-      "position": "Attacker",
-      "number": 10,
-      "age": 33,
-      "photo": "https://media.api-sports.io/football/players/306.png"
-    },
-    {
-      "name": "N. Saviolo",
-      "position": "Attacker",
-      "number": 70,
-      "age": 22,
-      "photo": "https://media.api-sports.io/football/players/454973.png"
-    },
-    {
-      "name": "A. Şimşir",
-      "position": "Attacker",
-      "number": 58,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/161790.png"
-    }
-  ],
   "pafos": [
     {
       "name": "N. Kyriakidis",
@@ -26575,7 +26652,7 @@ const teamSquads = {
     },
     {
       "name": "Anderson Silva",
-      "position": "Midfielder",
+      "position": "Attacker",
       "number": 33,
       "age": 28,
       "photo": "https://media.api-sports.io/football/players/41560.png"
@@ -26669,7 +26746,7 @@ const teamSquads = {
     {
       "name": "B. Valko",
       "position": "Goalkeeper",
-      "number": 1,
+      "number": 22,
       "age": 16,
       "photo": "https://media.api-sports.io/football/players/665747.png"
     },
@@ -26696,7 +26773,7 @@ const teamSquads = {
     },
     {
       "name": "T. Hranica",
-      "position": "Defender",
+      "position": "Midfielder",
       "number": 21,
       "age": 20,
       "photo": "https://media.api-sports.io/football/players/428522.png"
@@ -26752,7 +26829,7 @@ const teamSquads = {
     },
     {
       "name": "X. Adang",
-      "position": "Midfielder",
+      "position": "Attacker",
       "number": 6,
       "age": 21,
       "photo": "https://media.api-sports.io/football/players/393158.png"
@@ -26802,14 +26879,14 @@ const teamSquads = {
     {
       "name": "R. Petruška",
       "position": "Midfielder",
-      "number": 17,
+      "number": 77,
       "age": 19,
       "photo": "https://media.api-sports.io/football/players/412874.png"
     },
     {
       "name": "P. Baleja",
       "position": "Attacker",
-      "number": 10,
+      "number": 9,
       "age": 18,
       "photo": "https://media.api-sports.io/football/players/481846.png"
     },
@@ -26836,14 +26913,14 @@ const teamSquads = {
     },
     {
       "name": "F. Kóša",
-      "position": "Attacker",
+      "position": "Midfielder",
       "number": 7,
       "age": 19,
       "photo": "https://media.api-sports.io/football/players/394659.png"
     },
     {
       "name": "M. Roginić",
-      "position": "Attacker",
+      "position": "Defender",
       "number": 95,
       "age": 30,
       "photo": "https://media.api-sports.io/football/players/40790.png"
@@ -27034,215 +27111,159 @@ const teamSquads = {
     },
     {
       "name": "M. van Buren",
-      "position": "Midfielder",
+      "position": "Attacker",
       "number": 10,
       "age": 33,
       "photo": "https://media.api-sports.io/football/players/1252.png"
     }
   ],
-  "aluminij": [
+  "vestri": [
     {
-      "name": "A. Mrežar",
+      "name": "B. Snaedal",
+      "position": "Goalkeeper",
+      "number": 33,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/539384.png"
+    },
+    {
+      "name": "M. Steinarsson",
       "position": "Goalkeeper",
       "number": 1,
-      "age": 25,
-      "photo": "https://media.api-sports.io/football/players/107122.png"
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/161777.png"
     },
     {
-      "name": "F. Raduha",
-      "position": "Goalkeeper",
-      "number": 31,
-      "age": 28,
-      "photo": "https://media.api-sports.io/football/players/110067.png"
-    },
-    {
-      "name": "L. Seliga",
-      "position": "Goalkeeper",
-      "number": 16,
-      "age": 17,
-      "photo": "https://media.api-sports.io/football/players/667176.png"
-    },
-    {
-      "name": "Lukas Tomažič",
-      "position": "Goalkeeper",
-      "number": 66,
-      "age": 20,
-      "photo": "https://media.api-sports.io/football/players/339971.png"
-    },
-    {
-      "name": "A. Bekavac",
+      "name": "G. Einarsson",
       "position": "Defender",
-      "number": 12,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/270225.png"
+      "number": 45,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/365356.png"
     },
     {
-      "name": "M. Boben",
+      "name": "Birkir Eydal",
+      "position": "Defender",
+      "number": 14,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/265406.png"
+    },
+    {
+      "name": "E. Garðarsson",
+      "position": "Defender",
+      "number": 22,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/72691.png"
+    },
+    {
+      "name": "M. Hagbardsson",
+      "position": "Defender",
+      "number": 18,
+      "age": 15,
+      "photo": "https://media.api-sports.io/football/players/539359.png"
+    },
+    {
+      "name": "G. Hauksson",
+      "position": "Defender",
+      "number": 17,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/61756.png"
+    },
+    {
+      "name": "Devyn Payne",
       "position": "Defender",
       "number": 5,
-      "age": 31,
-      "photo": "https://media.api-sports.io/football/players/30950.png"
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/467907.png"
     },
     {
-      "name": "L. Drevensek",
-      "position": "Defender",
-      "number": 21,
-      "age": 18,
-      "photo": "https://media.api-sports.io/football/players/559760.png"
-    },
-    {
-      "name": "M. Schaubach",
-      "position": "Defender",
-      "number": 34,
-      "age": 17,
-      "photo": "https://media.api-sports.io/football/players/613798.png"
-    },
-    {
-      "name": "R. Schaubach",
-      "position": "Defender",
-      "number": 4,
-      "age": 21,
-      "photo": "https://media.api-sports.io/football/players/335210.png"
-    },
-    {
-      "name": "D. Šimunić",
-      "position": "Defender",
+      "name": "I. Baldé",
+      "position": "Midfielder",
       "number": 6,
-      "age": 22,
-      "photo": "https://media.api-sports.io/football/players/382155.png"
+      "age": 29,
+      "photo": "https://media.api-sports.io/football/players/187279.png"
     },
     {
-      "name": "H. Sørensen",
-      "position": "Defender",
-      "number": 80,
-      "age": 24,
-      "photo": "https://media.api-sports.io/football/players/162387.png"
-    },
-    {
-      "name": "V. Težak",
-      "position": "Defender",
-      "number": 32,
-      "age": 20,
-      "photo": "https://media.api-sports.io/football/players/358649.png"
-    },
-    {
-      "name": "D. Zajšek",
-      "position": "Defender",
-      "number": 3,
-      "age": 22,
-      "photo": "https://media.api-sports.io/football/players/345469.png"
-    },
-    {
-      "name": "Ammeer Auwal",
+      "name": "A. Diagne",
       "position": "Midfielder",
-      "number": null,
-      "age": 20,
-      "photo": "https://media.api-sports.io/football/players/680940.png"
-    },
-    {
-      "name": "M. Blazic",
-      "position": "Midfielder",
-      "number": 27,
+      "number": 16,
       "age": 19,
-      "photo": "https://media.api-sports.io/football/players/611435.png"
+      "photo": "https://media.api-sports.io/football/players/539321.png"
     },
     {
-      "name": "T. Jagić",
+      "name": "S. Fall",
       "position": "Midfielder",
-      "number": 14,
-      "age": 28,
-      "photo": "https://media.api-sports.io/football/players/355212.png"
+      "number": 77,
+      "age": 32,
+      "photo": "https://media.api-sports.io/football/players/89562.png"
     },
     {
-      "name": "E. Kramberger",
+      "name": "F. Gbadamosi",
+      "position": "Midfielder",
+      "number": 4,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/317357.png"
+    },
+    {
+      "name": "T. G. Hafthorsson",
+      "position": "Midfielder",
+      "number": 10,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/539207.png"
+    },
+    {
+      "name": "B. Hermannsson",
       "position": "Midfielder",
       "number": 23,
-      "age": 19,
-      "photo": "https://media.api-sports.io/football/players/576928.png"
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/89490.png"
     },
     {
-      "name": "Marko Mladenovic",
-      "position": "Midfielder",
-      "number": 7,
-      "age": 20,
-      "photo": "https://media.api-sports.io/football/players/354084.png"
-    },
-    {
-      "name": "S. Rogina",
-      "position": "Midfielder",
-      "number": 18,
-      "age": 24,
-      "photo": "https://media.api-sports.io/football/players/270340.png"
-    },
-    {
-      "name": "Seyni Sene",
-      "position": "Midfielder",
-      "number": 53,
-      "age": 18,
-      "photo": "https://media.api-sports.io/football/players/692229.png"
-    },
-    {
-      "name": "M. Vrbanec",
+      "name": "A. Jóhannsson",
       "position": "Midfielder",
       "number": 13,
-      "age": 29,
-      "photo": "https://media.api-sports.io/football/players/109686.png"
+      "age": 16,
+      "photo": "https://media.api-sports.io/football/players/493726.png"
     },
     {
-      "name": "M. Bajraj",
-      "position": "Attacker",
-      "number": 25,
-      "age": 25,
-      "photo": "https://media.api-sports.io/football/players/138056.png"
+      "name": "Heidberg Kristjansson Gabriel",
+      "position": "Midfielder",
+      "number": 2,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/656789.png"
     },
     {
-      "name": "A. Bloudek",
+      "name": "T. Phete",
+      "position": "Midfielder",
+      "number": 12,
+      "age": 32,
+      "photo": "https://media.api-sports.io/football/players/42011.png"
+    },
+    {
+      "name": "G. Svavarsson",
+      "position": "Midfielder",
+      "number": 15,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/263041.png"
+    },
+    {
+      "name": "E. Agyemang Duah",
       "position": "Attacker",
-      "number": 9,
+      "number": 19,
       "age": 22,
-      "photo": "https://media.api-sports.io/football/players/388697.png"
+      "photo": "https://media.api-sports.io/football/players/304127.png"
     },
     {
-      "name": "T. Modric",
+      "name": "A. Mörfelt",
       "position": "Attacker",
-      "number": 24,
-      "age": null,
-      "photo": "https://media.api-sports.io/football/players/648696.png"
+      "number": 27,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/127477.png"
     },
     {
-      "name": "B. Osuji",
+      "name": "J. Selvén",
       "position": "Attacker",
       "number": 11,
-      "age": 29,
-      "photo": "https://media.api-sports.io/football/players/109717.png"
-    },
-    {
-      "name": "P. Petriško",
-      "position": "Attacker",
-      "number": 44,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/329502.png"
-    },
-    {
-      "name": "Robert Ramsak",
-      "position": "Attacker",
-      "number": 10,
-      "age": 19,
-      "photo": "https://media.api-sports.io/football/players/394666.png"
-    },
-    {
-      "name": "B. Susso",
-      "position": "Attacker",
-      "number": 45,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/307429.png"
-    },
-    {
-      "name": "I. Svržnjak",
-      "position": "Attacker",
-      "number": 20,
-      "age": 24,
-      "photo": "https://media.api-sports.io/football/players/14725.png"
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/404170.png"
     }
   ],
   "torreense": [
@@ -27451,7 +27472,7 @@ const teamSquads = {
     },
     {
       "name": "Costinha",
-      "position": "Midfielder",
+      "position": "Attacker",
       "number": 10,
       "age": 33,
       "photo": "https://media.api-sports.io/football/players/41423.png"
@@ -27493,7 +27514,7 @@ const teamSquads = {
     },
     {
       "name": "Manu Pozo",
-      "position": "Midfielder",
+      "position": "Attacker",
       "number": 11,
       "age": 24,
       "photo": "https://media.api-sports.io/football/players/286961.png"
@@ -27513,153 +27534,463 @@ const teamSquads = {
       "photo": "https://media.api-sports.io/football/players/371927.png"
     }
   ],
-  "vestri": [
+  "brighton": [
     {
-      "name": "B. Snaedal",
+      "name": "S. Hall",
       "position": "Goalkeeper",
-      "number": 33,
-      "age": 19,
-      "photo": "https://media.api-sports.io/football/players/539384.png"
+      "number": 61,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/350353.png"
     },
     {
-      "name": "M. Steinarsson",
+      "name": "T. McGill",
+      "position": "Goalkeeper",
+      "number": 38,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/167663.png"
+    },
+    {
+      "name": "J. Steele",
+      "position": "Goalkeeper",
+      "number": 23,
+      "age": 35,
+      "photo": "https://media.api-sports.io/football/players/18960.png"
+    },
+    {
+      "name": "B. Verbruggen",
       "position": "Goalkeeper",
       "number": 1,
-      "age": 24,
-      "photo": "https://media.api-sports.io/football/players/161777.png"
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/129058.png"
     },
     {
-      "name": "G. Einarsson",
+      "name": "O. Boscagli",
       "position": "Defender",
-      "number": 45,
-      "age": 20,
-      "photo": "https://media.api-sports.io/football/players/365356.png"
-    },
-    {
-      "name": "Birkir Eydal",
-      "position": "Defender",
-      "number": 14,
-      "age": 25,
-      "photo": "https://media.api-sports.io/football/players/265406.png"
-    },
-    {
-      "name": "E. Garðarsson",
-      "position": "Defender",
-      "number": 22,
+      "number": 21,
       "age": 28,
-      "photo": "https://media.api-sports.io/football/players/72691.png"
+      "photo": "https://media.api-sports.io/football/players/22160.png"
     },
     {
-      "name": "M. Hagbardsson",
+      "name": "Costinha",
       "position": "Defender",
-      "number": 18,
-      "age": 15,
-      "photo": "https://media.api-sports.io/football/players/539359.png"
-    },
-    {
-      "name": "G. Hauksson",
-      "position": "Defender",
-      "number": 17,
+      "number": 20,
       "age": 26,
-      "photo": "https://media.api-sports.io/football/players/61756.png"
+      "photo": "https://media.api-sports.io/football/players/204037.png"
     },
     {
-      "name": "Devyn Payne",
+      "name": "M. De Cuyper",
+      "position": "Defender",
+      "number": 29,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/162007.png"
+    },
+    {
+      "name": "L. Dunk",
       "position": "Defender",
       "number": 5,
-      "age": 20,
-      "photo": "https://media.api-sports.io/football/players/467907.png"
+      "age": 34,
+      "photo": "https://media.api-sports.io/football/players/18963.png"
     },
     {
-      "name": "I. Baldé",
-      "position": "Midfielder",
-      "number": 6,
-      "age": 29,
-      "photo": "https://media.api-sports.io/football/players/187279.png"
-    },
-    {
-      "name": "A. Diagne",
-      "position": "Midfielder",
-      "number": 16,
-      "age": 19,
-      "photo": "https://media.api-sports.io/football/players/539321.png"
-    },
-    {
-      "name": "S. Fall",
-      "position": "Midfielder",
-      "number": 77,
-      "age": 32,
-      "photo": "https://media.api-sports.io/football/players/89562.png"
-    },
-    {
-      "name": "F. Gbadamosi",
-      "position": "Midfielder",
-      "number": 4,
-      "age": 27,
-      "photo": "https://media.api-sports.io/football/players/317357.png"
-    },
-    {
-      "name": "T. G. Hafthorsson",
-      "position": "Midfielder",
-      "number": 10,
-      "age": 24,
-      "photo": "https://media.api-sports.io/football/players/539207.png"
-    },
-    {
-      "name": "B. Hermannsson",
-      "position": "Midfielder",
-      "number": 23,
+      "name": "J. Hadjam",
+      "position": "Defender",
+      "number": 3,
       "age": 22,
-      "photo": "https://media.api-sports.io/football/players/89490.png"
+      "photo": "https://media.api-sports.io/football/players/271539.png"
     },
     {
-      "name": "A. Jóhannsson",
+      "name": "F. Kadıoğlu",
+      "position": "Defender",
+      "number": 24,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/1361.png"
+    },
+    {
+      "name": "P. Struijk",
+      "position": "Defender",
+      "number": 4,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/64003.png"
+    },
+    {
+      "name": "M. Svoboda",
+      "position": "Defender",
+      "number": 30,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/7090.png"
+    },
+    {
+      "name": "L. Vušković",
+      "position": "Defender",
+      "number": 44,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/387521.png"
+    },
+    {
+      "name": "José María Andrés Baixauli",
+      "position": "Midfielder",
+      "number": 14,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/388871.png"
+    },
+    {
+      "name": "Y. Ayari",
+      "position": "Midfielder",
+      "number": 26,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/265820.png"
+    },
+    {
+      "name": "O. Azeez",
+      "position": "Attacker",
+      "number": 39,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/282637.png"
+    },
+    {
+      "name": "D. Gómez",
+      "position": "Midfielder",
+      "number": 25,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/278370.png"
+    },
+    {
+      "name": "P. Groß",
       "position": "Midfielder",
       "number": 13,
-      "age": 16,
-      "photo": "https://media.api-sports.io/football/players/493726.png"
+      "age": 34,
+      "photo": "https://media.api-sports.io/football/players/18970.png"
     },
     {
-      "name": "Heidberg Kristjansson Gabriel",
+      "name": "J. Hinshelwood",
       "position": "Midfielder",
-      "number": 2,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/656789.png"
+      "number": 8,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/305730.png"
     },
     {
-      "name": "T. Phete",
+      "name": "Y. Ibrahim",
       "position": "Midfielder",
+      "number": 59,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/579114.png"
+    },
+    {
+      "name": "J. Middleton",
+      "position": "Midfielder",
+      "number": 6,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/570150.png"
+    },
+    {
+      "name": "S. Nti",
+      "position": "Midfielder",
+      "number": 6,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/557377.png"
+    },
+    {
+      "name": "M. O&apos;Riley",
+      "position": "Midfielder",
+      "number": 33,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/19030.png"
+    },
+    {
+      "name": "M. Wieffer",
+      "position": "Midfielder",
+      "number": 27,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/92993.png"
+    },
+    {
+      "name": "M. Yalcouyé",
+      "position": "Midfielder",
+      "number": 35,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/410125.png"
+    },
+    {
+      "name": "P. David",
+      "position": "Attacker",
       "number": 12,
-      "age": 32,
-      "photo": "https://media.api-sports.io/football/players/42011.png"
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/313353.png"
     },
     {
-      "name": "G. Svavarsson",
+      "name": "C. Kostoulas",
+      "position": "Midfielder",
+      "number": 19,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/392482.png"
+    },
+    {
+      "name": "Y. Minteh",
+      "position": "Attacker",
+      "number": 11,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/383685.png"
+    },
+    {
+      "name": "N. Oriola",
+      "position": "Attacker",
+      "number": 11,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/553958.png"
+    },
+    {
+      "name": "I. Osman",
       "position": "Midfielder",
       "number": 15,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/293643.png"
+    },
+    {
+      "name": "G. Rutter",
+      "position": "Attacker",
+      "number": 10,
       "age": 23,
-      "photo": "https://media.api-sports.io/football/players/263041.png"
+      "photo": "https://media.api-sports.io/football/players/90590.png"
     },
     {
-      "name": "E. Agyemang Duah",
+      "name": "Z. Yohanna",
       "position": "Attacker",
+      "number": 36,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/524411.png"
+    }
+  ],
+  "monaco": [
+    {
+      "name": "L. Hrádecký",
+      "position": "Goalkeeper",
+      "number": 1,
+      "age": 36,
+      "photo": "https://media.api-sports.io/football/players/963.png"
+    },
+    {
+      "name": "P. Köhn",
+      "position": "Goalkeeper",
+      "number": 16,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/7313.png"
+    },
+    {
+      "name": "L. Lubaki",
+      "position": "Goalkeeper",
+      "number": 60,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/568399.png"
+    },
+    {
+      "name": "J. Stawiecki",
+      "position": "Goalkeeper",
+      "number": 40,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/440070.png"
+    },
+    {
+      "name": "E. Dier",
+      "position": "Defender",
+      "number": 15,
+      "age": 32,
+      "photo": "https://media.api-sports.io/football/players/175.png"
+    },
+    {
+      "name": "M. Gomes",
+      "position": "Defender",
+      "number": 52,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/568140.png"
+    },
+    {
+      "name": "C. Mawissa Elebi",
+      "position": "Defender",
+      "number": 13,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/371916.png"
+    },
+    {
+      "name": "Flávio Nazinho",
+      "position": "Defender",
+      "number": 20,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/294722.png"
+    },
+    {
+      "name": "S. Nibombé",
+      "position": "Defender",
+      "number": 44,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/449676.png"
+    },
+    {
+      "name": "M. Salisu",
+      "position": "Defender",
+      "number": 22,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/47480.png"
+    },
+    {
+      "name": "Sadibou Sané",
+      "position": "Defender",
+      "number": 72,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/428084.png"
+    },
+    {
+      "name": "J. Teze",
+      "position": "Defender",
+      "number": 4,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/231.png"
+    },
+    {
+      "name": "I. Touré",
+      "position": "Midfielder",
+      "number": 49,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/488264.png"
+    },
+    {
+      "name": "Vanderson",
+      "position": "Midfielder",
+      "number": 2,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/291649.png"
+    },
+    {
+      "name": "A. Assab",
+      "position": "Midfielder",
+      "number": 41,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/568479.png"
+    },
+    {
+      "name": "Ilies Belmokhtar",
+      "position": "Midfielder",
+      "number": 48,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/621554.png"
+    },
+    {
+      "name": "Pape Cabral",
+      "position": "Midfielder",
       "number": 19,
-      "age": 22,
-      "photo": "https://media.api-sports.io/football/players/304127.png"
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/543470.png"
     },
     {
-      "name": "A. Mörfelt",
-      "position": "Attacker",
-      "number": 27,
-      "age": 25,
-      "photo": "https://media.api-sports.io/football/players/127477.png"
+      "name": "L. Camara",
+      "position": "Midfielder",
+      "number": 8,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/374058.png"
     },
     {
-      "name": "J. Selvén",
+      "name": "M. Coulibaly",
+      "position": "Midfielder",
+      "number": 28,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/419035.png"
+    },
+    {
+      "name": "E. Diop",
+      "position": "Midfielder",
+      "number": 37,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/374361.png"
+    },
+    {
+      "name": "A. Golovin",
+      "position": "Midfielder",
+      "number": 10,
+      "age": 29,
+      "photo": "https://media.api-sports.io/football/players/109.png"
+    },
+    {
+      "name": "S. Idumbo-Muzambo",
+      "position": "Midfielder",
+      "number": 17,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/340152.png"
+    },
+    {
+      "name": "A. Soubeir",
+      "position": "Midfielder",
+      "number": 46,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/671702.png"
+    },
+    {
+      "name": "M. Oyatambwe",
+      "position": "Midfielder",
+      "number": 8,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/483126.png"
+    },
+    {
+      "name": "D. Zakaria",
+      "position": "Defender",
+      "number": 6,
+      "age": 29,
+      "photo": "https://media.api-sports.io/football/players/2810.png"
+    },
+    {
+      "name": "M. Abline",
       "position": "Attacker",
       "number": 11,
       "age": 22,
-      "photo": "https://media.api-sports.io/football/players/404170.png"
+      "photo": "https://media.api-sports.io/football/players/161622.png"
+    },
+    {
+      "name": "F. Balogun",
+      "position": "Attacker",
+      "number": 9,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/138835.png"
+    },
+    {
+      "name": "S. Benzahra",
+      "position": "Midfielder",
+      "number": 47,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/671701.png"
+    },
+    {
+      "name": "M. Biereth",
+      "position": "Attacker",
+      "number": 14,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/283026.png"
+    },
+    {
+      "name": "Paris Josua  Brunner",
+      "position": "Attacker",
+      "number": 29,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/386276.png"
+    },
+    {
+      "name": "M. Detourbet",
+      "position": "Midfielder",
+      "number": 7,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/462278.png"
+    },
+    {
+      "name": "Ansu Fati",
+      "position": "Attacker",
+      "number": 31,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/135775.png"
+    },
+    {
+      "name": "T. Minamino",
+      "position": "Midfielder",
+      "number": 18,
+      "age": 30,
+      "photo": "https://media.api-sports.io/football/players/1101.png"
     }
   ],
   "sc-freiburg": [
@@ -28010,7 +28341,7 @@ const teamSquads = {
     },
     {
       "name": "O. Gloukh",
-      "position": "Midfielder",
+      "position": "Attacker",
       "number": 10,
       "age": 21,
       "photo": "https://media.api-sports.io/football/players/329715.png"
@@ -28101,7 +28432,7 @@ const teamSquads = {
     },
     {
       "name": "V. Tsygankov",
-      "position": "Midfielder",
+      "position": "Attacker",
       "number": 11,
       "age": 28,
       "photo": "https://media.api-sports.io/football/players/2182.png"
@@ -28420,7 +28751,7 @@ const teamSquads = {
     },
     {
       "name": "R. Charles-Cook",
-      "position": "Attacker",
+      "position": "Midfielder",
       "number": 17,
       "age": 28,
       "photo": "https://media.api-sports.io/football/players/20143.png"
@@ -28476,7 +28807,7 @@ const teamSquads = {
     },
     {
       "name": "T. Sparrow",
-      "position": "Defender",
+      "position": "Midfielder",
       "number": 7,
       "age": 23,
       "photo": "https://media.api-sports.io/football/players/284216.png"
@@ -28511,7 +28842,7 @@ const teamSquads = {
     },
     {
       "name": "Tawanda Jethro Maswanhise",
-      "position": "Midfielder",
+      "position": "Attacker",
       "number": 18,
       "age": 23,
       "photo": "https://media.api-sports.io/football/players/278116.png"
@@ -28708,230 +29039,209 @@ const teamSquads = {
       "photo": "https://media.api-sports.io/football/players/100094.png"
     }
   ],
-  "brighton": [
+  "aluminij": [
     {
-      "name": "S. Hall",
-      "position": "Goalkeeper",
-      "number": 61,
-      "age": 20,
-      "photo": "https://media.api-sports.io/football/players/350353.png"
-    },
-    {
-      "name": "T. McGill",
-      "position": "Goalkeeper",
-      "number": 38,
-      "age": 25,
-      "photo": "https://media.api-sports.io/football/players/167663.png"
-    },
-    {
-      "name": "J. Steele",
-      "position": "Goalkeeper",
-      "number": 23,
-      "age": 35,
-      "photo": "https://media.api-sports.io/football/players/18960.png"
-    },
-    {
-      "name": "B. Verbruggen",
+      "name": "A. Mrežar",
       "position": "Goalkeeper",
       "number": 1,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/129058.png"
-    },
-    {
-      "name": "O. Boscagli",
-      "position": "Defender",
-      "number": 21,
-      "age": 28,
-      "photo": "https://media.api-sports.io/football/players/22160.png"
-    },
-    {
-      "name": "Costinha",
-      "position": "Defender",
-      "number": 20,
-      "age": 26,
-      "photo": "https://media.api-sports.io/football/players/204037.png"
-    },
-    {
-      "name": "M. De Cuyper",
-      "position": "Defender",
-      "number": 29,
       "age": 25,
-      "photo": "https://media.api-sports.io/football/players/162007.png"
+      "photo": "https://media.api-sports.io/football/players/107122.png"
     },
     {
-      "name": "L. Dunk",
+      "name": "F. Raduha",
+      "position": "Goalkeeper",
+      "number": 31,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/110067.png"
+    },
+    {
+      "name": "L. Seliga",
+      "position": "Goalkeeper",
+      "number": 16,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/667176.png"
+    },
+    {
+      "name": "Lukas Tomažič",
+      "position": "Goalkeeper",
+      "number": 66,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/339971.png"
+    },
+    {
+      "name": "A. Bekavac",
+      "position": "Defender",
+      "number": 12,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/270225.png"
+    },
+    {
+      "name": "M. Boben",
       "position": "Defender",
       "number": 5,
-      "age": 34,
-      "photo": "https://media.api-sports.io/football/players/18963.png"
+      "age": 31,
+      "photo": "https://media.api-sports.io/football/players/30950.png"
     },
     {
-      "name": "J. Hadjam",
+      "name": "L. Drevensek",
+      "position": "Defender",
+      "number": 21,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/559760.png"
+    },
+    {
+      "name": "M. Schaubach",
+      "position": "Defender",
+      "number": 34,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/613798.png"
+    },
+    {
+      "name": "R. Schaubach",
+      "position": "Defender",
+      "number": 4,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/335210.png"
+    },
+    {
+      "name": "D. Šimunić",
+      "position": "Defender",
+      "number": 6,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/382155.png"
+    },
+    {
+      "name": "H. Sørensen",
+      "position": "Defender",
+      "number": 80,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/162387.png"
+    },
+    {
+      "name": "V. Težak",
+      "position": "Defender",
+      "number": 32,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/358649.png"
+    },
+    {
+      "name": "D. Zajšek",
       "position": "Defender",
       "number": 3,
       "age": 22,
-      "photo": "https://media.api-sports.io/football/players/271539.png"
+      "photo": "https://media.api-sports.io/football/players/345469.png"
     },
     {
-      "name": "F. Kadıoğlu",
-      "position": "Defender",
-      "number": 24,
-      "age": 26,
-      "photo": "https://media.api-sports.io/football/players/1361.png"
-    },
-    {
-      "name": "P. Struijk",
-      "position": "Defender",
-      "number": 4,
-      "age": 26,
-      "photo": "https://media.api-sports.io/football/players/64003.png"
-    },
-    {
-      "name": "M. Svoboda",
-      "position": "Defender",
-      "number": 30,
-      "age": 27,
-      "photo": "https://media.api-sports.io/football/players/7090.png"
-    },
-    {
-      "name": "L. Vušković",
-      "position": "Defender",
-      "number": 44,
-      "age": 18,
-      "photo": "https://media.api-sports.io/football/players/387521.png"
-    },
-    {
-      "name": "José María Andrés Baixauli",
+      "name": "Ammeer Auwal",
       "position": "Midfielder",
-      "number": 14,
+      "number": null,
       "age": 20,
-      "photo": "https://media.api-sports.io/football/players/388871.png"
+      "photo": "https://media.api-sports.io/football/players/680940.png"
     },
     {
-      "name": "Y. Ayari",
-      "position": "Midfielder",
-      "number": 26,
-      "age": 22,
-      "photo": "https://media.api-sports.io/football/players/265820.png"
-    },
-    {
-      "name": "O. Azeez",
-      "position": "Attacker",
-      "number": 39,
-      "age": 24,
-      "photo": "https://media.api-sports.io/football/players/282637.png"
-    },
-    {
-      "name": "D. Gómez",
-      "position": "Midfielder",
-      "number": 25,
-      "age": 22,
-      "photo": "https://media.api-sports.io/football/players/278370.png"
-    },
-    {
-      "name": "P. Groß",
-      "position": "Midfielder",
-      "number": 13,
-      "age": 34,
-      "photo": "https://media.api-sports.io/football/players/18970.png"
-    },
-    {
-      "name": "J. Hinshelwood",
-      "position": "Midfielder",
-      "number": 8,
-      "age": 20,
-      "photo": "https://media.api-sports.io/football/players/305730.png"
-    },
-    {
-      "name": "Y. Ibrahim",
-      "position": "Midfielder",
-      "number": 59,
-      "age": 17,
-      "photo": "https://media.api-sports.io/football/players/579114.png"
-    },
-    {
-      "name": "J. Middleton",
-      "position": "Midfielder",
-      "number": 6,
-      "age": 17,
-      "photo": "https://media.api-sports.io/football/players/570150.png"
-    },
-    {
-      "name": "S. Nti",
-      "position": "Midfielder",
-      "number": 6,
-      "age": 19,
-      "photo": "https://media.api-sports.io/football/players/557377.png"
-    },
-    {
-      "name": "M. O&apos;Riley",
-      "position": "Midfielder",
-      "number": 33,
-      "age": 25,
-      "photo": "https://media.api-sports.io/football/players/19030.png"
-    },
-    {
-      "name": "M. Wieffer",
+      "name": "M. Blazic",
       "position": "Midfielder",
       "number": 27,
-      "age": 26,
-      "photo": "https://media.api-sports.io/football/players/92993.png"
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/611435.png"
     },
     {
-      "name": "M. Yalcouyé",
+      "name": "T. Jagić",
       "position": "Midfielder",
-      "number": 35,
+      "number": 14,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/355212.png"
+    },
+    {
+      "name": "E. Kramberger",
+      "position": "Midfielder",
+      "number": 23,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/576928.png"
+    },
+    {
+      "name": "Marko Mladenovic",
+      "position": "Midfielder",
+      "number": 7,
       "age": 20,
-      "photo": "https://media.api-sports.io/football/players/410125.png"
+      "photo": "https://media.api-sports.io/football/players/354084.png"
     },
     {
-      "name": "P. David",
-      "position": "Attacker",
-      "number": 12,
-      "age": 24,
-      "photo": "https://media.api-sports.io/football/players/313353.png"
-    },
-    {
-      "name": "C. Kostoulas",
-      "position": "Attacker",
-      "number": 19,
-      "age": 18,
-      "photo": "https://media.api-sports.io/football/players/392482.png"
-    },
-    {
-      "name": "Y. Minteh",
-      "position": "Attacker",
-      "number": 11,
-      "age": 21,
-      "photo": "https://media.api-sports.io/football/players/383685.png"
-    },
-    {
-      "name": "N. Oriola",
-      "position": "Attacker",
-      "number": 11,
-      "age": 18,
-      "photo": "https://media.api-sports.io/football/players/553958.png"
-    },
-    {
-      "name": "I. Osman",
+      "name": "S. Rogina",
       "position": "Midfielder",
-      "number": 15,
-      "age": 21,
-      "photo": "https://media.api-sports.io/football/players/293643.png"
+      "number": 18,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/270340.png"
     },
     {
-      "name": "G. Rutter",
+      "name": "Seyni Sene",
+      "position": "Midfielder",
+      "number": 53,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/692229.png"
+    },
+    {
+      "name": "M. Vrbanec",
+      "position": "Midfielder",
+      "number": 13,
+      "age": 29,
+      "photo": "https://media.api-sports.io/football/players/109686.png"
+    },
+    {
+      "name": "M. Bajraj",
+      "position": "Attacker",
+      "number": 25,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/138056.png"
+    },
+    {
+      "name": "A. Bloudek",
+      "position": "Attacker",
+      "number": 9,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/388697.png"
+    },
+    {
+      "name": "T. Modric",
+      "position": "Attacker",
+      "number": 24,
+      "age": null,
+      "photo": "https://media.api-sports.io/football/players/648696.png"
+    },
+    {
+      "name": "B. Osuji",
+      "position": "Attacker",
+      "number": 11,
+      "age": 29,
+      "photo": "https://media.api-sports.io/football/players/109717.png"
+    },
+    {
+      "name": "P. Petriško",
+      "position": "Attacker",
+      "number": 44,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/329502.png"
+    },
+    {
+      "name": "Robert Ramsak",
       "position": "Attacker",
       "number": 10,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/90590.png"
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/394666.png"
     },
     {
-      "name": "Z. Yohanna",
+      "name": "B. Susso",
       "position": "Attacker",
-      "number": 36,
-      "age": 18,
-      "photo": "https://media.api-sports.io/football/players/524411.png"
+      "number": 45,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/307429.png"
+    },
+    {
+      "name": "I. Svržnjak",
+      "position": "Attacker",
+      "number": 20,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/14725.png"
     }
   ],
   "stjarnan": [
@@ -29151,430 +29461,6 @@ const teamSquads = {
       "number": 94,
       "age": 29,
       "photo": "https://media.api-sports.io/football/players/63615.png"
-    }
-  ],
-  "monaco": [
-    {
-      "name": "L. Hrádecký",
-      "position": "Goalkeeper",
-      "number": 1,
-      "age": 36,
-      "photo": "https://media.api-sports.io/football/players/963.png"
-    },
-    {
-      "name": "P. Köhn",
-      "position": "Goalkeeper",
-      "number": 16,
-      "age": 27,
-      "photo": "https://media.api-sports.io/football/players/7313.png"
-    },
-    {
-      "name": "L. Lubaki",
-      "position": "Goalkeeper",
-      "number": 60,
-      "age": 19,
-      "photo": "https://media.api-sports.io/football/players/568399.png"
-    },
-    {
-      "name": "J. Stawiecki",
-      "position": "Goalkeeper",
-      "number": 40,
-      "age": 18,
-      "photo": "https://media.api-sports.io/football/players/440070.png"
-    },
-    {
-      "name": "E. Dier",
-      "position": "Defender",
-      "number": 15,
-      "age": 32,
-      "photo": "https://media.api-sports.io/football/players/175.png"
-    },
-    {
-      "name": "M. Gomes",
-      "position": "Defender",
-      "number": 52,
-      "age": 18,
-      "photo": "https://media.api-sports.io/football/players/568140.png"
-    },
-    {
-      "name": "C. Mawissa Elebi",
-      "position": "Midfielder",
-      "number": 13,
-      "age": 20,
-      "photo": "https://media.api-sports.io/football/players/371916.png"
-    },
-    {
-      "name": "Flávio Nazinho",
-      "position": "Midfielder",
-      "number": 20,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/294722.png"
-    },
-    {
-      "name": "S. Nibombé",
-      "position": "Defender",
-      "number": 44,
-      "age": 18,
-      "photo": "https://media.api-sports.io/football/players/449676.png"
-    },
-    {
-      "name": "M. Salisu",
-      "position": "Defender",
-      "number": 22,
-      "age": 26,
-      "photo": "https://media.api-sports.io/football/players/47480.png"
-    },
-    {
-      "name": "Sadibou Sané",
-      "position": "Defender",
-      "number": 72,
-      "age": 21,
-      "photo": "https://media.api-sports.io/football/players/428084.png"
-    },
-    {
-      "name": "J. Teze",
-      "position": "Defender",
-      "number": 4,
-      "age": 26,
-      "photo": "https://media.api-sports.io/football/players/231.png"
-    },
-    {
-      "name": "I. Touré",
-      "position": "Defender",
-      "number": 49,
-      "age": 18,
-      "photo": "https://media.api-sports.io/football/players/488264.png"
-    },
-    {
-      "name": "Vanderson",
-      "position": "Midfielder",
-      "number": 2,
-      "age": 24,
-      "photo": "https://media.api-sports.io/football/players/291649.png"
-    },
-    {
-      "name": "A. Assab",
-      "position": "Midfielder",
-      "number": 41,
-      "age": 18,
-      "photo": "https://media.api-sports.io/football/players/568479.png"
-    },
-    {
-      "name": "Ilies Belmokhtar",
-      "position": "Attacker",
-      "number": 48,
-      "age": 17,
-      "photo": "https://media.api-sports.io/football/players/621554.png"
-    },
-    {
-      "name": "Pape Cabral",
-      "position": "Midfielder",
-      "number": 19,
-      "age": 18,
-      "photo": "https://media.api-sports.io/football/players/543470.png"
-    },
-    {
-      "name": "L. Camara",
-      "position": "Midfielder",
-      "number": 8,
-      "age": 21,
-      "photo": "https://media.api-sports.io/football/players/374058.png"
-    },
-    {
-      "name": "M. Coulibaly",
-      "position": "Midfielder",
-      "number": 28,
-      "age": 21,
-      "photo": "https://media.api-sports.io/football/players/419035.png"
-    },
-    {
-      "name": "E. Diop",
-      "position": "Midfielder",
-      "number": 37,
-      "age": 21,
-      "photo": "https://media.api-sports.io/football/players/374361.png"
-    },
-    {
-      "name": "A. Golovin",
-      "position": "Midfielder",
-      "number": 10,
-      "age": 29,
-      "photo": "https://media.api-sports.io/football/players/109.png"
-    },
-    {
-      "name": "S. Idumbo-Muzambo",
-      "position": "Midfielder",
-      "number": 17,
-      "age": 20,
-      "photo": "https://media.api-sports.io/football/players/340152.png"
-    },
-    {
-      "name": "A. Soubeir",
-      "position": "Attacker",
-      "number": 46,
-      "age": 19,
-      "photo": "https://media.api-sports.io/football/players/671702.png"
-    },
-    {
-      "name": "M. Oyatambwe",
-      "position": "Midfielder",
-      "number": 8,
-      "age": 17,
-      "photo": "https://media.api-sports.io/football/players/483126.png"
-    },
-    {
-      "name": "D. Zakaria",
-      "position": "Midfielder",
-      "number": 6,
-      "age": 29,
-      "photo": "https://media.api-sports.io/football/players/2810.png"
-    },
-    {
-      "name": "M. Abline",
-      "position": "Attacker",
-      "number": 11,
-      "age": 22,
-      "photo": "https://media.api-sports.io/football/players/161622.png"
-    },
-    {
-      "name": "F. Balogun",
-      "position": "Attacker",
-      "number": 9,
-      "age": 24,
-      "photo": "https://media.api-sports.io/football/players/138835.png"
-    },
-    {
-      "name": "S. Benzahra",
-      "position": "Midfielder",
-      "number": 47,
-      "age": 18,
-      "photo": "https://media.api-sports.io/football/players/671701.png"
-    },
-    {
-      "name": "M. Biereth",
-      "position": "Attacker",
-      "number": 14,
-      "age": 22,
-      "photo": "https://media.api-sports.io/football/players/283026.png"
-    },
-    {
-      "name": "Paris Josua  Brunner",
-      "position": "Attacker",
-      "number": 29,
-      "age": 19,
-      "photo": "https://media.api-sports.io/football/players/386276.png"
-    },
-    {
-      "name": "M. Detourbet",
-      "position": "Attacker",
-      "number": 7,
-      "age": 18,
-      "photo": "https://media.api-sports.io/football/players/462278.png"
-    },
-    {
-      "name": "Ansu Fati",
-      "position": "Attacker",
-      "number": 31,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/135775.png"
-    },
-    {
-      "name": "T. Minamino",
-      "position": "Midfielder",
-      "number": 18,
-      "age": 30,
-      "photo": "https://media.api-sports.io/football/players/1101.png"
-    }
-  ],
-  "brann": [
-    {
-      "name": "M. Dyngeland",
-      "position": "Goalkeeper",
-      "number": 1,
-      "age": 30,
-      "photo": "https://media.api-sports.io/football/players/57429.png"
-    },
-    {
-      "name": "H. Stakset",
-      "position": "Goalkeeper",
-      "number": 36,
-      "age": 25,
-      "photo": "https://media.api-sports.io/football/players/415940.png"
-    },
-    {
-      "name": "S. Nilsen",
-      "position": "Goalkeeper",
-      "number": 12,
-      "age": 25,
-      "photo": "https://media.api-sports.io/football/players/216759.png"
-    },
-    {
-      "name": "L. Cornic",
-      "position": "Defender",
-      "number": 2,
-      "age": 24,
-      "photo": "https://media.api-sports.io/football/players/99538.png"
-    },
-    {
-      "name": "V. Dragsnes",
-      "position": "Defender",
-      "number": 20,
-      "age": 31,
-      "photo": "https://media.api-sports.io/football/players/39194.png"
-    },
-    {
-      "name": "N. Kasanwirjo",
-      "position": "Defender",
-      "number": 21,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/134756.png"
-    },
-    {
-      "name": "F. Knudsen",
-      "position": "Defender",
-      "number": 3,
-      "age": 29,
-      "photo": "https://media.api-sports.io/football/players/39232.png"
-    },
-    {
-      "name": "T. Mellingen",
-      "position": "Defender",
-      "number": 48,
-      "age": 16,
-      "photo": "https://media.api-sports.io/football/players/689255.png"
-    },
-    {
-      "name": "T. Pedersen",
-      "position": "Defender",
-      "number": 23,
-      "age": 29,
-      "photo": "https://media.api-sports.io/football/players/39239.png"
-    },
-    {
-      "name": "J. Soltvedt",
-      "position": "Defender",
-      "number": 17,
-      "age": 30,
-      "photo": "https://media.api-sports.io/football/players/57445.png"
-    },
-    {
-      "name": "J. Torsvik",
-      "position": "Defender",
-      "number": 15,
-      "age": 20,
-      "photo": "https://media.api-sports.io/football/players/340393.png"
-    },
-    {
-      "name": "A. Wilhelmsen",
-      "position": "Defender",
-      "number": 41,
-      "age": 16,
-      "photo": "https://media.api-sports.io/football/players/570198.png"
-    },
-    {
-      "name": "K. Eriksen",
-      "position": "Midfielder",
-      "number": 16,
-      "age": 30,
-      "photo": "https://media.api-sports.io/football/players/151191.png"
-    },
-    {
-      "name": "E. Guðmundsson",
-      "position": "Midfielder",
-      "number": 19,
-      "age": 21,
-      "photo": "https://media.api-sports.io/football/players/197625.png"
-    },
-    {
-      "name": "B. Haugen",
-      "position": "Midfielder",
-      "number": 43,
-      "age": 16,
-      "photo": "https://media.api-sports.io/football/players/638541.png"
-    },
-    {
-      "name": "U. Mathisen",
-      "position": "Midfielder",
-      "number": 14,
-      "age": 26,
-      "photo": "https://media.api-sports.io/football/players/98842.png"
-    },
-    {
-      "name": "J. Sørensen",
-      "position": "Midfielder",
-      "number": 18,
-      "age": 27,
-      "photo": "https://media.api-sports.io/football/players/15832.png"
-    },
-    {
-      "name": "S. Vindenes",
-      "position": "Midfielder",
-      "number": 37,
-      "age": 18,
-      "photo": "https://media.api-sports.io/football/players/465750.png"
-    },
-    {
-      "name": "N. Jensen Wassberg",
-      "position": "Midfielder",
-      "number": 25,
-      "age": 21,
-      "photo": "https://media.api-sports.io/football/players/310076.png"
-    },
-    {
-      "name": "N. Castro",
-      "position": "Attacker",
-      "number": 9,
-      "age": 29,
-      "photo": "https://media.api-sports.io/football/players/57160.png"
-    },
-    {
-      "name": "B. Finne",
-      "position": "Attacker",
-      "number": 11,
-      "age": 30,
-      "photo": "https://media.api-sports.io/football/players/39122.png"
-    },
-    {
-      "name": "M. Haaland",
-      "position": "Attacker",
-      "number": 14,
-      "age": 20,
-      "photo": "https://media.api-sports.io/football/players/319130.png"
-    },
-    {
-      "name": "N. Holm",
-      "position": "Attacker",
-      "number": 29,
-      "age": 25,
-      "photo": "https://media.api-sports.io/football/players/161943.png"
-    },
-    {
-      "name": "K. Ingason",
-      "position": "Attacker",
-      "number": 10,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/89768.png"
-    },
-    {
-      "name": "K. Kjartansson",
-      "position": "Attacker",
-      "number": 7,
-      "age": 19,
-      "photo": "https://media.api-sports.io/football/players/373297.png"
-    },
-    {
-      "name": "J. Lægreid",
-      "position": "Attacker",
-      "number": 39,
-      "age": 18,
-      "photo": "https://media.api-sports.io/football/players/437112.png"
-    },
-    {
-      "name": "S. Magnússon",
-      "position": "Attacker",
-      "number": 22,
-      "age": 25,
-      "photo": "https://media.api-sports.io/football/players/61558.png"
     }
   ],
   "caernarfon-town": [
@@ -30355,6 +30241,416 @@ const teamSquads = {
       "photo": "https://media.api-sports.io/football/players/363657.png"
     }
   ],
+  "hibernian": [
+    {
+      "name": "M. Johnson",
+      "position": "Goalkeeper",
+      "number": 13,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/326940.png"
+    },
+    {
+      "name": "F. Owens",
+      "position": "Goalkeeper",
+      "number": 35,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/388931.png"
+    },
+    {
+      "name": "R. Sallinger",
+      "position": "Goalkeeper",
+      "number": 1,
+      "age": 30,
+      "photo": "https://media.api-sports.io/football/players/7745.png"
+    },
+    {
+      "name": "J. Smith",
+      "position": "Goalkeeper",
+      "number": 13,
+      "age": 31,
+      "photo": "https://media.api-sports.io/football/players/17448.png"
+    },
+    {
+      "name": "G. Hanley",
+      "position": "Defender",
+      "number": 4,
+      "age": 34,
+      "photo": "https://media.api-sports.io/football/players/19066.png"
+    },
+    {
+      "name": "J. Iredale",
+      "position": "Defender",
+      "number": 15,
+      "age": 29,
+      "photo": "https://media.api-sports.io/football/players/45180.png"
+    },
+    {
+      "name": "M. Ivezić",
+      "position": "Defender",
+      "number": 5,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/306338.png"
+    },
+    {
+      "name": "J. Kerr",
+      "position": "Defender",
+      "number": 6,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/44893.png"
+    },
+    {
+      "name": "K. Megwa",
+      "position": "Defender",
+      "number": 27,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/379967.png"
+    },
+    {
+      "name": "J. Obita",
+      "position": "Defender",
+      "number": 21,
+      "age": 32,
+      "photo": "https://media.api-sports.io/football/players/82990.png"
+    },
+    {
+      "name": "F. Passlack",
+      "position": "Defender",
+      "number": 25,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/19068.png"
+    },
+    {
+      "name": "Alex Williams",
+      "position": "Defender",
+      "number": 12,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/288132.png"
+    },
+    {
+      "name": "A. Abdulai",
+      "position": "Midfielder",
+      "number": 47,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/325969.png"
+    },
+    {
+      "name": "Z. Bruce",
+      "position": "Midfielder",
+      "number": 34,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/610882.png"
+    },
+    {
+      "name": "N. Cadden",
+      "position": "Midfielder",
+      "number": 19,
+      "age": 29,
+      "photo": "https://media.api-sports.io/football/players/45162.png"
+    },
+    {
+      "name": "M. Chaiwa",
+      "position": "Midfielder",
+      "number": 14,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/345326.png"
+    },
+    {
+      "name": "J. Devaney",
+      "position": "Midfielder",
+      "number": 24,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/408896.png"
+    },
+    {
+      "name": "J. McGrath",
+      "position": "Midfielder",
+      "number": 17,
+      "age": 29,
+      "photo": "https://media.api-sports.io/football/players/69243.png"
+    },
+    {
+      "name": "J. Mulligan",
+      "position": "Midfielder",
+      "number": 8,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/64315.png"
+    },
+    {
+      "name": "J. Newell",
+      "position": "Midfielder",
+      "number": 11,
+      "age": 32,
+      "photo": "https://media.api-sports.io/football/players/19668.png"
+    },
+    {
+      "name": "J. Thomson",
+      "position": "Midfielder",
+      "number": 55,
+      "age": 16,
+      "photo": "https://media.api-sports.io/football/players/693057.png"
+    },
+    {
+      "name": "C. Wright",
+      "position": "Midfielder",
+      "number": 23,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/152948.png"
+    },
+    {
+      "name": "M. Boyle",
+      "position": "Attacker",
+      "number": 10,
+      "age": 32,
+      "photo": "https://media.api-sports.io/football/players/44843.png"
+    },
+    {
+      "name": "O. Elding",
+      "position": "Attacker",
+      "number": 7,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/415392.png"
+    },
+    {
+      "name": "T. Klidje",
+      "position": "Attacker",
+      "number": 18,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/123675.png"
+    },
+    {
+      "name": "N. Lowe",
+      "position": "Attacker",
+      "number": 9,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/351338.png"
+    },
+    {
+      "name": "R. Matondo",
+      "position": "Attacker",
+      "number": 39,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/423.png"
+    },
+    {
+      "name": "A. Mayor",
+      "position": "Attacker",
+      "number": 3,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/382928.png"
+    },
+    {
+      "name": "A. Šuto",
+      "position": "Attacker",
+      "number": 22,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/316161.png"
+    }
+  ],
+  "dinamo-minsk": [
+    {
+      "name": "M. Kozakevich",
+      "position": "Goalkeeper",
+      "number": 16,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/266066.png"
+    },
+    {
+      "name": "A. Kudravets",
+      "position": "Goalkeeper",
+      "number": 47,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/215758.png"
+    },
+    {
+      "name": "D. Radkevich",
+      "position": "Goalkeeper",
+      "number": 21,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/491182.png"
+    },
+    {
+      "name": "I. Shimakovich",
+      "position": "Goalkeeper",
+      "number": 1,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/375933.png"
+    },
+    {
+      "name": "M. Aleksandrov",
+      "position": "Defender",
+      "number": 27,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/412683.png"
+    },
+    {
+      "name": "R. Begunov",
+      "position": "Defender",
+      "number": 67,
+      "age": 32,
+      "photo": "https://media.api-sports.io/football/players/7857.png"
+    },
+    {
+      "name": "M. Dubatovka",
+      "position": "Defender",
+      "number": 2,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/342254.png"
+    },
+    {
+      "name": "G. Gurban",
+      "position": "Defender",
+      "number": 44,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/8130.png"
+    },
+    {
+      "name": "A. Ivanov",
+      "position": "Defender",
+      "number": 12,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/7805.png"
+    },
+    {
+      "name": "V. Kalinin",
+      "position": "Defender",
+      "number": 26,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/307417.png"
+    },
+    {
+      "name": "V. Kibak",
+      "position": "Defender",
+      "number": 4,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/563120.png"
+    },
+    {
+      "name": "M. Shvetsov",
+      "position": "Defender",
+      "number": 3,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/7912.png"
+    },
+    {
+      "name": "A. Touré",
+      "position": "Defender",
+      "number": 25,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/463478.png"
+    },
+    {
+      "name": "A. Vakulich",
+      "position": "Defender",
+      "number": 24,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/76486.png"
+    },
+    {
+      "name": "F. Abdullahi",
+      "position": "Midfielder",
+      "number": 42,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/385063.png"
+    },
+    {
+      "name": "D. Degtyarenko",
+      "position": "Midfielder",
+      "number": 19,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/561700.png"
+    },
+    {
+      "name": "D. Dushevskiy",
+      "position": "Midfielder",
+      "number": 5,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/338728.png"
+    },
+    {
+      "name": "V. Poloz",
+      "position": "Midfielder",
+      "number": 13,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/272015.png"
+    },
+    {
+      "name": "A. Selyava",
+      "position": "Midfielder",
+      "number": 8,
+      "age": 33,
+      "photo": "https://media.api-sports.io/football/players/7785.png"
+    },
+    {
+      "name": "A. Sokolovskiy",
+      "position": "Midfielder",
+      "number": 78,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/395010.png"
+    },
+    {
+      "name": "A. Zhechko",
+      "position": "Midfielder",
+      "number": 23,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/451359.png"
+    },
+    {
+      "name": "G. Alykulov",
+      "position": "Attacker",
+      "number": 11,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/7888.png"
+    },
+    {
+      "name": "I. Bakhar",
+      "position": "Attacker",
+      "number": 17,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/8138.png"
+    },
+    {
+      "name": "M. Djimet",
+      "position": "Attacker",
+      "number": 30,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/303294.png"
+    },
+    {
+      "name": "R. Guibero",
+      "position": "Attacker",
+      "number": 19,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/479630.png"
+    },
+    {
+      "name": "L. Gweth",
+      "position": "Attacker",
+      "number": 80,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/383071.png"
+    },
+    {
+      "name": "A. Lutskovich",
+      "position": "Attacker",
+      "number": 9,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/487867.png"
+    },
+    {
+      "name": "E. Malashevich",
+      "position": "Attacker",
+      "number": 7,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/216545.png"
+    },
+    {
+      "name": "K. Vardanyan",
+      "position": "Attacker",
+      "number": 10,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/358615.png"
+    }
+  ],
   "fc-nordsjaelland": [
     {
       "name": "J. Busk",
@@ -30400,7 +30696,7 @@ const teamSquads = {
     },
     {
       "name": "P. Ankersen",
-      "position": "Midfielder",
+      "position": "Defender",
       "number": 2,
       "age": 35,
       "photo": "https://media.api-sports.io/football/players/1283.png"
@@ -30526,7 +30822,7 @@ const teamSquads = {
     },
     {
       "name": "V. Berthelsen",
-      "position": "Midfielder",
+      "position": "Attacker",
       "number": 29,
       "age": 19,
       "photo": "https://media.api-sports.io/football/players/498845.png"
@@ -30565,6 +30861,204 @@ const teamSquads = {
       "number": 9,
       "age": 27,
       "photo": "https://media.api-sports.io/football/players/39271.png"
+    }
+  ],
+  "fc-copenhagen": [
+    {
+      "name": "T. Breum-Harild",
+      "position": "Goalkeeper",
+      "number": 51,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/568382.png"
+    },
+    {
+      "name": "D. Ramaj",
+      "position": "Goalkeeper",
+      "number": 1,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/24894.png"
+    },
+    {
+      "name": "G. Rasmussen",
+      "position": "Goalkeeper",
+      "number": 61,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/568454.png"
+    },
+    {
+      "name": "R. Rúnarsson",
+      "position": "Goalkeeper",
+      "number": 31,
+      "age": 30,
+      "photo": "https://media.api-sports.io/football/players/2784.png"
+    },
+    {
+      "name": "F. Beijmo",
+      "position": "Defender",
+      "number": 2,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/25312.png"
+    },
+    {
+      "name": "H. Haraldsen",
+      "position": "Defender",
+      "number": 40,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/581943.png"
+    },
+    {
+      "name": "R. Huescas",
+      "position": "Midfielder",
+      "number": 13,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/310199.png"
+    },
+    {
+      "name": "K. Lee",
+      "position": "Defender",
+      "number": 35,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/568097.png"
+    },
+    {
+      "name": "M. López",
+      "position": "Defender",
+      "number": 15,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/2431.png"
+    },
+    {
+      "name": "A. Markgráf",
+      "position": "Defender",
+      "number": 6,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/443849.png"
+    },
+    {
+      "name": "B. Meling",
+      "position": "Defender",
+      "number": 24,
+      "age": 31,
+      "photo": "https://media.api-sports.io/football/players/1173.png"
+    },
+    {
+      "name": "K. Myrie",
+      "position": "Defender",
+      "number": 18,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/504208.png"
+    },
+    {
+      "name": "A. Sørensen",
+      "position": "Defender",
+      "number": 4,
+      "age": 29,
+      "photo": "https://media.api-sports.io/football/players/24985.png"
+    },
+    {
+      "name": "J. Suzuki",
+      "position": "Defender",
+      "number": 20,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/351014.png"
+    },
+    {
+      "name": "W. Clem",
+      "position": "Midfielder",
+      "number": 36,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/349212.png"
+    },
+    {
+      "name": "T. Delaney",
+      "position": "Midfielder",
+      "number": 27,
+      "age": 34,
+      "photo": "https://media.api-sports.io/football/players/15.png"
+    },
+    {
+      "name": "A. Král",
+      "position": "Midfielder",
+      "number": 33,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/1234.png"
+    },
+    {
+      "name": "M. Emil Madsen",
+      "position": "Midfielder",
+      "number": 21,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/15934.png"
+    },
+    {
+      "name": "M. Nasnas",
+      "position": "Midfielder",
+      "number": 34,
+      "age": 16,
+      "photo": "https://media.api-sports.io/football/players/529934.png"
+    },
+    {
+      "name": "Hunor Vajk Németh",
+      "position": "Midfielder",
+      "number": 28,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/419587.png"
+    },
+    {
+      "name": "M. Carrizo",
+      "position": "Attacker",
+      "number": 7,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/449247.png"
+    },
+    {
+      "name": "A. Cornelius",
+      "position": "Attacker",
+      "number": 14,
+      "age": 32,
+      "photo": "https://media.api-sports.io/football/players/1274.png"
+    },
+    {
+      "name": "V. Dadason",
+      "position": "Attacker",
+      "number": 39,
+      "age": 15,
+      "photo": "https://media.api-sports.io/football/players/426288.png"
+    },
+    {
+      "name": "M. Elyounoussi",
+      "position": "Attacker",
+      "number": 10,
+      "age": 31,
+      "photo": "https://media.api-sports.io/football/players/18946.png"
+    },
+    {
+      "name": "T. Maseko",
+      "position": "Attacker",
+      "number": 12,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/354831.png"
+    },
+    {
+      "name": "G. Olsen",
+      "position": "Midfielder",
+      "number": 45,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/567955.png"
+    },
+    {
+      "name": "Robert",
+      "position": "Midfielder",
+      "number": 16,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/422779.png"
+    },
+    {
+      "name": "G. Vianney",
+      "position": "Attacker",
+      "number": 44,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/633096.png"
     }
   ],
   "atalanta": [
@@ -30800,286 +31294,195 @@ const teamSquads = {
       "photo": "https://media.api-sports.io/football/players/199837.png"
     }
   ],
-  "getafe": [
+  "brann": [
     {
-      "name": "Diego Ferrer",
-      "position": "Goalkeeper",
-      "number": 35,
-      "age": 18,
-      "photo": "https://media.api-sports.io/football/players/482071.png"
-    },
-    {
-      "name": "J. Letáček",
+      "name": "M. Dyngeland",
       "position": "Goalkeeper",
       "number": 1,
-      "age": 26,
-      "photo": "https://media.api-sports.io/football/players/66491.png"
+      "age": 30,
+      "photo": "https://media.api-sports.io/football/players/57429.png"
     },
     {
-      "name": "David Soria",
+      "name": "H. Stakset",
       "position": "Goalkeeper",
-      "number": 13,
-      "age": 32,
-      "photo": "https://media.api-sports.io/football/players/47247.png"
+      "number": 36,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/415940.png"
     },
     {
-      "name": "A. Abqar",
-      "position": "Defender",
-      "number": 5,
-      "age": 26,
-      "photo": "https://media.api-sports.io/football/players/46813.png"
+      "name": "S. Nilsen",
+      "position": "Goalkeeper",
+      "number": 12,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/216759.png"
     },
     {
-      "name": "S. Boselli",
-      "position": "Defender",
-      "number": 15,
-      "age": 22,
-      "photo": "https://media.api-sports.io/football/players/316516.png"
-    },
-    {
-      "name": "Curro Burgos",
-      "position": "Defender",
-      "number": 29,
-      "age": 21,
-      "photo": "https://media.api-sports.io/football/players/427182.png"
-    },
-    {
-      "name": "Dani Carvajal",
-      "position": "Defender",
-      "number": 14,
-      "age": 33,
-      "photo": "https://media.api-sports.io/football/players/733.png"
-    },
-    {
-      "name": "Davinchi",
-      "position": "Defender",
-      "number": 3,
-      "age": 18,
-      "photo": "https://media.api-sports.io/football/players/471478.png"
-    },
-    {
-      "name": "D. Dakonam",
+      "name": "L. Cornic",
       "position": "Defender",
       "number": 2,
-      "age": 34,
-      "photo": "https://media.api-sports.io/football/players/47250.png"
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/99538.png"
     },
     {
-      "name": "Andrés García",
+      "name": "V. Dragsnes",
+      "position": "Defender",
+      "number": 20,
+      "age": 31,
+      "photo": "https://media.api-sports.io/football/players/39194.png"
+    },
+    {
+      "name": "N. Kasanwirjo",
       "position": "Defender",
       "number": 21,
-      "age": 22,
-      "photo": "https://media.api-sports.io/football/players/388013.png"
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/134756.png"
     },
     {
-      "name": "Bafode Gassama Gassama",
+      "name": "F. Knudsen",
       "position": "Defender",
-      "number": 40,
-      "age": 18,
-      "photo": "https://media.api-sports.io/football/players/694846.png"
+      "number": 3,
+      "age": 29,
+      "photo": "https://media.api-sports.io/football/players/39232.png"
     },
     {
-      "name": "M. Hamdoune",
+      "name": "T. Mellingen",
       "position": "Defender",
-      "number": 31,
-      "age": 21,
-      "photo": "https://media.api-sports.io/football/players/407302.png"
+      "number": 48,
+      "age": 16,
+      "photo": "https://media.api-sports.io/football/players/689255.png"
     },
     {
-      "name": "Kiko Femenía",
+      "name": "T. Pedersen",
+      "position": "Defender",
+      "number": 23,
+      "age": 29,
+      "photo": "https://media.api-sports.io/football/players/39239.png"
+    },
+    {
+      "name": "J. Soltvedt",
       "position": "Defender",
       "number": 17,
-      "age": 34,
-      "photo": "https://media.api-sports.io/football/players/18794.png"
+      "age": 30,
+      "photo": "https://media.api-sports.io/football/players/57445.png"
     },
     {
-      "name": "V. Kysil",
+      "name": "J. Torsvik",
       "position": "Defender",
-      "number": 38,
+      "number": 15,
       "age": 20,
-      "photo": "https://media.api-sports.io/football/players/561092.png"
+      "photo": "https://media.api-sports.io/football/players/340393.png"
     },
     {
-      "name": "J. Mojica",
-      "position": "Defender",
-      "number": 22,
-      "age": 33,
-      "photo": "https://media.api-sports.io/football/players/64268.png"
-    },
-    {
-      "name": "Jorge Montes",
+      "name": "A. Wilhelmsen",
       "position": "Defender",
       "number": 41,
-      "age": 21,
-      "photo": "https://media.api-sports.io/football/players/625636.png"
+      "age": 16,
+      "photo": "https://media.api-sports.io/football/players/570198.png"
     },
     {
-      "name": "Z. Romero",
-      "position": "Defender",
-      "number": 24,
-      "age": 26,
-      "photo": "https://media.api-sports.io/football/players/180927.png"
-    },
-    {
-      "name": "S. Sazonov",
-      "position": "Defender",
-      "number": 4,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/268728.png"
-    },
-    {
-      "name": "J. Valou",
-      "position": "Defender",
-      "number": 26,
-      "age": 20,
-      "photo": "https://media.api-sports.io/football/players/484474.png"
-    },
-    {
-      "name": "Alberto Risco",
-      "position": "Midfielder",
-      "number": 28,
-      "age": 20,
-      "photo": "https://media.api-sports.io/football/players/465838.png"
-    },
-    {
-      "name": "Francho Serrano",
+      "name": "K. Eriksen",
       "position": "Midfielder",
       "number": 16,
-      "age": 24,
-      "photo": "https://media.api-sports.io/football/players/162249.png"
+      "age": 30,
+      "photo": "https://media.api-sports.io/football/players/151191.png"
     },
     {
-      "name": "N. Gudelj",
+      "name": "E. Guðmundsson",
       "position": "Midfielder",
-      "number": 8,
-      "age": 34,
-      "photo": "https://media.api-sports.io/football/players/1489.png"
+      "number": 19,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/197625.png"
     },
     {
-      "name": "Alvaro Gutierrez",
+      "name": "B. Haugen",
       "position": "Midfielder",
-      "number": 33,
-      "age": 17,
-      "photo": "https://media.api-sports.io/football/players/671625.png"
+      "number": 43,
+      "age": 16,
+      "photo": "https://media.api-sports.io/football/players/638541.png"
     },
     {
-      "name": "Óscar López",
+      "name": "U. Mathisen",
       "position": "Midfielder",
-      "number": 30,
-      "age": 19,
-      "photo": "https://media.api-sports.io/football/players/499908.png"
+      "number": 14,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/98842.png"
     },
     {
-      "name": "Mady Macalou",
+      "name": "J. Sørensen",
       "position": "Midfielder",
-      "number": 39,
-      "age": 19,
-      "photo": "https://media.api-sports.io/football/players/669800.png"
-    },
-    {
-      "name": "O. Mangala",
-      "position": "Midfielder",
-      "number": 23,
+      "number": 18,
       "age": 27,
-      "photo": "https://media.api-sports.io/football/players/24882.png"
+      "photo": "https://media.api-sports.io/football/players/15832.png"
     },
     {
-      "name": "Mario Martín",
+      "name": "S. Vindenes",
       "position": "Midfielder",
-      "number": 6,
+      "number": 37,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/465750.png"
+    },
+    {
+      "name": "N. Jensen Wassberg",
+      "position": "Midfielder",
+      "number": 25,
       "age": 21,
-      "photo": "https://media.api-sports.io/football/players/343205.png"
+      "photo": "https://media.api-sports.io/football/players/310076.png"
     },
     {
-      "name": "Jesús",
-      "position": "Midfielder",
-      "number": 34,
-      "age": 21,
-      "photo": "https://media.api-sports.io/football/players/345967.png"
-    },
-    {
-      "name": "Adrián Riquelme",
-      "position": "Midfielder",
-      "number": 44,
-      "age": 19,
-      "photo": "https://media.api-sports.io/football/players/631889.png"
-    },
-    {
-      "name": "Ramón Terrats",
-      "position": "Midfielder",
-      "number": 11,
-      "age": 25,
-      "photo": "https://media.api-sports.io/football/players/187987.png"
-    },
-    {
-      "name": "Christantus Uche",
-      "position": "Midfielder",
-      "number": 12,
-      "age": 22,
-      "photo": "https://media.api-sports.io/football/players/403554.png"
-    },
-    {
-      "name": "Moha Achraf",
-      "position": "Attacker",
-      "number": 33,
-      "age": 20,
-      "photo": "https://media.api-sports.io/football/players/681461.png"
-    },
-    {
-      "name": "Iván Azón",
-      "position": "Midfielder",
-      "number": 20,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/161590.png"
-    },
-    {
-      "name": "I. K. Danfakha",
-      "position": "Midfielder",
-      "number": 36,
-      "age": 17,
-      "photo": "https://media.api-sports.io/football/players/670698.png"
-    },
-    {
-      "name": "Ebrahima Drammeh",
-      "position": "Attacker",
-      "number": 27,
-      "age": 19,
-      "photo": "https://media.api-sports.io/football/players/671518.png"
-    },
-    {
-      "name": "Joselu",
-      "position": "Attacker",
-      "number": 32,
-      "age": 21,
-      "photo": "https://media.api-sports.io/football/players/333369.png"
-    },
-    {
-      "name": "Borja Mayoral",
+      "name": "N. Castro",
       "position": "Attacker",
       "number": 9,
-      "age": 28,
-      "photo": "https://media.api-sports.io/football/players/47472.png"
+      "age": 29,
+      "photo": "https://media.api-sports.io/football/players/57160.png"
     },
     {
-      "name": "M. Pachon",
+      "name": "B. Finne",
       "position": "Attacker",
-      "number": 41,
-      "age": 18,
-      "photo": "https://media.api-sports.io/football/players/672837.png"
+      "number": 11,
+      "age": 30,
+      "photo": "https://media.api-sports.io/football/players/39122.png"
     },
     {
-      "name": "M. Satriano",
+      "name": "M. Haaland",
+      "position": "Attacker",
+      "number": 14,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/319130.png"
+    },
+    {
+      "name": "N. Holm",
+      "position": "Attacker",
+      "number": 29,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/161943.png"
+    },
+    {
+      "name": "K. Ingason",
       "position": "Attacker",
       "number": 10,
-      "age": 24,
-      "photo": "https://media.api-sports.io/football/players/195512.png"
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/89768.png"
     },
     {
-      "name": "E. Ünal",
+      "name": "K. Kjartansson",
       "position": "Attacker",
-      "number": 19,
-      "age": 28,
-      "photo": "https://media.api-sports.io/football/players/47499.png"
+      "number": 7,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/373297.png"
+    },
+    {
+      "name": "J. Lægreid",
+      "position": "Attacker",
+      "number": 39,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/437112.png"
+    },
+    {
+      "name": "S. Magnússon",
+      "position": "Attacker",
+      "number": 22,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/61558.png"
     }
   ],
   "fcsb": [
@@ -31260,7 +31663,7 @@ const teamSquads = {
     },
     {
       "name": "D. Miculescu",
-      "position": "Midfielder",
+      "position": "Attacker",
       "number": 11,
       "age": 24,
       "photo": "https://media.api-sports.io/football/players/42687.png"
@@ -31287,209 +31690,216 @@ const teamSquads = {
       "photo": "https://media.api-sports.io/football/players/396389.png"
     }
   ],
-  "dinamo-minsk": [
+  "getafe": [
     {
-      "name": "M. Kozakevich",
+      "name": "Diego Ferrer",
       "position": "Goalkeeper",
-      "number": 16,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/266066.png"
-    },
-    {
-      "name": "A. Kudravets",
-      "position": "Goalkeeper",
-      "number": 47,
-      "age": 22,
-      "photo": "https://media.api-sports.io/football/players/215758.png"
-    },
-    {
-      "name": "D. Radkevich",
-      "position": "Goalkeeper",
-      "number": 21,
+      "number": 35,
       "age": 18,
-      "photo": "https://media.api-sports.io/football/players/491182.png"
+      "photo": "https://media.api-sports.io/football/players/482071.png"
     },
     {
-      "name": "I. Shimakovich",
+      "name": "J. Letáček",
       "position": "Goalkeeper",
       "number": 1,
-      "age": 20,
-      "photo": "https://media.api-sports.io/football/players/375933.png"
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/66491.png"
     },
     {
-      "name": "M. Aleksandrov",
-      "position": "Defender",
-      "number": 27,
-      "age": 19,
-      "photo": "https://media.api-sports.io/football/players/412683.png"
-    },
-    {
-      "name": "R. Begunov",
-      "position": "Defender",
-      "number": 67,
+      "name": "David Soria",
+      "position": "Goalkeeper",
+      "number": 13,
       "age": 32,
-      "photo": "https://media.api-sports.io/football/players/7857.png"
+      "photo": "https://media.api-sports.io/football/players/47247.png"
     },
     {
-      "name": "M. Dubatovka",
+      "name": "A. Abqar",
       "position": "Defender",
-      "number": 2,
-      "age": 20,
-      "photo": "https://media.api-sports.io/football/players/342254.png"
+      "number": 5,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/46813.png"
     },
     {
-      "name": "G. Gurban",
+      "name": "S. Boselli",
+      "position": "Midfielder",
+      "number": 15,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/316516.png"
+    },
+    {
+      "name": "Dani Carvajal",
       "position": "Defender",
-      "number": 44,
-      "age": 24,
-      "photo": "https://media.api-sports.io/football/players/8130.png"
+      "number": 14,
+      "age": 33,
+      "photo": "https://media.api-sports.io/football/players/733.png"
     },
     {
-      "name": "A. Ivanov",
-      "position": "Defender",
-      "number": 12,
-      "age": 28,
-      "photo": "https://media.api-sports.io/football/players/7805.png"
-    },
-    {
-      "name": "V. Kalinin",
-      "position": "Defender",
-      "number": 26,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/307417.png"
-    },
-    {
-      "name": "V. Kibak",
-      "position": "Defender",
-      "number": 4,
-      "age": 18,
-      "photo": "https://media.api-sports.io/football/players/563120.png"
-    },
-    {
-      "name": "M. Shvetsov",
+      "name": "Davinchi",
       "position": "Defender",
       "number": 3,
-      "age": 27,
-      "photo": "https://media.api-sports.io/football/players/7912.png"
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/471478.png"
     },
     {
-      "name": "A. Touré",
+      "name": "D. Dakonam",
       "position": "Defender",
-      "number": 25,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/463478.png"
+      "number": 2,
+      "age": 34,
+      "photo": "https://media.api-sports.io/football/players/47250.png"
     },
     {
-      "name": "A. Vakulich",
+      "name": "Andrés García",
+      "position": "Defender",
+      "number": 21,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/388013.png"
+    },
+    {
+      "name": "Bafode Gassama Gassama",
+      "position": "Defender",
+      "number": 40,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/694846.png"
+    },
+    {
+      "name": "Kiko Femenía",
+      "position": "Defender",
+      "number": 17,
+      "age": 34,
+      "photo": "https://media.api-sports.io/football/players/18794.png"
+    },
+    {
+      "name": "J. Mojica",
+      "position": "Defender",
+      "number": 22,
+      "age": 33,
+      "photo": "https://media.api-sports.io/football/players/64268.png"
+    },
+    {
+      "name": "Z. Romero",
       "position": "Defender",
       "number": 24,
-      "age": 27,
-      "photo": "https://media.api-sports.io/football/players/76486.png"
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/180927.png"
     },
     {
-      "name": "F. Abdullahi",
-      "position": "Midfielder",
-      "number": 42,
-      "age": 22,
-      "photo": "https://media.api-sports.io/football/players/385063.png"
+      "name": "S. Sazonov",
+      "position": "Defender",
+      "number": 4,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/268728.png"
     },
     {
-      "name": "D. Degtyarenko",
-      "position": "Midfielder",
-      "number": 19,
-      "age": 17,
-      "photo": "https://media.api-sports.io/football/players/561700.png"
+      "name": "J. Valou",
+      "position": "Defender",
+      "number": 26,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/484474.png"
     },
     {
-      "name": "D. Dushevskiy",
+      "name": "Francho Serrano",
       "position": "Midfielder",
-      "number": 5,
-      "age": 21,
-      "photo": "https://media.api-sports.io/football/players/338728.png"
-    },
-    {
-      "name": "V. Poloz",
-      "position": "Midfielder",
-      "number": 13,
+      "number": 16,
       "age": 24,
-      "photo": "https://media.api-sports.io/football/players/272015.png"
+      "photo": "https://media.api-sports.io/football/players/162249.png"
     },
     {
-      "name": "A. Selyava",
-      "position": "Midfielder",
+      "name": "N. Gudelj",
+      "position": "Defender",
       "number": 8,
-      "age": 33,
-      "photo": "https://media.api-sports.io/football/players/7785.png"
+      "age": 34,
+      "photo": "https://media.api-sports.io/football/players/1489.png"
     },
     {
-      "name": "A. Sokolovskiy",
+      "name": "Óscar López",
       "position": "Midfielder",
-      "number": 78,
+      "number": 30,
       "age": 19,
-      "photo": "https://media.api-sports.io/football/players/395010.png"
+      "photo": "https://media.api-sports.io/football/players/499908.png"
     },
     {
-      "name": "A. Zhechko",
+      "name": "Mady Macalou",
+      "position": "Midfielder",
+      "number": 39,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/669800.png"
+    },
+    {
+      "name": "O. Mangala",
       "position": "Midfielder",
       "number": 23,
-      "age": 19,
-      "photo": "https://media.api-sports.io/football/players/451359.png"
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/24882.png"
     },
     {
-      "name": "G. Alykulov",
+      "name": "Mario Martín",
       "position": "Attacker",
+      "number": 6,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/343205.png"
+    },
+    {
+      "name": "Alberto Risco",
+      "position": "Midfielder",
+      "number": 28,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/465838.png"
+    },
+    {
+      "name": "Ramón Terrats",
+      "position": "Midfielder",
       "number": 11,
       "age": 25,
-      "photo": "https://media.api-sports.io/football/players/7888.png"
+      "photo": "https://media.api-sports.io/football/players/187987.png"
     },
     {
-      "name": "I. Bakhar",
+      "name": "Iván Azón",
       "position": "Attacker",
-      "number": 17,
-      "age": 27,
-      "photo": "https://media.api-sports.io/football/players/8138.png"
-    },
-    {
-      "name": "M. Djimet",
-      "position": "Attacker",
-      "number": 30,
-      "age": 22,
-      "photo": "https://media.api-sports.io/football/players/303294.png"
-    },
-    {
-      "name": "R. Guibero",
-      "position": "Attacker",
-      "number": 19,
-      "age": 21,
-      "photo": "https://media.api-sports.io/football/players/479630.png"
-    },
-    {
-      "name": "L. Gweth",
-      "position": "Attacker",
-      "number": 80,
+      "number": 20,
       "age": 23,
-      "photo": "https://media.api-sports.io/football/players/383071.png"
+      "photo": "https://media.api-sports.io/football/players/161590.png"
     },
     {
-      "name": "A. Lutskovich",
+      "name": "I. K. Danfakha",
+      "position": "Attacker",
+      "number": 29,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/670698.png"
+    },
+    {
+      "name": "Borja Mayoral",
       "position": "Attacker",
       "number": 9,
-      "age": 17,
-      "photo": "https://media.api-sports.io/football/players/487867.png"
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/47472.png"
     },
     {
-      "name": "E. Malashevich",
+      "name": "M. Pachon",
       "position": "Attacker",
-      "number": 7,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/216545.png"
+      "number": 29,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/672837.png"
     },
     {
-      "name": "K. Vardanyan",
+      "name": "M. Satriano",
       "position": "Attacker",
       "number": 10,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/195512.png"
+    },
+    {
+      "name": "Christantus Uche",
+      "position": "Attacker",
+      "number": 18,
       "age": 22,
-      "photo": "https://media.api-sports.io/football/players/358615.png"
+      "photo": "https://media.api-sports.io/football/players/403554.png"
+    },
+    {
+      "name": "E. Ünal",
+      "position": "Attacker",
+      "number": 19,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/47499.png"
     }
   ],
   "hnk-rijeka": [
@@ -31711,402 +32121,6 @@ const teamSquads = {
       "photo": "https://media.api-sports.io/football/players/14289.png"
     }
   ],
-  "fc-copenhagen": [
-    {
-      "name": "T. Breum-Harild",
-      "position": "Goalkeeper",
-      "number": 51,
-      "age": 18,
-      "photo": "https://media.api-sports.io/football/players/568382.png"
-    },
-    {
-      "name": "D. Ramaj",
-      "position": "Goalkeeper",
-      "number": 1,
-      "age": 24,
-      "photo": "https://media.api-sports.io/football/players/24894.png"
-    },
-    {
-      "name": "G. Rasmussen",
-      "position": "Goalkeeper",
-      "number": 61,
-      "age": 18,
-      "photo": "https://media.api-sports.io/football/players/568454.png"
-    },
-    {
-      "name": "R. Rúnarsson",
-      "position": "Goalkeeper",
-      "number": 31,
-      "age": 30,
-      "photo": "https://media.api-sports.io/football/players/2784.png"
-    },
-    {
-      "name": "F. Beijmo",
-      "position": "Defender",
-      "number": 2,
-      "age": 27,
-      "photo": "https://media.api-sports.io/football/players/25312.png"
-    },
-    {
-      "name": "H. Haraldsen",
-      "position": "Defender",
-      "number": 40,
-      "age": 17,
-      "photo": "https://media.api-sports.io/football/players/581943.png"
-    },
-    {
-      "name": "R. Huescas",
-      "position": "Midfielder",
-      "number": 13,
-      "age": 22,
-      "photo": "https://media.api-sports.io/football/players/310199.png"
-    },
-    {
-      "name": "K. Lee",
-      "position": "Defender",
-      "number": 35,
-      "age": 18,
-      "photo": "https://media.api-sports.io/football/players/568097.png"
-    },
-    {
-      "name": "M. López",
-      "position": "Defender",
-      "number": 15,
-      "age": 26,
-      "photo": "https://media.api-sports.io/football/players/2431.png"
-    },
-    {
-      "name": "A. Markgráf",
-      "position": "Defender",
-      "number": 6,
-      "age": 20,
-      "photo": "https://media.api-sports.io/football/players/443849.png"
-    },
-    {
-      "name": "B. Meling",
-      "position": "Defender",
-      "number": 24,
-      "age": 31,
-      "photo": "https://media.api-sports.io/football/players/1173.png"
-    },
-    {
-      "name": "K. Myrie",
-      "position": "Defender",
-      "number": 18,
-      "age": 19,
-      "photo": "https://media.api-sports.io/football/players/504208.png"
-    },
-    {
-      "name": "A. Sørensen",
-      "position": "Defender",
-      "number": 4,
-      "age": 29,
-      "photo": "https://media.api-sports.io/football/players/24985.png"
-    },
-    {
-      "name": "J. Suzuki",
-      "position": "Defender",
-      "number": 20,
-      "age": 22,
-      "photo": "https://media.api-sports.io/football/players/351014.png"
-    },
-    {
-      "name": "W. Clem",
-      "position": "Midfielder",
-      "number": 36,
-      "age": 21,
-      "photo": "https://media.api-sports.io/football/players/349212.png"
-    },
-    {
-      "name": "T. Delaney",
-      "position": "Midfielder",
-      "number": 27,
-      "age": 34,
-      "photo": "https://media.api-sports.io/football/players/15.png"
-    },
-    {
-      "name": "A. Král",
-      "position": "Midfielder",
-      "number": 33,
-      "age": 27,
-      "photo": "https://media.api-sports.io/football/players/1234.png"
-    },
-    {
-      "name": "M. Emil Madsen",
-      "position": "Midfielder",
-      "number": 21,
-      "age": 27,
-      "photo": "https://media.api-sports.io/football/players/15934.png"
-    },
-    {
-      "name": "M. Nasnas",
-      "position": "Midfielder",
-      "number": 34,
-      "age": 16,
-      "photo": "https://media.api-sports.io/football/players/529934.png"
-    },
-    {
-      "name": "Hunor Vajk Németh",
-      "position": "Midfielder",
-      "number": 28,
-      "age": 18,
-      "photo": "https://media.api-sports.io/football/players/419587.png"
-    },
-    {
-      "name": "M. Carrizo",
-      "position": "Attacker",
-      "number": 7,
-      "age": 19,
-      "photo": "https://media.api-sports.io/football/players/449247.png"
-    },
-    {
-      "name": "A. Cornelius",
-      "position": "Attacker",
-      "number": 14,
-      "age": 32,
-      "photo": "https://media.api-sports.io/football/players/1274.png"
-    },
-    {
-      "name": "V. Dadason",
-      "position": "Attacker",
-      "number": 39,
-      "age": 15,
-      "photo": "https://media.api-sports.io/football/players/426288.png"
-    },
-    {
-      "name": "M. Elyounoussi",
-      "position": "Attacker",
-      "number": 10,
-      "age": 31,
-      "photo": "https://media.api-sports.io/football/players/18946.png"
-    },
-    {
-      "name": "T. Maseko",
-      "position": "Attacker",
-      "number": 12,
-      "age": 22,
-      "photo": "https://media.api-sports.io/football/players/354831.png"
-    },
-    {
-      "name": "G. Olsen",
-      "position": "Midfielder",
-      "number": 45,
-      "age": 18,
-      "photo": "https://media.api-sports.io/football/players/567955.png"
-    },
-    {
-      "name": "Robert",
-      "position": "Midfielder",
-      "number": 16,
-      "age": 20,
-      "photo": "https://media.api-sports.io/football/players/422779.png"
-    },
-    {
-      "name": "G. Vianney",
-      "position": "Attacker",
-      "number": 44,
-      "age": 18,
-      "photo": "https://media.api-sports.io/football/players/633096.png"
-    }
-  ],
-  "basaksehir": [
-    {
-      "name": "V. Babacan",
-      "position": "Goalkeeper",
-      "number": 1,
-      "age": 37,
-      "photo": "https://media.api-sports.io/football/players/49835.png"
-    },
-    {
-      "name": "D. Dilmen",
-      "position": "Goalkeeper",
-      "number": 98,
-      "age": 20,
-      "photo": "https://media.api-sports.io/football/players/278162.png"
-    },
-    {
-      "name": "M. Şengezer",
-      "position": "Goalkeeper",
-      "number": 16,
-      "age": 29,
-      "photo": "https://media.api-sports.io/football/players/50218.png"
-    },
-    {
-      "name": "O. Ba",
-      "position": "Defender",
-      "number": 27,
-      "age": 30,
-      "photo": "https://media.api-sports.io/football/players/20968.png"
-    },
-    {
-      "name": "E. Bayram",
-      "position": "Defender",
-      "number": 23,
-      "age": 22,
-      "photo": "https://media.api-sports.io/football/players/162513.png"
-    },
-    {
-      "name": "O. Bulut",
-      "position": "Defender",
-      "number": 6,
-      "age": 31,
-      "photo": "https://media.api-sports.io/football/players/26275.png"
-    },
-    {
-      "name": "O. Dogan",
-      "position": "Defender",
-      "number": 25,
-      "age": 18,
-      "photo": "https://media.api-sports.io/football/players/694937.png"
-    },
-    {
-      "name": "Yigit Fidan",
-      "position": "Defender",
-      "number": 35,
-      "age": 18,
-      "photo": "https://media.api-sports.io/football/players/696952.png"
-    },
-    {
-      "name": "Hamza Güreler",
-      "position": "Defender",
-      "number": 15,
-      "age": 19,
-      "photo": "https://media.api-sports.io/football/players/443739.png"
-    },
-    {
-      "name": "M. Karbownik",
-      "position": "Defender",
-      "number": 33,
-      "age": 24,
-      "photo": "https://media.api-sports.io/football/players/125618.png"
-    },
-    {
-      "name": "S. Kharebashvili",
-      "position": "Defender",
-      "number": 38,
-      "age": 17,
-      "photo": "https://media.api-sports.io/football/players/444482.png"
-    },
-    {
-      "name": "C. Operi",
-      "position": "Defender",
-      "number": 21,
-      "age": 28,
-      "photo": "https://media.api-sports.io/football/players/20836.png"
-    },
-    {
-      "name": "J. Opoku",
-      "position": "Defender",
-      "number": 3,
-      "age": 27,
-      "photo": "https://media.api-sports.io/football/players/137223.png"
-    },
-    {
-      "name": "Ö. Şahiner",
-      "position": "Midfielder",
-      "number": 42,
-      "age": 34,
-      "photo": "https://media.api-sports.io/football/players/50018.png"
-    },
-    {
-      "name": "O. Ergün",
-      "position": "Midfielder",
-      "number": 4,
-      "age": 33,
-      "photo": "https://media.api-sports.io/football/players/62114.png"
-    },
-    {
-      "name": "U. Güneş",
-      "position": "Midfielder",
-      "number": 20,
-      "age": 25,
-      "photo": "https://media.api-sports.io/football/players/128968.png"
-    },
-    {
-      "name": "J. Kałuziński",
-      "position": "Midfielder",
-      "number": 18,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/197784.png"
-    },
-    {
-      "name": "O. Kemen",
-      "position": "Midfielder",
-      "number": 8,
-      "age": 29,
-      "photo": "https://media.api-sports.io/football/players/85205.png"
-    },
-    {
-      "name": "B. Özcan",
-      "position": "Midfielder",
-      "number": 19,
-      "age": 27,
-      "photo": "https://media.api-sports.io/football/players/24885.png"
-    },
-    {
-      "name": "U. Bozok",
-      "position": "Attacker",
-      "number": 17,
-      "age": 29,
-      "photo": "https://media.api-sports.io/football/players/21447.png"
-    },
-    {
-      "name": "I. Brnić",
-      "position": "Midfielder",
-      "number": 77,
-      "age": 24,
-      "photo": "https://media.api-sports.io/football/players/14602.png"
-    },
-    {
-      "name": "A. Fayzullaev",
-      "position": "Attacker",
-      "number": 11,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/263676.png"
-    },
-    {
-      "name": "Y. Sarı",
-      "position": "Attacker",
-      "number": 7,
-      "age": 27,
-      "photo": "https://media.api-sports.io/football/players/1921.png"
-    },
-    {
-      "name": "D. Selke",
-      "position": "Attacker",
-      "number": 9,
-      "age": 31,
-      "photo": "https://media.api-sports.io/football/players/25362.png"
-    },
-    {
-      "name": "E. Shomurodov",
-      "position": "Midfielder",
-      "number": 14,
-      "age": 31,
-      "photo": "https://media.api-sports.io/football/players/53535.png"
-    },
-    {
-      "name": "A. Skov Olsen",
-      "position": "Midfielder",
-      "number": 70,
-      "age": 26,
-      "photo": "https://media.api-sports.io/football/players/15916.png"
-    },
-    {
-      "name": "E. Višća",
-      "position": "Midfielder",
-      "number": 10,
-      "age": 35,
-      "photo": "https://media.api-sports.io/football/players/49860.png"
-    },
-    {
-      "name": "B. Yıldırım",
-      "position": "Attacker",
-      "number": 91,
-      "age": 23,
-      "photo": "https://media.api-sports.io/football/players/68483.png"
-    }
-  ],
   "fc-astana": [
     {
       "name": "Miras Amangeldy",
@@ -32310,6 +32324,6328 @@ const teamSquads = {
       "number": 10,
       "age": 38,
       "photo": "https://media.api-sports.io/football/players/2239.png"
+    }
+  ],
+  "basaksehir": [
+    {
+      "name": "V. Babacan",
+      "position": "Goalkeeper",
+      "number": 1,
+      "age": 37,
+      "photo": "https://media.api-sports.io/football/players/49835.png"
+    },
+    {
+      "name": "D. Dilmen",
+      "position": "Goalkeeper",
+      "number": 98,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/278162.png"
+    },
+    {
+      "name": "M. Şengezer",
+      "position": "Goalkeeper",
+      "number": 16,
+      "age": 29,
+      "photo": "https://media.api-sports.io/football/players/50218.png"
+    },
+    {
+      "name": "O. Ba",
+      "position": "Defender",
+      "number": 27,
+      "age": 30,
+      "photo": "https://media.api-sports.io/football/players/20968.png"
+    },
+    {
+      "name": "E. Bayram",
+      "position": "Defender",
+      "number": 23,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/162513.png"
+    },
+    {
+      "name": "O. Bulut",
+      "position": "Defender",
+      "number": 6,
+      "age": 31,
+      "photo": "https://media.api-sports.io/football/players/26275.png"
+    },
+    {
+      "name": "O. Dogan",
+      "position": "Defender",
+      "number": 25,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/694937.png"
+    },
+    {
+      "name": "Yigit Fidan",
+      "position": "Defender",
+      "number": 35,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/696952.png"
+    },
+    {
+      "name": "Hamza Güreler",
+      "position": "Defender",
+      "number": 15,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/443739.png"
+    },
+    {
+      "name": "M. Karbownik",
+      "position": "Defender",
+      "number": 33,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/125618.png"
+    },
+    {
+      "name": "S. Kharebashvili",
+      "position": "Defender",
+      "number": 38,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/444482.png"
+    },
+    {
+      "name": "C. Operi",
+      "position": "Defender",
+      "number": 21,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/20836.png"
+    },
+    {
+      "name": "J. Opoku",
+      "position": "Defender",
+      "number": 3,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/137223.png"
+    },
+    {
+      "name": "Ö. Şahiner",
+      "position": "Defender",
+      "number": 42,
+      "age": 34,
+      "photo": "https://media.api-sports.io/football/players/50018.png"
+    },
+    {
+      "name": "O. Ergün",
+      "position": "Midfielder",
+      "number": 4,
+      "age": 33,
+      "photo": "https://media.api-sports.io/football/players/62114.png"
+    },
+    {
+      "name": "U. Güneş",
+      "position": "Midfielder",
+      "number": 20,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/128968.png"
+    },
+    {
+      "name": "J. Kałuziński",
+      "position": "Midfielder",
+      "number": 18,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/197784.png"
+    },
+    {
+      "name": "O. Kemen",
+      "position": "Midfielder",
+      "number": 8,
+      "age": 29,
+      "photo": "https://media.api-sports.io/football/players/85205.png"
+    },
+    {
+      "name": "B. Özcan",
+      "position": "Midfielder",
+      "number": 19,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/24885.png"
+    },
+    {
+      "name": "U. Bozok",
+      "position": "Attacker",
+      "number": 17,
+      "age": 29,
+      "photo": "https://media.api-sports.io/football/players/21447.png"
+    },
+    {
+      "name": "I. Brnić",
+      "position": "Midfielder",
+      "number": 77,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/14602.png"
+    },
+    {
+      "name": "A. Fayzullaev",
+      "position": "Attacker",
+      "number": 11,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/263676.png"
+    },
+    {
+      "name": "Y. Sarı",
+      "position": "Attacker",
+      "number": 7,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/1921.png"
+    },
+    {
+      "name": "D. Selke",
+      "position": "Attacker",
+      "number": 9,
+      "age": 31,
+      "photo": "https://media.api-sports.io/football/players/25362.png"
+    },
+    {
+      "name": "E. Shomurodov",
+      "position": "Midfielder",
+      "number": 14,
+      "age": 31,
+      "photo": "https://media.api-sports.io/football/players/53535.png"
+    },
+    {
+      "name": "A. Skov Olsen",
+      "position": "Midfielder",
+      "number": 70,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/15916.png"
+    },
+    {
+      "name": "E. Višća",
+      "position": "Midfielder",
+      "number": 10,
+      "age": 35,
+      "photo": "https://media.api-sports.io/football/players/49860.png"
+    },
+    {
+      "name": "B. Yıldırım",
+      "position": "Attacker",
+      "number": 91,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/68483.png"
+    }
+  ],
+  "ludogorets": [
+    {
+      "name": "H. Bonmann",
+      "position": "Goalkeeper",
+      "number": 39,
+      "age": 31,
+      "photo": "https://media.api-sports.io/football/players/26113.png"
+    },
+    {
+      "name": "I. Grbić",
+      "position": "Goalkeeper",
+      "number": 13,
+      "age": 30,
+      "photo": "https://media.api-sports.io/football/players/14382.png"
+    },
+    {
+      "name": "A. Panayotov",
+      "position": "Goalkeeper",
+      "number": 67,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/666431.png"
+    },
+    {
+      "name": "Hossam Abdelmaguid",
+      "position": "Defender",
+      "number": 4,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/269621.png"
+    },
+    {
+      "name": "J. Andersson",
+      "position": "Defender",
+      "number": 2,
+      "age": 29,
+      "photo": "https://media.api-sports.io/football/players/15788.png"
+    },
+    {
+      "name": "E. Kurtulus",
+      "position": "Defender",
+      "number": 15,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/47960.png"
+    },
+    {
+      "name": "T. Mustafa",
+      "position": "Defender",
+      "number": 94,
+      "age": 16,
+      "photo": "https://media.api-sports.io/football/players/600906.png"
+    },
+    {
+      "name": "A. Nedyalkov",
+      "position": "Defender",
+      "number": 3,
+      "age": 32,
+      "photo": "https://media.api-sports.io/football/players/1062.png"
+    },
+    {
+      "name": "N. Nikolov",
+      "position": "Defender",
+      "number": 34,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/443820.png"
+    },
+    {
+      "name": "M. Polendakov",
+      "position": "Defender",
+      "number": 22,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/373596.png"
+    },
+    {
+      "name": "O. Rekik",
+      "position": "Defender",
+      "number": 44,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/163068.png"
+    },
+    {
+      "name": "S. Shishkov",
+      "position": "Defender",
+      "number": 42,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/394200.png"
+    },
+    {
+      "name": "G. Terziev",
+      "position": "Defender",
+      "number": 5,
+      "age": 33,
+      "photo": "https://media.api-sports.io/football/players/1063.png"
+    },
+    {
+      "name": "N. Yanev",
+      "position": "Defender",
+      "number": 98,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/477174.png"
+    },
+    {
+      "name": "A. Camara",
+      "position": "Midfielder",
+      "number": 20,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/157893.png"
+    },
+    {
+      "name": "I. Chochev",
+      "position": "Midfielder",
+      "number": 18,
+      "age": 32,
+      "photo": "https://media.api-sports.io/football/players/31552.png"
+    },
+    {
+      "name": "Deroy Duarte",
+      "position": "Midfielder",
+      "number": 23,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/37435.png"
+    },
+    {
+      "name": "A. Hadžiahmetović",
+      "position": "Midfielder",
+      "number": 8,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/50006.png"
+    },
+    {
+      "name": "F. Kaloč",
+      "position": "Midfielder",
+      "number": 26,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/66531.png"
+    },
+    {
+      "name": "A. Marinov",
+      "position": "Midfielder",
+      "number": 40,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/443723.png"
+    },
+    {
+      "name": "G. Penev",
+      "position": "Midfielder",
+      "number": 81,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/510898.png"
+    },
+    {
+      "name": "Son",
+      "position": "Midfielder",
+      "number": 17,
+      "age": 31,
+      "photo": "https://media.api-sports.io/football/players/131538.png"
+    },
+    {
+      "name": "P. Stanić",
+      "position": "Midfielder",
+      "number": 14,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/274371.png"
+    },
+    {
+      "name": "E. Syrov",
+      "position": "Midfielder",
+      "number": 75,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/471481.png"
+    },
+    {
+      "name": "I. Zhelizko",
+      "position": "Midfielder",
+      "number": 6,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/181785.png"
+    },
+    {
+      "name": "Caio Vidal",
+      "position": "Attacker",
+      "number": 11,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/279797.png"
+    },
+    {
+      "name": "K. Duah",
+      "position": "Attacker",
+      "number": 9,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/48610.png"
+    },
+    {
+      "name": "Erick Marcus",
+      "position": "Attacker",
+      "number": 77,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/394384.png"
+    },
+    {
+      "name": "Nathan Fernandes",
+      "position": "Attacker",
+      "number": 10,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/419936.png"
+    },
+    {
+      "name": "Rwan Cruz",
+      "position": "Attacker",
+      "number": 12,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/321663.png"
+    },
+    {
+      "name": "B. Tekpetey",
+      "position": "Attacker",
+      "number": 37,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/24835.png"
+    }
+  ],
+  "fk-partizan": [
+    {
+      "name": "T. Banjić",
+      "position": "Goalkeeper",
+      "number": 41,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/500056.png"
+    },
+    {
+      "name": "M. Krunić",
+      "position": "Goalkeeper",
+      "number": 31,
+      "age": 29,
+      "photo": "https://media.api-sports.io/football/players/46156.png"
+    },
+    {
+      "name": "M. Milošević",
+      "position": "Goalkeeper",
+      "number": 1,
+      "age": 34,
+      "photo": "https://media.api-sports.io/football/players/46157.png"
+    },
+    {
+      "name": "V. Đurđević",
+      "position": "Defender",
+      "number": 24,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/330853.png"
+    },
+    {
+      "name": "M. Jurčevič",
+      "position": "Defender",
+      "number": 4,
+      "age": 30,
+      "photo": "https://media.api-sports.io/football/players/105803.png"
+    },
+    {
+      "name": "M. Lazarević",
+      "position": "Defender",
+      "number": 50,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/45935.png"
+    },
+    {
+      "name": "Sidney Lima",
+      "position": "Defender",
+      "number": 21,
+      "age": 29,
+      "photo": "https://media.api-sports.io/football/players/141289.png"
+    },
+    {
+      "name": "S. Milić",
+      "position": "Defender",
+      "number": 44,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/66778.png"
+    },
+    {
+      "name": "M. Milovanović",
+      "position": "Defender",
+      "number": 5,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/336673.png"
+    },
+    {
+      "name": "S. Mitrović",
+      "position": "Defender",
+      "number": 23,
+      "age": 35,
+      "photo": "https://media.api-sports.io/football/players/2819.png"
+    },
+    {
+      "name": "S. Petrović",
+      "position": "Defender",
+      "number": 33,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/498288.png"
+    },
+    {
+      "name": "N. Simić",
+      "position": "Defender",
+      "number": 40,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/398206.png"
+    },
+    {
+      "name": "Z. AliloviÄ",
+      "position": "Midfielder",
+      "number": 90,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/419616.png"
+    },
+    {
+      "name": "I. Baba",
+      "position": "Midfielder",
+      "number": 14,
+      "age": 29,
+      "photo": "https://media.api-sports.io/football/players/46739.png"
+    },
+    {
+      "name": "B. Kostić",
+      "position": "Attacker",
+      "number": 99,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/445439.png"
+    },
+    {
+      "name": "D. Makevic",
+      "position": "Midfielder",
+      "number": 26,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/602727.png"
+    },
+    {
+      "name": "I. Miladinović",
+      "position": "Midfielder",
+      "number": 10,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/363053.png"
+    },
+    {
+      "name": "Samson Nwulu",
+      "position": "Defender",
+      "number": 20,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/592920.png"
+    },
+    {
+      "name": "M. Pecenicic",
+      "position": "Midfielder",
+      "number": null,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/619649.png"
+    },
+    {
+      "name": "M. Vukotić",
+      "position": "Midfielder",
+      "number": 11,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/133444.png"
+    },
+    {
+      "name": "A. Zekovic",
+      "position": "Midfielder",
+      "number": 8,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/666604.png"
+    },
+    {
+      "name": "M. AleksiÄ",
+      "position": "Attacker",
+      "number": 17,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/428076.png"
+    },
+    {
+      "name": "N. Čumić",
+      "position": "Midfielder",
+      "number": 27,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/45788.png"
+    },
+    {
+      "name": "Jeh",
+      "position": "Attacker",
+      "number": 89,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/308120.png"
+    },
+    {
+      "name": "D. Jovanovic",
+      "position": "Attacker",
+      "number": 28,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/638229.png"
+    },
+    {
+      "name": "E. Kojzek",
+      "position": "Attacker",
+      "number": 9,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/410096.png"
+    },
+    {
+      "name": "M. Ninic",
+      "position": "Attacker",
+      "number": 10,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/633088.png"
+    },
+    {
+      "name": "D. Seck",
+      "position": "Midfielder",
+      "number": 19,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/282706.png"
+    },
+    {
+      "name": "C. Traorè",
+      "position": "Attacker",
+      "number": 7,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/297579.png"
+    },
+    {
+      "name": "N. Trifunović",
+      "position": "Attacker",
+      "number": 32,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/414212.png"
+    },
+    {
+      "name": "Z. Ibrahim",
+      "position": "Attacker",
+      "number": 39,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/369408.png"
+    }
+  ],
+  "vikingur-gota": [
+    {
+      "name": "B. Reynatrod",
+      "position": "Goalkeeper",
+      "number": 1,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/544017.png"
+    },
+    {
+      "name": "N. Thomsen",
+      "position": "Goalkeeper",
+      "number": 23,
+      "age": 30,
+      "photo": "https://media.api-sports.io/football/players/83232.png"
+    },
+    {
+      "name": "I. Arngrímsson",
+      "position": "Defender",
+      "number": 29,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/339903.png"
+    },
+    {
+      "name": "I. Jonhardsson",
+      "position": "Defender",
+      "number": 14,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/73015.png"
+    },
+    {
+      "name": "J. Lervig",
+      "position": "Defender",
+      "number": 13,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/460979.png"
+    },
+    {
+      "name": "J. Ólavsson",
+      "position": "Defender",
+      "number": 24,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/448452.png"
+    },
+    {
+      "name": "A. Svensson",
+      "position": "Defender",
+      "number": 18,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/73012.png"
+    },
+    {
+      "name": "J. Vilhelmsen",
+      "position": "Defender",
+      "number": 5,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/348283.png"
+    },
+    {
+      "name": "A. Brandsson",
+      "position": "Midfielder",
+      "number": 6,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/448475.png"
+    },
+    {
+      "name": "F. Đorđević",
+      "position": "Midfielder",
+      "number": 34,
+      "age": 31,
+      "photo": "https://media.api-sports.io/football/players/73014.png"
+    },
+    {
+      "name": "A. Ellingsgaard",
+      "position": "Midfielder",
+      "number": 8,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/137470.png"
+    },
+    {
+      "name": "M. Hojgaard",
+      "position": "Midfielder",
+      "number": 20,
+      "age": 16,
+      "photo": "https://media.api-sports.io/football/players/550144.png"
+    },
+    {
+      "name": "K. Jacobsen",
+      "position": "Midfielder",
+      "number": 20,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/549960.png"
+    },
+    {
+      "name": "F. Jarnskor",
+      "position": "Midfielder",
+      "number": 26,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/550053.png"
+    },
+    {
+      "name": "J. Jarnskor",
+      "position": "Midfielder",
+      "number": 19,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/520001.png"
+    },
+    {
+      "name": "J. Johansen",
+      "position": "Midfielder",
+      "number": 7,
+      "age": 32,
+      "photo": "https://media.api-sports.io/football/players/73054.png"
+    },
+    {
+      "name": "R. Toyt",
+      "position": "Midfielder",
+      "number": 16,
+      "age": 15,
+      "photo": "https://media.api-sports.io/football/players/570776.png"
+    },
+    {
+      "name": "S. Vatnhamar",
+      "position": "Midfielder",
+      "number": 10,
+      "age": 39,
+      "photo": "https://media.api-sports.io/football/players/55998.png"
+    },
+    {
+      "name": "K. í Bartalsstovu",
+      "position": "Attacker",
+      "number": 77,
+      "age": 34,
+      "photo": "https://media.api-sports.io/football/players/28852.png"
+    },
+    {
+      "name": "R. Hansen",
+      "position": "Attacker",
+      "number": 27,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/145768.png"
+    },
+    {
+      "name": "M. Hyllegaard",
+      "position": "Attacker",
+      "number": 11,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/198464.png"
+    },
+    {
+      "name": "D. a. Lidarenda",
+      "position": "Attacker",
+      "number": 12,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/620041.png"
+    },
+    {
+      "name": "J. Nielsen",
+      "position": "Attacker",
+      "number": 9,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/280268.png"
+    }
+  ],
+  "alashkert": [
+    {
+      "name": "A. Beglaryan",
+      "position": "Goalkeeper",
+      "number": 24,
+      "age": 32,
+      "photo": "https://media.api-sports.io/football/players/8004.png"
+    },
+    {
+      "name": "Vlad Chatunts",
+      "position": "Goalkeeper",
+      "number": 1,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/641064.png"
+    },
+    {
+      "name": "D. Polyanskiy",
+      "position": "Goalkeeper",
+      "number": 31,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/280576.png"
+    },
+    {
+      "name": "Ibrahim Sesay",
+      "position": "Goalkeeper",
+      "number": 99,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/317604.png"
+    },
+    {
+      "name": "Cézar Henrique",
+      "position": "Defender",
+      "number": 3,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/363806.png"
+    },
+    {
+      "name": "S. Gigolyan",
+      "position": "Defender",
+      "number": 23,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/531765.png"
+    },
+    {
+      "name": "J. Granado",
+      "position": "Defender",
+      "number": 21,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/396635.png"
+    },
+    {
+      "name": "H. Hakobyan",
+      "position": "Defender",
+      "number": 55,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/65394.png"
+    },
+    {
+      "name": "R. Hakobyan",
+      "position": "Defender",
+      "number": 22,
+      "age": 29,
+      "photo": "https://media.api-sports.io/football/players/65318.png"
+    },
+    {
+      "name": "I. Matiukhin",
+      "position": "Defender",
+      "number": 4,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/668255.png"
+    },
+    {
+      "name": "A. Sadoyan",
+      "position": "Defender",
+      "number": 15,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/65386.png"
+    },
+    {
+      "name": "D. Terteryan",
+      "position": "Defender",
+      "number": 5,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/65495.png"
+    },
+    {
+      "name": "H. Muiz Adebayo",
+      "position": "Midfielder",
+      "number": 6,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/667149.png"
+    },
+    {
+      "name": "D. Aghbalyan",
+      "position": "Midfielder",
+      "number": 77,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/146266.png"
+    },
+    {
+      "name": "K. Nalbandyan",
+      "position": "Midfielder",
+      "number": 7,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/210014.png"
+    },
+    {
+      "name": "I. Nduka",
+      "position": "Midfielder",
+      "number": 18,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/358557.png"
+    },
+    {
+      "name": "E. Piloyan",
+      "position": "Midfielder",
+      "number": 8,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/348179.png"
+    },
+    {
+      "name": "Rafael Jesus",
+      "position": "Midfielder",
+      "number": 88,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/631246.png"
+    },
+    {
+      "name": "D. Togola",
+      "position": "Midfielder",
+      "number": 20,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/667134.png"
+    },
+    {
+      "name": "I. Buhari",
+      "position": "Attacker",
+      "number": 16,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/575145.png"
+    },
+    {
+      "name": "P. Ejike",
+      "position": "Attacker",
+      "number": 19,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/400631.png"
+    },
+    {
+      "name": "O. Farayola",
+      "position": "Attacker",
+      "number": 10,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/479701.png"
+    },
+    {
+      "name": "Domi Jaurès Massoumou",
+      "position": "Attacker",
+      "number": 14,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/334421.png"
+    },
+    {
+      "name": "Joseph Sabobo Banda",
+      "position": "Attacker",
+      "number": 17,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/391240.png"
+    },
+    {
+      "name": "M. Touré",
+      "position": "Attacker",
+      "number": 11,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/202007.png"
+    }
+  ],
+  "linfield": [
+    {
+      "name": "A. Glavin",
+      "position": "Goalkeeper",
+      "number": 18,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/383061.png"
+    },
+    {
+      "name": "C. Johns",
+      "position": "Goalkeeper",
+      "number": 1,
+      "age": 30,
+      "photo": "https://media.api-sports.io/football/players/105925.png"
+    },
+    {
+      "name": "S. Brown",
+      "position": "Defender",
+      "number": 24,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/343574.png"
+    },
+    {
+      "name": "B. Hall",
+      "position": "Defender",
+      "number": 15,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/82085.png"
+    },
+    {
+      "name": "D. Jermakovas",
+      "position": "Defender",
+      "number": 74,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/614279.png"
+    },
+    {
+      "name": "D. Leahy",
+      "position": "Defender",
+      "number": 33,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/69287.png"
+    },
+    {
+      "name": "Dane Neil McCullough",
+      "position": "Defender",
+      "number": 34,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/286767.png"
+    },
+    {
+      "name": "E. McGee",
+      "position": "Defender",
+      "number": 27,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/131252.png"
+    },
+    {
+      "name": "R. Nolan",
+      "position": "Defender",
+      "number": 4,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/196.png"
+    },
+    {
+      "name": "H. Allen",
+      "position": "Midfielder",
+      "number": 76,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/656922.png"
+    },
+    {
+      "name": "I. Baird",
+      "position": "Midfielder",
+      "number": 26,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/311672.png"
+    },
+    {
+      "name": "Rhys Brennan",
+      "position": "Midfielder",
+      "number": 19,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/474047.png"
+    },
+    {
+      "name": "A. Frizzell",
+      "position": "Midfielder",
+      "number": 10,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/44794.png"
+    },
+    {
+      "name": "K. McClean",
+      "position": "Attacker",
+      "number": 8,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/70520.png"
+    },
+    {
+      "name": "K. Millar",
+      "position": "Midfielder",
+      "number": 7,
+      "age": 33,
+      "photo": "https://media.api-sports.io/football/players/105651.png"
+    },
+    {
+      "name": "J. Mulgrew",
+      "position": "Midfielder",
+      "number": 22,
+      "age": 39,
+      "photo": "https://media.api-sports.io/football/players/105647.png"
+    },
+    {
+      "name": "K. Nelson",
+      "position": "Midfielder",
+      "number": 14,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/443628.png"
+    },
+    {
+      "name": "F. Ross",
+      "position": "Midfielder",
+      "number": 73,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/619671.png"
+    },
+    {
+      "name": "C. Shields",
+      "position": "Midfielder",
+      "number": 5,
+      "age": 35,
+      "photo": "https://media.api-sports.io/football/players/69246.png"
+    },
+    {
+      "name": "M. Temetan",
+      "position": "Midfielder",
+      "number": null,
+      "age": 16,
+      "photo": "https://media.api-sports.io/football/players/682574.png"
+    },
+    {
+      "name": "R. Annett",
+      "position": "Attacker",
+      "number": 36,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/350702.png"
+    },
+    {
+      "name": "C. Chapman",
+      "position": "Attacker",
+      "number": 66,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/624201.png"
+    },
+    {
+      "name": "M. Fitzpatrick",
+      "position": "Attacker",
+      "number": 29,
+      "age": 31,
+      "photo": "https://media.api-sports.io/football/players/194543.png"
+    },
+    {
+      "name": "Kobei Moore",
+      "position": "Attacker",
+      "number": 30,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/305736.png"
+    },
+    {
+      "name": "K. Offord",
+      "position": "Attacker",
+      "number": 9,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/326924.png"
+    },
+    {
+      "name": "O. Wade",
+      "position": "Attacker",
+      "number": 77,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/585323.png"
+    },
+    {
+      "name": "D. Wells",
+      "position": "Attacker",
+      "number": 16,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/379655.png"
+    }
+  ],
+  "fk-zalgiris-vilnius": [
+    {
+      "name": "D. Cekavicius",
+      "position": "Goalkeeper",
+      "number": 95,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/557860.png"
+    },
+    {
+      "name": "C. Olses",
+      "position": "Goalkeeper",
+      "number": 1,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/5905.png"
+    },
+    {
+      "name": "V. Šarkauskas",
+      "position": "Goalkeeper",
+      "number": 12,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/69947.png"
+    },
+    {
+      "name": "P. Bosančić",
+      "position": "Defender",
+      "number": 15,
+      "age": 29,
+      "photo": "https://media.api-sports.io/football/players/14466.png"
+    },
+    {
+      "name": "Sidoine Fogning",
+      "position": "Defender",
+      "number": 3,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/510353.png"
+    },
+    {
+      "name": "D. Franke",
+      "position": "Defender",
+      "number": 21,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/25399.png"
+    },
+    {
+      "name": "Y. Kendysh",
+      "position": "Defender",
+      "number": 77,
+      "age": 35,
+      "photo": "https://media.api-sports.io/football/players/55917.png"
+    },
+    {
+      "name": "D. Lupano",
+      "position": "Defender",
+      "number": 4,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/198485.png"
+    },
+    {
+      "name": "S. Mamatsashvili",
+      "position": "Defender",
+      "number": 23,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/311243.png"
+    },
+    {
+      "name": "M. Šetkus",
+      "position": "Defender",
+      "number": 14,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/315785.png"
+    },
+    {
+      "name": "G. Turda",
+      "position": "Defender",
+      "number": 5,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/96880.png"
+    },
+    {
+      "name": "K. Upstas",
+      "position": "Defender",
+      "number": 13,
+      "age": 31,
+      "photo": "https://media.api-sports.io/football/players/70016.png"
+    },
+    {
+      "name": "Y. Zahary",
+      "position": "Defender",
+      "number": 26,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/21639.png"
+    },
+    {
+      "name": "K. BiÄka",
+      "position": "Midfielder",
+      "number": 29,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/338729.png"
+    },
+    {
+      "name": "M. Capan",
+      "position": "Midfielder",
+      "number": 6,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/340671.png"
+    },
+    {
+      "name": "P. Golubickas",
+      "position": "Midfielder",
+      "number": 10,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/55902.png"
+    },
+    {
+      "name": "G. Jarusevičius",
+      "position": "Midfielder",
+      "number": 9,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/69921.png"
+    },
+    {
+      "name": "I. Lytvynenko",
+      "position": "Midfielder",
+      "number": 20,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/63634.png"
+    },
+    {
+      "name": "D. Šešplaukis",
+      "position": "Midfielder",
+      "number": 18,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/69941.png"
+    },
+    {
+      "name": "D. Velička",
+      "position": "Midfielder",
+      "number": 39,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/482881.png"
+    },
+    {
+      "name": "O. Verbickas",
+      "position": "Midfielder",
+      "number": 22,
+      "age": 32,
+      "photo": "https://media.api-sports.io/football/players/69900.png"
+    },
+    {
+      "name": "L. Antal",
+      "position": "Attacker",
+      "number": 8,
+      "age": 36,
+      "photo": "https://media.api-sports.io/football/players/69912.png"
+    },
+    {
+      "name": "S. Bilenkyi",
+      "position": "Attacker",
+      "number": 19,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/61182.png"
+    },
+    {
+      "name": "Patrik Matyžonok",
+      "position": "Attacker",
+      "number": 44,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/388945.png"
+    },
+    {
+      "name": "N. Mihajlović",
+      "position": "Attacker",
+      "number": 7,
+      "age": 29,
+      "photo": "https://media.api-sports.io/football/players/36988.png"
+    },
+    {
+      "name": "N. Petković",
+      "position": "Attacker",
+      "number": 11,
+      "age": 29,
+      "photo": "https://media.api-sports.io/football/players/45380.png"
+    },
+    {
+      "name": "Bryan Teixeira",
+      "position": "Attacker",
+      "number": 70,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/20786.png"
+    },
+    {
+      "name": "J. UsaviÄius",
+      "position": "Attacker",
+      "number": 16,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/395748.png"
+    },
+    {
+      "name": "M. Vareika",
+      "position": "Attacker",
+      "number": 27,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/69918.png"
+    }
+  ],
+  "zrinjski": [
+    {
+      "name": "M. Bogdan",
+      "position": "Goalkeeper",
+      "number": 1,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/568342.png"
+    },
+    {
+      "name": "A. Đaković",
+      "position": "Goalkeeper",
+      "number": 44,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/14555.png"
+    },
+    {
+      "name": "G. Karačić",
+      "position": "Goalkeeper",
+      "number": 18,
+      "age": 29,
+      "photo": "https://media.api-sports.io/football/players/62138.png"
+    },
+    {
+      "name": "Z. Šubarić",
+      "position": "Goalkeeper",
+      "number": 31,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/14759.png"
+    },
+    {
+      "name": "H. Barišić",
+      "position": "Defender",
+      "number": 4,
+      "age": 34,
+      "photo": "https://media.api-sports.io/football/players/9035.png"
+    },
+    {
+      "name": "S. Jakovljević",
+      "position": "Defender",
+      "number": 27,
+      "age": 36,
+      "photo": "https://media.api-sports.io/football/players/76924.png"
+    },
+    {
+      "name": "P. Mamić",
+      "position": "Defender",
+      "number": 12,
+      "age": 29,
+      "photo": "https://media.api-sports.io/football/players/14271.png"
+    },
+    {
+      "name": "D. Morris",
+      "position": "Defender",
+      "number": 37,
+      "age": 30,
+      "photo": "https://media.api-sports.io/football/players/80034.png"
+    },
+    {
+      "name": "T. Palic",
+      "position": "Defender",
+      "number": 24,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/558189.png"
+    },
+    {
+      "name": "K. Stapić",
+      "position": "Defender",
+      "number": 15,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/374639.png"
+    },
+    {
+      "name": "M. Vranjković",
+      "position": "Defender",
+      "number": 19,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/14682.png"
+    },
+    {
+      "name": "M. Ćavar",
+      "position": "Midfielder",
+      "number": 42,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/14307.png"
+    },
+    {
+      "name": "M. Čuić",
+      "position": "Midfielder",
+      "number": 10,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/14596.png"
+    },
+    {
+      "name": "N. Đurasek",
+      "position": "Midfielder",
+      "number": 30,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/14398.png"
+    },
+    {
+      "name": "V. Grbic",
+      "position": "Defender",
+      "number": 21,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/534526.png"
+    },
+    {
+      "name": "A. Ilic",
+      "position": "Midfielder",
+      "number": 17,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/408851.png"
+    },
+    {
+      "name": "A. Ivančić",
+      "position": "Midfielder",
+      "number": 20,
+      "age": 30,
+      "photo": "https://media.api-sports.io/football/players/14480.png"
+    },
+    {
+      "name": "D. Lagumdžija",
+      "position": "Midfielder",
+      "number": 5,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/283237.png"
+    },
+    {
+      "name": "H. Ljukovac",
+      "position": "Midfielder",
+      "number": 80,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/443691.png"
+    },
+    {
+      "name": "I. Savić",
+      "position": "Defender",
+      "number": 6,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/204143.png"
+    },
+    {
+      "name": "I. Vidović",
+      "position": "Midfielder",
+      "number": 8,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/328308.png"
+    },
+    {
+      "name": "K. Abramović",
+      "position": "Midfielder",
+      "number": 77,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/151797.png"
+    },
+    {
+      "name": "A. Arapovic",
+      "position": "Attacker",
+      "number": 39,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/567902.png"
+    },
+    {
+      "name": "N. Bilbija",
+      "position": "Attacker",
+      "number": 99,
+      "age": 35,
+      "photo": "https://media.api-sports.io/football/players/9020.png"
+    },
+    {
+      "name": "B. Curdo",
+      "position": "Defender",
+      "number": 40,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/534468.png"
+    },
+    {
+      "name": "M. Ćuže",
+      "position": "Midfielder",
+      "number": 25,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/1319.png"
+    },
+    {
+      "name": "S. Cvetković",
+      "position": "Midfielder",
+      "number": 26,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/98452.png"
+    },
+    {
+      "name": "N. Gajzler",
+      "position": "Attacker",
+      "number": 7,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/392101.png"
+    },
+    {
+      "name": "T. Jurić",
+      "position": "Attacker",
+      "number": 11,
+      "age": 34,
+      "photo": "https://media.api-sports.io/football/players/48469.png"
+    }
+  ],
+  "fc-santa-coloma": [
+    {
+      "name": "Diego Mendes",
+      "position": "Goalkeeper",
+      "number": 99,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/340236.png"
+    },
+    {
+      "name": "Mauro Rabelo",
+      "position": "Goalkeeper",
+      "number": 1,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/192016.png"
+    },
+    {
+      "name": "Gorka San Nicolás",
+      "position": "Goalkeeper",
+      "number": 13,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/181453.png"
+    },
+    {
+      "name": "M. Alvarez",
+      "position": "Defender",
+      "number": 3,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/609934.png"
+    },
+    {
+      "name": "D. Andrade",
+      "position": "Defender",
+      "number": 16,
+      "age": 32,
+      "photo": "https://media.api-sports.io/football/players/36506.png"
+    },
+    {
+      "name": "Guti",
+      "position": "Defender",
+      "number": 4,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/615720.png"
+    },
+    {
+      "name": "A. Rasines",
+      "position": "Defender",
+      "number": 2,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/610366.png"
+    },
+    {
+      "name": "Moisés San Nicolás",
+      "position": "Defender",
+      "number": 23,
+      "age": 32,
+      "photo": "https://media.api-sports.io/football/players/5059.png"
+    },
+    {
+      "name": "Abreu",
+      "position": "Midfielder",
+      "number": 11,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/188411.png"
+    },
+    {
+      "name": "Adri Arjona",
+      "position": "Midfielder",
+      "number": 18,
+      "age": 29,
+      "photo": "https://media.api-sports.io/football/players/47243.png"
+    },
+    {
+      "name": "Iñigo Barrenetxea",
+      "position": "Midfielder",
+      "number": 8,
+      "age": 31,
+      "photo": "https://media.api-sports.io/football/players/116832.png"
+    },
+    {
+      "name": "Miguel López",
+      "position": "Midfielder",
+      "number": 6,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/286077.png"
+    },
+    {
+      "name": "Raly",
+      "position": "Attacker",
+      "number": 14,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/179067.png"
+    },
+    {
+      "name": "Ãlex Gómez",
+      "position": "Attacker",
+      "number": 22,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/440415.png"
+    },
+    {
+      "name": "G. López",
+      "position": "Attacker",
+      "number": 10,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/179438.png"
+    },
+    {
+      "name": "Pedja Muñoz",
+      "position": "Attacker",
+      "number": 9,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/136802.png"
+    },
+    {
+      "name": "A. Villar",
+      "position": "Attacker",
+      "number": 21,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/581135.png"
+    }
+  ],
+  "austria-vienna": [
+    {
+      "name": "K. Jusic",
+      "position": "Goalkeeper",
+      "number": 32,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/339982.png"
+    },
+    {
+      "name": "M. Kos",
+      "position": "Goalkeeper",
+      "number": 99,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/7428.png"
+    },
+    {
+      "name": "S. Şahin-Radlinger",
+      "position": "Goalkeeper",
+      "number": 1,
+      "age": 33,
+      "photo": "https://media.api-sports.io/football/players/25364.png"
+    },
+    {
+      "name": "L. Wedl",
+      "position": "Goalkeeper",
+      "number": 13,
+      "age": 30,
+      "photo": "https://media.api-sports.io/football/players/7138.png"
+    },
+    {
+      "name": "I. Buhari",
+      "position": "Defender",
+      "number": 3,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/293905.png"
+    },
+    {
+      "name": "A. Dragović",
+      "position": "Defender",
+      "number": 15,
+      "age": 34,
+      "photo": "https://media.api-sports.io/football/players/968.png"
+    },
+    {
+      "name": "D. Ewemade",
+      "position": "Defender",
+      "number": 42,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/408921.png"
+    },
+    {
+      "name": "J. Feddersen",
+      "position": "Defender",
+      "number": 4,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/568153.png"
+    },
+    {
+      "name": "J. Handl",
+      "position": "Defender",
+      "number": 46,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/7139.png"
+    },
+    {
+      "name": "Lee Tae-Seok",
+      "position": "Midfielder",
+      "number": 17,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/237220.png"
+    },
+    {
+      "name": "Daniel Nnodim",
+      "position": "Defender",
+      "number": 40,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/470557.png"
+    },
+    {
+      "name": "R. Ranftl",
+      "position": "Defender",
+      "number": 26,
+      "age": 33,
+      "photo": "https://media.api-sports.io/football/players/7528.png"
+    },
+    {
+      "name": "Matteo Schablas",
+      "position": "Defender",
+      "number": 21,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/366061.png"
+    },
+    {
+      "name": "V. Toifl",
+      "position": "Defender",
+      "number": 4,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/479219.png"
+    },
+    {
+      "name": "W. Vorsager",
+      "position": "Defender",
+      "number": 2,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/7718.png"
+    },
+    {
+      "name": "P. Wiesinger",
+      "position": "Defender",
+      "number": 28,
+      "age": 31,
+      "photo": "https://media.api-sports.io/football/players/7531.png"
+    },
+    {
+      "name": "M. Fischer",
+      "position": "Attacker",
+      "number": 30,
+      "age": 30,
+      "photo": "https://media.api-sports.io/football/players/7681.png"
+    },
+    {
+      "name": "B. Jerabek",
+      "position": "Midfielder",
+      "number": 27,
+      "age": 16,
+      "photo": "https://media.api-sports.io/football/players/610729.png"
+    },
+    {
+      "name": "Lee Kang-Hee",
+      "position": "Midfielder",
+      "number": 16,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/224669.png"
+    },
+    {
+      "name": "V. Markovic",
+      "position": "Attacker",
+      "number": 7,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/585991.png"
+    },
+    {
+      "name": "Philipp Maybach",
+      "position": "Midfielder",
+      "number": 6,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/460150.png"
+    },
+    {
+      "name": "Romeo Mörth",
+      "position": "Midfielder",
+      "number": 10,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/462938.png"
+    },
+    {
+      "name": "V. Müller",
+      "position": "Midfielder",
+      "number": 5,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/7685.png"
+    },
+    {
+      "name": "Dominik Nisandzic",
+      "position": "Midfielder",
+      "number": 70,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/394886.png"
+    },
+    {
+      "name": "Marijan Österreicher",
+      "position": "Midfielder",
+      "number": 77,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/394960.png"
+    },
+    {
+      "name": "S. Saljic",
+      "position": "Midfielder",
+      "number": 10,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/339997.png"
+    },
+    {
+      "name": "F. Wustinger",
+      "position": "Midfielder",
+      "number": 22,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/277304.png"
+    },
+    {
+      "name": "K. Boateng",
+      "position": "Attacker",
+      "number": 14,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/263813.png"
+    },
+    {
+      "name": "H. Deshihsku",
+      "position": "Attacker",
+      "number": 9,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/606204.png"
+    },
+    {
+      "name": "J. Eggestein",
+      "position": "Attacker",
+      "number": 19,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/25326.png"
+    },
+    {
+      "name": "J. Hettwer",
+      "position": "Attacker",
+      "number": 20,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/203377.png"
+    },
+    {
+      "name": "A. Kanté",
+      "position": "Attacker",
+      "number": 29,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/480397.png"
+    }
+  ],
+  "apollon-limassol": [
+    {
+      "name": "T. Aresti",
+      "position": "Goalkeeper",
+      "number": null,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/619677.png"
+    },
+    {
+      "name": "P. Kühn",
+      "position": "Goalkeeper",
+      "number": 22,
+      "age": 33,
+      "photo": "https://media.api-sports.io/football/players/26318.png"
+    },
+    {
+      "name": "P. Leeuwenburgh",
+      "position": "Goalkeeper",
+      "number": 41,
+      "age": 31,
+      "photo": "https://media.api-sports.io/football/players/46267.png"
+    },
+    {
+      "name": "K. Stylianou",
+      "position": "Goalkeeper",
+      "number": 31,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/442145.png"
+    },
+    {
+      "name": "E. Aiwu",
+      "position": "Defender",
+      "number": 4,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/7719.png"
+    },
+    {
+      "name": "K. Balogiannis",
+      "position": "Defender",
+      "number": 38,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/2367.png"
+    },
+    {
+      "name": "Bruno Gaspar",
+      "position": "Defender",
+      "number": 76,
+      "age": 33,
+      "photo": "https://media.api-sports.io/football/players/1475.png"
+    },
+    {
+      "name": "C. Goldson",
+      "position": "Defender",
+      "number": 6,
+      "age": 33,
+      "photo": "https://media.api-sports.io/football/players/1740.png"
+    },
+    {
+      "name": "L. Konomis",
+      "position": "Defender",
+      "number": 37,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/454358.png"
+    },
+    {
+      "name": "J. Kvída",
+      "position": "Defender",
+      "number": 44,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/37365.png"
+    },
+    {
+      "name": "I. Ljubic",
+      "position": "Midfielder",
+      "number": 77,
+      "age": 29,
+      "photo": "https://media.api-sports.io/football/players/7590.png"
+    },
+    {
+      "name": "G. Malekkides",
+      "position": "Defender",
+      "number": 14,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/15008.png"
+    },
+    {
+      "name": "A. Shikkis",
+      "position": "Defender",
+      "number": 26,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/484029.png"
+    },
+    {
+      "name": "N. Zinonos",
+      "position": "Defender",
+      "number": 19,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/400716.png"
+    },
+    {
+      "name": "Gustavo Assunção",
+      "position": "Midfielder",
+      "number": 12,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/42.png"
+    },
+    {
+      "name": "M. Brown",
+      "position": "Midfielder",
+      "number": 5,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/328647.png"
+    },
+    {
+      "name": "C. Marneros",
+      "position": "Midfielder",
+      "number": 90,
+      "age": 15,
+      "photo": "https://media.api-sports.io/football/players/585224.png"
+    },
+    {
+      "name": "I. Polyviou",
+      "position": "Midfielder",
+      "number": 91,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/584506.png"
+    },
+    {
+      "name": "D. Spoljaric",
+      "position": "Midfielder",
+      "number": 20,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/1885.png"
+    },
+    {
+      "name": "G. Weissbeck",
+      "position": "Midfielder",
+      "number": 27,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/22944.png"
+    },
+    {
+      "name": "E. Andreou",
+      "position": "Attacker",
+      "number": 11,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/294646.png"
+    },
+    {
+      "name": "J. Asoro",
+      "position": "Attacker",
+      "number": 29,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/19323.png"
+    },
+    {
+      "name": "Dani Escriche",
+      "position": "Attacker",
+      "number": 30,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/47179.png"
+    },
+    {
+      "name": "Chrysostomos Ioakim",
+      "position": "Attacker",
+      "number": 85,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/677474.png"
+    },
+    {
+      "name": "A. Ožbolt",
+      "position": "Attacker",
+      "number": 9,
+      "age": 29,
+      "photo": "https://media.api-sports.io/football/players/11282.png"
+    },
+    {
+      "name": "Garry Rodrigues",
+      "position": "Attacker",
+      "number": 10,
+      "age": 35,
+      "photo": "https://media.api-sports.io/football/players/44612.png"
+    },
+    {
+      "name": "R. Rotis",
+      "position": "Attacker",
+      "number": 89,
+      "age": 16,
+      "photo": "https://media.api-sports.io/football/players/584504.png"
+    },
+    {
+      "name": "Brandon Thomas",
+      "position": "Midfielder",
+      "number": 23,
+      "age": 30,
+      "photo": "https://media.api-sports.io/football/players/46670.png"
+    },
+    {
+      "name": "I. Ugbo",
+      "position": "Attacker",
+      "number": 99,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/67973.png"
+    },
+    {
+      "name": "M. Uthman",
+      "position": "Attacker",
+      "number": 40,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/685732.png"
+    }
+  ],
+  "fc-lugano": [
+    {
+      "name": "F. Gebhardt",
+      "position": "Goalkeeper",
+      "number": 28,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/163131.png"
+    },
+    {
+      "name": "D. Mina",
+      "position": "Goalkeeper",
+      "number": 99,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/384129.png"
+    },
+    {
+      "name": "C. Ndiaye",
+      "position": "Goalkeeper",
+      "number": 39,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/437334.png"
+    },
+    {
+      "name": "D. von Ballmoos",
+      "position": "Goalkeeper",
+      "number": 16,
+      "age": 31,
+      "photo": "https://media.api-sports.io/football/players/939.png"
+    },
+    {
+      "name": "E. Alioski",
+      "position": "Defender",
+      "number": 7,
+      "age": 33,
+      "photo": "https://media.api-sports.io/football/players/19133.png"
+    },
+    {
+      "name": "J. Bichsel",
+      "position": "Defender",
+      "number": 18,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/161818.png"
+    },
+    {
+      "name": "João Victor Schlickmann Carbone",
+      "position": "Defender",
+      "number": 44,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/454456.png"
+    },
+    {
+      "name": "H. Delcroix",
+      "position": "Defender",
+      "number": 3,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/1411.png"
+    },
+    {
+      "name": "B. Karimov",
+      "position": "Midfielder",
+      "number": 2,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/416964.png"
+    },
+    {
+      "name": "D. Kelvin",
+      "position": "Defender",
+      "number": 4,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/381495.png"
+    },
+    {
+      "name": "L. Mai",
+      "position": "Defender",
+      "number": 17,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/503.png"
+    },
+    {
+      "name": "Martim Marques",
+      "position": "Midfielder",
+      "number": 26,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/336574.png"
+    },
+    {
+      "name": "A. Papadopoulos",
+      "position": "Defender",
+      "number": 6,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/26626.png"
+    },
+    {
+      "name": "M. Zanotti",
+      "position": "Midfielder",
+      "number": 46,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/322626.png"
+    },
+    {
+      "name": "G. Ajdin",
+      "position": "Midfielder",
+      "number": 23,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/586021.png"
+    },
+    {
+      "name": "U. Bislimi",
+      "position": "Midfielder",
+      "number": 25,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/125708.png"
+    },
+    {
+      "name": "Y. Cimignani",
+      "position": "Midfielder",
+      "number": 21,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/193645.png"
+    },
+    {
+      "name": "Daniel Dos Santos",
+      "position": "Midfielder",
+      "number": 27,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/303004.png"
+    },
+    {
+      "name": "A. Grgić",
+      "position": "Midfielder",
+      "number": 8,
+      "age": 29,
+      "photo": "https://media.api-sports.io/football/players/48520.png"
+    },
+    {
+      "name": "A. Kendouci",
+      "position": "Midfielder",
+      "number": 14,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/4496.png"
+    },
+    {
+      "name": "A. Ajeti",
+      "position": "Attacker",
+      "number": 9,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/2812.png"
+    },
+    {
+      "name": "K. Behrens",
+      "position": "Attacker",
+      "number": 91,
+      "age": 34,
+      "photo": "https://media.api-sports.io/football/players/25192.png"
+    },
+    {
+      "name": "B. Castro",
+      "position": "Attacker",
+      "number": 22,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/351925.png"
+    },
+    {
+      "name": "D. Moncada",
+      "position": "Attacker",
+      "number": 30,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/454964.png"
+    },
+    {
+      "name": "E. Pihlström",
+      "position": "Attacker",
+      "number": 24,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/458180.png"
+    },
+    {
+      "name": "Nicolo Puddu",
+      "position": "Midfielder",
+      "number": 32,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/595013.png"
+    },
+    {
+      "name": "Christian Raffa",
+      "position": "Midfielder",
+      "number": 33,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/595011.png"
+    },
+    {
+      "name": "R. Steffen",
+      "position": "Attacker",
+      "number": 11,
+      "age": 34,
+      "photo": "https://media.api-sports.io/football/players/2809.png"
+    }
+  ],
+  "shkendija": [
+    {
+      "name": "Astrit Amzai",
+      "position": "Goalkeeper",
+      "number": 25,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/161691.png"
+    },
+    {
+      "name": "R. Ceka",
+      "position": "Goalkeeper",
+      "number": 40,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/673263.png"
+    },
+    {
+      "name": "B. Gaye",
+      "position": "Goalkeeper",
+      "number": 24,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/25002.png"
+    },
+    {
+      "name": "F. Ramani",
+      "position": "Goalkeeper",
+      "number": 30,
+      "age": 31,
+      "photo": "https://media.api-sports.io/football/players/303749.png"
+    },
+    {
+      "name": "A. Abdurahmani",
+      "position": "Defender",
+      "number": 33,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/673264.png"
+    },
+    {
+      "name": "N. Ceka",
+      "position": "Defender",
+      "number": 18,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/512794.png"
+    },
+    {
+      "name": "B. Dimoski",
+      "position": "Defender",
+      "number": 23,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/109551.png"
+    },
+    {
+      "name": "L. Djeladini",
+      "position": "Defender",
+      "number": 20,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/660731.png"
+    },
+    {
+      "name": "J. Manev",
+      "position": "Defender",
+      "number": 55,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/216247.png"
+    },
+    {
+      "name": "Anes Meljichi",
+      "position": "Defender",
+      "number": 26,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/340208.png"
+    },
+    {
+      "name": "M. Murati",
+      "position": "Defender",
+      "number": 16,
+      "age": 31,
+      "photo": "https://media.api-sports.io/football/players/105480.png"
+    },
+    {
+      "name": "A. Trumçi",
+      "position": "Defender",
+      "number": 2,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/197756.png"
+    },
+    {
+      "name": "F. Iljazi",
+      "position": "Midfielder",
+      "number": 35,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/602706.png"
+    },
+    {
+      "name": "A. Isa",
+      "position": "Midfielder",
+      "number": 21,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/664011.png"
+    },
+    {
+      "name": "D. Islami",
+      "position": "Midfielder",
+      "number": 5,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/270776.png"
+    },
+    {
+      "name": "E. Krasniqi",
+      "position": "Midfielder",
+      "number": 10,
+      "age": 31,
+      "photo": "https://media.api-sports.io/football/players/108568.png"
+    },
+    {
+      "name": "Rafael Freitas",
+      "position": "Midfielder",
+      "number": 8,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/266645.png"
+    },
+    {
+      "name": "F. Ramadani",
+      "position": "Midfielder",
+      "number": 77,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/163586.png"
+    },
+    {
+      "name": "A. Zejnullai",
+      "position": "Midfielder",
+      "number": 17,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/105483.png"
+    },
+    {
+      "name": "M. Gjorgjievski",
+      "position": "Attacker",
+      "number": 99,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/131292.png"
+    },
+    {
+      "name": "B. Ibraimi",
+      "position": "Attacker",
+      "number": 7,
+      "age": 39,
+      "photo": "https://media.api-sports.io/football/players/56023.png"
+    },
+    {
+      "name": "V. Krstevski",
+      "position": "Attacker",
+      "number": 19,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/283523.png"
+    },
+    {
+      "name": "A. Kryeziu",
+      "position": "Attacker",
+      "number": 11,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/291654.png"
+    },
+    {
+      "name": "F. Ndzengue",
+      "position": "Attacker",
+      "number": 9,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/111920.png"
+    },
+    {
+      "name": "F. Tamba",
+      "position": "Attacker",
+      "number": 29,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/365490.png"
+    }
+  ],
+  "aek-larnaca": [
+    {
+      "name": "D. Demetriou",
+      "position": "Goalkeeper",
+      "number": 99,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/15394.png"
+    },
+    {
+      "name": "A. Koulentros",
+      "position": "Goalkeeper",
+      "number": 30,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/610798.png"
+    },
+    {
+      "name": "V. Muftić",
+      "position": "Goalkeeper",
+      "number": 1,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/267701.png"
+    },
+    {
+      "name": "A. Paleari",
+      "position": "Goalkeeper",
+      "number": 92,
+      "age": 33,
+      "photo": "https://media.api-sports.io/football/players/30642.png"
+    },
+    {
+      "name": "A. Paraskevas",
+      "position": "Goalkeeper",
+      "number": 51,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/15028.png"
+    },
+    {
+      "name": "Z. Adoni",
+      "position": "Defender",
+      "number": 44,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/15480.png"
+    },
+    {
+      "name": "G. Ekpolo",
+      "position": "Defender",
+      "number": 22,
+      "age": 30,
+      "photo": "https://media.api-sports.io/football/players/48011.png"
+    },
+    {
+      "name": "M. Hadjichambi",
+      "position": "Defender",
+      "number": 23,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/610953.png"
+    },
+    {
+      "name": "P. Ioannou",
+      "position": "Defender",
+      "number": 2,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/14956.png"
+    },
+    {
+      "name": "H. Miličević",
+      "position": "Defender",
+      "number": 15,
+      "age": 32,
+      "photo": "https://media.api-sports.io/football/players/91448.png"
+    },
+    {
+      "name": "Brian Oliván",
+      "position": "Defender",
+      "number": 5,
+      "age": 31,
+      "photo": "https://media.api-sports.io/football/players/46764.png"
+    },
+    {
+      "name": "K. Pileas",
+      "position": "Defender",
+      "number": 17,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/15553.png"
+    },
+    {
+      "name": "Enric Saborit",
+      "position": "Defender",
+      "number": 4,
+      "age": 33,
+      "photo": "https://media.api-sports.io/football/players/104808.png"
+    },
+    {
+      "name": "K. Strouthou",
+      "position": "Defender",
+      "number": 43,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/610799.png"
+    },
+    {
+      "name": "M. van der Hoorn",
+      "position": "Defender",
+      "number": 3,
+      "age": 33,
+      "photo": "https://media.api-sports.io/football/players/19322.png"
+    },
+    {
+      "name": "S. Köhler",
+      "position": "Defender",
+      "number": 23,
+      "age": 29,
+      "photo": "https://media.api-sports.io/football/players/113584.png"
+    },
+    {
+      "name": "C. Kyriakou",
+      "position": "Midfielder",
+      "number": 25,
+      "age": 31,
+      "photo": "https://media.api-sports.io/football/players/1870.png"
+    },
+    {
+      "name": "Gus Ledes",
+      "position": "Midfielder",
+      "number": 7,
+      "age": 33,
+      "photo": "https://media.api-sports.io/football/players/47138.png"
+    },
+    {
+      "name": "Miramón",
+      "position": "Midfielder",
+      "number": 21,
+      "age": 36,
+      "photo": "https://media.api-sports.io/football/players/47568.png"
+    },
+    {
+      "name": "Andreas Misiellis",
+      "position": "Midfielder",
+      "number": null,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/686985.png"
+    },
+    {
+      "name": "K. Mrabti",
+      "position": "Attacker",
+      "number": 28,
+      "age": 31,
+      "photo": "https://media.api-sports.io/football/players/19532.png"
+    },
+    {
+      "name": "G. Naoum",
+      "position": "Midfielder",
+      "number": 29,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/146740.png"
+    },
+    {
+      "name": "I. Pankov",
+      "position": "Midfielder",
+      "number": 6,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/561380.png"
+    },
+    {
+      "name": "J. Repas",
+      "position": "Midfielder",
+      "number": 20,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/21645.png"
+    },
+    {
+      "name": "Youssef Amyn",
+      "position": "Midfielder",
+      "number": 8,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/282065.png"
+    },
+    {
+      "name": "S. Anastasiou",
+      "position": "Attacker",
+      "number": 77,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/610954.png"
+    },
+    {
+      "name": "N. Andereggen",
+      "position": "Attacker",
+      "number": 33,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/1016.png"
+    },
+    {
+      "name": "R. Bajić",
+      "position": "Attacker",
+      "number": 11,
+      "age": 31,
+      "photo": "https://media.api-sports.io/football/players/9084.png"
+    },
+    {
+      "name": "Y. Chacón",
+      "position": "Midfielder",
+      "number": 10,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/52764.png"
+    },
+    {
+      "name": "David Gerasimou",
+      "position": "Attacker",
+      "number": 37,
+      "age": 15,
+      "photo": "https://media.api-sports.io/football/players/524421.png"
+    },
+    {
+      "name": "Đ. Ivanović",
+      "position": "Attacker",
+      "number": 9,
+      "age": 30,
+      "photo": "https://media.api-sports.io/football/players/45840.png"
+    },
+    {
+      "name": "A. Layouni",
+      "position": "Midfielder",
+      "number": 14,
+      "age": 33,
+      "photo": "https://media.api-sports.io/football/players/39078.png"
+    },
+    {
+      "name": "A. Trică",
+      "position": "Attacker",
+      "number": 19,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/315738.png"
+    }
+  ],
+  "panathinaikos": [
+    {
+      "name": "L. Chaves",
+      "position": "Goalkeeper",
+      "number": 12,
+      "age": 30,
+      "photo": "https://media.api-sports.io/football/players/6697.png"
+    },
+    {
+      "name": "C. Geitonas",
+      "position": "Goalkeeper",
+      "number": 71,
+      "age": 16,
+      "photo": "https://media.api-sports.io/football/players/619667.png"
+    },
+    {
+      "name": "K. Kotsaris",
+      "position": "Goalkeeper",
+      "number": 70,
+      "age": 29,
+      "photo": "https://media.api-sports.io/football/players/26731.png"
+    },
+    {
+      "name": "Iñaki Peña",
+      "position": "Goalkeeper",
+      "number": 1,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/126.png"
+    },
+    {
+      "name": "D. Calabria",
+      "position": "Defender",
+      "number": 2,
+      "age": 29,
+      "photo": "https://media.api-sports.io/football/players/1627.png"
+    },
+    {
+      "name": "S. Ingason",
+      "position": "Defender",
+      "number": 15,
+      "age": 32,
+      "photo": "https://media.api-sports.io/football/players/2361.png"
+    },
+    {
+      "name": "Georgios Marios Katris",
+      "position": "Defender",
+      "number": 3,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/392556.png"
+    },
+    {
+      "name": "V. Kristiansen",
+      "position": "Defender",
+      "number": 34,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/158710.png"
+    },
+    {
+      "name": "G. Kiriakopoulos",
+      "position": "Defender",
+      "number": 77,
+      "age": 29,
+      "photo": "https://media.api-sports.io/football/players/26828.png"
+    },
+    {
+      "name": "Vasilios Lavdas",
+      "position": "Defender",
+      "number": 56,
+      "age": 16,
+      "photo": "https://media.api-sports.io/football/players/550216.png"
+    },
+    {
+      "name": "E. Palmer-Brown",
+      "position": "Defender",
+      "number": 14,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/38692.png"
+    },
+    {
+      "name": "A. Salah-Eddine",
+      "position": "Defender",
+      "number": 5,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/162451.png"
+    },
+    {
+      "name": "T. Tsapras",
+      "position": "Midfielder",
+      "number": 19,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/204290.png"
+    },
+    {
+      "name": "R. van Drongelen",
+      "position": "Defender",
+      "number": 55,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/24873.png"
+    },
+    {
+      "name": "S. de Vrij",
+      "position": "Defender",
+      "number": 6,
+      "age": 33,
+      "photo": "https://media.api-sports.io/football/players/194.png"
+    },
+    {
+      "name": "P. Biniaris",
+      "position": "Midfielder",
+      "number": 44,
+      "age": 16,
+      "photo": "https://media.api-sports.io/football/players/650482.png"
+    },
+    {
+      "name": "E. Camara",
+      "position": "Midfielder",
+      "number": 22,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/297139.png"
+    },
+    {
+      "name": "Pedro Chirivella",
+      "position": "Midfielder",
+      "number": 4,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/93671.png"
+    },
+    {
+      "name": "S. Ioannou",
+      "position": "Midfielder",
+      "number": 36,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/620942.png"
+    },
+    {
+      "name": "Adriano Jagušić",
+      "position": "Midfielder",
+      "number": 8,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/427373.png"
+    },
+    {
+      "name": "K. Kangwa",
+      "position": "Midfielder",
+      "number": 42,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/122428.png"
+    },
+    {
+      "name": "S. Kontouris",
+      "position": "Midfielder",
+      "number": 18,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/449603.png"
+    },
+    {
+      "name": "I. Louza",
+      "position": "Midfielder",
+      "number": 26,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/21100.png"
+    },
+    {
+      "name": "A. Ounahi",
+      "position": "Midfielder",
+      "number": 21,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/129678.png"
+    },
+    {
+      "name": "M. Sissoko",
+      "position": "Midfielder",
+      "number": 17,
+      "age": 36,
+      "photo": "https://media.api-sports.io/football/players/179.png"
+    },
+    {
+      "name": "V. Taborda",
+      "position": "Midfielder",
+      "number": 20,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/323785.png"
+    },
+    {
+      "name": "Santino Andino",
+      "position": "Attacker",
+      "number": 10,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/490156.png"
+    },
+    {
+      "name": "C. Dessers",
+      "position": "Attacker",
+      "number": 9,
+      "age": 31,
+      "photo": "https://media.api-sports.io/football/players/37186.png"
+    },
+    {
+      "name": "L. García",
+      "position": "Midfielder",
+      "number": 99,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/93059.png"
+    },
+    {
+      "name": "I. Nempis",
+      "position": "Attacker",
+      "number": 53,
+      "age": 16,
+      "photo": "https://media.api-sports.io/football/players/599688.png"
+    },
+    {
+      "name": "P. Pantelidis",
+      "position": "Attacker",
+      "number": 17,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/432835.png"
+    },
+    {
+      "name": "F. Pellistri",
+      "position": "Midfielder",
+      "number": 28,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/70078.png"
+    },
+    {
+      "name": "E. Rastoder",
+      "position": "Attacker",
+      "number": 74,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/277896.png"
+    },
+    {
+      "name": "Sotiris Terzis",
+      "position": "Attacker",
+      "number": 47,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/625429.png"
+    },
+    {
+      "name": "A. Tetteh",
+      "position": "Attacker",
+      "number": 7,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/342918.png"
+    }
+  ],
+  "fc-sion": [
+    {
+      "name": "S. Caillet",
+      "position": "Goalkeeper",
+      "number": 40,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/580800.png"
+    },
+    {
+      "name": "A. Racioppi",
+      "position": "Goalkeeper",
+      "number": 1,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/648.png"
+    },
+    {
+      "name": "F. Ruberto",
+      "position": "Goalkeeper",
+      "number": 12,
+      "age": 32,
+      "photo": "https://media.api-sports.io/football/players/48420.png"
+    },
+    {
+      "name": "K. Hajrizi",
+      "position": "Defender",
+      "number": 28,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/123474.png"
+    },
+    {
+      "name": "N. Hefti",
+      "position": "Defender",
+      "number": 20,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/48717.png"
+    },
+    {
+      "name": "R. Kessler",
+      "position": "Defender",
+      "number": 38,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/375323.png"
+    },
+    {
+      "name": "J. Kronig",
+      "position": "Defender",
+      "number": 17,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/944.png"
+    },
+    {
+      "name": "N. Lavanchy",
+      "position": "Defender",
+      "number": 14,
+      "age": 32,
+      "photo": "https://media.api-sports.io/football/players/48400.png"
+    },
+    {
+      "name": "Marquinhos Cipriano",
+      "position": "Defender",
+      "number": 6,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/686.png"
+    },
+    {
+      "name": "Damien Moschinger",
+      "position": "Defender",
+      "number": 24,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/668034.png"
+    },
+    {
+      "name": "N. Sow",
+      "position": "Defender",
+      "number": 5,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/134301.png"
+    },
+    {
+      "name": "L. Villa",
+      "position": "Defender",
+      "number": 55,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/353419.png"
+    },
+    {
+      "name": "J. Almeida",
+      "position": "Midfielder",
+      "number": null,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/668102.png"
+    },
+    {
+      "name": "Baltazar Costa",
+      "position": "Midfielder",
+      "number": 8,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/48518.png"
+    },
+    {
+      "name": "L. Chipperfield",
+      "position": "Midfielder",
+      "number": 21,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/323746.png"
+    },
+    {
+      "name": "A. Kabacalman",
+      "position": "Midfielder",
+      "number": 88,
+      "age": 30,
+      "photo": "https://media.api-sports.io/football/players/48771.png"
+    },
+    {
+      "name": "B. Kololli",
+      "position": "Midfielder",
+      "number": 10,
+      "age": 33,
+      "photo": "https://media.api-sports.io/football/players/1005.png"
+    },
+    {
+      "name": "D. Rrudhani",
+      "position": "Midfielder",
+      "number": 77,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/136741.png"
+    },
+    {
+      "name": "F. Sylla",
+      "position": "Midfielder",
+      "number": 37,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/395811.png"
+    },
+    {
+      "name": "T. Berdayes",
+      "position": "Midfielder",
+      "number": 29,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/300871.png"
+    },
+    {
+      "name": "Winsley Boteli Mokango",
+      "position": "Attacker",
+      "number": 13,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/394180.png"
+    },
+    {
+      "name": "I. Chouaref",
+      "position": "Midfielder",
+      "number": 7,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/20841.png"
+    },
+    {
+      "name": "A. Llukes",
+      "position": "Midfielder",
+      "number": 22,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/496934.png"
+    },
+    {
+      "name": "J. Lukembila",
+      "position": "Attacker",
+      "number": 9,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/135264.png"
+    },
+    {
+      "name": "R. Nivokazi",
+      "position": "Attacker",
+      "number": 33,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/119180.png"
+    },
+    {
+      "name": "F. Surdez",
+      "position": "Attacker",
+      "number": 19,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/278018.png"
+    }
+  ],
+  "gent": [
+    {
+      "name": "B. Evers",
+      "position": "Goalkeeper",
+      "number": 31,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/453386.png"
+    },
+    {
+      "name": "K. Peersman",
+      "position": "Goalkeeper",
+      "number": 30,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/313077.png"
+    },
+    {
+      "name": "D. Roef",
+      "position": "Goalkeeper",
+      "number": 33,
+      "age": 31,
+      "photo": "https://media.api-sports.io/football/players/8716.png"
+    },
+    {
+      "name": "Noa Vandenabeele",
+      "position": "Goalkeeper",
+      "number": 50,
+      "age": 16,
+      "photo": "https://media.api-sports.io/football/players/669123.png"
+    },
+    {
+      "name": "Tiago Araújo",
+      "position": "Defender",
+      "number": 20,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/161935.png"
+    },
+    {
+      "name": "A. Ayindé",
+      "position": "Defender",
+      "number": 39,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/436990.png"
+    },
+    {
+      "name": "C. Burgess",
+      "position": "Defender",
+      "number": 16,
+      "age": 34,
+      "photo": "https://media.api-sports.io/football/players/19850.png"
+    },
+    {
+      "name": "L. Cooman",
+      "position": "Defender",
+      "number": 29,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/546235.png"
+    },
+    {
+      "name": "G. De Meyer",
+      "position": "Defender",
+      "number": 35,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/396200.png"
+    },
+    {
+      "name": "M. Diallo",
+      "position": "Defender",
+      "number": 56,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/417857.png"
+    },
+    {
+      "name": "R. Garcia",
+      "position": "Defender",
+      "number": 85,
+      "age": 16,
+      "photo": "https://media.api-sports.io/football/players/650529.png"
+    },
+    {
+      "name": "M. Ngom",
+      "position": "Defender",
+      "number": 5,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/338144.png"
+    },
+    {
+      "name": "M. Paskotši",
+      "position": "Defender",
+      "number": 3,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/60353.png"
+    },
+    {
+      "name": "S. Van der Heyden",
+      "position": "Defender",
+      "number": 44,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/37639.png"
+    },
+    {
+      "name": "M. Volckaert",
+      "position": "Defender",
+      "number": 57,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/331087.png"
+    },
+    {
+      "name": "L. Bénes",
+      "position": "Midfielder",
+      "number": 8,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/24962.png"
+    },
+    {
+      "name": "Leonardo Lopes",
+      "position": "Midfielder",
+      "number": 22,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/20144.png"
+    },
+    {
+      "name": "T. De Vlieger",
+      "position": "Midfielder",
+      "number": 27,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/381830.png"
+    },
+    {
+      "name": "M. Delorge-Knieper",
+      "position": "Midfielder",
+      "number": 17,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/299972.png"
+    },
+    {
+      "name": "M. El Âdfaoui",
+      "position": "Midfielder",
+      "number": 28,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/446302.png"
+    },
+    {
+      "name": "A. Kadri",
+      "position": "Midfielder",
+      "number": 37,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/129867.png"
+    },
+    {
+      "name": "A. Omgba",
+      "position": "Midfielder",
+      "number": 10,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/402955.png"
+    },
+    {
+      "name": "M. Samoise",
+      "position": "Midfielder",
+      "number": 18,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/281376.png"
+    },
+    {
+      "name": "G. Vanderdonck",
+      "position": "Midfielder",
+      "number": 77,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/412751.png"
+    },
+    {
+      "name": "Abubakar Abdullahi",
+      "position": "Attacker",
+      "number": 61,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/417801.png"
+    },
+    {
+      "name": "M. Balikwisha",
+      "position": "Attacker",
+      "number": 7,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/267728.png"
+    },
+    {
+      "name": "I. Cisse",
+      "position": "Attacker",
+      "number": 75,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/635056.png"
+    },
+    {
+      "name": "M. Dean",
+      "position": "Attacker",
+      "number": 21,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/278233.png"
+    },
+    {
+      "name": "M. Diop",
+      "position": "Attacker",
+      "number": 19,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/414787.png"
+    },
+    {
+      "name": "B. Goore",
+      "position": "Midfielder",
+      "number": 45,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/477549.png"
+    },
+    {
+      "name": "E. Seck",
+      "position": "Attacker",
+      "number": 59,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/513581.png"
+    },
+    {
+      "name": "M. Sonko",
+      "position": "Midfielder",
+      "number": 11,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/328978.png"
+    },
+    {
+      "name": "D. Mukuna",
+      "position": "Attacker",
+      "number": 73,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/551291.png"
+    },
+    {
+      "name": "J. Y. Vergara Ortega",
+      "position": "Attacker",
+      "number": 47,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/535819.png"
+    },
+    {
+      "name": "Kyrell Wilson",
+      "position": "Attacker",
+      "number": 14,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/401875.png"
+    }
+  ],
+  "beitar-jerusalem": [
+    {
+      "name": "Miguel Silva",
+      "position": "Goalkeeper",
+      "number": 55,
+      "age": 31,
+      "photo": "https://media.api-sports.io/football/players/41143.png"
+    },
+    {
+      "name": "Dvir Nir",
+      "position": "Goalkeeper",
+      "number": 33,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/291719.png"
+    },
+    {
+      "name": "Y. Ozer",
+      "position": "Goalkeeper",
+      "number": 22,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/313855.png"
+    },
+    {
+      "name": "N. Antwi",
+      "position": "Defender",
+      "number": 2,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/65437.png"
+    },
+    {
+      "name": "B. Carabalí",
+      "position": "Defender",
+      "number": 4,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/13497.png"
+    },
+    {
+      "name": "G. Cohen",
+      "position": "Defender",
+      "number": 5,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/111408.png"
+    },
+    {
+      "name": "Y. Cohen",
+      "position": "Defender",
+      "number": 16,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/111279.png"
+    },
+    {
+      "name": "L. Deri",
+      "position": "Defender",
+      "number": 25,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/330212.png"
+    },
+    {
+      "name": "R. Elimelech",
+      "position": "Defender",
+      "number": 14,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/345208.png"
+    },
+    {
+      "name": "L. Gadrani",
+      "position": "Defender",
+      "number": 44,
+      "age": 29,
+      "photo": "https://media.api-sports.io/football/players/24769.png"
+    },
+    {
+      "name": "Ilay Haddad",
+      "position": "Defender",
+      "number": 28,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/674260.png"
+    },
+    {
+      "name": "N. Shedo",
+      "position": "Defender",
+      "number": 91,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/338733.png"
+    },
+    {
+      "name": "O. N. Azo",
+      "position": "Attacker",
+      "number": 23,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/554278.png"
+    },
+    {
+      "name": "Z. Shimol",
+      "position": "Midfielder",
+      "number": 8,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/386315.png"
+    },
+    {
+      "name": "B. Enow",
+      "position": "Midfielder",
+      "number": 40,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/68442.png"
+    },
+    {
+      "name": "N. Muche",
+      "position": "Midfielder",
+      "number": 15,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/313209.png"
+    },
+    {
+      "name": "A. Serna",
+      "position": "Midfielder",
+      "number": 80,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/13155.png"
+    },
+    {
+      "name": "D. Worko",
+      "position": "Midfielder",
+      "number": 26,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/387146.png"
+    },
+    {
+      "name": "A. Yona",
+      "position": "Midfielder",
+      "number": 10,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/349781.png"
+    },
+    {
+      "name": "T. Yosefi",
+      "position": "Midfielder",
+      "number": 30,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/111267.png"
+    },
+    {
+      "name": "R. Abergil",
+      "position": "Attacker",
+      "number": 18,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/554391.png"
+    },
+    {
+      "name": "E. Ansah",
+      "position": "Attacker",
+      "number": 13,
+      "age": 31,
+      "photo": "https://media.api-sports.io/football/players/79160.png"
+    },
+    {
+      "name": "O. Atzili",
+      "position": "Attacker",
+      "number": 77,
+      "age": 32,
+      "photo": "https://media.api-sports.io/football/players/104849.png"
+    },
+    {
+      "name": "J. Kalu",
+      "position": "Attacker",
+      "number": 9,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/360516.png"
+    },
+    {
+      "name": "T. Muzi",
+      "position": "Defender",
+      "number": 11,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/131558.png"
+    },
+    {
+      "name": "Yan Shicot",
+      "position": "Attacker",
+      "number": 21,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/678228.png"
+    },
+    {
+      "name": "Y. Shua",
+      "position": "Attacker",
+      "number": 7,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/108018.png"
+    },
+    {
+      "name": "S. Weissman",
+      "position": "Attacker",
+      "number": 19,
+      "age": 29,
+      "photo": "https://media.api-sports.io/football/players/70339.png"
+    }
+  ],
+  "hjk-helsinki": [
+    {
+      "name": "M. Haapanen",
+      "position": "Goalkeeper",
+      "number": 89,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/443785.png"
+    },
+    {
+      "name": "M. Marković",
+      "position": "Goalkeeper",
+      "number": 44,
+      "age": 29,
+      "photo": "https://media.api-sports.io/football/players/77028.png"
+    },
+    {
+      "name": "O. Maukonen",
+      "position": "Goalkeeper",
+      "number": 33,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/370345.png"
+    },
+    {
+      "name": "J. Öst",
+      "position": "Goalkeeper",
+      "number": 1,
+      "age": 35,
+      "photo": "https://media.api-sports.io/football/players/55330.png"
+    },
+    {
+      "name": "J. Samooja",
+      "position": "Goalkeeper",
+      "number": 30,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/156619.png"
+    },
+    {
+      "name": "N. Alho",
+      "position": "Defender",
+      "number": 17,
+      "age": 32,
+      "photo": "https://media.api-sports.io/football/players/55392.png"
+    },
+    {
+      "name": "M. Bogićević",
+      "position": "Defender",
+      "number": 31,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/270584.png"
+    },
+    {
+      "name": "T. Cissokho",
+      "position": "Defender",
+      "number": 3,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/1255.png"
+    },
+    {
+      "name": "J. Kari",
+      "position": "Defender",
+      "number": 53,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/443782.png"
+    },
+    {
+      "name": "V. Konttas",
+      "position": "Defender",
+      "number": 61,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/505350.png"
+    },
+    {
+      "name": "E. LeveÃ¤lahti",
+      "position": "Defender",
+      "number": 24,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/392509.png"
+    },
+    {
+      "name": "L. Montano",
+      "position": "Defender",
+      "number": 14,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/202016.png"
+    },
+    {
+      "name": "I. Nyback",
+      "position": "Defender",
+      "number": 46,
+      "age": 16,
+      "photo": "https://media.api-sports.io/football/players/565764.png"
+    },
+    {
+      "name": "K. Simojoki",
+      "position": "Defender",
+      "number": 13,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/392508.png"
+    },
+    {
+      "name": "V. Tikkanen",
+      "position": "Defender",
+      "number": 6,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/55339.png"
+    },
+    {
+      "name": "M. Borchers",
+      "position": "Midfielder",
+      "number": 9,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/163497.png"
+    },
+    {
+      "name": "Alfie Cicale",
+      "position": "Midfielder",
+      "number": 7,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/465212.png"
+    },
+    {
+      "name": "Mouhamed Guèye I",
+      "position": "Midfielder",
+      "number": 32,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/339415.png"
+    },
+    {
+      "name": "Mouhamed Guèye II",
+      "position": "Midfielder",
+      "number": 32,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/408199.png"
+    },
+    {
+      "name": "J. Kallinen",
+      "position": "Midfielder",
+      "number": 15,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/196062.png"
+    },
+    {
+      "name": "L. Lingman",
+      "position": "Midfielder",
+      "number": 10,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/55529.png"
+    },
+    {
+      "name": "P. Mentu",
+      "position": "Midfielder",
+      "number": 8,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/425780.png"
+    },
+    {
+      "name": "L. Möller",
+      "position": "Midfielder",
+      "number": 22,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/314182.png"
+    },
+    {
+      "name": "L. Palmula",
+      "position": "Midfielder",
+      "number": 62,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/554033.png"
+    },
+    {
+      "name": "A. Ring",
+      "position": "Midfielder",
+      "number": 4,
+      "age": 34,
+      "photo": "https://media.api-sports.io/football/players/50861.png"
+    },
+    {
+      "name": "I. Toivonen",
+      "position": "Midfielder",
+      "number": 96,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/505358.png"
+    },
+    {
+      "name": "J. Veteli",
+      "position": "Midfielder",
+      "number": 77,
+      "age": 30,
+      "photo": "https://media.api-sports.io/football/players/83285.png"
+    },
+    {
+      "name": "D. Ezeh",
+      "position": "Attacker",
+      "number": 19,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/361379.png"
+    },
+    {
+      "name": "S. Haarala",
+      "position": "Attacker",
+      "number": 29,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/55313.png"
+    },
+    {
+      "name": "R. Hudd",
+      "position": "Attacker",
+      "number": 91,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/288326.png"
+    },
+    {
+      "name": "M. Kirilov",
+      "position": "Attacker",
+      "number": 11,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/444990.png"
+    },
+    {
+      "name": "N. Kroupkin",
+      "position": "Attacker",
+      "number": 87,
+      "age": 16,
+      "photo": "https://media.api-sports.io/football/players/560691.png"
+    },
+    {
+      "name": "L. Lappalainen",
+      "position": "Attacker",
+      "number": 26,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/55405.png"
+    },
+    {
+      "name": "T. Pukki",
+      "position": "Attacker",
+      "number": 20,
+      "age": 35,
+      "photo": "https://media.api-sports.io/football/players/19085.png"
+    }
+  ],
+  "fc-vaduz": [
+    {
+      "name": "B. Büchel",
+      "position": "Goalkeeper",
+      "number": 1,
+      "age": 36,
+      "photo": "https://media.api-sports.io/football/players/48729.png"
+    },
+    {
+      "name": "N. Follmi",
+      "position": "Goalkeeper",
+      "number": 38,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/585065.png"
+    },
+    {
+      "name": "L. Schaffran",
+      "position": "Goalkeeper",
+      "number": 25,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/25143.png"
+    },
+    {
+      "name": "M. Beeli",
+      "position": "Defender",
+      "number": 14,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/314853.png"
+    },
+    {
+      "name": "L. Berisha",
+      "position": "Defender",
+      "number": 5,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/48789.png"
+    },
+    {
+      "name": "L. Celentano",
+      "position": "Defender",
+      "number": 37,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/668534.png"
+    },
+    {
+      "name": "N. Lang",
+      "position": "Defender",
+      "number": 27,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/128847.png"
+    },
+    {
+      "name": "M. Sawadogo",
+      "position": "Defender",
+      "number": 29,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/323370.png"
+    },
+    {
+      "name": "D. Simani",
+      "position": "Defender",
+      "number": 6,
+      "age": 32,
+      "photo": "https://media.api-sports.io/football/players/48766.png"
+    },
+    {
+      "name": "Juan Cabrera",
+      "position": "Midfielder",
+      "number": 10,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/280453.png"
+    },
+    {
+      "name": "M. Ćoćić",
+      "position": "Midfielder",
+      "number": 28,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/273305.png"
+    },
+    {
+      "name": "L. Dalipi",
+      "position": "Attacker",
+      "number": 11,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/441229.png"
+    },
+    {
+      "name": "M. Eberhard",
+      "position": "Midfielder",
+      "number": 22,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/161813.png"
+    },
+    {
+      "name": "M. Hammerich",
+      "position": "Midfielder",
+      "number": 23,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/48662.png"
+    },
+    {
+      "name": "N. Hasler",
+      "position": "Defender",
+      "number": 4,
+      "age": 34,
+      "photo": "https://media.api-sports.io/football/players/51261.png"
+    },
+    {
+      "name": "C. Konietzke",
+      "position": "Midfielder",
+      "number": 26,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/412715.png"
+    },
+    {
+      "name": "L. Mack",
+      "position": "Midfielder",
+      "number": 20,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/128547.png"
+    },
+    {
+      "name": "D. Schwizer",
+      "position": "Midfielder",
+      "number": 7,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/48437.png"
+    },
+    {
+      "name": "S. Seiler",
+      "position": "Midfielder",
+      "number": 8,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/135962.png"
+    },
+    {
+      "name": "J. Stark",
+      "position": "Midfielder",
+      "number": 17,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/202738.png"
+    },
+    {
+      "name": "Mattia Walker",
+      "position": "Midfielder",
+      "number": 30,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/497788.png"
+    },
+    {
+      "name": "L. Akhalaia",
+      "position": "Attacker",
+      "number": 24,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/585759.png"
+    },
+    {
+      "name": "D. Djokic",
+      "position": "Attacker",
+      "number": 19,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/151746.png"
+    },
+    {
+      "name": "D. Kasper",
+      "position": "Attacker",
+      "number": 18,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/278917.png"
+    },
+    {
+      "name": "M. Monsberger",
+      "position": "Attacker",
+      "number": 9,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/7223.png"
+    },
+    {
+      "name": "R. Neelakandan",
+      "position": "Attacker",
+      "number": 27,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/382190.png"
+    },
+    {
+      "name": "D. Sorgić",
+      "position": "Attacker",
+      "number": 39,
+      "age": 36,
+      "photo": "https://media.api-sports.io/football/players/48443.png"
+    }
+  ],
+  "fk-liepaja": [
+    {
+      "name": "D. Ošs",
+      "position": "Goalkeeper",
+      "number": 24,
+      "age": 31,
+      "photo": "https://media.api-sports.io/football/players/72540.png"
+    },
+    {
+      "name": "D. Petković",
+      "position": "Goalkeeper",
+      "number": 12,
+      "age": 32,
+      "photo": "https://media.api-sports.io/football/players/20622.png"
+    },
+    {
+      "name": "A. Sorokins",
+      "position": "Goalkeeper",
+      "number": 1,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/210181.png"
+    },
+    {
+      "name": "K. Iļjins",
+      "position": "Defender",
+      "number": 3,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/72494.png"
+    },
+    {
+      "name": "V. Isajevs",
+      "position": "Defender",
+      "number": 26,
+      "age": 32,
+      "photo": "https://media.api-sports.io/football/players/56033.png"
+    },
+    {
+      "name": "M. Martins",
+      "position": "Defender",
+      "number": 4,
+      "age": 30,
+      "photo": "https://media.api-sports.io/football/players/70363.png"
+    },
+    {
+      "name": "C. Mory",
+      "position": "Defender",
+      "number": 15,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/638710.png"
+    },
+    {
+      "name": "E. Rodolphe",
+      "position": "Defender",
+      "number": 6,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/638709.png"
+    },
+    {
+      "name": "V. Sorokins",
+      "position": "Defender",
+      "number": 35,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/72364.png"
+    },
+    {
+      "name": "B. Straalman",
+      "position": "Defender",
+      "number": 2,
+      "age": 29,
+      "photo": "https://media.api-sports.io/football/players/37225.png"
+    },
+    {
+      "name": "João Pedro",
+      "position": "Defender",
+      "number": 34,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/297226.png"
+    },
+    {
+      "name": "A. HaÃ¯dara",
+      "position": "Midfielder",
+      "number": 23,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/303089.png"
+    },
+    {
+      "name": "K. Kirfs",
+      "position": "Midfielder",
+      "number": 41,
+      "age": 16,
+      "photo": "https://media.api-sports.io/football/players/667446.png"
+    },
+    {
+      "name": "A. Korobenko",
+      "position": "Midfielder",
+      "number": 28,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/63418.png"
+    },
+    {
+      "name": "I. Korotkovs",
+      "position": "Midfielder",
+      "number": 33,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/72552.png"
+    },
+    {
+      "name": "Lauris Lakutis",
+      "position": "Midfielder",
+      "number": 29,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/590739.png"
+    },
+    {
+      "name": "Irad Mushindi",
+      "position": "Midfielder",
+      "number": 22,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/646015.png"
+    },
+    {
+      "name": "A. Ogunniyi",
+      "position": "Midfielder",
+      "number": 7,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/296700.png"
+    },
+    {
+      "name": "L. Strumia",
+      "position": "Midfielder",
+      "number": 5,
+      "age": 33,
+      "photo": "https://media.api-sports.io/football/players/72528.png"
+    },
+    {
+      "name": "R. Untulis",
+      "position": "Midfielder",
+      "number": 40,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/662347.png"
+    },
+    {
+      "name": "B. Almazbekov",
+      "position": "Attacker",
+      "number": 11,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/364380.png"
+    },
+    {
+      "name": "Crysthyan Lucas",
+      "position": "Attacker",
+      "number": 9,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/631748.png"
+    },
+    {
+      "name": "K. Leidsman",
+      "position": "Attacker",
+      "number": 44,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/93291.png"
+    },
+    {
+      "name": "Afonso Leite",
+      "position": "Attacker",
+      "number": 77,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/669461.png"
+    },
+    {
+      "name": "B. Melnis",
+      "position": "Attacker",
+      "number": 17,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/282454.png"
+    },
+    {
+      "name": "J. Ede",
+      "position": "Attacker",
+      "number": 18,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/405737.png"
+    },
+    {
+      "name": "D. Patijčuks",
+      "position": "Attacker",
+      "number": 70,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/326046.png"
+    }
+  ],
+  "kalju-nomme": [
+    {
+      "name": "J. Kindel",
+      "position": "Goalkeeper",
+      "number": 96,
+      "age": 16,
+      "photo": "https://media.api-sports.io/football/players/544827.png"
+    },
+    {
+      "name": "Maksim Pavlov",
+      "position": "Goalkeeper",
+      "number": 69,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/590720.png"
+    },
+    {
+      "name": "H. Perk",
+      "position": "Goalkeeper",
+      "number": 1,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/60655.png"
+    },
+    {
+      "name": "A. Boronilštšikov",
+      "position": "Defender",
+      "number": 4,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/348071.png"
+    },
+    {
+      "name": "F. Jekimov",
+      "position": "Defender",
+      "number": 74,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/427911.png"
+    },
+    {
+      "name": "J. Lillemets",
+      "position": "Defender",
+      "number": 2,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/459067.png"
+    },
+    {
+      "name": "D. Mashchenko",
+      "position": "Defender",
+      "number": 78,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/333241.png"
+    },
+    {
+      "name": "A. Nikolajev",
+      "position": "Defender",
+      "number": 22,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/292492.png"
+    },
+    {
+      "name": "J. Pihkva",
+      "position": "Defender",
+      "number": 99,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/395220.png"
+    },
+    {
+      "name": "M. Podholjuzin",
+      "position": "Defender",
+      "number": 50,
+      "age": 33,
+      "photo": "https://media.api-sports.io/football/players/60622.png"
+    },
+    {
+      "name": "D. Sõtšugov",
+      "position": "Defender",
+      "number": 88,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/60470.png"
+    },
+    {
+      "name": "M. Tambedou",
+      "position": "Defender",
+      "number": 20,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/375311.png"
+    },
+    {
+      "name": "R. Vukušić",
+      "position": "Defender",
+      "number": 46,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/395739.png"
+    },
+    {
+      "name": "N. Ivanov",
+      "position": "Midfielder",
+      "number": 10,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/292493.png"
+    },
+    {
+      "name": "U. Kõrre",
+      "position": "Midfielder",
+      "number": 5,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/67341.png"
+    },
+    {
+      "name": "Enrique Lotar",
+      "position": "Midfielder",
+      "number": 17,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/448179.png"
+    },
+    {
+      "name": "O. Musolitin",
+      "position": "Midfielder",
+      "number": 8,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/432295.png"
+    },
+    {
+      "name": "R. Siht",
+      "position": "Midfielder",
+      "number": 26,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/372026.png"
+    },
+    {
+      "name": "B. Vaštšuk",
+      "position": "Midfielder",
+      "number": 59,
+      "age": 30,
+      "photo": "https://media.api-sports.io/football/players/11032.png"
+    },
+    {
+      "name": "Tiago Baptista",
+      "position": "Attacker",
+      "number": 21,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/441502.png"
+    },
+    {
+      "name": "Idalecio",
+      "position": "Attacker",
+      "number": 52,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/667153.png"
+    },
+    {
+      "name": "I. Jabir",
+      "position": "Attacker",
+      "number": 30,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/511224.png"
+    },
+    {
+      "name": "M. Männilaan",
+      "position": "Attacker",
+      "number": 27,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/60376.png"
+    },
+    {
+      "name": "M. Orlov",
+      "position": "Attacker",
+      "number": 11,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/318299.png"
+    },
+    {
+      "name": "D. Tarassenkov",
+      "position": "Attacker",
+      "number": 7,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/373653.png"
+    }
+  ],
+  "coleraine-fc": [
+    {
+      "name": "Z. Robinson",
+      "position": "Goalkeeper",
+      "number": 31,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/568351.png"
+    },
+    {
+      "name": "R. Schofield",
+      "position": "Goalkeeper",
+      "number": 1,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/18001.png"
+    },
+    {
+      "name": "L. Webb",
+      "position": "Goalkeeper",
+      "number": 12,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/215896.png"
+    },
+    {
+      "name": "D. Boyle",
+      "position": "Defender",
+      "number": 4,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/20071.png"
+    },
+    {
+      "name": "Wallace Campbell",
+      "position": "Defender",
+      "number": 36,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/667349.png"
+    },
+    {
+      "name": "B. Doherty",
+      "position": "Defender",
+      "number": 23,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/106036.png"
+    },
+    {
+      "name": "C. Dunne",
+      "position": "Defender",
+      "number": 88,
+      "age": 32,
+      "photo": "https://media.api-sports.io/football/players/44915.png"
+    },
+    {
+      "name": "L. Ives",
+      "position": "Defender",
+      "number": 15,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/105959.png"
+    },
+    {
+      "name": "D. Jarvis",
+      "position": "Defender",
+      "number": 3,
+      "age": 33,
+      "photo": "https://media.api-sports.io/football/players/69236.png"
+    },
+    {
+      "name": "L. Kane",
+      "position": "Defender",
+      "number": 2,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/128080.png"
+    },
+    {
+      "name": "Rowan McDonald",
+      "position": "Defender",
+      "number": 21,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/144738.png"
+    },
+    {
+      "name": "R. Slevin",
+      "position": "Defender",
+      "number": 19,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/125464.png"
+    },
+    {
+      "name": "C. Stewart",
+      "position": "Defender",
+      "number": 5,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/348263.png"
+    },
+    {
+      "name": "F. Tonks",
+      "position": "Defender",
+      "number": 32,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/626576.png"
+    },
+    {
+      "name": "A. Wilson",
+      "position": "Defender",
+      "number": 16,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/97960.png"
+    },
+    {
+      "name": "J. Cooper",
+      "position": "Midfielder",
+      "number": 11,
+      "age": 29,
+      "photo": "https://media.api-sports.io/football/players/119986.png"
+    },
+    {
+      "name": "M. Coyle",
+      "position": "Midfielder",
+      "number": 14,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/69496.png"
+    },
+    {
+      "name": "O. Devlin",
+      "position": "Midfielder",
+      "number": 28,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/535566.png"
+    },
+    {
+      "name": "J. Henderson",
+      "position": "Midfielder",
+      "number": 17,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/138402.png"
+    },
+    {
+      "name": "L. McCourt",
+      "position": "Midfielder",
+      "number": 30,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/651539.png"
+    },
+    {
+      "name": "L. McGregor",
+      "position": "Midfielder",
+      "number": 7,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/321858.png"
+    },
+    {
+      "name": "W. Patching",
+      "position": "Midfielder",
+      "number": 8,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/18023.png"
+    },
+    {
+      "name": "J. Thomson",
+      "position": "Midfielder",
+      "number": 42,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/45251.png"
+    },
+    {
+      "name": "Ben Wylie",
+      "position": "Midfielder",
+      "number": 22,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/301210.png"
+    },
+    {
+      "name": "A. Brooks",
+      "position": "Attacker",
+      "number": 18,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/326845.png"
+    },
+    {
+      "name": "S. Devine",
+      "position": "Attacker",
+      "number": 20,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/391843.png"
+    },
+    {
+      "name": "O. McHugh",
+      "position": "Attacker",
+      "number": 29,
+      "age": 15,
+      "photo": "https://media.api-sports.io/football/players/642510.png"
+    },
+    {
+      "name": "C. Murray",
+      "position": "Attacker",
+      "number": 10,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/45309.png"
+    },
+    {
+      "name": "M. Shevlin",
+      "position": "Attacker",
+      "number": 9,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/128012.png"
+    }
+  ],
+  "fk-sarajevo": [
+    {
+      "name": "I. Banić",
+      "position": "Goalkeeper",
+      "number": 31,
+      "age": 31,
+      "photo": "https://media.api-sports.io/football/players/14494.png"
+    },
+    {
+      "name": "S. Mušija",
+      "position": "Goalkeeper",
+      "number": 13,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/454151.png"
+    },
+    {
+      "name": "I. Zahirovic",
+      "position": "Goalkeeper",
+      "number": 45,
+      "age": 16,
+      "photo": "https://media.api-sports.io/football/players/619708.png"
+    },
+    {
+      "name": "A. Beganović",
+      "position": "Defender",
+      "number": 22,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/77078.png"
+    },
+    {
+      "name": "L. Dajčer",
+      "position": "Defender",
+      "number": 30,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/276285.png"
+    },
+    {
+      "name": "Matija Glogovac",
+      "position": "Defender",
+      "number": 18,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/587904.png"
+    },
+    {
+      "name": "R. Gojković",
+      "position": "Defender",
+      "number": 3,
+      "age": 30,
+      "photo": "https://media.api-sports.io/football/players/9122.png"
+    },
+    {
+      "name": "L. Hujber",
+      "position": "Midfielder",
+      "number": 27,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/14385.png"
+    },
+    {
+      "name": "J. Ivanisevic",
+      "position": "Defender",
+      "number": 6,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/417108.png"
+    },
+    {
+      "name": "F. Kosi",
+      "position": "Defender",
+      "number": 17,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/271901.png"
+    },
+    {
+      "name": "Shane Maroodza",
+      "position": "Defender",
+      "number": 2,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/379149.png"
+    },
+    {
+      "name": "Souleymane Meite",
+      "position": "Midfielder",
+      "number": 38,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/645733.png"
+    },
+    {
+      "name": "S. Pidro",
+      "position": "Defender",
+      "number": 70,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/77023.png"
+    },
+    {
+      "name": "G. Cimirot",
+      "position": "Midfielder",
+      "number": 59,
+      "age": 33,
+      "photo": "https://media.api-sports.io/football/players/2113.png"
+    },
+    {
+      "name": "M. Dreca",
+      "position": "Midfielder",
+      "number": 16,
+      "age": 16,
+      "photo": "https://media.api-sports.io/football/players/657551.png"
+    },
+    {
+      "name": "A. Elezi",
+      "position": "Midfielder",
+      "number": 20,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/146044.png"
+    },
+    {
+      "name": "A. Galešić",
+      "position": "Midfielder",
+      "number": 8,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/395690.png"
+    },
+    {
+      "name": "S. Ignatkov",
+      "position": "Midfielder",
+      "number": 35,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/580648.png"
+    },
+    {
+      "name": "V. Leto",
+      "position": "Midfielder",
+      "number": 14,
+      "age": 16,
+      "photo": "https://media.api-sports.io/football/players/657541.png"
+    },
+    {
+      "name": "R. Telalovic",
+      "position": "Midfielder",
+      "number": 5,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/558528.png"
+    },
+    {
+      "name": "K. Vrban",
+      "position": "Midfielder",
+      "number": 55,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/493489.png"
+    },
+    {
+      "name": "J. Agyekum",
+      "position": "Attacker",
+      "number": 23,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/524210.png"
+    },
+    {
+      "name": "J. Awusi",
+      "position": "Attacker",
+      "number": 25,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/567972.png"
+    },
+    {
+      "name": "B. Barišić",
+      "position": "Attacker",
+      "number": 99,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/265360.png"
+    },
+    {
+      "name": "R. Caraballo",
+      "position": "Attacker",
+      "number": 19,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/607516.png"
+    },
+    {
+      "name": "A. Cerić",
+      "position": "Attacker",
+      "number": 29,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/490749.png"
+    },
+    {
+      "name": "M. Kuprešak",
+      "position": "Midfielder",
+      "number": 77,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/179784.png"
+    },
+    {
+      "name": "F. Kyeremeh",
+      "position": "Attacker",
+      "number": 11,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/45977.png"
+    },
+    {
+      "name": "L. Mikić",
+      "position": "Midfielder",
+      "number": 9,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/128359.png"
+    },
+    {
+      "name": "I. Šarić",
+      "position": "Midfielder",
+      "number": 7,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/14606.png"
+    },
+    {
+      "name": "F. Živković",
+      "position": "Midfielder",
+      "number": 24,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/394977.png"
+    }
+  ],
+  "nsi-runavik": [
+    {
+      "name": "T. Amos",
+      "position": "Goalkeeper",
+      "number": 13,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/47979.png"
+    },
+    {
+      "name": "D. Danielsen",
+      "position": "Goalkeeper",
+      "number": 30,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/133120.png"
+    },
+    {
+      "name": "K. Joensen",
+      "position": "Goalkeeper",
+      "number": 1,
+      "age": 33,
+      "photo": "https://media.api-sports.io/football/players/70356.png"
+    },
+    {
+      "name": "J. Benjaminsen",
+      "position": "Defender",
+      "number": 17,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/72962.png"
+    },
+    {
+      "name": "V. í Davidsen",
+      "position": "Defender",
+      "number": 3,
+      "age": 34,
+      "photo": "https://media.api-sports.io/football/players/15660.png"
+    },
+    {
+      "name": "F. Drinic",
+      "position": "Defender",
+      "number": 12,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/309937.png"
+    },
+    {
+      "name": "A. Elísson",
+      "position": "Defender",
+      "number": 5,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/61585.png"
+    },
+    {
+      "name": "B. Hansen",
+      "position": "Defender",
+      "number": 32,
+      "age": 34,
+      "photo": "https://media.api-sports.io/football/players/550018.png"
+    },
+    {
+      "name": "D. Obbekjær",
+      "position": "Defender",
+      "number": 4,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/15854.png"
+    },
+    {
+      "name": "J. Trondargjogv",
+      "position": "Defender",
+      "number": 22,
+      "age": 16,
+      "photo": "https://media.api-sports.io/football/players/549970.png"
+    },
+    {
+      "name": "B. Hansen",
+      "position": "Midfielder",
+      "number": 24,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/72963.png"
+    },
+    {
+      "name": "E. Joensen",
+      "position": "Midfielder",
+      "number": 29,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/306846.png"
+    },
+    {
+      "name": "A. Knudsen",
+      "position": "Midfielder",
+      "number": 7,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/83217.png"
+    },
+    {
+      "name": "T. Knudsen",
+      "position": "Midfielder",
+      "number": 8,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/339906.png"
+    },
+    {
+      "name": "M. Lindh",
+      "position": "Midfielder",
+      "number": 11,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/291854.png"
+    },
+    {
+      "name": "B. Nolsøe",
+      "position": "Midfielder",
+      "number": 6,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/292906.png"
+    },
+    {
+      "name": "M. Olsen",
+      "position": "Midfielder",
+      "number": 45,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/39168.png"
+    },
+    {
+      "name": "S. Skytte",
+      "position": "Midfielder",
+      "number": 2,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/15649.png"
+    },
+    {
+      "name": "M. Danielsen",
+      "position": "Attacker",
+      "number": 28,
+      "age": 16,
+      "photo": "https://media.api-sports.io/football/players/521206.png"
+    },
+    {
+      "name": "T. Hestad",
+      "position": "Attacker",
+      "number": 9,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/127345.png"
+    },
+    {
+      "name": "P. Knudsen",
+      "position": "Attacker",
+      "number": 16,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/72965.png"
+    },
+    {
+      "name": "K. Olsen",
+      "position": "Attacker",
+      "number": 10,
+      "age": 35,
+      "photo": "https://media.api-sports.io/football/players/55999.png"
+    },
+    {
+      "name": "M. Przybylski",
+      "position": "Attacker",
+      "number": 33,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/72992.png"
+    }
+  ],
+  "zira": [
+    {
+      "name": "A. Bayramov",
+      "position": "Goalkeeper",
+      "number": 13,
+      "age": 29,
+      "photo": "https://media.api-sports.io/football/players/123394.png"
+    },
+    {
+      "name": "S. Həşimov",
+      "position": "Goalkeeper",
+      "number": 99,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/355335.png"
+    },
+    {
+      "name": "Maycon Cleiton",
+      "position": "Goalkeeper",
+      "number": 12,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/200282.png"
+    },
+    {
+      "name": "A. Nəzirov",
+      "position": "Goalkeeper",
+      "number": 41,
+      "age": 40,
+      "photo": "https://media.api-sports.io/football/players/106383.png"
+    },
+    {
+      "name": "H. Quliyev",
+      "position": "Goalkeeper",
+      "number": 72,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/207812.png"
+    },
+    {
+      "name": "E. Əlicanov",
+      "position": "Defender",
+      "number": 14,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/124768.png"
+    },
+    {
+      "name": "Q. Alıyev",
+      "position": "Defender",
+      "number": 32,
+      "age": 29,
+      "photo": "https://media.api-sports.io/football/players/105969.png"
+    },
+    {
+      "name": "I. Djibrilla",
+      "position": "Defender",
+      "number": 20,
+      "age": 29,
+      "photo": "https://media.api-sports.io/football/players/291480.png"
+    },
+    {
+      "name": "D. Legbo",
+      "position": "Defender",
+      "number": 3,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/293747.png"
+    },
+    {
+      "name": "M. Lamchkhchakh",
+      "position": "Defender",
+      "number": 33,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/424332.png"
+    },
+    {
+      "name": "A. Mutsinzi",
+      "position": "Defender",
+      "number": 5,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/154744.png"
+    },
+    {
+      "name": "Ruan",
+      "position": "Defender",
+      "number": 4,
+      "age": 31,
+      "photo": "https://media.api-sports.io/football/players/78363.png"
+    },
+    {
+      "name": "A. Seydiyev",
+      "position": "Defender",
+      "number": 2,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/123358.png"
+    },
+    {
+      "name": "C. Digbeu",
+      "position": "Midfielder",
+      "number": 29,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/667113.png"
+    },
+    {
+      "name": "Guima",
+      "position": "Midfielder",
+      "number": 21,
+      "age": 30,
+      "photo": "https://media.api-sports.io/football/players/41648.png"
+    },
+    {
+      "name": "A. Guseynov",
+      "position": "Midfielder",
+      "number": 11,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/125481.png"
+    },
+    {
+      "name": "Y. Haciyev",
+      "position": "Midfielder",
+      "number": 57,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/544873.png"
+    },
+    {
+      "name": "H. Hacılı",
+      "position": "Midfielder",
+      "number": 6,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/1544.png"
+    },
+    {
+      "name": "I. Huseynov",
+      "position": "Midfielder",
+      "number": 22,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/667109.png"
+    },
+    {
+      "name": "İ. İbrahimli",
+      "position": "Midfielder",
+      "number": 8,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/1545.png"
+    },
+    {
+      "name": "Ktatau",
+      "position": "Midfielder",
+      "number": 16,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/545067.png"
+    },
+    {
+      "name": "R. Muradov",
+      "position": "Midfielder",
+      "number": 48,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/380280.png"
+    },
+    {
+      "name": "G. Papunashvili",
+      "position": "Midfielder",
+      "number": 10,
+      "age": 30,
+      "photo": "https://media.api-sports.io/football/players/47060.png"
+    },
+    {
+      "name": "A. Suleymanzade",
+      "position": "Midfielder",
+      "number": 43,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/557324.png"
+    },
+    {
+      "name": "Vieirinha",
+      "position": "Midfielder",
+      "number": 17,
+      "age": 29,
+      "photo": "https://media.api-sports.io/football/players/125343.png"
+    },
+    {
+      "name": "E. Aydın",
+      "position": "Attacker",
+      "number": 7,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/348213.png"
+    },
+    {
+      "name": "L. Bayéré",
+      "position": "Attacker",
+      "number": 27,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/135808.png"
+    },
+    {
+      "name": "E. Bogomolskiy",
+      "position": "Attacker",
+      "number": 77,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/7927.png"
+    },
+    {
+      "name": "D. Smith",
+      "position": "Attacker",
+      "number": 23,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/670980.png"
+    },
+    {
+      "name": "D. Volkovi",
+      "position": "Attacker",
+      "number": 9,
+      "age": 30,
+      "photo": "https://media.api-sports.io/football/players/106382.png"
+    }
+  ],
+  "valletta-fc": [
+    {
+      "name": "J. Archibald",
+      "position": "Goalkeeper",
+      "number": 1,
+      "age": 34,
+      "photo": "https://media.api-sports.io/football/players/88910.png"
+    },
+    {
+      "name": "L. Frendo",
+      "position": "Goalkeeper",
+      "number": 13,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/415988.png"
+    },
+    {
+      "name": "Maringa Adilson",
+      "position": "Goalkeeper",
+      "number": 90,
+      "age": 35,
+      "photo": "https://media.api-sports.io/football/players/549744.png"
+    },
+    {
+      "name": "J. Baldacchino",
+      "position": "Defender",
+      "number": 24,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/674373.png"
+    },
+    {
+      "name": "E. Bičakčić",
+      "position": "Defender",
+      "number": 4,
+      "age": 35,
+      "photo": "https://media.api-sports.io/football/players/705.png"
+    },
+    {
+      "name": "M. Ellul",
+      "position": "Defender",
+      "number": 3,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/425076.png"
+    },
+    {
+      "name": "Liam James",
+      "position": "Defender",
+      "number": 8,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/642106.png"
+    },
+    {
+      "name": "E. Mbende",
+      "position": "Defender",
+      "number": 33,
+      "age": 29,
+      "photo": "https://media.api-sports.io/football/players/549724.png"
+    },
+    {
+      "name": "M. Morello",
+      "position": "Defender",
+      "number": 94,
+      "age": 31,
+      "photo": "https://media.api-sports.io/football/players/58253.png"
+    },
+    {
+      "name": "S. Radić",
+      "position": "Defender",
+      "number": 55,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/45660.png"
+    },
+    {
+      "name": "M. Ancilleri",
+      "position": "Midfielder",
+      "number": 18,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/619657.png"
+    },
+    {
+      "name": "J. Azzopardi",
+      "position": "Midfielder",
+      "number": 11,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/394646.png"
+    },
+    {
+      "name": "K. Ewurum",
+      "position": "Midfielder",
+      "number": 80,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/394708.png"
+    },
+    {
+      "name": "C. Formosa",
+      "position": "Midfielder",
+      "number": 18,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/647045.png"
+    },
+    {
+      "name": "Z. Formosa",
+      "position": "Midfielder",
+      "number": 98,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/640842.png"
+    },
+    {
+      "name": "N. Micallef",
+      "position": "Midfielder",
+      "number": 44,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/144947.png"
+    },
+    {
+      "name": "B. Paiber",
+      "position": "Midfielder",
+      "number": 10,
+      "age": 30,
+      "photo": "https://media.api-sports.io/football/players/112475.png"
+    },
+    {
+      "name": "R. Prša",
+      "position": "Midfielder",
+      "number": 21,
+      "age": 29,
+      "photo": "https://media.api-sports.io/football/players/80247.png"
+    },
+    {
+      "name": "P. Sekulović",
+      "position": "Midfielder",
+      "number": 23,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/67030.png"
+    },
+    {
+      "name": "M. Sylla",
+      "position": "Midfielder",
+      "number": 42,
+      "age": 32,
+      "photo": "https://media.api-sports.io/football/players/17753.png"
+    },
+    {
+      "name": "Y. Yankam",
+      "position": "Midfielder",
+      "number": 20,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/112463.png"
+    },
+    {
+      "name": "Alex Tanque",
+      "position": "Attacker",
+      "number": 32,
+      "age": 31,
+      "photo": "https://media.api-sports.io/football/players/564385.png"
+    },
+    {
+      "name": "S. Chetcuti",
+      "position": "Attacker",
+      "number": 5,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/619761.png"
+    },
+    {
+      "name": "Bruno Gomes",
+      "position": "Attacker",
+      "number": 9,
+      "age": 29,
+      "photo": "https://media.api-sports.io/football/players/41343.png"
+    },
+    {
+      "name": "M. P. Grech",
+      "position": "Attacker",
+      "number": 28,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/640841.png"
+    },
+    {
+      "name": "K. Saliba",
+      "position": "Attacker",
+      "number": 28,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/683680.png"
+    },
+    {
+      "name": "Diogo Tavares",
+      "position": "Attacker",
+      "number": 19,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/179524.png"
+    },
+    {
+      "name": "Thaylor Lubanzadio",
+      "position": "Attacker",
+      "number": 77,
+      "age": 31,
+      "photo": "https://media.api-sports.io/football/players/178976.png"
+    },
+    {
+      "name": "A. Zammit",
+      "position": "Attacker",
+      "number": 8,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/283562.png"
+    }
+  ],
+  "fc-differdange-03": [
+    {
+      "name": "R. Da Silva Correia",
+      "position": "Goalkeeper",
+      "number": 30,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/646519.png"
+    },
+    {
+      "name": "Felipe",
+      "position": "Goalkeeper",
+      "number": 1,
+      "age": 42,
+      "photo": "https://media.api-sports.io/football/players/28520.png"
+    },
+    {
+      "name": "H. Wolf",
+      "position": "Goalkeeper",
+      "number": 99,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/379500.png"
+    },
+    {
+      "name": "J. Bedouret",
+      "position": "Defender",
+      "number": 14,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/325437.png"
+    },
+    {
+      "name": "K. D&apos;Anzico",
+      "position": "Defender",
+      "number": 4,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/122174.png"
+    },
+    {
+      "name": "G. Franzoni",
+      "position": "Defender",
+      "number": 25,
+      "age": 34,
+      "photo": "https://media.api-sports.io/football/players/203712.png"
+    },
+    {
+      "name": "Pedro Gomes Ricciulli Joao",
+      "position": "Defender",
+      "number": 66,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/136114.png"
+    },
+    {
+      "name": "M. Mabuza",
+      "position": "Defender",
+      "number": 42,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/563454.png"
+    },
+    {
+      "name": "Simão Melhôr",
+      "position": "Defender",
+      "number": 88,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/141829.png"
+    },
+    {
+      "name": "F. Mendes",
+      "position": "Defender",
+      "number": 26,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/522395.png"
+    },
+    {
+      "name": "Marco Grilo",
+      "position": "Defender",
+      "number": 16,
+      "age": 32,
+      "photo": "https://media.api-sports.io/football/players/128378.png"
+    },
+    {
+      "name": "Bruno Reis",
+      "position": "Midfielder",
+      "number": 8,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/41366.png"
+    },
+    {
+      "name": "Leandro Borges",
+      "position": "Midfielder",
+      "number": 77,
+      "age": 34,
+      "photo": "https://media.api-sports.io/football/players/142275.png"
+    },
+    {
+      "name": "Rafael Pinto",
+      "position": "Midfielder",
+      "number": 20,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/142683.png"
+    },
+    {
+      "name": "L. Rauch",
+      "position": "Midfielder",
+      "number": 21,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/191164.png"
+    },
+    {
+      "name": "Marceu Soares Delgado",
+      "position": "Midfielder",
+      "number": 17,
+      "age": 16,
+      "photo": "https://media.api-sports.io/football/players/525823.png"
+    },
+    {
+      "name": "S. Thill",
+      "position": "Midfielder",
+      "number": 31,
+      "age": 32,
+      "photo": "https://media.api-sports.io/football/players/105829.png"
+    },
+    {
+      "name": "A. Abreu",
+      "position": "Attacker",
+      "number": 10,
+      "age": 31,
+      "photo": "https://media.api-sports.io/football/players/96391.png"
+    },
+    {
+      "name": "A. Benedict",
+      "position": "Attacker",
+      "number": 99,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/382973.png"
+    },
+    {
+      "name": "A. Buch",
+      "position": "Attacker",
+      "number": 9,
+      "age": 32,
+      "photo": "https://media.api-sports.io/football/players/203663.png"
+    },
+    {
+      "name": "C. Jean",
+      "position": "Attacker",
+      "number": 13,
+      "age": 30,
+      "photo": "https://media.api-sports.io/football/players/22151.png"
+    },
+    {
+      "name": "A. Mfoumou",
+      "position": "Attacker",
+      "number": 7,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/524218.png"
+    },
+    {
+      "name": "J. Sunday",
+      "position": "Attacker",
+      "number": 15,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/408204.png"
+    }
+  ],
+  "milsami-orhei": [
+    {
+      "name": "F. Dujmović",
+      "position": "Goalkeeper",
+      "number": 31,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/163476.png"
+    },
+    {
+      "name": "D. Vornic",
+      "position": "Goalkeeper",
+      "number": 35,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/363540.png"
+    },
+    {
+      "name": "A. Angelov",
+      "position": "Defender",
+      "number": 4,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/201894.png"
+    },
+    {
+      "name": "Hennos Asmelash",
+      "position": "Defender",
+      "number": 29,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/37820.png"
+    },
+    {
+      "name": "I. Ghimp",
+      "position": "Defender",
+      "number": 6,
+      "age": 29,
+      "photo": "https://media.api-sports.io/football/players/112959.png"
+    },
+    {
+      "name": "D. Muringen",
+      "position": "Defender",
+      "number": 24,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/37924.png"
+    },
+    {
+      "name": "C. Nwanze",
+      "position": "Defender",
+      "number": 5,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/295428.png"
+    },
+    {
+      "name": "S. Plătică",
+      "position": "Defender",
+      "number": 27,
+      "age": 34,
+      "photo": "https://media.api-sports.io/football/players/56072.png"
+    },
+    {
+      "name": "V. Posmac",
+      "position": "Defender",
+      "number": 2,
+      "age": 35,
+      "photo": "https://media.api-sports.io/football/players/56063.png"
+    },
+    {
+      "name": "F. Takyi",
+      "position": "Defender",
+      "number": 30,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/196940.png"
+    },
+    {
+      "name": "L. Bulmaga",
+      "position": "Midfielder",
+      "number": 17,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/442528.png"
+    },
+    {
+      "name": "S. Chele",
+      "position": "Midfielder",
+      "number": 11,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/430925.png"
+    },
+    {
+      "name": "C. Ciochina",
+      "position": "Midfielder",
+      "number": 1,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/669025.png"
+    },
+    {
+      "name": "M. Ghecev",
+      "position": "Midfielder",
+      "number": 22,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/106972.png"
+    },
+    {
+      "name": "R. Gînsari",
+      "position": "Midfielder",
+      "number": 10,
+      "age": 34,
+      "photo": "https://media.api-sports.io/football/players/56069.png"
+    },
+    {
+      "name": "V. LuchiÈÄ",
+      "position": "Midfielder",
+      "number": 13,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/390601.png"
+    },
+    {
+      "name": "Philip Odubia",
+      "position": "Midfielder",
+      "number": 14,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/616309.png"
+    },
+    {
+      "name": "Renato Pitbull",
+      "position": "Midfielder",
+      "number": 34,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/157442.png"
+    },
+    {
+      "name": "C. Silcenco",
+      "position": "Midfielder",
+      "number": 7,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/646120.png"
+    },
+    {
+      "name": "K. Dudziak",
+      "position": "Attacker",
+      "number": 9,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/273027.png"
+    },
+    {
+      "name": "I. Souza",
+      "position": "Attacker",
+      "number": 20,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/608246.png"
+    },
+    {
+      "name": "S. Izountouemoi",
+      "position": "Attacker",
+      "number": 21,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/47916.png"
+    },
+    {
+      "name": "I. Oppong",
+      "position": "Attacker",
+      "number": 19,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/564877.png"
+    },
+    {
+      "name": "A. Sejdiu",
+      "position": "Attacker",
+      "number": 25,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/55486.png"
+    },
+    {
+      "name": "D. Sirbu",
+      "position": "Attacker",
+      "number": 15,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/646654.png"
+    }
+  ],
+  "torpedo-kutaisi": [
+    {
+      "name": "Demetre Buliskeria",
+      "position": "Goalkeeper",
+      "number": 33,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/24732.png"
+    },
+    {
+      "name": "O. Goshadze",
+      "position": "Goalkeeper",
+      "number": 1,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/24571.png"
+    },
+    {
+      "name": "F. Kljajić",
+      "position": "Goalkeeper",
+      "number": 31,
+      "age": 35,
+      "photo": "https://media.api-sports.io/football/players/45821.png"
+    },
+    {
+      "name": "S. Kopaliani",
+      "position": "Goalkeeper",
+      "number": 38,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/157018.png"
+    },
+    {
+      "name": "D. Bukia",
+      "position": "Defender",
+      "number": 22,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/440016.png"
+    },
+    {
+      "name": "A. Chitanava",
+      "position": "Defender",
+      "number": 23,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/665499.png"
+    },
+    {
+      "name": "G. Katkov",
+      "position": "Defender",
+      "number": 13,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/494358.png"
+    },
+    {
+      "name": "L. Kuprava",
+      "position": "Defender",
+      "number": 15,
+      "age": 16,
+      "photo": "https://media.api-sports.io/football/players/545965.png"
+    },
+    {
+      "name": "L. Latsabidze",
+      "position": "Defender",
+      "number": 24,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/361435.png"
+    },
+    {
+      "name": "T. Nadaraia",
+      "position": "Defender",
+      "number": 5,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/24553.png"
+    },
+    {
+      "name": "M. Šimić",
+      "position": "Defender",
+      "number": 4,
+      "age": 30,
+      "photo": "https://media.api-sports.io/football/players/125575.png"
+    },
+    {
+      "name": "M. Stamatov",
+      "position": "Defender",
+      "number": 33,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/11301.png"
+    },
+    {
+      "name": "T. Antia",
+      "position": "Midfielder",
+      "number": 30,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/644151.png"
+    },
+    {
+      "name": "G. Arabidze",
+      "position": "Midfielder",
+      "number": 11,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/41468.png"
+    },
+    {
+      "name": "M. Cherif",
+      "position": "Midfielder",
+      "number": 6,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/261077.png"
+    },
+    {
+      "name": "M. Chitaishvili",
+      "position": "Midfielder",
+      "number": 29,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/320313.png"
+    },
+    {
+      "name": "D. Deisadze",
+      "position": "Midfielder",
+      "number": 35,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/463871.png"
+    },
+    {
+      "name": "Felipe Pires",
+      "position": "Midfielder",
+      "number": 14,
+      "age": 31,
+      "photo": "https://media.api-sports.io/football/players/9940.png"
+    },
+    {
+      "name": "G. Gergedava",
+      "position": "Midfielder",
+      "number": 25,
+      "age": 16,
+      "photo": "https://media.api-sports.io/football/players/655048.png"
+    },
+    {
+      "name": "M. Itrak",
+      "position": "Midfielder",
+      "number": 8,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/128479.png"
+    },
+    {
+      "name": "N. Lominadze",
+      "position": "Midfielder",
+      "number": 17,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/215828.png"
+    },
+    {
+      "name": "V. Mamuchashvili",
+      "position": "Midfielder",
+      "number": 7,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/24585.png"
+    },
+    {
+      "name": "D. Pertaia",
+      "position": "Midfielder",
+      "number": 19,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/560577.png"
+    },
+    {
+      "name": "A. Shulaia",
+      "position": "Midfielder",
+      "number": 40,
+      "age": 29,
+      "photo": "https://media.api-sports.io/football/players/24613.png"
+    },
+    {
+      "name": "D. Skorup",
+      "position": "Midfielder",
+      "number": 20,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/14595.png"
+    },
+    {
+      "name": "T. Tsikoridze",
+      "position": "Midfielder",
+      "number": 37,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/665303.png"
+    },
+    {
+      "name": "K. Andrić",
+      "position": "Attacker",
+      "number": 9,
+      "age": 31,
+      "photo": "https://media.api-sports.io/football/players/1325.png"
+    },
+    {
+      "name": "N. Khatoyan",
+      "position": "Attacker",
+      "number": 28,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/655050.png"
+    },
+    {
+      "name": "G. Kokhreidze",
+      "position": "Attacker",
+      "number": 10,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/24568.png"
+    },
+    {
+      "name": "V. Pinson",
+      "position": "Attacker",
+      "number": 39,
+      "age": 29,
+      "photo": "https://media.api-sports.io/football/players/22017.png"
+    },
+    {
+      "name": "L. Pridonishvili",
+      "position": "Attacker",
+      "number": 36,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/606548.png"
+    }
+  ],
+  "st-joseph-s-fc": [
+    {
+      "name": "B. Banda",
+      "position": "Goalkeeper",
+      "number": 1,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/155011.png"
+    },
+    {
+      "name": "Gato Romero",
+      "position": "Goalkeeper",
+      "number": 13,
+      "age": 35,
+      "photo": "https://media.api-sports.io/football/players/192035.png"
+    },
+    {
+      "name": "Geovanni Barba",
+      "position": "Defender",
+      "number": 5,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/188408.png"
+    },
+    {
+      "name": "K. Fobi",
+      "position": "Defender",
+      "number": 2,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/106746.png"
+    },
+    {
+      "name": "Fran Paul",
+      "position": "Defender",
+      "number": 4,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/185563.png"
+    },
+    {
+      "name": "J. Valarino",
+      "position": "Defender",
+      "number": 3,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/169173.png"
+    },
+    {
+      "name": "H. Amadou",
+      "position": "Midfielder",
+      "number": 24,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/667154.png"
+    },
+    {
+      "name": "E. De Haro",
+      "position": "Midfielder",
+      "number": 6,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/169277.png"
+    },
+    {
+      "name": "B. Essamay Diedhiou",
+      "position": "Midfielder",
+      "number": 16,
+      "age": null,
+      "photo": "https://media.api-sports.io/football/players/644667.png"
+    },
+    {
+      "name": "Juanma",
+      "position": "Midfielder",
+      "number": 22,
+      "age": 34,
+      "photo": "https://media.api-sports.io/football/players/119019.png"
+    },
+    {
+      "name": "Javi Moreno",
+      "position": "Midfielder",
+      "number": 12,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/185816.png"
+    },
+    {
+      "name": "Álvaro Rey",
+      "position": "Midfielder",
+      "number": 10,
+      "age": 36,
+      "photo": "https://media.api-sports.io/football/players/91252.png"
+    },
+    {
+      "name": "Marco Rosa",
+      "position": "Midfielder",
+      "number": 8,
+      "age": 30,
+      "photo": "https://media.api-sports.io/football/players/119016.png"
+    },
+    {
+      "name": "Álvaro Cascajo",
+      "position": "Attacker",
+      "number": 23,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/285305.png"
+    },
+    {
+      "name": "J. Coombes",
+      "position": "Attacker",
+      "number": 17,
+      "age": 29,
+      "photo": "https://media.api-sports.io/football/players/55941.png"
+    },
+    {
+      "name": "Javier Alejandro Forján Gutiérrez",
+      "position": "Attacker",
+      "number": 7,
+      "age": 30,
+      "photo": "https://media.api-sports.io/football/players/182833.png"
+    },
+    {
+      "name": "Francis",
+      "position": "Attacker",
+      "number": 19,
+      "age": 36,
+      "photo": "https://media.api-sports.io/football/players/575357.png"
+    }
+  ],
+  "pyunik-yerevan": [
+    {
+      "name": "H. Avagyan",
+      "position": "Goalkeeper",
+      "number": 16,
+      "age": 29,
+      "photo": "https://media.api-sports.io/football/players/56117.png"
+    },
+    {
+      "name": "S. Buchnev",
+      "position": "Goalkeeper",
+      "number": 71,
+      "age": 35,
+      "photo": "https://media.api-sports.io/football/players/43806.png"
+    },
+    {
+      "name": "S. Hakobyan",
+      "position": "Goalkeeper",
+      "number": 81,
+      "age": 16,
+      "photo": "https://media.api-sports.io/football/players/619676.png"
+    },
+    {
+      "name": "A. Aharonyan",
+      "position": "Defender",
+      "number": 49,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/570246.png"
+    },
+    {
+      "name": "Filipe Almeida",
+      "position": "Defender",
+      "number": 76,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/279077.png"
+    },
+    {
+      "name": "R. Darbinyan",
+      "position": "Defender",
+      "number": 88,
+      "age": 30,
+      "photo": "https://media.api-sports.io/football/players/65379.png"
+    },
+    {
+      "name": "E. Hayrapetyan",
+      "position": "Defender",
+      "number": null,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/652609.png"
+    },
+    {
+      "name": "James",
+      "position": "Defender",
+      "number": 5,
+      "age": 30,
+      "photo": "https://media.api-sports.io/football/players/54993.png"
+    },
+    {
+      "name": "N. Kainourgios",
+      "position": "Defender",
+      "number": 3,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/27456.png"
+    },
+    {
+      "name": "M. Kovalenko",
+      "position": "Defender",
+      "number": 15,
+      "age": 30,
+      "photo": "https://media.api-sports.io/football/players/43812.png"
+    },
+    {
+      "name": "E. Simonyan",
+      "position": "Defender",
+      "number": 4,
+      "age": 22,
+      "photo": "https://media.api-sports.io/football/players/201921.png"
+    },
+    {
+      "name": "A. Teribe",
+      "position": "Defender",
+      "number": 12,
+      "age": 18,
+      "photo": "https://media.api-sports.io/football/players/561210.png"
+    },
+    {
+      "name": "S. Vakulenko",
+      "position": "Defender",
+      "number": 79,
+      "age": 32,
+      "photo": "https://media.api-sports.io/football/players/63568.png"
+    },
+    {
+      "name": "V. Afyan",
+      "position": "Midfielder",
+      "number": 17,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/342135.png"
+    },
+    {
+      "name": "A. Dashyan",
+      "position": "Midfielder",
+      "number": 9,
+      "age": 36,
+      "photo": "https://media.api-sports.io/football/players/75935.png"
+    },
+    {
+      "name": "A. Grigoryan",
+      "position": "Midfielder",
+      "number": 37,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/686353.png"
+    },
+    {
+      "name": "A. Hakobyan",
+      "position": "Midfielder",
+      "number": null,
+      "age": 17,
+      "photo": "https://media.api-sports.io/football/players/619580.png"
+    },
+    {
+      "name": "D. Hakobyan",
+      "position": "Midfielder",
+      "number": 20,
+      "age": 20,
+      "photo": "https://media.api-sports.io/football/players/342136.png"
+    },
+    {
+      "name": "H. Harutyunyan",
+      "position": "Midfielder",
+      "number": 11,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/61266.png"
+    },
+    {
+      "name": "Vahe Karepetyan",
+      "position": "Midfielder",
+      "number": 36,
+      "age": 19,
+      "photo": "https://media.api-sports.io/football/players/657733.png"
+    },
+    {
+      "name": "D. Kulikov",
+      "position": "Midfielder",
+      "number": 25,
+      "age": 27,
+      "photo": "https://media.api-sports.io/football/players/482.png"
+    },
+    {
+      "name": "A. Rakhimov",
+      "position": "Midfielder",
+      "number": 99,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/453443.png"
+    },
+    {
+      "name": "H. Tatosyan",
+      "position": "Midfielder",
+      "number": 44,
+      "age": 21,
+      "photo": "https://media.api-sports.io/football/players/388901.png"
+    },
+    {
+      "name": "S. Alfred",
+      "position": "Attacker",
+      "number": 14,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/43361.png"
+    },
+    {
+      "name": "I. Griffith",
+      "position": "Attacker",
+      "number": 10,
+      "age": 24,
+      "photo": "https://media.api-sports.io/football/players/158567.png"
+    },
+    {
+      "name": "S. Islamović",
+      "position": "Attacker",
+      "number": 22,
+      "age": 26,
+      "photo": "https://media.api-sports.io/football/players/45696.png"
+    },
+    {
+      "name": "E. Malakyan",
+      "position": "Attacker",
+      "number": 7,
+      "age": 35,
+      "photo": "https://media.api-sports.io/football/players/42577.png"
+    },
+    {
+      "name": "S. Metoyan",
+      "position": "Attacker",
+      "number": 19,
+      "age": 28,
+      "photo": "https://media.api-sports.io/football/players/75957.png"
+    },
+    {
+      "name": "I. Pikis",
+      "position": "Attacker",
+      "number": 29,
+      "age": 25,
+      "photo": "https://media.api-sports.io/football/players/15363.png"
+    },
+    {
+      "name": "G. Tarakhchyan",
+      "position": "Attacker",
+      "number": 8,
+      "age": 23,
+      "photo": "https://media.api-sports.io/football/players/201922.png"
+    },
+    {
+      "name": "Witi",
+      "position": "Attacker",
+      "number": 23,
+      "age": 29,
+      "photo": "https://media.api-sports.io/football/players/41479.png"
     }
   ]
 };
