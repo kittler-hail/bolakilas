@@ -1,7 +1,7 @@
 /* =========================================================
    BOLAKILAS — BERITA TRANSFER
    File ini di-generate OTOMATIS oleh fetch-transfers.js (sumber data:
-   API-Football v3) pada 2026-12-14T20:09:42.159Z.
+   API-Football v3) pada 2026-12-21T11:18:29.531Z.
    Jangan diedit manual — akan tertimpa tiap run mingguan.
 
    Berisi transfer 45 hari terakhir (dari tim-tim di liga
@@ -12,6 +12,46 @@
    ========================================================= */
 
 const transferNews = [
+  {
+    "key": "697415|2026-12-08|Rennes|Rennes",
+    "tag": "Transfer",
+    "title": "Noé Le Page pindah dari Rennes ke Rennes",
+    "desc": "Transfer resmi tercatat di API-Football (Raise).",
+    "time": "08/12/2026",
+    "logo": "https://media.api-sports.io/football/teams/94.png"
+  },
+  {
+    "key": "607073|2026-12-08|Rennes|Rennes",
+    "tag": "Transfer",
+    "title": "R. Lomet pindah dari Rennes ke Rennes",
+    "desc": "Transfer resmi tercatat di API-Football (Raise).",
+    "time": "08/12/2026",
+    "logo": "https://media.api-sports.io/football/teams/94.png"
+  },
+  {
+    "key": "697416|2026-12-08|Rennes|Rennes",
+    "tag": "Transfer",
+    "title": "Florian Truffert pindah dari Rennes ke Rennes",
+    "desc": "Transfer resmi tercatat di API-Football (Raise).",
+    "time": "08/12/2026",
+    "logo": "https://media.api-sports.io/football/teams/94.png"
+  },
+  {
+    "key": "340710|2026-12-08|AZ Alkmaar|AZ Alkmaar",
+    "tag": "Transfer",
+    "title": "E. Mastoras pindah dari AZ Alkmaar ke AZ Alkmaar",
+    "desc": "Transfer resmi tercatat di API-Football (Raise).",
+    "time": "08/12/2026",
+    "logo": "https://media.api-sports.io/football/teams/201.png"
+  },
+  {
+    "key": "239760|2026-12-06|Tromso|Orgryte IS",
+    "tag": "Transfer",
+    "title": "Viktor Ekblom pindah dari Orgryte IS ke Tromso",
+    "desc": "Transfer resmi tercatat di API-Football (Return from loan).",
+    "time": "06/12/2026",
+    "logo": "https://media.api-sports.io/football/teams/325.png"
+  },
   {
     "key": "357670|2026-11-30|Flora Tallinn|Kuressaare",
     "tag": "Transfer",
@@ -35,6 +75,14 @@ const transferNews = [
     "desc": "Transfer resmi tercatat di API-Football (Return from loan).",
     "time": "29/11/2026",
     "logo": "https://media.api-sports.io/football/teams/347.png"
+  },
+  {
+    "key": "440194|2026-11-29|Naasei Oscar|Real Madrid",
+    "tag": "Transfer",
+    "title": "O. Naasei pindah dari Real Madrid ke Naasei Oscar",
+    "desc": "Transfer resmi tercatat di API-Football (Free agent).",
+    "time": "29/11/2026",
+    "logo": ""
   },
   {
     "key": "575308|2026-11-29|Shamrock Rovers|Dundalk",
@@ -109,14 +157,6 @@ const transferNews = [
     "logo": "https://media.api-sports.io/football/teams/27264.png"
   },
   {
-    "key": "540163|2026-11-29|Kauno Žalgiris|Džiugas Telšiai",
-    "tag": "Transfer",
-    "title": "T. Stelmokas pindah dari Džiugas Telšiai ke Kauno Žalgiris",
-    "desc": "Transfer resmi tercatat di API-Football (Return from loan).",
-    "time": "29/11/2026",
-    "logo": "https://media.api-sports.io/football/teams/3872.png"
-  },
-  {
     "key": "239760|2026-11-29|Tromso|Orgryte IS",
     "tag": "Transfer",
     "title": "Viktor Ekblom pindah dari Orgryte IS ke Tromso",
@@ -165,91 +205,51 @@ const transferNews = [
     "logo": "https://media.api-sports.io/football/teams/363.png"
   },
   {
-    "key": "319130|2026-11-29|Brann|BK Hacken",
+    "key": "540163|2026-11-29|Kauno Žalgiris|Džiugas Telšiai",
     "tag": "Transfer",
-    "title": "M. Haaland pindah dari BK Hacken ke Brann",
+    "title": "T. Stelmokas pindah dari Džiugas Telšiai ke Kauno Žalgiris",
     "desc": "Transfer resmi tercatat di API-Football (Return from loan).",
     "time": "29/11/2026",
-    "logo": "https://media.api-sports.io/football/teams/319.png"
+    "logo": "https://media.api-sports.io/football/teams/3872.png"
   },
   {
-    "key": "335111|2026-11-29|IFK Varnamo|IFK Goteborg",
+    "key": "31593|2026-11-27|Borac Banja Luka|Team Altamura",
     "tag": "Transfer",
-    "title": "V. Andersson pindah dari IFK Goteborg ke IFK Varnamo",
-    "desc": "Transfer resmi tercatat di API-Football (Return from loan).",
-    "time": "29/11/2026",
-    "logo": "https://media.api-sports.io/football/teams/2163.png"
-  },
-  {
-    "key": "326940|2026-11-29|Hibernian|Shelbourne",
-    "tag": "Transfer",
-    "title": "M. Johnson pindah dari Shelbourne ke Hibernian",
-    "desc": "Transfer resmi tercatat di API-Football (Return from loan).",
-    "time": "29/11/2026",
-    "logo": "https://media.api-sports.io/football/teams/249.png"
-  },
-  {
-    "key": "662411|2026-11-29|Seck Ousmane|FK Zalgiris Vilnius",
-    "tag": "Transfer",
-    "title": "O. Seck pindah dari FK Zalgiris Vilnius ke Seck Ousmane",
+    "title": "A. Curcio pindah dari Team Altamura ke Borac Banja Luka",
     "desc": "Transfer resmi tercatat di API-Football (Free agent).",
-    "time": "29/11/2026",
+    "time": "27/11/2026",
+    "logo": "https://media.api-sports.io/football/teams/3364.png"
+  },
+  {
+    "key": "31593|2026-11-26|Borac Banja Luka|Team Altamura",
+    "tag": "Transfer",
+    "title": "A. Curcio pindah dari Team Altamura ke Borac Banja Luka",
+    "desc": "Transfer resmi tercatat di API-Football (Free agent).",
+    "time": "26/11/2026",
+    "logo": "https://media.api-sports.io/football/teams/3364.png"
+  },
+  {
+    "key": "695325|2026-11-24|OFI|OFI",
+    "tag": "Transfer",
+    "title": "Georgios Kozyrakis pindah dari OFI ke OFI",
+    "desc": "Transfer resmi tercatat di API-Football (-).",
+    "time": "24/11/2026",
+    "logo": "https://media.api-sports.io/football/teams/1124.png"
+  },
+  {
+    "key": "2850|2026-11-22|Lech Poznan|Strasbourg",
+    "tag": "Transfer",
+    "title": "K. Johnsson pindah dari Strasbourg ke Lech Poznan",
+    "desc": "Transfer resmi tercatat di API-Football (Free agent).",
+    "time": "22/11/2026",
+    "logo": "https://media.api-sports.io/football/teams/347.png"
+  },
+  {
+    "key": "47446|2026-11-22|Mor Emre|NEC Nijmegen",
+    "tag": "Transfer",
+    "title": "E. Mor pindah dari NEC Nijmegen ke Mor Emre",
+    "desc": "Transfer resmi tercatat di API-Football (Free agent).",
+    "time": "22/11/2026",
     "logo": ""
-  },
-  {
-    "key": "472362|2026-11-29|FC Sion|Monterey Bay",
-    "tag": "Transfer",
-    "title": "Belmar Joseph pindah dari Monterey Bay ke FC Sion",
-    "desc": "Transfer resmi tercatat di API-Football (Return from loan).",
-    "time": "29/11/2026",
-    "logo": "https://media.api-sports.io/football/teams/630.png"
-  },
-  {
-    "key": "510478|2026-11-29|Gais|Utsikten",
-    "tag": "Transfer",
-    "title": "Daniel Bengtsson pindah dari Utsikten ke Gais",
-    "desc": "Transfer resmi tercatat di API-Football (Return from loan).",
-    "time": "29/11/2026",
-    "logo": "https://media.api-sports.io/football/teams/2170.png"
-  },
-  {
-    "key": "384411|2026-11-29|Gais|GIF Sundsvall",
-    "tag": "Transfer",
-    "title": "Shalom Ekong pindah dari GIF Sundsvall ke Gais",
-    "desc": "Transfer resmi tercatat di API-Football (Return from loan).",
-    "time": "29/11/2026",
-    "logo": "https://media.api-sports.io/football/teams/2170.png"
-  },
-  {
-    "key": "371139|2026-11-29|Gais|Utsikten",
-    "tag": "Transfer",
-    "title": "S. Sjöholm pindah dari Utsikten ke Gais",
-    "desc": "Transfer resmi tercatat di API-Football (Return from loan).",
-    "time": "29/11/2026",
-    "logo": "https://media.api-sports.io/football/teams/2170.png"
-  },
-  {
-    "key": "408873|2026-11-29|Raków Częstochowa|Suduva Marijampole",
-    "tag": "Transfer",
-    "title": "I. Seck pindah dari Suduva Marijampole ke Raków Częstochowa",
-    "desc": "Transfer resmi tercatat di API-Football (Return from loan).",
-    "time": "29/11/2026",
-    "logo": "https://media.api-sports.io/football/teams/3491.png"
-  },
-  {
-    "key": "529142|2026-11-29|Bohemians|Wexford",
-    "tag": "Transfer",
-    "title": "Ryan Ritchie pindah dari Wexford ke Bohemians",
-    "desc": "Transfer resmi tercatat di API-Football (Return from loan).",
-    "time": "29/11/2026",
-    "logo": "https://media.api-sports.io/football/teams/3840.png"
-  },
-  {
-    "key": "331906|2026-11-29|Bohemians|Sligo Rovers",
-    "tag": "Transfer",
-    "title": "J. McManus pindah dari Sligo Rovers ke Bohemians",
-    "desc": "Transfer resmi tercatat di API-Football (Return from loan).",
-    "time": "29/11/2026",
-    "logo": "https://media.api-sports.io/football/teams/3840.png"
   }
 ];
