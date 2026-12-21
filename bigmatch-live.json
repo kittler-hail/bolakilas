@@ -3,7 +3,7 @@
   "home": "Alaves",
   "away": "Elche",
   "statusCode": "FT",
-  "updatedAt": "21/12/2026 14:35 WIB",
+  "updatedAt": "22/12/2026 00:12 WIB",
   "statistics": {
     "home": {
       "possession": 42,
@@ -75,7 +75,7 @@
           "number": 19,
           "name": "Pablo Ibáñez",
           "position": "Gelandang",
-          "rating": "6.7"
+          "rating": "6.3"
         },
         {
           "number": 8,
@@ -119,7 +119,7 @@
           "number": 23,
           "name": "C. Benavídez",
           "position": "Gelandang",
-          "rating": "6.3"
+          "rating": "6.7"
         },
         {
           "number": 24,
@@ -203,7 +203,7 @@
           "number": 6,
           "name": "Bigas",
           "position": "Bek",
-          "rating": "6.8"
+          "rating": "6.9"
         },
         {
           "number": 3,
@@ -239,13 +239,13 @@
           "number": 14,
           "name": "Fer Niño",
           "position": "Penyerang",
-          "rating": "6.6"
+          "rating": "6.4"
         },
         {
           "number": 11,
           "name": "Germán Valera",
           "position": "Penyerang",
-          "rating": "6.5"
+          "rating": "6.8"
         }
       ],
       "substitutes": [
