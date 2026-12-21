@@ -1,7 +1,7 @@
 /* =========================================================
    BOLAKILAS — DATA HARIAN
    File ini di-generate OTOMATIS oleh fetch-schedule.js (sumber data:
-   API-Football v3) pada 2026-12-20T22:01:43.427Z.
+   API-Football v3) pada 2026-12-21T01:43:55.535Z.
 
    Field hasil fetch (matches, standings, history, upcoming) akan
    TERTIMPA tiap kali script dijalankan ulang — jangan diedit manual.
@@ -1009,9 +1009,9 @@ const siteData = {
             "away": "Vitória SC",
             "stadium": "Estádio de São Miguel",
             "round": "Pekan 15",
-            "statusCode": "2H",
-            "minuteDisplay": "75'",
-            "homeScore": 0,
+            "statusCode": "FT",
+            "minuteDisplay": "FT",
+            "homeScore": 1,
             "awayScore": 1,
             "homeLogo": "https://media.api-sports.io/football/teams/227.png",
             "awayLogo": "https://media.api-sports.io/football/teams/224.png",
@@ -1053,6 +1053,11 @@ const siteData = {
                     "minute": "63",
                     "player": "Gustavo Silva",
                     "team": "away"
+                },
+                {
+                    "minute": "90+6",
+                    "player": "Luis Fernando Santos Oliveira",
+                    "team": "home"
                 }
             ],
             "cards": [
@@ -1066,6 +1071,24 @@ const siteData = {
                     "minute": "41",
                     "player": "Fábio Samuel Amorim Silva",
                     "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "76",
+                    "player": "Henrique Silva",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "90+5",
+                    "player": "Toni Borevković",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "90+9",
+                    "player": "Luis Fernando Santos Oliveira",
+                    "team": "home",
                     "type": "yellow"
                 }
             ]
@@ -1405,12 +1428,12 @@ const siteData = {
                 "rank": 2,
                 "team": "Real Madrid",
                 "logo": "https://media.api-sports.io/football/teams/541.png",
-                "played": 17,
-                "win": 13,
+                "played": 18,
+                "win": 14,
                 "draw": 1,
                 "lose": 3,
-                "gd": 30,
-                "points": 40
+                "gd": 33,
+                "points": 43
             },
             {
                 "rank": 3,
@@ -1526,11 +1549,11 @@ const siteData = {
                 "rank": 13,
                 "team": "Deportivo La Coruna",
                 "logo": "https://media.api-sports.io/football/teams/544.png",
-                "played": 16,
+                "played": 17,
                 "win": 4,
                 "draw": 7,
-                "lose": 5,
-                "gd": -4,
+                "lose": 6,
+                "gd": -7,
                 "points": 19
             },
             {
@@ -1704,23 +1727,23 @@ const siteData = {
                 "rank": 9,
                 "team": "Atalanta",
                 "logo": "https://media.api-sports.io/football/teams/499.png",
-                "played": 15,
+                "played": 16,
                 "win": 6,
-                "draw": 4,
+                "draw": 5,
                 "lose": 5,
                 "gd": 1,
-                "points": 22
+                "points": 23
             },
             {
                 "rank": 10,
                 "team": "Napoli",
                 "logo": "https://media.api-sports.io/football/teams/492.png",
-                "played": 15,
+                "played": 16,
                 "win": 5,
-                "draw": 5,
+                "draw": 6,
                 "lose": 5,
                 "gd": 4,
-                "points": 20
+                "points": 21
             },
             {
                 "rank": 11,
@@ -2434,7 +2457,7 @@ const siteData = {
             }
         ]
     },
-    "standingsUpdated": "21/12/2026 05:01 WIB",
+    "standingsUpdated": "21/12/2026 08:43 WIB",
     "topScorers": {
         "Premier League": [
             {
@@ -4290,12 +4313,6 @@ const siteData = {
                 "photo": "https://media.api-sports.io/football/players/286894.png",
                 "reason": "Ankle Injury",
                 "since": "2026-12-02"
-            },
-            {
-                "player": "M. Nicoll-Jazuli",
-                "photo": "https://media.api-sports.io/football/players/506618.png",
-                "reason": "Injury",
-                "since": "2026-12-21"
             }
         ],
         "manchester-city": [
@@ -5776,8 +5793,8 @@ const siteData = {
             {
                 "player": "Z. Eddahchouri",
                 "photo": "https://media.api-sports.io/football/players/37616.png",
-                "reason": "Wrist Injury",
-                "since": "2026-11-21"
+                "reason": "Muscle Injury",
+                "since": "2026-12-20"
             },
             {
                 "player": "L. Amatucci",
@@ -29603,8 +29620,8 @@ const siteData = {
                         "away": 65
                     },
                     "poisson": {
-                        "home": 47,
-                        "away": 53
+                        "home": 46,
+                        "away": 54
                     },
                     "h2h": {
                         "home": 50,
@@ -29939,7 +29956,7 @@ const siteData = {
                 "time": "01:45",
                 "home": "SC Braga",
                 "away": "Academico Viseu",
-                "stadium": "",
+                "stadium": "Estádio Municipal de Braga",
                 "round": "Pekan 15",
                 "statusCode": "NS",
                 "homeLogo": "https://media.api-sports.io/football/teams/217.png",
@@ -29984,7 +30001,7 @@ const siteData = {
                 "time": "03:45",
                 "home": "Sporting CP",
                 "away": "Estoril",
-                "stadium": "",
+                "stadium": "Estádio José Alvalade",
                 "round": "Pekan 15",
                 "statusCode": "NS",
                 "homeLogo": "https://media.api-sports.io/football/teams/228.png",
