@@ -1,7 +1,7 @@
 /* =========================================================
    BOLAKILAS — DATA HARIAN
    File ini di-generate OTOMATIS oleh fetch-schedule.js (sumber data:
-   API-Football v3) pada 2026-12-21T01:43:55.535Z.
+   API-Football v3) pada 2026-12-21T08:10:13.054Z.
 
    Field hasil fetch (matches, standings, history, upcoming) akan
    TERTIMPA tiap kali script dijalankan ulang — jangan diedit manual.
@@ -2283,26 +2283,37 @@ const siteData = {
                 "rank": 3,
                 "team": "Persita",
                 "logo": "https://media.api-sports.io/football/teams/4244.png",
-                "played": 14,
-                "win": 8,
+                "played": 15,
+                "win": 9,
                 "draw": 4,
                 "lose": 2,
-                "gd": 11,
-                "points": 28
+                "gd": 12,
+                "points": 31
             },
             {
                 "rank": 4,
                 "team": "Persib Bandung",
                 "logo": "https://media.api-sports.io/football/teams/2445.png",
-                "played": 13,
-                "win": 8,
+                "played": 14,
+                "win": 9,
                 "draw": 1,
                 "lose": 4,
-                "gd": 10,
-                "points": 25
+                "gd": 13,
+                "points": 28
             },
             {
                 "rank": 5,
+                "team": "Bali United",
+                "logo": "https://media.api-sports.io/football/teams/2448.png",
+                "played": 15,
+                "win": 8,
+                "draw": 2,
+                "lose": 5,
+                "gd": 16,
+                "points": 26
+            },
+            {
+                "rank": 6,
                 "team": "Persepam Madura Utd",
                 "logo": "https://media.api-sports.io/football/teams/2444.png",
                 "played": 15,
@@ -2313,62 +2324,62 @@ const siteData = {
                 "points": 24
             },
             {
-                "rank": 6,
-                "team": "Bali United",
-                "logo": "https://media.api-sports.io/football/teams/2448.png",
-                "played": 14,
-                "win": 7,
-                "draw": 2,
-                "lose": 5,
-                "gd": 15,
+                "rank": 7,
+                "team": "Bhayangkara FC",
+                "logo": "https://media.api-sports.io/football/teams/2443.png",
+                "played": 15,
+                "win": 5,
+                "draw": 8,
+                "lose": 2,
+                "gd": 1,
                 "points": 23
             },
             {
-                "rank": 7,
+                "rank": 8,
                 "team": "Java United",
                 "logo": "https://media.api-sports.io/football/teams/22409.png",
-                "played": 14,
+                "played": 15,
                 "win": 6,
                 "draw": 5,
-                "lose": 3,
-                "gd": 6,
+                "lose": 4,
+                "gd": 5,
                 "points": 21
             },
             {
-                "rank": 8,
+                "rank": 9,
                 "team": "Pusamania Borneo",
                 "logo": "https://media.api-sports.io/football/teams/2442.png",
-                "played": 13,
+                "played": 14,
                 "win": 6,
                 "draw": 2,
-                "lose": 5,
-                "gd": 1,
-                "points": 20
-            },
-            {
-                "rank": 9,
-                "team": "Bhayangkara FC",
-                "logo": "https://media.api-sports.io/football/teams/2443.png",
-                "played": 14,
-                "win": 4,
-                "draw": 8,
-                "lose": 2,
+                "lose": 6,
                 "gd": 0,
                 "points": 20
             },
             {
                 "rank": 10,
-                "team": "Arema FC",
-                "logo": "https://media.api-sports.io/football/teams/2438.png",
-                "played": 14,
-                "win": 5,
-                "draw": 3,
-                "lose": 6,
-                "gd": -2,
-                "points": 18
+                "team": "Persik Kediri",
+                "logo": "https://media.api-sports.io/football/teams/4241.png",
+                "played": 15,
+                "win": 6,
+                "draw": 2,
+                "lose": 7,
+                "gd": -1,
+                "points": 20
             },
             {
                 "rank": 11,
+                "team": "Arema FC",
+                "logo": "https://media.api-sports.io/football/teams/2438.png",
+                "played": 15,
+                "win": 5,
+                "draw": 3,
+                "lose": 7,
+                "gd": -5,
+                "points": 18
+            },
+            {
+                "rank": 12,
                 "team": "PSM Makassar",
                 "logo": "https://media.api-sports.io/football/teams/2441.png",
                 "played": 15,
@@ -2377,17 +2388,6 @@ const siteData = {
                 "lose": 5,
                 "gd": -6,
                 "points": 18
-            },
-            {
-                "rank": 12,
-                "team": "Persik Kediri",
-                "logo": "https://media.api-sports.io/football/teams/4241.png",
-                "played": 14,
-                "win": 5,
-                "draw": 2,
-                "lose": 7,
-                "gd": -2,
-                "points": 17
             },
             {
                 "rank": 13,
@@ -2415,49 +2415,49 @@ const siteData = {
                 "rank": 15,
                 "team": "PSIM Yogyakarta",
                 "logo": "https://media.api-sports.io/football/teams/4235.png",
-                "played": 14,
+                "played": 15,
                 "win": 4,
                 "draw": 3,
-                "lose": 7,
-                "gd": -5,
+                "lose": 8,
+                "gd": -6,
                 "points": 15
             },
             {
                 "rank": 16,
                 "team": "Persebaya Surabaya",
                 "logo": "https://media.api-sports.io/football/teams/2446.png",
-                "played": 14,
+                "played": 15,
                 "win": 3,
                 "draw": 5,
-                "lose": 6,
-                "gd": -5,
+                "lose": 7,
+                "gd": -6,
                 "points": 14
             },
             {
                 "rank": 17,
                 "team": "PSS Sleman",
                 "logo": "https://media.api-sports.io/football/teams/3882.png",
-                "played": 14,
-                "win": 2,
+                "played": 15,
+                "win": 3,
                 "draw": 2,
                 "lose": 10,
-                "gd": -12,
-                "points": 8
+                "gd": -11,
+                "points": 11
             },
             {
                 "rank": 18,
                 "team": "Persijap",
                 "logo": "https://media.api-sports.io/football/teams/11132.png",
-                "played": 14,
+                "played": 15,
                 "win": 0,
                 "draw": 2,
-                "lose": 12,
-                "gd": -23,
+                "lose": 13,
+                "gd": -24,
                 "points": 2
             }
         ]
     },
-    "standingsUpdated": "21/12/2026 08:43 WIB",
+    "standingsUpdated": "21/12/2026 15:10 WIB",
     "topScorers": {
         "Premier League": [
             {
@@ -2510,6 +2510,14 @@ const siteData = {
             },
             {
                 "rank": 7,
+                "name": "Bruno Fernandes",
+                "photo": "https://media.api-sports.io/football/players/1485.png",
+                "team": "Manchester United",
+                "teamLogo": "https://media.api-sports.io/football/teams/33.png",
+                "value": 7
+            },
+            {
+                "rank": 8,
                 "name": "O. McBurnie",
                 "photo": "https://media.api-sports.io/football/players/19337.png",
                 "team": "Hull City",
@@ -2517,7 +2525,7 @@ const siteData = {
                 "value": 7
             },
             {
-                "rank": 8,
+                "rank": 9,
                 "name": "Evanilson",
                 "photo": "https://media.api-sports.io/football/players/152856.png",
                 "team": "Bournemouth",
@@ -2525,19 +2533,11 @@ const siteData = {
                 "value": 6
             },
             {
-                "rank": 9,
+                "rank": 10,
                 "name": "M. Rogers",
                 "photo": "https://media.api-sports.io/football/players/19170.png",
                 "team": "Chelsea",
                 "teamLogo": "https://media.api-sports.io/football/teams/49.png",
-                "value": 6
-            },
-            {
-                "rank": 10,
-                "name": "M. Tavernier",
-                "photo": "https://media.api-sports.io/football/players/19245.png",
-                "team": "Bournemouth",
-                "teamLogo": "https://media.api-sports.io/football/teams/35.png",
                 "value": 6
             }
         ],
@@ -2556,7 +2556,7 @@ const siteData = {
                 "photo": "https://media.api-sports.io/football/players/278.png",
                 "team": "Real Madrid",
                 "teamLogo": "https://media.api-sports.io/football/teams/541.png",
-                "value": 15
+                "value": 17
             },
             {
                 "rank": 3,
@@ -2600,6 +2600,14 @@ const siteData = {
             },
             {
                 "rank": 8,
+                "name": "Adrián Niño Heredia",
+                "photo": "https://media.api-sports.io/football/players/386850.png",
+                "team": "Malaga",
+                "teamLogo": "https://media.api-sports.io/football/teams/535.png",
+                "value": 9
+            },
+            {
+                "rank": 9,
                 "name": "G. Mikautadze",
                 "photo": "https://media.api-sports.io/football/players/180496.png",
                 "team": "Villarreal",
@@ -2607,20 +2615,12 @@ const siteData = {
                 "value": 8
             },
             {
-                "rank": 9,
-                "name": "Álex Grimaldo",
-                "photo": "https://media.api-sports.io/football/players/563.png",
-                "team": "Atletico Madrid",
-                "teamLogo": "https://media.api-sports.io/football/teams/530.png",
-                "value": 8
-            },
-            {
                 "rank": 10,
-                "name": "Álex Baena",
-                "photo": "https://media.api-sports.io/football/players/182219.png",
-                "team": "Atletico Madrid",
-                "teamLogo": "https://media.api-sports.io/football/teams/530.png",
-                "value": 7
+                "name": "L. Boyé",
+                "photo": "https://media.api-sports.io/football/players/608.png",
+                "team": "Alaves",
+                "teamLogo": "https://media.api-sports.io/football/teams/542.png",
+                "value": 8
             }
         ],
         "Serie A": [
@@ -2638,22 +2638,22 @@ const siteData = {
                 "photo": "https://media.api-sports.io/football/players/340547.png",
                 "team": "Monza",
                 "teamLogo": "https://media.api-sports.io/football/teams/1579.png",
-                "value": 12
+                "value": 13
             },
             {
                 "rank": 3,
-                "name": "M. Thuram",
-                "photo": "https://media.api-sports.io/football/players/21509.png",
-                "team": "Inter",
-                "teamLogo": "https://media.api-sports.io/football/teams/505.png",
-                "value": 10
-            },
-            {
-                "rank": 4,
                 "name": "N. Krstović",
                 "photo": "https://media.api-sports.io/football/players/66817.png",
                 "team": "Atalanta",
                 "teamLogo": "https://media.api-sports.io/football/teams/499.png",
+                "value": 11
+            },
+            {
+                "rank": 4,
+                "name": "M. Thuram",
+                "photo": "https://media.api-sports.io/football/players/21509.png",
+                "team": "Inter",
+                "teamLogo": "https://media.api-sports.io/football/teams/505.png",
                 "value": 10
             },
             {
@@ -2854,18 +2854,18 @@ const siteData = {
             },
             {
                 "rank": 9,
-                "name": "F. Nmecha",
-                "photo": "https://media.api-sports.io/football/players/637.png",
-                "team": "Borussia Dortmund",
-                "teamLogo": "https://media.api-sports.io/football/teams/165.png",
+                "name": "Y. Suzuki",
+                "photo": "https://media.api-sports.io/football/players/199143.png",
+                "team": "SC Freiburg",
+                "teamLogo": "https://media.api-sports.io/football/teams/160.png",
                 "value": 7
             },
             {
                 "rank": 10,
-                "name": "S. El Mala",
-                "photo": "https://media.api-sports.io/football/players/432310.png",
-                "team": "1. FC Köln",
-                "teamLogo": "https://media.api-sports.io/football/teams/192.png",
+                "name": "F. Nmecha",
+                "photo": "https://media.api-sports.io/football/players/637.png",
+                "team": "Borussia Dortmund",
+                "teamLogo": "https://media.api-sports.io/football/teams/165.png",
                 "value": 7
             }
         ],
