@@ -3,7 +3,7 @@
   "home": "Alaves",
   "away": "Elche",
   "statusCode": "FT",
-  "updatedAt": "21/12/2026 08:21 WIB",
+  "updatedAt": "21/12/2026 14:35 WIB",
   "statistics": {
     "home": {
       "possession": 42,
@@ -57,13 +57,13 @@
           "number": 16,
           "name": "V. Koski",
           "position": "Bek",
-          "rating": "7.0"
+          "rating": "7.1"
         },
         {
           "number": 17,
           "name": "Jonny",
           "position": "Bek",
-          "rating": "6.7"
+          "rating": "6.8"
         },
         {
           "number": 7,
@@ -81,13 +81,13 @@
           "number": 8,
           "name": "Antonio Blanco",
           "position": "Gelandang",
-          "rating": "7.0"
+          "rating": "6.9"
         },
         {
           "number": 4,
           "name": "Denis Suárez",
           "position": "Gelandang",
-          "rating": "6.8"
+          "rating": "7.0"
         },
         {
           "number": 21,
@@ -99,13 +99,13 @@
           "number": 11,
           "name": "Toni Martínez",
           "position": "Penyerang",
-          "rating": "7.9"
+          "rating": "7.8"
         },
         {
           "number": 15,
           "name": "L. Boyé",
           "position": "Penyerang",
-          "rating": "7.6"
+          "rating": "7.8"
         }
       ],
       "substitutes": [
@@ -197,13 +197,13 @@
           "number": 23,
           "name": "Víctor Chust",
           "position": "Bek",
-          "rating": "6.8"
+          "rating": "6.6"
         },
         {
           "number": 6,
           "name": "Bigas",
           "position": "Bek",
-          "rating": "6.6"
+          "rating": "6.8"
         },
         {
           "number": 3,
@@ -215,19 +215,19 @@
           "number": 47,
           "name": "J. Morcillo",
           "position": "Gelandang",
-          "rating": "6.1"
+          "rating": "6.2"
         },
         {
           "number": 8,
           "name": "Marc Aguado",
           "position": "Gelandang",
-          "rating": "6.3"
+          "rating": "6.2"
         },
         {
           "number": 16,
           "name": "Martim Neto",
           "position": "Gelandang",
-          "rating": "6.7"
+          "rating": "6.5"
         },
         {
           "number": 20,
@@ -239,13 +239,13 @@
           "number": 14,
           "name": "Fer Niño",
           "position": "Penyerang",
-          "rating": "6.4"
+          "rating": "6.6"
         },
         {
           "number": 11,
           "name": "Germán Valera",
           "position": "Penyerang",
-          "rating": "6.0"
+          "rating": "6.5"
         }
       ],
       "substitutes": [
@@ -265,7 +265,7 @@
           "number": 19,
           "name": "G. Diangana",
           "position": "Penyerang",
-          "rating": "6.5"
+          "rating": "6.7"
         },
         {
           "number": 17,
@@ -289,7 +289,7 @@
           "number": 15,
           "name": "K. Lomónaco",
           "position": "Bek",
-          "rating": "6.5"
+          "rating": "6.4"
         },
         {
           "number": 24,
