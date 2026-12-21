@@ -3,7 +3,7 @@
   "home": "Alaves",
   "away": "Elche",
   "statusCode": "FT",
-  "updatedAt": "21/12/2026 05:14 WIB",
+  "updatedAt": "21/12/2026 08:21 WIB",
   "statistics": {
     "home": {
       "possession": 42,
@@ -16,8 +16,8 @@
       "redCards": 0,
       "shotsInsidebox": 11,
       "shotsOutsidebox": 7,
-      "passesTotal": 339,
-      "passesAccurate": 281,
+      "passesTotal": 338,
+      "passesAccurate": 280,
       "passesPct": null
     },
     "away": {
@@ -31,7 +31,7 @@
       "redCards": 0,
       "shotsInsidebox": 4,
       "shotsOutsidebox": 3,
-      "passesTotal": 498,
+      "passesTotal": 499,
       "passesAccurate": 421,
       "passesPct": null
     }
@@ -87,7 +87,7 @@
           "number": 4,
           "name": "Denis Suárez",
           "position": "Gelandang",
-          "rating": "7.1"
+          "rating": "6.8"
         },
         {
           "number": 21,
@@ -119,7 +119,7 @@
           "number": 23,
           "name": "C. Benavídez",
           "position": "Gelandang",
-          "rating": "6.8"
+          "rating": "6.3"
         },
         {
           "number": 24,
@@ -209,7 +209,7 @@
           "number": 3,
           "name": "R. Revivo",
           "position": "Bek",
-          "rating": "6.2"
+          "rating": "6.3"
         },
         {
           "number": 47,
@@ -227,7 +227,7 @@
           "number": 16,
           "name": "Martim Neto",
           "position": "Gelandang",
-          "rating": "6.0"
+          "rating": "6.7"
         },
         {
           "number": 20,
@@ -245,7 +245,7 @@
           "number": 11,
           "name": "Germán Valera",
           "position": "Penyerang",
-          "rating": "5.9"
+          "rating": "6.0"
         }
       ],
       "substitutes": [
