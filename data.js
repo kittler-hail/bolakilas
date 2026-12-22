@@ -1,7 +1,7 @@
 /* =========================================================
    BOLAKILAS — DATA HARIAN
    File ini di-generate OTOMATIS oleh fetch-schedule.js (sumber data:
-   API-Football v3) pada 2026-12-22T08:15:41.958Z.
+   API-Football v3) pada 2026-12-22T16:21:48.192Z.
 
    Field hasil fetch (matches, standings, history, upcoming) akan
    TERTIMPA tiap kali script dijalankan ulang — jangan diedit manual.
@@ -322,12 +322,12 @@ const siteData = {
             "goals": [
                 {
                     "minute": "9",
-                    "player": " Alysson Edward Franco da Rocha",
+                    "player": "Alysson",
                     "team": "away"
                 },
                 {
                     "minute": "37",
-                    "player": " Alysson Edward Franco da Rocha",
+                    "player": "Alysson",
                     "team": "away"
                 }
             ],
@@ -426,17 +426,17 @@ const siteData = {
             "goals": [
                 {
                     "minute": "10",
-                    "player": "Nelson Deossa",
+                    "player": "N. Deossa",
                     "team": "away"
                 },
                 {
                     "minute": "49",
-                    "player": "Robert Navarro Muñoz",
+                    "player": "R. Navarro",
                     "team": "home"
                 },
                 {
                     "minute": "66",
-                    "player": "Nico Williams",
+                    "player": "N. Williams",
                     "team": "home"
                 }
             ],
@@ -461,13 +461,13 @@ const siteData = {
                 },
                 {
                     "minute": "90+7",
-                    "player": "Natan Bernardo de Souza",
+                    "player": "Nelson Deossa",
                     "team": "away",
                     "type": "yellow"
                 },
                 {
                     "minute": "90+7",
-                    "player": "Nelson Deossa",
+                    "player": "Natan",
                     "team": "away",
                     "type": "yellow"
                 }
@@ -628,7 +628,10 @@ const siteData = {
             "away": "Garudayaksa",
             "stadium": "Stadion Sultan Agung",
             "round": "Pekan 16",
-            "statusCode": "NS",
+            "statusCode": "FT",
+            "minuteDisplay": "FT",
+            "homeScore": 3,
+            "awayScore": 1,
             "homeLogo": "https://media.api-sports.io/football/teams/4235.png",
             "awayLogo": "https://media.api-sports.io/football/teams/26645.png",
             "prediction": "3 - 1",
@@ -663,7 +666,55 @@ const siteData = {
                     "home": 0,
                     "away": 0
                 }
-            }
+            },
+            "goals": [
+                {
+                    "minute": "13",
+                    "player": "E. Vidal",
+                    "team": "home"
+                },
+                {
+                    "minute": "24",
+                    "player": "C. Iury",
+                    "team": "away"
+                },
+                {
+                    "minute": "58",
+                    "player": "E. Vidal",
+                    "team": "home"
+                },
+                {
+                    "minute": "83",
+                    "player": "R. Abiyoso",
+                    "team": "home"
+                }
+            ],
+            "cards": [
+                {
+                    "minute": "36",
+                    "player": "C. Iury",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "57",
+                    "player": "H. Hehanusa",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "65",
+                    "player": "W. Prasetyo",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "90+4",
+                    "player": "B. Rubio",
+                    "team": "away",
+                    "type": "yellow"
+                }
+            ]
         },
         {
             "league": "Liga 1 (Indonesia)",
@@ -673,7 +724,10 @@ const siteData = {
             "away": "Bali United",
             "stadium": "Indomilk Arena",
             "round": "Pekan 16",
-            "statusCode": "NS",
+            "statusCode": "FT",
+            "minuteDisplay": "FT",
+            "homeScore": 1,
+            "awayScore": 1,
             "homeLogo": "https://media.api-sports.io/football/teams/17902.png",
             "awayLogo": "https://media.api-sports.io/football/teams/2448.png",
             "prediction": "2 - 1",
@@ -708,7 +762,51 @@ const siteData = {
                     "home": 50,
                     "away": 50
                 }
-            }
+            },
+            "goals": [
+                {
+                    "minute": "64",
+                    "player": "I. Jaya",
+                    "team": "away"
+                },
+                {
+                    "minute": "88",
+                    "player": "N. Sadaoui",
+                    "team": "home"
+                }
+            ],
+            "cards": [
+                {
+                    "minute": "38",
+                    "player": "T. Geypens",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "57",
+                    "player": "Jean Mangabeira",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "70",
+                    "player": "J. van der Sande",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "85",
+                    "player": "A. Setiawan",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "90+4",
+                    "player": "B. Fatari",
+                    "team": "home",
+                    "type": "yellow"
+                }
+            ]
         },
         {
             "league": "Liga 1 (Indonesia)",
@@ -718,7 +816,10 @@ const siteData = {
             "away": "PSS Sleman",
             "stadium": "Gelora Kie Raha Stadium",
             "round": "Pekan 16",
-            "statusCode": "NS",
+            "statusCode": "FT",
+            "minuteDisplay": "FT",
+            "homeScore": 3,
+            "awayScore": 3,
             "homeLogo": "https://media.api-sports.io/football/teams/22409.png",
             "awayLogo": "https://media.api-sports.io/football/teams/3882.png",
             "prediction": "3 - 2",
@@ -753,7 +854,71 @@ const siteData = {
                     "home": 100,
                     "away": 0
                 }
-            }
+            },
+            "goals": [
+                {
+                    "minute": "1",
+                    "player": "F. Injai",
+                    "team": "away"
+                },
+                {
+                    "minute": "31",
+                    "player": "Ciro",
+                    "team": "home"
+                },
+                {
+                    "minute": "79",
+                    "player": "Gustavo",
+                    "team": "home"
+                },
+                {
+                    "minute": "85",
+                    "player": "A. Alfareza",
+                    "team": "away"
+                },
+                {
+                    "minute": "88",
+                    "player": "D. da Silva",
+                    "team": "home"
+                },
+                {
+                    "minute": "90+1",
+                    "player": "Gustavo Tocantins",
+                    "team": "away"
+                }
+            ],
+            "cards": [
+                {
+                    "minute": "30",
+                    "player": "F. Injai",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "60",
+                    "player": "M. Bagayoko",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "65",
+                    "player": "D. Dion",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "88",
+                    "player": "D. da Silva",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "90+4",
+                    "player": "Y. Sayuri",
+                    "team": "home",
+                    "type": "yellow"
+                }
+            ]
         },
         {
             "league": "Liga 1 (Indonesia)",
@@ -763,7 +928,10 @@ const siteData = {
             "away": "Persik Kediri",
             "stadium": "Gelora Bung Tomo Stadium",
             "round": "Pekan 16",
-            "statusCode": "NS",
+            "statusCode": "FT",
+            "minuteDisplay": "FT",
+            "homeScore": 0,
+            "awayScore": 2,
             "homeLogo": "https://media.api-sports.io/football/teams/2446.png",
             "awayLogo": "https://media.api-sports.io/football/teams/4241.png",
             "prediction": "1 - 2",
@@ -798,7 +966,57 @@ const siteData = {
                     "home": 71,
                     "away": 29
                 }
-            }
+            },
+            "goals": [
+                {
+                    "minute": "35",
+                    "player": "S. Castel",
+                    "team": "away"
+                },
+                {
+                    "minute": "72",
+                    "player": "Jose Enrique",
+                    "team": "away"
+                }
+            ],
+            "cards": [
+                {
+                    "minute": "27",
+                    "player": "M. D. Asraf Huwaidi Syam",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "32",
+                    "player": "T. Firmansyah",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "54",
+                    "player": "J. Park",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "62",
+                    "player": "A. Catur",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "65",
+                    "player": "I. Garcia",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "83",
+                    "player": "E. Barbosa",
+                    "team": "away",
+                    "type": "yellow"
+                }
+            ]
         },
         {
             "league": "Liga 1 (Indonesia)",
@@ -808,7 +1026,10 @@ const siteData = {
             "away": "Persija",
             "stadium": "Gelora Bumi Kartini Stadium",
             "round": "Pekan 16",
-            "statusCode": "NS",
+            "statusCode": "FT",
+            "minuteDisplay": "FT",
+            "homeScore": 1,
+            "awayScore": 4,
             "homeLogo": "https://media.api-sports.io/football/teams/11132.png",
             "awayLogo": "https://media.api-sports.io/football/teams/10134.png",
             "prediction": "1 - 2",
@@ -843,7 +1064,34 @@ const siteData = {
                     "home": 0,
                     "away": 100
                 }
-            }
+            },
+            "goals": [
+                {
+                    "minute": "3",
+                    "player": "Kwon Chang-Hoon",
+                    "team": "away"
+                },
+                {
+                    "minute": "45+2",
+                    "player": "A. Jeremejeff",
+                    "team": "away"
+                },
+                {
+                    "minute": "63",
+                    "player": "A. Fadlillah",
+                    "team": "home"
+                },
+                {
+                    "minute": "70",
+                    "player": "D. Kolinger",
+                    "team": "away"
+                },
+                {
+                    "minute": "90+1",
+                    "player": "I. Mamut",
+                    "team": "away"
+                }
+            ]
         }
     ],
     "news": [
@@ -1968,12 +2216,12 @@ const siteData = {
                 "rank": 1,
                 "team": "Dewa United",
                 "logo": "https://media.api-sports.io/football/teams/17902.png",
-                "played": 15,
+                "played": 16,
                 "win": 10,
-                "draw": 3,
+                "draw": 4,
                 "lose": 2,
                 "gd": 16,
-                "points": 33
+                "points": 34
             },
             {
                 "rank": 2,
@@ -2012,12 +2260,12 @@ const siteData = {
                 "rank": 5,
                 "team": "Bali United",
                 "logo": "https://media.api-sports.io/football/teams/2448.png",
-                "played": 15,
+                "played": 16,
                 "win": 8,
-                "draw": 2,
+                "draw": 3,
                 "lose": 5,
                 "gd": 16,
-                "points": 26
+                "points": 27
             },
             {
                 "rank": 6,
@@ -2045,12 +2293,12 @@ const siteData = {
                 "rank": 8,
                 "team": "Java United",
                 "logo": "https://media.api-sports.io/football/teams/22409.png",
-                "played": 15,
+                "played": 16,
                 "win": 6,
-                "draw": 5,
+                "draw": 6,
                 "lose": 4,
                 "gd": 5,
-                "points": 21
+                "points": 22
             },
             {
                 "rank": 9,
@@ -2087,6 +2335,17 @@ const siteData = {
             },
             {
                 "rank": 12,
+                "team": "PSIM Yogyakarta",
+                "logo": "https://media.api-sports.io/football/teams/4235.png",
+                "played": 16,
+                "win": 5,
+                "draw": 3,
+                "lose": 8,
+                "gd": -4,
+                "points": 18
+            },
+            {
+                "rank": 13,
                 "team": "Arema FC",
                 "logo": "https://media.api-sports.io/football/teams/2438.png",
                 "played": 15,
@@ -2097,7 +2356,7 @@ const siteData = {
                 "points": 18
             },
             {
-                "rank": 13,
+                "rank": 14,
                 "team": "Isenmulang Kalteng",
                 "logo": "https://media.api-sports.io/football/teams/24993.png",
                 "played": 16,
@@ -2108,26 +2367,15 @@ const siteData = {
                 "points": 17
             },
             {
-                "rank": 14,
+                "rank": 15,
                 "team": "Garudayaksa",
                 "logo": "https://media.api-sports.io/football/teams/26645.png",
-                "played": 15,
+                "played": 16,
                 "win": 5,
                 "draw": 2,
-                "lose": 8,
-                "gd": -16,
+                "lose": 9,
+                "gd": -18,
                 "points": 17
-            },
-            {
-                "rank": 15,
-                "team": "PSIM Yogyakarta",
-                "logo": "https://media.api-sports.io/football/teams/4235.png",
-                "played": 15,
-                "win": 4,
-                "draw": 3,
-                "lose": 8,
-                "gd": -6,
-                "points": 15
             },
             {
                 "rank": 16,
@@ -2144,12 +2392,12 @@ const siteData = {
                 "rank": 17,
                 "team": "PSS Sleman",
                 "logo": "https://media.api-sports.io/football/teams/3882.png",
-                "played": 15,
+                "played": 16,
                 "win": 3,
-                "draw": 2,
+                "draw": 3,
                 "lose": 10,
                 "gd": -11,
-                "points": 11
+                "points": 12
             },
             {
                 "rank": 18,
@@ -2164,7 +2412,7 @@ const siteData = {
             }
         ]
     },
-    "standingsUpdated": "22/12/2026 15:15 WIB",
+    "standingsUpdated": "22/12/2026 23:21 WIB",
     "topScorers": {
         "Premier League": [
             {
@@ -2584,6 +2832,70 @@ const siteData = {
                 "team": "Persib Bandung",
                 "teamLogo": "https://media.api-sports.io/football/teams/2445.png",
                 "value": 2
+            },
+            {
+                "rank": 2,
+                "name": "I. Jaya",
+                "photo": "https://media.api-sports.io/football/players/29549.png",
+                "team": "Bali United",
+                "teamLogo": "https://media.api-sports.io/football/teams/2448.png",
+                "value": 1
+            },
+            {
+                "rank": 3,
+                "name": "T. Yachida",
+                "photo": "https://media.api-sports.io/football/players/199898.png",
+                "team": "Bali United",
+                "teamLogo": "https://media.api-sports.io/football/teams/2448.png",
+                "value": 1
+            },
+            {
+                "rank": 4,
+                "name": "F. Ramos",
+                "photo": "https://media.api-sports.io/football/players/203417.png",
+                "team": "PSIM Yogyakarta",
+                "teamLogo": "https://media.api-sports.io/football/teams/4235.png",
+                "value": 1
+            },
+            {
+                "rank": 5,
+                "name": "Luquinhas",
+                "photo": "https://media.api-sports.io/football/players/564187.png",
+                "team": "Persita",
+                "teamLogo": "https://media.api-sports.io/football/teams/4244.png",
+                "value": 1
+            },
+            {
+                "rank": 6,
+                "name": "Vasko Kalezić",
+                "photo": "https://media.api-sports.io/football/players/92923.png",
+                "team": "Persijap",
+                "teamLogo": "https://media.api-sports.io/football/teams/11132.png",
+                "value": 1
+            },
+            {
+                "rank": 7,
+                "name": "Adrián Dalmau",
+                "photo": "https://media.api-sports.io/football/players/37268.png",
+                "team": "PSIM Yogyakarta",
+                "teamLogo": "https://media.api-sports.io/football/teams/4235.png",
+                "value": 1
+            },
+            {
+                "rank": 8,
+                "name": "R. Arjuna",
+                "photo": "https://media.api-sports.io/football/players/402429.png",
+                "team": "Bali United",
+                "teamLogo": "https://media.api-sports.io/football/teams/2448.png",
+                "value": 1
+            },
+            {
+                "rank": 9,
+                "name": "Ciro",
+                "photo": "https://media.api-sports.io/football/players/564141.png",
+                "team": "Java United",
+                "teamLogo": "https://media.api-sports.io/football/teams/22409.png",
+                "value": 1
             }
         ]
     },
@@ -2591,6 +2903,14 @@ const siteData = {
         "Premier League": [
             {
                 "rank": 1,
+                "name": "J. Manzambi",
+                "photo": "https://media.api-sports.io/football/players/406244.png",
+                "team": "Aston Villa",
+                "teamLogo": "https://media.api-sports.io/football/teams/66.png",
+                "value": 7
+            },
+            {
+                "rank": 2,
                 "name": "F. Wirtz",
                 "photo": "https://media.api-sports.io/football/players/203224.png",
                 "team": "Liverpool",
@@ -2598,7 +2918,7 @@ const siteData = {
                 "value": 6
             },
             {
-                "rank": 2,
+                "rank": 3,
                 "name": "D. Rice",
                 "photo": "https://media.api-sports.io/football/players/2937.png",
                 "team": "Arsenal",
@@ -2606,7 +2926,7 @@ const siteData = {
                 "value": 6
             },
             {
-                "rank": 3,
+                "rank": 4,
                 "name": "Evanilson",
                 "photo": "https://media.api-sports.io/football/players/152856.png",
                 "team": "Bournemouth",
@@ -2614,19 +2934,11 @@ const siteData = {
                 "value": 5
             },
             {
-                "rank": 4,
+                "rank": 5,
                 "name": "Pedro Neto",
                 "photo": "https://media.api-sports.io/football/players/1864.png",
                 "team": "Chelsea",
                 "teamLogo": "https://media.api-sports.io/football/teams/49.png",
-                "value": 5
-            },
-            {
-                "rank": 5,
-                "name": "J. Manzambi",
-                "photo": "https://media.api-sports.io/football/players/406244.png",
-                "team": "Aston Villa",
-                "teamLogo": "https://media.api-sports.io/football/teams/66.png",
                 "value": 5
             },
             {
@@ -2996,6 +3308,56 @@ const siteData = {
                 "team": "FSV Mainz 05",
                 "teamLogo": "https://media.api-sports.io/football/teams/164.png",
                 "value": 4
+            }
+        ],
+        "Liga 1 (Indonesia)": [
+            {
+                "rank": 1,
+                "name": "A. Ramalingom",
+                "photo": "https://media.api-sports.io/football/players/21049.png",
+                "team": "Persita",
+                "teamLogo": "https://media.api-sports.io/football/teams/4244.png",
+                "value": 1
+            },
+            {
+                "rank": 2,
+                "name": "Tim Geypens",
+                "photo": "https://media.api-sports.io/football/players/455201.png",
+                "team": "Bali United",
+                "teamLogo": "https://media.api-sports.io/football/teams/2448.png",
+                "value": 1
+            },
+            {
+                "rank": 3,
+                "name": "Y. Sogodogo",
+                "photo": "https://media.api-sports.io/football/players/553820.png",
+                "team": "Persijap",
+                "teamLogo": "https://media.api-sports.io/football/teams/11132.png",
+                "value": 1
+            },
+            {
+                "rank": 4,
+                "name": "E. Vidal",
+                "photo": "https://media.api-sports.io/football/players/5773.png",
+                "team": "PSIM Yogyakarta",
+                "teamLogo": "https://media.api-sports.io/football/teams/4235.png",
+                "value": 1
+            },
+            {
+                "rank": 5,
+                "name": "J. van der Sande",
+                "photo": "https://media.api-sports.io/football/players/37471.png",
+                "team": "Bali United",
+                "teamLogo": "https://media.api-sports.io/football/teams/2448.png",
+                "value": 1
+            },
+            {
+                "rank": 6,
+                "name": "D. da Silva",
+                "photo": "https://media.api-sports.io/football/players/564140.png",
+                "team": "Java United",
+                "teamLogo": "https://media.api-sports.io/football/teams/22409.png",
+                "value": 1
             }
         ]
     },
