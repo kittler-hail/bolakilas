@@ -3,7 +3,7 @@
   "home": "Chelsea",
   "away": "Aston Villa",
   "statusCode": "FT",
-  "updatedAt": "22/12/2026 11:16 WIB",
+  "updatedAt": "22/12/2026 18:50 WIB",
   "statistics": {
     "home": {
       "possession": 68,
@@ -16,13 +16,13 @@
       "redCards": 0,
       "shotsInsidebox": 14,
       "shotsOutsidebox": 5,
-      "passesTotal": 556,
-      "passesAccurate": 503,
+      "passesTotal": 566,
+      "passesAccurate": 513,
       "passesPct": null
     },
     "away": {
       "possession": 32,
-      "shotsTotal": 8,
+      "shotsTotal": 9,
       "shotsOnTarget": 3,
       "corners": 0,
       "fouls": 24,
@@ -30,8 +30,8 @@
       "yellowCards": 3,
       "redCards": 1,
       "shotsInsidebox": 5,
-      "shotsOutsidebox": 3,
-      "passesTotal": 273,
+      "shotsOutsidebox": 4,
+      "passesTotal": 274,
       "passesAccurate": 206,
       "passesPct": null
     }
@@ -51,7 +51,7 @@
           "number": 27,
           "name": "M. Gusto",
           "position": "Bek",
-          "rating": "6.2"
+          "rating": "6.3"
         },
         {
           "number": 34,
@@ -63,25 +63,25 @@
           "number": 6,
           "name": "L. Colwill",
           "position": "Bek",
-          "rating": "5.8"
+          "rating": "6.6"
         },
         {
           "number": 29,
           "name": "Pep Chavarría",
           "position": "Bek",
-          "rating": "6.8"
+          "rating": "6.9"
         },
         {
           "number": 25,
           "name": "M. Caicedo",
           "position": "Gelandang",
-          "rating": "6.9"
+          "rating": "6.8"
         },
         {
           "number": 45,
           "name": "R. Lavia",
           "position": "Gelandang",
-          "rating": "6.1"
+          "rating": "7.0"
         },
         {
           "number": 41,
@@ -99,7 +99,7 @@
           "number": 7,
           "name": "Pedro Neto",
           "position": "Gelandang",
-          "rating": "6.6"
+          "rating": "6.1"
         },
         {
           "number": 18,
@@ -173,19 +173,19 @@
           "number": 1,
           "name": "Z. Suzuki",
           "position": "Kiper",
-          "rating": "7.6"
+          "rating": "7.9"
         },
         {
           "number": 2,
           "name": "M. Cash",
           "position": "Bek",
-          "rating": "6.0"
+          "rating": "6.9"
         },
         {
           "number": 4,
           "name": "T. Harwood-Bellis",
           "position": "Bek",
-          "rating": "7.1"
+          "rating": "7.0"
         },
         {
           "number": 14,
@@ -197,13 +197,13 @@
           "number": 22,
           "name": "I. Maatsen",
           "position": "Bek",
-          "rating": "6.2"
+          "rating": "7.0"
         },
         {
           "number": 8,
           "name": "B. Kamara",
           "position": "Gelandang",
-          "rating": "7.0"
+          "rating": "7.1"
         },
         {
           "number": 35,
@@ -227,7 +227,7 @@
           "number": 44,
           "name": "J. Manzambi",
           "position": "Gelandang",
-          "rating": "8.4"
+          "rating": "8.3"
         },
         {
           "number": 11,
@@ -271,7 +271,7 @@
           "number": 10,
           "name": "E. Buendía",
           "position": "Gelandang",
-          "rating": "6.9"
+          "rating": "6.4"
         },
         {
           "number": 39,
