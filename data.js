@@ -1,7 +1,7 @@
 /* =========================================================
    BOLAKILAS — DATA HARIAN
    File ini di-generate OTOMATIS oleh fetch-schedule.js (sumber data:
-   API-Football v3) pada 2026-12-22T01:07:33.622Z.
+   API-Football v3) pada 2026-12-22T08:15:41.958Z.
 
    Field hasil fetch (matches, standings, history, upcoming) akan
    TERTIMPA tiap kali script dijalankan ulang — jangan diedit manual.
@@ -90,14 +90,14 @@ const siteData = {
             "away": {
                 "results": [
                     "D",
-                    "D",
                     "W",
                     "D",
+                    "W",
                     "W"
                 ],
-                "cleanSheets": 4,
+                "cleanSheets": 5,
                 "failedToScore": 4,
-                "goalsFor": 27,
+                "goalsFor": 29,
                 "goalsAgainst": 23,
                 "winStreak": 2,
                 "attack": 54,
@@ -340,14 +340,14 @@ const siteData = {
                 },
                 {
                     "minute": "36",
-                    "player": "Levi Colwill",
-                    "team": "home",
+                    "player": "Zion Suzuki",
+                    "team": "away",
                     "type": "yellow"
                 },
                 {
                     "minute": "36",
-                    "player": "Zion Suzuki",
-                    "team": "away",
+                    "player": "Levi Colwill",
+                    "team": "home",
                     "type": "yellow"
                 },
                 {
@@ -626,7 +626,7 @@ const siteData = {
             "time": "15:30",
             "home": "PSIM Yogyakarta",
             "away": "Garudayaksa",
-            "stadium": "Mandala Krida Stadium",
+            "stadium": "Stadion Sultan Agung",
             "round": "Pekan 16",
             "statusCode": "NS",
             "homeLogo": "https://media.api-sports.io/football/teams/4235.png",
@@ -2164,7 +2164,7 @@ const siteData = {
             }
         ]
     },
-    "standingsUpdated": "22/12/2026 08:07 WIB",
+    "standingsUpdated": "22/12/2026 15:15 WIB",
     "topScorers": {
         "Premier League": [
             {
@@ -2193,6 +2193,14 @@ const siteData = {
             },
             {
                 "rank": 4,
+                "name": "Alysson Edward",
+                "photo": "https://media.api-sports.io/football/players/464004.png",
+                "team": "Aston Villa",
+                "teamLogo": "https://media.api-sports.io/football/teams/66.png",
+                "value": 8
+            },
+            {
+                "rank": 5,
                 "name": "H. Barnes",
                 "photo": "https://media.api-sports.io/football/players/18778.png",
                 "team": "Newcastle",
@@ -2200,7 +2208,7 @@ const siteData = {
                 "value": 8
             },
             {
-                "rank": 5,
+                "rank": 6,
                 "name": "T. Barry",
                 "photo": "https://media.api-sports.io/football/players/343684.png",
                 "team": "Everton",
@@ -2208,7 +2216,7 @@ const siteData = {
                 "value": 7
             },
             {
-                "rank": 6,
+                "rank": 7,
                 "name": "A. Isak",
                 "photo": "https://media.api-sports.io/football/players/2864.png",
                 "team": "Liverpool",
@@ -2216,7 +2224,7 @@ const siteData = {
                 "value": 7
             },
             {
-                "rank": 7,
+                "rank": 8,
                 "name": "Bruno Fernandes",
                 "photo": "https://media.api-sports.io/football/players/1485.png",
                 "team": "Manchester United",
@@ -2224,7 +2232,7 @@ const siteData = {
                 "value": 7
             },
             {
-                "rank": 8,
+                "rank": 9,
                 "name": "O. McBurnie",
                 "photo": "https://media.api-sports.io/football/players/19337.png",
                 "team": "Hull City",
@@ -2232,19 +2240,11 @@ const siteData = {
                 "value": 7
             },
             {
-                "rank": 9,
+                "rank": 10,
                 "name": "Evanilson",
                 "photo": "https://media.api-sports.io/football/players/152856.png",
                 "team": "Bournemouth",
                 "teamLogo": "https://media.api-sports.io/football/teams/35.png",
-                "value": 6
-            },
-            {
-                "rank": 10,
-                "name": "M. Rogers",
-                "photo": "https://media.api-sports.io/football/players/19170.png",
-                "team": "Chelsea",
-                "teamLogo": "https://media.api-sports.io/football/teams/49.png",
                 "value": 6
             }
         ],
