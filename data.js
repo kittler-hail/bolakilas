@@ -1,7 +1,7 @@
 /* =========================================================
    BOLAKILAS — DATA HARIAN
    File ini di-generate OTOMATIS oleh fetch-schedule.js (sumber data:
-   API-Football v3) pada 2026-12-22T21:45:28.100Z.
+   API-Football v3) pada 2026-12-23T01:53:33.323Z.
 
    Field hasil fetch (matches, standings, history, upcoming) akan
    TERTIMPA tiap kali script dijalankan ulang — jangan diedit manual.
@@ -54,15 +54,15 @@ const siteData = {
             "home": {
                 "results": [
                     "W",
-                    "W",
                     "D",
                     "W",
-                    "L"
+                    "L",
+                    "W"
                 ],
                 "cleanSheets": 5,
                 "failedToScore": 2,
-                "goalsFor": 19,
-                "goalsAgainst": 17,
+                "goalsFor": 22,
+                "goalsAgainst": 19,
                 "winStreak": 2,
                 "attack": 67,
                 "defense": 57
@@ -189,9 +189,9 @@ const siteData = {
             "away": "Estoril",
             "stadium": "Estádio José Alvalade",
             "round": "Pekan 15",
-            "statusCode": "HT",
-            "minuteDisplay": "HT",
-            "homeScore": 0,
+            "statusCode": "FT",
+            "minuteDisplay": "FT",
+            "homeScore": 3,
             "awayScore": 1,
             "homeLogo": "https://media.api-sports.io/football/teams/228.png",
             "awayLogo": "https://media.api-sports.io/football/teams/230.png",
@@ -233,6 +233,21 @@ const siteData = {
                     "minute": "36",
                     "player": "Yanis Begraoui",
                     "team": "away"
+                },
+                {
+                    "minute": "49",
+                    "player": "Rodrigo Zalazar",
+                    "team": "home"
+                },
+                {
+                    "minute": "62",
+                    "player": "Luís Guilherme",
+                    "team": "home"
+                },
+                {
+                    "minute": "75",
+                    "player": "Fotis Ioannidis",
+                    "team": "home"
                 }
             ],
             "cards": [
@@ -263,6 +278,24 @@ const siteData = {
                 {
                     "minute": "45+2",
                     "player": "Ricard Sanchez Sendra",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "54",
+                    "player": "Axel Camblan",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "64",
+                    "player": "Flávio Gonçalves",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "64",
+                    "player": "Jordan Holsgrove",
                     "team": "away",
                     "type": "yellow"
                 }
@@ -1677,7 +1710,7 @@ const siteData = {
             }
         ]
     },
-    "standingsUpdated": "23/12/2026 04:45 WIB",
+    "standingsUpdated": "23/12/2026 08:53 WIB",
     "topScorers": {
         "Premier League": [
             {
