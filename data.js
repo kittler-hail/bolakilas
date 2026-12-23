@@ -1,7 +1,7 @@
 /* =========================================================
    BOLAKILAS — DATA HARIAN
    File ini di-generate OTOMATIS oleh fetch-schedule.js (sumber data:
-   API-Football v3) pada 2026-12-23T08:05:16.572Z.
+   API-Football v3) pada 2026-12-23T16:09:24.630Z.
 
    Field hasil fetch (matches, standings, history, upcoming) akan
    TERTIMPA tiap kali script dijalankan ulang — jangan diedit manual.
@@ -309,7 +309,10 @@ const siteData = {
             "away": "Persita",
             "stadium": "Gelora Ratu Pamelingan",
             "round": "Pekan 16",
-            "statusCode": "NS",
+            "statusCode": "FT",
+            "minuteDisplay": "FT",
+            "homeScore": 1,
+            "awayScore": 1,
             "homeLogo": "https://media.api-sports.io/football/teams/2444.png",
             "awayLogo": "https://media.api-sports.io/football/teams/4244.png",
             "prediction": "1 - 2",
@@ -344,7 +347,39 @@ const siteData = {
                     "home": 40,
                     "away": 60
                 }
-            }
+            },
+            "goals": [
+                {
+                    "minute": "15",
+                    "player": "P. Ganet",
+                    "team": "away"
+                },
+                {
+                    "minute": "56",
+                    "player": "P. Monteiro",
+                    "team": "home"
+                }
+            ],
+            "cards": [
+                {
+                    "minute": "61",
+                    "player": "T. Hidayat",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "86",
+                    "player": "Mendonca",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "87",
+                    "player": "J. Guseynov",
+                    "team": "away",
+                    "type": "yellow"
+                }
+            ]
         },
         {
             "league": "Liga 1 (Indonesia)",
@@ -354,7 +389,10 @@ const siteData = {
             "away": "Bhayangkara FC",
             "stadium": "Gelora Bandung Lautan Api Stadium",
             "round": "Pekan 16",
-            "statusCode": "NS",
+            "statusCode": "FT",
+            "minuteDisplay": "FT",
+            "homeScore": 0,
+            "awayScore": 0,
             "homeLogo": "https://media.api-sports.io/football/teams/2445.png",
             "awayLogo": "https://media.api-sports.io/football/teams/2443.png",
             "prediction": "2 - 1",
@@ -389,7 +427,33 @@ const siteData = {
                     "home": 71,
                     "away": 29
                 }
-            }
+            },
+            "cards": [
+                {
+                    "minute": "76",
+                    "player": "K. Sibille",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "80",
+                    "player": "P. Matricardi",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "82",
+                    "player": "L. Guaycochea",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "86",
+                    "player": "M. Klok",
+                    "team": "home",
+                    "type": "yellow"
+                }
+            ]
         }
     ],
     "news": [
@@ -1710,7 +1774,7 @@ const siteData = {
             }
         ]
     },
-    "standingsUpdated": "23/12/2026 15:05 WIB",
+    "standingsUpdated": "23/12/2026 23:09 WIB",
     "topScorers": {
         "Premier League": [
             {
