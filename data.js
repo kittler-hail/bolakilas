@@ -1,7 +1,7 @@
 /* =========================================================
    BOLAKILAS — DATA HARIAN
    File ini di-generate OTOMATIS oleh fetch-schedule.js (sumber data:
-   API-Football v3) pada 2026-12-23T01:53:33.323Z.
+   API-Football v3) pada 2026-12-23T08:05:16.572Z.
 
    Field hasil fetch (matches, standings, history, upcoming) akan
    TERTIMPA tiap kali script dijalankan ulang — jangan diedit manual.
@@ -69,16 +69,16 @@ const siteData = {
             },
             "away": {
                 "results": [
-                    "W",
                     "L",
                     "L",
                     "L",
-                    "D"
+                    "D",
+                    "L"
                 ],
                 "cleanSheets": 2,
                 "failedToScore": 3,
-                "goalsFor": 18,
-                "goalsAgainst": 19,
+                "goalsFor": 20,
+                "goalsAgainst": 22,
                 "winStreak": 6,
                 "attack": 33,
                 "defense": 43
@@ -307,7 +307,7 @@ const siteData = {
             "time": "15:30",
             "home": "Persepam Madura Utd",
             "away": "Persita",
-            "stadium": "Gelora Ratu Pamelingan Stadium",
+            "stadium": "Gelora Ratu Pamelingan",
             "round": "Pekan 16",
             "statusCode": "NS",
             "homeLogo": "https://media.api-sports.io/football/teams/2444.png",
@@ -1710,7 +1710,7 @@ const siteData = {
             }
         ]
     },
-    "standingsUpdated": "23/12/2026 08:53 WIB",
+    "standingsUpdated": "23/12/2026 15:05 WIB",
     "topScorers": {
         "Premier League": [
             {
