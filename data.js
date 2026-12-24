@@ -1,7 +1,7 @@
 /* =========================================================
    BOLAKILAS — DATA HARIAN
    File ini di-generate OTOMATIS oleh fetch-schedule.js (sumber data:
-   API-Football v3) pada 2026-12-23T21:44:18.659Z.
+   API-Football v3) pada 2026-12-24T02:06:30.445Z.
 
    Field hasil fetch (matches, standings, history, upcoming) akan
    TERTIMPA tiap kali script dijalankan ulang — jangan diedit manual.
@@ -1467,7 +1467,7 @@ const siteData = {
             }
         ]
     },
-    "standingsUpdated": "24/12/2026 04:44 WIB",
+    "standingsUpdated": "24/12/2026 09:06 WIB",
     "topScorers": {
         "Premier League": [
             {
@@ -2532,7 +2532,7 @@ const siteData = {
                 "player": "H. Morita",
                 "photo": "https://media.api-sports.io/football/players/32960.png",
                 "reason": "Muscle Injury",
-                "since": "2026-12-19"
+                "since": "2026-12-26"
             },
             {
                 "player": "O. Zambrano",
@@ -2544,7 +2544,7 @@ const siteData = {
                 "player": "T. Iroegbunam",
                 "photo": "https://media.api-sports.io/football/players/284500.png",
                 "reason": "Hamstring Injury",
-                "since": "2026-12-19"
+                "since": "2026-12-26"
             },
             {
                 "player": "P. McNair",
@@ -2579,8 +2579,8 @@ const siteData = {
             {
                 "player": "C. Hughes",
                 "photo": "https://media.api-sports.io/football/players/331551.png",
-                "reason": "Groin Injury",
-                "since": "2026-12-26"
+                "reason": "Lacking Match Fitness",
+                "since": "2026-12-02"
             },
             {
                 "player": "I. Ansah",
@@ -2592,13 +2592,13 @@ const siteData = {
                 "player": "M. Targett",
                 "photo": "https://media.api-sports.io/football/players/18941.png",
                 "reason": "Ankle Injury",
-                "since": "2026-12-19"
+                "since": "2026-12-26"
             },
             {
                 "player": "E. Matazo",
                 "photo": "https://media.api-sports.io/football/players/162991.png",
                 "reason": "Knee Injury",
-                "since": "2026-12-19"
+                "since": "2026-12-26"
             },
             {
                 "player": "R. Vaz",
@@ -2610,19 +2610,19 @@ const siteData = {
                 "player": "O. McBurnie",
                 "photo": "https://media.api-sports.io/football/players/19337.png",
                 "reason": "Leg Injury",
-                "since": "2026-12-19"
+                "since": "2026-12-26"
             },
             {
                 "player": "L. Coyle",
                 "photo": "https://media.api-sports.io/football/players/20073.png",
-                "reason": "Muscle Injury",
-                "since": "2026-12-05"
+                "reason": "Head Injury",
+                "since": "2026-12-26"
             },
             {
                 "player": "R. Giles",
                 "photo": "https://media.api-sports.io/football/players/18747.png",
                 "reason": "Calf Injury",
-                "since": "2026-12-19"
+                "since": "2026-12-26"
             },
             {
                 "player": "B. Norton-Cuffy",
@@ -2634,7 +2634,7 @@ const siteData = {
                 "player": "E. Stroud",
                 "photo": "https://media.api-sports.io/football/players/226765.png",
                 "reason": "Calf Injury",
-                "since": "2026-12-19"
+                "since": "2026-12-26"
             }
         ],
         "manchester-united": [
@@ -2855,14 +2855,14 @@ const siteData = {
             {
                 "player": "G. Gudmundsson",
                 "photo": "https://media.api-sports.io/football/players/47969.png",
-                "reason": "Back Injury",
-                "since": "2026-12-05"
+                "reason": "Groin Injury",
+                "since": "2026-12-26"
             },
             {
                 "player": "M. Joseph",
                 "photo": "https://media.api-sports.io/football/players/313059.png",
                 "reason": "Knee Injury - ACL",
-                "since": "2026-12-19"
+                "since": "2026-12-26"
             },
             {
                 "player": "I. Gruev",
@@ -2897,8 +2897,8 @@ const siteData = {
             {
                 "player": "A. Stach",
                 "photo": "https://media.api-sports.io/football/players/177665.png",
-                "reason": "Foot Injury",
-                "since": "2026-11-07"
+                "reason": "Rib Injury",
+                "since": "2026-12-26"
             },
             {
                 "player": "J. Bogle",
@@ -2910,13 +2910,25 @@ const siteData = {
                 "player": "B. Aaronson",
                 "photo": "https://media.api-sports.io/football/players/50739.png",
                 "reason": "Foot Injury",
-                "since": "2026-12-19"
+                "since": "2026-12-26"
             },
             {
                 "player": "N. Okafor",
                 "photo": "https://media.api-sports.io/football/players/48389.png",
                 "reason": "Groin Injury",
                 "since": "2026-12-19"
+            },
+            {
+                "player": "E. Ampadu",
+                "photo": "https://media.api-sports.io/football/players/2279.png",
+                "reason": "Yellow Cards",
+                "since": "2026-12-26"
+            },
+            {
+                "player": "J. Bahoya",
+                "photo": "https://media.api-sports.io/football/players/369674.png",
+                "reason": "Groin Injury",
+                "since": "2026-12-26"
             }
         ],
         "newcastle": [
@@ -2930,13 +2942,13 @@ const siteData = {
                 "player": "V. Livramento",
                 "photo": "https://media.api-sports.io/football/players/158694.png",
                 "reason": "Hamstring Injury",
-                "since": "2026-12-19"
+                "since": "2026-12-26"
             },
             {
                 "player": "D. Burn",
                 "photo": "https://media.api-sports.io/football/players/18961.png",
                 "reason": "Ankle Injury",
-                "since": "2026-09-19"
+                "since": "2026-12-26"
             },
             {
                 "player": "W. Osula",
@@ -2954,13 +2966,13 @@ const siteData = {
                 "player": "E. Jaouen",
                 "photo": "https://media.api-sports.io/football/players/329640.png",
                 "reason": "Muscle Injury",
-                "since": "2026-12-19"
+                "since": "2026-12-26"
             },
             {
                 "player": "A. Dedic",
                 "photo": "https://media.api-sports.io/football/players/7318.png",
-                "reason": "Red Card",
-                "since": "2026-12-12"
+                "reason": "Muscle Injury",
+                "since": "2026-12-26"
             },
             {
                 "player": "Nico",
@@ -2995,8 +3007,8 @@ const siteData = {
             {
                 "player": "Y. Wissa",
                 "photo": "https://media.api-sports.io/football/players/20649.png",
-                "reason": "Illness",
-                "since": "2026-12-12"
+                "reason": "Yellow Cards",
+                "since": "2026-12-26"
             }
         ],
         "liverpool": [
@@ -3040,25 +3052,25 @@ const siteData = {
                 "player": "R. Gravenberch",
                 "photo": "https://media.api-sports.io/football/players/542.png",
                 "reason": "Heel Injury",
-                "since": "2026-12-19"
+                "since": "2026-12-26"
             },
             {
                 "player": "V. Munoz",
                 "photo": "https://media.api-sports.io/football/players/338751.png",
-                "reason": "Knee Injury",
-                "since": "2026-11-29"
+                "reason": "Illness",
+                "since": "2026-12-26"
             },
             {
                 "player": "H. Ekitike",
                 "photo": "https://media.api-sports.io/football/players/174565.png",
                 "reason": "Achilles Tendon Injury",
-                "since": "2026-12-19"
+                "since": "2026-12-26"
             },
             {
                 "player": "A. Nallo",
                 "photo": "https://media.api-sports.io/football/players/407032.png",
                 "reason": "Leg Injury",
-                "since": "2026-12-19"
+                "since": "2026-12-26"
             },
             {
                 "player": "J. Frimpong",
@@ -3094,13 +3106,19 @@ const siteData = {
                 "player": "V. van Dijk",
                 "photo": "https://media.api-sports.io/football/players/290.png",
                 "reason": "Knee Injury",
-                "since": "2026-12-19"
+                "since": "2026-12-26"
             },
             {
                 "player": "W. Endo",
                 "photo": "https://media.api-sports.io/football/players/8500.png",
-                "reason": "Injury",
-                "since": "2026-12-19"
+                "reason": "Calf Injury",
+                "since": "2026-12-26"
+            },
+            {
+                "player": "R. Araujo",
+                "photo": "https://media.api-sports.io/football/players/101814.png",
+                "reason": "Yellow Cards",
+                "since": "2026-12-26"
             }
         ],
         "brighton": [
@@ -3162,7 +3180,7 @@ const siteData = {
                 "player": "Z. Yohanna",
                 "photo": "https://media.api-sports.io/football/players/524411.png",
                 "reason": "Thigh Injury",
-                "since": "2026-12-20"
+                "since": "2026-12-26"
             },
             {
                 "player": "P. Struijk",
@@ -3174,7 +3192,7 @@ const siteData = {
                 "player": "O. Azeez",
                 "photo": "https://media.api-sports.io/football/players/282637.png",
                 "reason": "Abdominal Strain",
-                "since": "2026-12-26"
+                "since": "2026-11-08"
             },
             {
                 "player": "E. Ferguson",
@@ -3198,7 +3216,7 @@ const siteData = {
                 "player": "M. Yalcouye",
                 "photo": "https://media.api-sports.io/football/players/410125.png",
                 "reason": "Knee Injury",
-                "since": "2026-12-20"
+                "since": "2026-12-26"
             },
             {
                 "player": "O. Boscagli",
@@ -3210,7 +3228,7 @@ const siteData = {
                 "player": "L. Dunk",
                 "photo": "https://media.api-sports.io/football/players/18963.png",
                 "reason": "Hip Injury",
-                "since": "2026-12-20"
+                "since": "2026-12-26"
             },
             {
                 "player": "J. Hadjam",
@@ -3266,13 +3284,13 @@ const siteData = {
                 "player": "Joao Gomes",
                 "photo": "https://media.api-sports.io/football/players/195103.png",
                 "reason": "Red Card",
-                "since": "2026-09-12"
+                "since": "2026-12-26"
             },
             {
                 "player": "L. Goretzka",
                 "photo": "https://media.api-sports.io/football/players/511.png",
                 "reason": "Muscle Injury",
-                "since": "2026-12-21"
+                "since": "2026-12-26"
             },
             {
                 "player": "Alysson",
@@ -3344,7 +3362,7 @@ const siteData = {
                 "player": "V. Lindelof",
                 "photo": "https://media.api-sports.io/football/players/889.png",
                 "reason": "Muscle Injury",
-                "since": "2026-12-21"
+                "since": "2026-12-26"
             }
         ],
         "chelsea": [
@@ -3474,7 +3492,7 @@ const siteData = {
                 "player": "M. Kovacic",
                 "photo": "https://media.api-sports.io/football/players/2291.png",
                 "reason": "Inactive",
-                "since": "2026-12-19"
+                "since": "2026-12-26"
             }
         ],
         "tottenham": [
@@ -3482,7 +3500,7 @@ const siteData = {
                 "player": "Savio",
                 "photo": "https://media.api-sports.io/football/players/266657.png",
                 "reason": "Muscle Injury",
-                "since": "2026-12-19"
+                "since": "2026-12-26"
             },
             {
                 "player": "M. Kudus",
@@ -3536,13 +3554,13 @@ const siteData = {
                 "player": "T. Adarabioyo",
                 "photo": "https://media.api-sports.io/football/players/19145.png",
                 "reason": "Calf Injury",
-                "since": "2026-12-19"
+                "since": "2026-12-26"
             },
             {
                 "player": "X. Simons",
                 "photo": "https://media.api-sports.io/football/players/162016.png",
                 "reason": "Knee Injury - ACL",
-                "since": "2026-12-19"
+                "since": "2026-12-26"
             },
             {
                 "player": "L. Bergvall",
@@ -3554,13 +3572,13 @@ const siteData = {
                 "player": "W. Odobert",
                 "photo": "https://media.api-sports.io/football/players/336564.png",
                 "reason": "Knee Injury - ACL",
-                "since": "2026-12-19"
+                "since": "2026-12-26"
             },
             {
                 "player": "M. Mudryk",
                 "photo": "https://media.api-sports.io/football/players/63577.png",
                 "reason": "Calf Injury",
-                "since": "2026-12-19"
+                "since": "2026-12-26"
             },
             {
                 "player": "M. Tel",
@@ -3634,13 +3652,13 @@ const siteData = {
                 "player": "J. Sanchez",
                 "photo": "https://media.api-sports.io/football/players/182772.png",
                 "reason": "Ankle Injury",
-                "since": "2026-12-19"
+                "since": "2026-12-26"
             },
             {
                 "player": "A. Toth",
                 "photo": "https://media.api-sports.io/football/players/361485.png",
                 "reason": "Muscle Injury",
-                "since": "2026-12-19"
+                "since": "2026-12-26"
             },
             {
                 "player": "B. Gannon-Doak",
@@ -3672,7 +3690,7 @@ const siteData = {
                 "player": "N. Collins",
                 "photo": "https://media.api-sports.io/football/players/19495.png",
                 "reason": "Knee Injury",
-                "since": "2026-12-19"
+                "since": "2026-12-26"
             },
             {
                 "player": "M. Damsgaard",
@@ -3684,7 +3702,7 @@ const siteData = {
                 "player": "J. Schuster",
                 "photo": "https://media.api-sports.io/football/players/441271.png",
                 "reason": "Foot Injury",
-                "since": "2026-12-19"
+                "since": "2026-12-26"
             },
             {
                 "player": "Y. Yarmolyuk",
@@ -3708,7 +3726,7 @@ const siteData = {
                 "player": "R. Henry",
                 "photo": "https://media.api-sports.io/football/players/19346.png",
                 "reason": "Hip Injury",
-                "since": "2026-12-19"
+                "since": "2026-12-26"
             },
             {
                 "player": "K. Furo",
@@ -3726,7 +3744,7 @@ const siteData = {
                 "player": "A. Hickey",
                 "photo": "https://media.api-sports.io/football/players/44871.png",
                 "reason": "Hamstring Injury",
-                "since": "2026-12-19"
+                "since": "2026-12-26"
             },
             {
                 "player": "I. Thiago",
@@ -3738,7 +3756,13 @@ const siteData = {
                 "player": "C. Wilson",
                 "photo": "https://media.api-sports.io/football/players/2939.png",
                 "reason": "Foot Injury",
-                "since": "2026-12-19"
+                "since": "2026-12-26"
+            },
+            {
+                "player": "C. Kelleher",
+                "photo": "https://media.api-sports.io/football/players/281.png",
+                "reason": "Red Card",
+                "since": "2026-12-26"
             }
         ],
         "juventus": [
@@ -3862,7 +3886,7 @@ const siteData = {
                 "player": "C. Norgaard",
                 "photo": "https://media.api-sports.io/football/players/30407.png",
                 "reason": "Achilles Tendon Injury",
-                "since": "2026-12-20"
+                "since": "2026-12-26"
             },
             {
                 "player": "M. Rohl",
@@ -3899,6 +3923,12 @@ const siteData = {
                 "photo": "https://media.api-sports.io/football/players/179685.png",
                 "reason": "Knock",
                 "since": "2026-12-20"
+            },
+            {
+                "player": "J. Garner",
+                "photo": "https://media.api-sports.io/football/players/895.png",
+                "reason": "Yellow Cards",
+                "since": "2026-12-26"
             }
         ],
         "ipswich": [
@@ -3923,8 +3953,8 @@ const siteData = {
             {
                 "player": "J. Philogene",
                 "photo": "https://media.api-sports.io/football/players/138931.png",
-                "reason": "Ankle Injury",
-                "since": "2026-09-04"
+                "reason": "Illness",
+                "since": "2026-12-26"
             },
             {
                 "player": "I. Fatawu",
@@ -3942,13 +3972,19 @@ const siteData = {
                 "player": "E. Palacios",
                 "photo": "https://media.api-sports.io/football/players/6002.png",
                 "reason": "Hamstring Injury",
-                "since": "2026-12-20"
+                "since": "2026-12-26"
             },
             {
                 "player": "D. Furlong",
                 "photo": "https://media.api-sports.io/football/players/19577.png",
                 "reason": "Knee Injury",
-                "since": "2026-12-20"
+                "since": "2026-12-26"
+            },
+            {
+                "player": "L. Davis",
+                "photo": "https://media.api-sports.io/football/players/19119.png",
+                "reason": "Injury",
+                "since": "2026-12-26"
             }
         ],
         "sunderland": [
@@ -3979,14 +4015,14 @@ const siteData = {
             {
                 "player": "B. Brobbey",
                 "photo": "https://media.api-sports.io/football/players/38750.png",
-                "reason": "Muscle Injury",
-                "since": "2026-12-06"
+                "reason": "Thigh Injury",
+                "since": "2026-12-26"
             },
             {
                 "player": "W. Isidor",
                 "photo": "https://media.api-sports.io/football/players/84087.png",
                 "reason": "Muscle Injury",
-                "since": "2026-12-20"
+                "since": "2026-12-26"
             },
             {
                 "player": "T. Meunier",
@@ -4010,31 +4046,31 @@ const siteData = {
                 "player": "O. Alderete",
                 "photo": "https://media.api-sports.io/football/players/6168.png",
                 "reason": "Personal Reasons",
-                "since": "2026-12-20"
+                "since": "2026-12-26"
             },
             {
                 "player": "D. Ballard",
                 "photo": "https://media.api-sports.io/football/players/55904.png",
                 "reason": "Muscle Injury",
-                "since": "2026-12-20"
+                "since": "2026-12-26"
             },
             {
                 "player": "R. Mundle",
                 "photo": "https://media.api-sports.io/football/players/284414.png",
                 "reason": "Knee Injury",
-                "since": "2026-12-20"
+                "since": "2026-12-26"
             },
             {
                 "player": "G. Xhaka",
                 "photo": "https://media.api-sports.io/football/players/1464.png",
                 "reason": "Calf Injury",
-                "since": "2026-12-20"
+                "since": "2026-12-26"
             },
             {
                 "player": "E. Le Fee",
                 "photo": "https://media.api-sports.io/football/players/20638.png",
                 "reason": "Muscle Injury",
-                "since": "2026-12-20"
+                "since": "2026-12-26"
             },
             {
                 "player": "N. Sadiki",
@@ -4046,19 +4082,19 @@ const siteData = {
                 "player": "A. Browne",
                 "photo": "https://media.api-sports.io/football/players/19446.png",
                 "reason": "Ankle Injury",
-                "since": "2026-12-20"
+                "since": "2026-12-26"
             },
             {
                 "player": "C. Talbi",
                 "photo": "https://media.api-sports.io/football/players/336659.png",
                 "reason": "Muscle Injury",
-                "since": "2026-12-20"
+                "since": "2026-12-26"
             },
             {
                 "player": "C. Rigg",
                 "photo": "https://media.api-sports.io/football/players/339201.png",
                 "reason": "Injury",
-                "since": "2026-12-20"
+                "since": "2026-12-26"
             }
         ],
         "fulham": [
@@ -4089,38 +4125,38 @@ const siteData = {
             {
                 "player": "A. Robinson",
                 "photo": "https://media.api-sports.io/football/players/19549.png",
-                "reason": "Ankle Injury",
-                "since": "2026-10-10"
+                "reason": "Red Card",
+                "since": "2026-12-26"
             },
             {
                 "player": "H. Larsson",
                 "photo": "https://media.api-sports.io/football/players/335094.png",
                 "reason": "Muscle Injury",
-                "since": "2026-12-19"
+                "since": "2026-12-26"
             },
             {
                 "player": "R. Sessegnon",
                 "photo": "https://media.api-sports.io/football/players/19032.png",
                 "reason": "Hamstring Injury",
-                "since": "2026-12-19"
+                "since": "2026-12-26"
             },
             {
                 "player": "B. Lecomte",
                 "photo": "https://media.api-sports.io/football/players/21566.png",
                 "reason": "Achilles Tendon Injury",
-                "since": "2026-12-19"
+                "since": "2026-12-26"
             },
             {
                 "player": "E. Smith Rowe",
                 "photo": "https://media.api-sports.io/football/players/1161.png",
                 "reason": "Injury",
-                "since": "2026-12-19"
+                "since": "2026-12-26"
             },
             {
                 "player": "O. Bobb",
                 "photo": "https://media.api-sports.io/football/players/278133.png",
                 "reason": "Groin Injury",
-                "since": "2026-12-19"
+                "since": "2026-12-26"
             },
             {
                 "player": "C. Bassey",
@@ -4132,7 +4168,13 @@ const siteData = {
                 "player": "J. King",
                 "photo": "https://media.api-sports.io/football/players/389315.png",
                 "reason": "Ankle Injury",
-                "since": "2026-12-19"
+                "since": "2026-12-26"
+            },
+            {
+                "player": "S. Charles",
+                "photo": "https://media.api-sports.io/football/players/284356.png",
+                "reason": "Yellow Cards",
+                "since": "2026-12-26"
             }
         ],
         "crystal-palace": [
@@ -28265,6 +28307,51 @@ const siteData = {
                 }
             },
             {
+                "league": "Jupiler Pro League",
+                "date": "2026-12-26",
+                "time": "22:00",
+                "home": "Kortrijk",
+                "away": "Cercle Brugge",
+                "stadium": "Guldensporen Stadion",
+                "round": "Pekan 16",
+                "statusCode": "NS",
+                "homeLogo": "https://media.api-sports.io/football/teams/734.png",
+                "awayLogo": "https://media.api-sports.io/football/teams/741.png",
+                "prediction": "1 - 2",
+                "odds": {
+                    "home": 10,
+                    "draw": 45,
+                    "away": 45
+                },
+                "advice": "Double chance : draw or Cercle Brugge",
+                "comparison": {
+                    "form": {
+                        "home": 17,
+                        "away": 83
+                    },
+                    "att": {
+                        "home": 33,
+                        "away": 67
+                    },
+                    "def": {
+                        "home": 41,
+                        "away": 59
+                    },
+                    "poisson": {
+                        "home": 30,
+                        "away": 70
+                    },
+                    "h2h": {
+                        "home": 62,
+                        "away": 38
+                    },
+                    "goals": {
+                        "home": 58,
+                        "away": 42
+                    }
+                }
+            },
+            {
                 "league": "Scottish Premiership",
                 "date": "2026-12-26",
                 "time": "22:00",
@@ -28441,51 +28528,6 @@ const siteData = {
                     "goals": {
                         "home": 59,
                         "away": 41
-                    }
-                }
-            },
-            {
-                "league": "Jupiler Pro League",
-                "date": "2026-12-26",
-                "time": "22:00",
-                "home": "Kortrijk",
-                "away": "Cercle Brugge",
-                "stadium": "Guldensporen Stadion",
-                "round": "Pekan 16",
-                "statusCode": "NS",
-                "homeLogo": "https://media.api-sports.io/football/teams/734.png",
-                "awayLogo": "https://media.api-sports.io/football/teams/741.png",
-                "prediction": "1 - 2",
-                "odds": {
-                    "home": 10,
-                    "draw": 45,
-                    "away": 45
-                },
-                "advice": "Double chance : draw or Cercle Brugge",
-                "comparison": {
-                    "form": {
-                        "home": 17,
-                        "away": 83
-                    },
-                    "att": {
-                        "home": 33,
-                        "away": 67
-                    },
-                    "def": {
-                        "home": 41,
-                        "away": 59
-                    },
-                    "poisson": {
-                        "home": 30,
-                        "away": 70
-                    },
-                    "h2h": {
-                        "home": 62,
-                        "away": 38
-                    },
-                    "goals": {
-                        "home": 58,
-                        "away": 42
                     }
                 }
             }
