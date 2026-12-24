@@ -1,7 +1,7 @@
 /* =========================================================
    BOLAKILAS — DATA HARIAN
    File ini di-generate OTOMATIS oleh fetch-schedule.js (sumber data:
-   API-Football v3) pada 2026-12-24T02:06:30.445Z.
+   API-Football v3) pada 2026-12-24T09:40:56.964Z.
 
    Field hasil fetch (matches, standings, history, upcoming) akan
    TERTIMPA tiap kali script dijalankan ulang — jangan diedit manual.
@@ -21,10 +21,13 @@ const siteData = {
         "time": "15:30",
         "home": "Pusamania Borneo",
         "away": "Arema FC",
-        "stadium": "Stadion Batakan",
+        "stadium": "Stadion Segiri",
         "prediction": "2 - 1",
         "analysis": "Pusamania Borneo bertemu Arema FC dalam laga Liga 1 (Indonesia). Analisis API-Football: Double chance : Pusamania Borneo or draw.",
-        "statusCode": "NS",
+        "statusCode": "2H",
+        "minuteDisplay": "51'",
+        "homeScore": 0,
+        "awayScore": 0,
         "odds": {
             "home": 45,
             "draw": 45,
@@ -109,9 +112,12 @@ const siteData = {
             "time": "15:30",
             "home": "Pusamania Borneo",
             "away": "Arema FC",
-            "stadium": "Stadion Batakan",
+            "stadium": "Stadion Segiri",
             "round": "Pekan 16",
-            "statusCode": "NS",
+            "statusCode": "2H",
+            "minuteDisplay": "51'",
+            "homeScore": 0,
+            "awayScore": 0,
             "homeLogo": "https://media.api-sports.io/football/teams/2442.png",
             "awayLogo": "https://media.api-sports.io/football/teams/2438.png",
             "prediction": "2 - 1",
@@ -146,7 +152,15 @@ const siteData = {
                     "home": 75,
                     "away": 25
                 }
-            }
+            },
+            "cards": [
+                {
+                    "minute": "38",
+                    "player": "A. Warman",
+                    "team": "home",
+                    "type": "yellow"
+                }
+            ]
         }
     ],
     "news": [
@@ -1467,7 +1481,7 @@ const siteData = {
             }
         ]
     },
-    "standingsUpdated": "24/12/2026 09:06 WIB",
+    "standingsUpdated": "24/12/2026 16:40 WIB",
     "topScorers": {
         "Premier League": [
             {
@@ -3057,8 +3071,8 @@ const siteData = {
             {
                 "player": "V. Munoz",
                 "photo": "https://media.api-sports.io/football/players/338751.png",
-                "reason": "Illness",
-                "since": "2026-12-26"
+                "reason": "Knee Injury",
+                "since": "2026-11-29"
             },
             {
                 "player": "H. Ekitike",
