@@ -1,7 +1,7 @@
 /* =========================================================
    BOLAKILAS — DATA HARIAN
    File ini di-generate OTOMATIS oleh fetch-schedule.js (sumber data:
-   API-Football v3) pada 2026-12-24T09:40:56.964Z.
+   API-Football v3) pada 2026-12-24T16:57:07.607Z.
 
    Field hasil fetch (matches, standings, history, upcoming) akan
    TERTIMPA tiap kali script dijalankan ulang — jangan diedit manual.
@@ -24,9 +24,9 @@ const siteData = {
         "stadium": "Stadion Segiri",
         "prediction": "2 - 1",
         "analysis": "Pusamania Borneo bertemu Arema FC dalam laga Liga 1 (Indonesia). Analisis API-Football: Double chance : Pusamania Borneo or draw.",
-        "statusCode": "2H",
-        "minuteDisplay": "51'",
-        "homeScore": 0,
+        "statusCode": "FT",
+        "minuteDisplay": "FT",
+        "homeScore": 4,
         "awayScore": 0,
         "odds": {
             "home": 45,
@@ -47,6 +47,11 @@ const siteData = {
             {
                 "home": "Pusamania Borneo",
                 "away": "Arema FC",
+                "score": "4-0"
+            },
+            {
+                "home": "Pusamania Borneo",
+                "away": "Arema FC",
                 "score": "3-1"
             },
             {
@@ -63,25 +68,20 @@ const siteData = {
                 "home": "Arema FC",
                 "away": "Pusamania Borneo",
                 "score": "0-2"
-            },
-            {
-                "home": "Pusamania Borneo",
-                "away": "Arema FC",
-                "score": "1-1"
             }
         ],
         "form": {
             "home": {
                 "results": [
+                    "W",
+                    "W",
+                    "W",
                     "L",
-                    "W",
-                    "W",
-                    "W",
-                    "L"
+                    "W"
                 ],
-                "cleanSheets": 5,
+                "cleanSheets": 6,
                 "failedToScore": 3,
-                "goalsFor": 16,
+                "goalsFor": 20,
                 "goalsAgainst": 16,
                 "winStreak": 3,
                 "attack": 50,
@@ -90,15 +90,15 @@ const siteData = {
             "away": {
                 "results": [
                     "W",
-                    "W",
+                    "L",
                     "L",
                     "L",
                     "L"
                 ],
                 "cleanSheets": 4,
-                "failedToScore": 3,
+                "failedToScore": 4,
                 "goalsFor": 28,
-                "goalsAgainst": 33,
+                "goalsAgainst": 37,
                 "winStreak": 3,
                 "attack": 50,
                 "defense": 32
@@ -114,9 +114,9 @@ const siteData = {
             "away": "Arema FC",
             "stadium": "Stadion Segiri",
             "round": "Pekan 16",
-            "statusCode": "2H",
-            "minuteDisplay": "51'",
-            "homeScore": 0,
+            "statusCode": "FT",
+            "minuteDisplay": "FT",
+            "homeScore": 4,
             "awayScore": 0,
             "homeLogo": "https://media.api-sports.io/football/teams/2442.png",
             "awayLogo": "https://media.api-sports.io/football/teams/2438.png",
@@ -153,6 +153,28 @@ const siteData = {
                     "away": 25
                 }
             },
+            "goals": [
+                {
+                    "minute": "60",
+                    "player": "Rodrigo Varanda",
+                    "team": "home"
+                },
+                {
+                    "minute": "66",
+                    "player": "M. Astina",
+                    "team": "home"
+                },
+                {
+                    "minute": "73",
+                    "player": "Rodrigo Varanda",
+                    "team": "home"
+                },
+                {
+                    "minute": "88",
+                    "player": "H. Samir",
+                    "team": "home"
+                }
+            ],
             "cards": [
                 {
                     "minute": "38",
@@ -1481,7 +1503,7 @@ const siteData = {
             }
         ]
     },
-    "standingsUpdated": "24/12/2026 16:40 WIB",
+    "standingsUpdated": "24/12/2026 23:57 WIB",
     "topScorers": {
         "Premier League": [
             {
@@ -1928,18 +1950,18 @@ const siteData = {
             },
             {
                 "rank": 5,
-                "name": "Luquinhas",
-                "photo": "https://media.api-sports.io/football/players/564187.png",
+                "name": "Pablo Ganet",
+                "photo": "https://media.api-sports.io/football/players/104090.png",
                 "team": "Persita",
                 "teamLogo": "https://media.api-sports.io/football/teams/4244.png",
                 "value": 1
             },
             {
                 "rank": 6,
-                "name": "Vasko Kalezić",
-                "photo": "https://media.api-sports.io/football/players/92923.png",
-                "team": "Persijap",
-                "teamLogo": "https://media.api-sports.io/football/teams/11132.png",
+                "name": "Luquinhas",
+                "photo": "https://media.api-sports.io/football/players/564187.png",
+                "team": "Persita",
+                "teamLogo": "https://media.api-sports.io/football/teams/4244.png",
                 "value": 1
             },
             {
@@ -1960,6 +1982,14 @@ const siteData = {
             },
             {
                 "rank": 9,
+                "name": "Vasko Kalezić",
+                "photo": "https://media.api-sports.io/football/players/92923.png",
+                "team": "Persijap",
+                "teamLogo": "https://media.api-sports.io/football/teams/11132.png",
+                "value": 1
+            },
+            {
+                "rank": 10,
                 "name": "Ciro",
                 "photo": "https://media.api-sports.io/football/players/564141.png",
                 "team": "Java United",
@@ -2382,18 +2412,18 @@ const siteData = {
         "Liga 1 (Indonesia)": [
             {
                 "rank": 1,
-                "name": "A. Ramalingom",
-                "photo": "https://media.api-sports.io/football/players/21049.png",
-                "team": "Persita",
-                "teamLogo": "https://media.api-sports.io/football/teams/4244.png",
-                "value": 1
-            },
-            {
-                "rank": 2,
                 "name": "Tim Geypens",
                 "photo": "https://media.api-sports.io/football/players/455201.png",
                 "team": "Bali United",
                 "teamLogo": "https://media.api-sports.io/football/teams/2448.png",
+                "value": 1
+            },
+            {
+                "rank": 2,
+                "name": "A. Ramalingom",
+                "photo": "https://media.api-sports.io/football/players/21049.png",
+                "team": "Persita",
+                "teamLogo": "https://media.api-sports.io/football/teams/4244.png",
                 "value": 1
             },
             {
@@ -2406,6 +2436,14 @@ const siteData = {
             },
             {
                 "rank": 4,
+                "name": "Zulfan Djiaulhaq",
+                "photo": "https://media.api-sports.io/football/players/586586.png",
+                "team": "Persita",
+                "teamLogo": "https://media.api-sports.io/football/teams/4244.png",
+                "value": 1
+            },
+            {
+                "rank": 5,
                 "name": "E. Vidal",
                 "photo": "https://media.api-sports.io/football/players/5773.png",
                 "team": "PSIM Yogyakarta",
@@ -2413,7 +2451,7 @@ const siteData = {
                 "value": 1
             },
             {
-                "rank": 5,
+                "rank": 6,
                 "name": "J. van der Sande",
                 "photo": "https://media.api-sports.io/football/players/37471.png",
                 "team": "Bali United",
@@ -2421,7 +2459,7 @@ const siteData = {
                 "value": 1
             },
             {
-                "rank": 6,
+                "rank": 7,
                 "name": "D. da Silva",
                 "photo": "https://media.api-sports.io/football/players/564140.png",
                 "team": "Java United",
