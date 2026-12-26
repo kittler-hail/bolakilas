@@ -1,7 +1,7 @@
 /* =========================================================
    BOLAKILAS — DATA HARIAN
    File ini di-generate OTOMATIS oleh fetch-schedule.js (sumber data:
-   API-Football v3) pada 2026-12-25T21:46:34.162Z.
+   API-Football v3) pada 2026-12-26T01:56:34.438Z.
 
    Field hasil fetch (matches, standings, history, upcoming) akan
    TERTIMPA tiap kali script dijalankan ulang — jangan diedit manual.
@@ -2142,7 +2142,7 @@ const siteData = {
             }
         ]
     },
-    "standingsUpdated": "26/12/2026 04:46 WIB",
+    "standingsUpdated": "26/12/2026 08:56 WIB",
     "topScorers": {
         "Premier League": [
             {
