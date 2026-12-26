@@ -3,7 +3,7 @@
   "home": "Aston Villa",
   "away": "Leeds",
   "statusCode": "FT",
-  "updatedAt": "26/12/2026 21:49 WIB",
+  "updatedAt": "27/12/2026 02:14 WIB",
   "statistics": {
     "home": {
       "possession": 57,
@@ -16,8 +16,8 @@
       "redCards": 0,
       "shotsInsidebox": 10,
       "shotsOutsidebox": 9,
-      "passesTotal": 570,
-      "passesAccurate": 499,
+      "passesTotal": 574,
+      "passesAccurate": 497,
       "passesPct": null
     },
     "away": {
@@ -31,8 +31,8 @@
       "redCards": 0,
       "shotsInsidebox": 6,
       "shotsOutsidebox": 3,
-      "passesTotal": 394,
-      "passesAccurate": 330,
+      "passesTotal": 406,
+      "passesAccurate": 340,
       "passesPct": null
     }
   },
@@ -45,19 +45,19 @@
           "number": 1,
           "name": "Z. Suzuki",
           "position": "Kiper",
-          "rating": "7.4"
+          "rating": "7.5"
         },
         {
           "number": 2,
           "name": "M. Cash",
           "position": "Bek",
-          "rating": "6.8"
+          "rating": "6.6"
         },
         {
           "number": 4,
           "name": "T. Harwood-Bellis",
           "position": "Bek",
-          "rating": "7.2"
+          "rating": "6.9"
         },
         {
           "number": 5,
@@ -69,7 +69,7 @@
           "number": 22,
           "name": "I. Maatsen",
           "position": "Bek",
-          "rating": "7.3"
+          "rating": "7.4"
         },
         {
           "number": 8,
@@ -105,7 +105,7 @@
           "number": 11,
           "name": "N. Jackson",
           "position": "Penyerang",
-          "rating": "7.8"
+          "rating": "7.7"
         }
       ],
       "substitutes": [
@@ -179,19 +179,19 @@
           "number": 24,
           "name": "J. Justin",
           "position": "Bek",
-          "rating": "6.4"
+          "rating": "6.8"
         },
         {
           "number": 30,
           "name": "N. Elvedi",
           "position": "Bek",
-          "rating": "6.6"
+          "rating": "6.7"
         },
         {
           "number": 5,
           "name": "T. Muharemović",
           "position": "Bek",
-          "rating": "6.7"
+          "rating": "6.6"
         },
         {
           "number": 26,
@@ -233,7 +233,7 @@
           "number": 9,
           "name": "D. Calvert-Lewin",
           "position": "Penyerang",
-          "rating": "6.5"
+          "rating": "6.4"
         }
       ],
       "substitutes": [
@@ -253,7 +253,7 @@
           "number": 19,
           "name": "N. Okafor",
           "position": "Penyerang",
-          "rating": "6.8"
+          "rating": "6.0"
         },
         {
           "number": 72,
