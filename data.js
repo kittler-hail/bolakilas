@@ -1,7 +1,7 @@
 /* =========================================================
    BOLAKILAS — DATA HARIAN
    File ini di-generate OTOMATIS oleh fetch-schedule.js (sumber data:
-   API-Football v3) pada 2026-12-26T19:50:01.253Z.
+   API-Football v3) pada 2026-12-26T23:15:17.930Z.
 
    Field hasil fetch (matches, standings, history, upcoming) akan
    TERTIMPA tiap kali script dijalankan ulang — jangan diedit manual.
@@ -363,10 +363,10 @@ const siteData = {
             "away": "Union St. Gilloise",
             "stadium": "Stade Maurice Dufrasne",
             "round": "Pekan 16",
-            "statusCode": "1H",
-            "minuteDisplay": "4'",
+            "statusCode": "FT",
+            "minuteDisplay": "FT",
             "homeScore": 0,
-            "awayScore": 0,
+            "awayScore": 3,
             "homeLogo": "https://media.api-sports.io/football/teams/733.png",
             "awayLogo": "https://media.api-sports.io/football/teams/1393.png",
             "prediction": "1 - 2",
@@ -401,7 +401,38 @@ const siteData = {
                     "home": 18,
                     "away": 82
                 }
-            }
+            },
+            "goals": [
+                {
+                    "minute": "79",
+                    "player": "Massire Sylla",
+                    "team": "away"
+                },
+                {
+                    "minute": "89",
+                    "player": "Ilan Hurtevent",
+                    "team": "away"
+                },
+                {
+                    "minute": "90+2",
+                    "player": "Dylan Aquino",
+                    "team": "away"
+                }
+            ],
+            "cards": [
+                {
+                    "minute": "65",
+                    "player": "Rayan Touzghar",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "67",
+                    "player": "Relebohile Mofokeng",
+                    "team": "away",
+                    "type": "yellow"
+                }
+            ]
         },
         {
             "league": "Jupiler Pro League",
@@ -411,10 +442,10 @@ const siteData = {
             "away": "SK Beveren",
             "stadium": "Easi Arena",
             "round": "Pekan 16",
-            "statusCode": "1H",
-            "minuteDisplay": "5'",
+            "statusCode": "FT",
+            "minuteDisplay": "FT",
             "homeScore": 0,
-            "awayScore": 0,
+            "awayScore": 1,
             "homeLogo": "https://media.api-sports.io/football/teams/5902.png",
             "awayLogo": "https://media.api-sports.io/football/teams/738.png",
             "prediction": "2 - 1",
@@ -449,7 +480,34 @@ const siteData = {
                     "home": 100,
                     "away": 0
                 }
-            }
+            },
+            "goals": [
+                {
+                    "minute": "66",
+                    "player": "Jearl Margaritha",
+                    "team": "away"
+                }
+            ],
+            "cards": [
+                {
+                    "minute": "21",
+                    "player": "Chris Lokesa",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "74",
+                    "player": "Nolan Gillot",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "90+3",
+                    "player": "Djibril Lamego",
+                    "team": "home",
+                    "type": "yellow"
+                }
+            ]
         },
         {
             "league": "Premier League",
@@ -459,7 +517,10 @@ const siteData = {
             "away": "Manchester City",
             "stadium": "St James' Park",
             "round": "Pekan 17",
-            "statusCode": "NS",
+            "statusCode": "FT",
+            "minuteDisplay": "FT",
+            "homeScore": 1,
+            "awayScore": 2,
             "homeLogo": "https://media.api-sports.io/football/teams/34.png",
             "awayLogo": "https://media.api-sports.io/football/teams/50.png",
             "prediction": "2 - 1",
@@ -494,7 +555,32 @@ const siteData = {
                     "home": 31,
                     "away": 69
                 }
-            }
+            },
+            "goals": [
+                {
+                    "minute": "17",
+                    "player": "Erling Haaland",
+                    "team": "away"
+                },
+                {
+                    "minute": "41",
+                    "player": "Jacob Murphy",
+                    "team": "home"
+                },
+                {
+                    "minute": "44",
+                    "player": "Jeremy Doku",
+                    "team": "away"
+                }
+            ],
+            "cards": [
+                {
+                    "minute": "90+8",
+                    "player": "Rayan Cherki",
+                    "team": "away",
+                    "type": "yellow"
+                }
+            ]
         },
         {
             "league": "Liga 1 (Indonesia)",
@@ -542,51 +628,6 @@ const siteData = {
             }
         },
         {
-            "league": "Scottish Premiership",
-            "date": "2026-12-27",
-            "time": "19:00",
-            "home": "Heart Of Midlothian",
-            "away": "Hibernian",
-            "stadium": "Tynecastle Park",
-            "round": "Pekan 20",
-            "statusCode": "NS",
-            "homeLogo": "https://media.api-sports.io/football/teams/254.png",
-            "awayLogo": "https://media.api-sports.io/football/teams/249.png",
-            "prediction": "3 - 1",
-            "odds": {
-                "home": 45,
-                "draw": 45,
-                "away": 10
-            },
-            "advice": "Double chance : Heart Of Midlothian or draw",
-            "comparison": {
-                "form": {
-                    "home": 63,
-                    "away": 37
-                },
-                "att": {
-                    "home": 70,
-                    "away": 30
-                },
-                "def": {
-                    "home": 60,
-                    "away": 40
-                },
-                "poisson": {
-                    "home": 67,
-                    "away": 33
-                },
-                "h2h": {
-                    "home": 60,
-                    "away": 40
-                },
-                "goals": {
-                    "home": 56,
-                    "away": 44
-                }
-            }
-        },
-        {
             "league": "Liga 1 (Indonesia)",
             "date": "2026-12-27",
             "time": "19:00",
@@ -628,6 +669,51 @@ const siteData = {
                 "goals": {
                     "home": 67,
                     "away": 33
+                }
+            }
+        },
+        {
+            "league": "Scottish Premiership",
+            "date": "2026-12-27",
+            "time": "19:00",
+            "home": "Heart Of Midlothian",
+            "away": "Hibernian",
+            "stadium": "Tynecastle Park",
+            "round": "Pekan 20",
+            "statusCode": "NS",
+            "homeLogo": "https://media.api-sports.io/football/teams/254.png",
+            "awayLogo": "https://media.api-sports.io/football/teams/249.png",
+            "prediction": "3 - 1",
+            "odds": {
+                "home": 45,
+                "draw": 45,
+                "away": 10
+            },
+            "advice": "Double chance : Heart Of Midlothian or draw",
+            "comparison": {
+                "form": {
+                    "home": 63,
+                    "away": 37
+                },
+                "att": {
+                    "home": 70,
+                    "away": 30
+                },
+                "def": {
+                    "home": 60,
+                    "away": 40
+                },
+                "poisson": {
+                    "home": 67,
+                    "away": 33
+                },
+                "h2h": {
+                    "home": 60,
+                    "away": 40
+                },
+                "goals": {
+                    "home": 56,
+                    "away": 44
                 }
             }
         },
@@ -946,12 +1032,12 @@ const siteData = {
                 "rank": 4,
                 "team": "Liverpool",
                 "logo": "https://media.api-sports.io/football/teams/40.png",
-                "played": 16,
+                "played": 17,
                 "win": 8,
-                "draw": 5,
+                "draw": 6,
                 "lose": 3,
                 "gd": 7,
-                "points": 29
+                "points": 30
             },
             {
                 "rank": 5,
@@ -988,6 +1074,17 @@ const siteData = {
             },
             {
                 "rank": 8,
+                "team": "Hull City",
+                "logo": "https://media.api-sports.io/football/teams/64.png",
+                "played": 17,
+                "win": 6,
+                "draw": 7,
+                "lose": 4,
+                "gd": 6,
+                "points": 25
+            },
+            {
+                "rank": 9,
                 "team": "Newcastle",
                 "logo": "https://media.api-sports.io/football/teams/34.png",
                 "played": 16,
@@ -996,17 +1093,6 @@ const siteData = {
                 "lose": 5,
                 "gd": 4,
                 "points": 25
-            },
-            {
-                "rank": 9,
-                "team": "Hull City",
-                "logo": "https://media.api-sports.io/football/teams/64.png",
-                "played": 16,
-                "win": 6,
-                "draw": 6,
-                "lose": 4,
-                "gd": 6,
-                "points": 24
             },
             {
                 "rank": 10,
@@ -2175,7 +2261,7 @@ const siteData = {
             }
         ]
     },
-    "standingsUpdated": "27/12/2026 02:49 WIB",
+    "standingsUpdated": "27/12/2026 06:15 WIB",
     "topScorers": {
         "Premier League": [
             {
@@ -3678,7 +3764,7 @@ const siteData = {
                 "player": "D. Burn",
                 "photo": "https://media.api-sports.io/football/players/18961.png",
                 "reason": "Ankle Injury",
-                "since": "2026-12-26"
+                "since": "2026-09-19"
             },
             {
                 "player": "W. Osula",
@@ -3701,8 +3787,8 @@ const siteData = {
             {
                 "player": "A. Dedic",
                 "photo": "https://media.api-sports.io/football/players/7318.png",
-                "reason": "Muscle Injury",
-                "since": "2026-12-26"
+                "reason": "Red Card",
+                "since": "2026-12-12"
             },
             {
                 "player": "Nico",
