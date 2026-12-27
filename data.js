@@ -1,7 +1,7 @@
 /* =========================================================
    BOLAKILAS — DATA HARIAN
    File ini di-generate OTOMATIS oleh fetch-schedule.js (sumber data:
-   API-Football v3) pada 2026-12-27T03:39:18.746Z.
+   API-Football v3) pada 2026-12-27T10:51:35.876Z.
 
    Field hasil fetch (matches, standings, history, upcoming) akan
    TERTIMPA tiap kali script dijalankan ulang — jangan diedit manual.
@@ -215,8 +215,8 @@ const siteData = {
                     "away": 45
                 },
                 "poisson": {
-                    "home": 53,
-                    "away": 47
+                    "home": 54,
+                    "away": 46
                 },
                 "h2h": {
                     "home": 50,
@@ -588,9 +588,12 @@ const siteData = {
             "time": "15:30",
             "home": "Bhayangkara FC",
             "away": "Persik Kediri",
-            "stadium": "Sumpah Pemuda",
+            "stadium": "Stadion Sumpah Pemuda",
             "round": "Pekan 17",
-            "statusCode": "NS",
+            "statusCode": "2H",
+            "minuteDisplay": "77'",
+            "homeScore": 2,
+            "awayScore": 0,
             "homeLogo": "https://media.api-sports.io/football/teams/2443.png",
             "awayLogo": "https://media.api-sports.io/football/teams/4241.png",
             "prediction": "2 - 1",
@@ -625,7 +628,57 @@ const siteData = {
                     "home": 64,
                     "away": 36
                 }
-            }
+            },
+            "goals": [
+                {
+                    "minute": "10",
+                    "player": "J. Brenes",
+                    "team": "home"
+                },
+                {
+                    "minute": "71",
+                    "player": "J. Brenes",
+                    "team": "home"
+                }
+            ],
+            "cards": [
+                {
+                    "minute": "9",
+                    "player": "H. Al Malik",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "12",
+                    "player": "F. Andika",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "17",
+                    "player": "F. Murari",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "29",
+                    "player": "M. Sidibe",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "43",
+                    "player": "D. Pamungkas",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "51",
+                    "player": "W. Subo",
+                    "team": "home",
+                    "type": "yellow"
+                }
+            ]
         },
         {
             "league": "Scottish Premiership",
@@ -678,7 +731,7 @@ const siteData = {
             "time": "19:00",
             "home": "Persib Bandung",
             "away": "PSIM Yogyakarta",
-            "stadium": "Gelora Bandung Lautan Api Stadium",
+            "stadium": "Gelora Bandung Lautan Api",
             "round": "Pekan 17",
             "statusCode": "NS",
             "homeLogo": "https://media.api-sports.io/football/teams/2445.png",
@@ -2261,7 +2314,7 @@ const siteData = {
             }
         ]
     },
-    "standingsUpdated": "27/12/2026 10:39 WIB",
+    "standingsUpdated": "27/12/2026 17:51 WIB",
     "topScorers": {
         "Premier League": [
             {
@@ -2270,23 +2323,23 @@ const siteData = {
                 "photo": "https://media.api-sports.io/football/players/1100.png",
                 "team": "Manchester City",
                 "teamLogo": "https://media.api-sports.io/football/teams/50.png",
-                "value": 15
+                "value": 16
             },
             {
                 "rank": 2,
+                "name": "N. Jackson",
+                "photo": "https://media.api-sports.io/football/players/283058.png",
+                "team": "Aston Villa",
+                "teamLogo": "https://media.api-sports.io/football/teams/66.png",
+                "value": 10
+            },
+            {
+                "rank": 3,
                 "name": "D. Calvert-Lewin",
                 "photo": "https://media.api-sports.io/football/players/18766.png",
                 "team": "Leeds",
                 "teamLogo": "https://media.api-sports.io/football/teams/63.png",
                 "value": 10
-            },
-            {
-                "rank": 3,
-                "name": "N. Jackson",
-                "photo": "https://media.api-sports.io/football/players/283058.png",
-                "team": "Aston Villa",
-                "teamLogo": "https://media.api-sports.io/football/teams/66.png",
-                "value": 9
             },
             {
                 "rank": 4,
@@ -2676,14 +2729,6 @@ const siteData = {
         "Liga 1 (Indonesia)": [
             {
                 "rank": 1,
-                "name": "B. Sekulić",
-                "photo": "https://media.api-sports.io/football/players/66845.png",
-                "team": "Persib Bandung",
-                "teamLogo": "https://media.api-sports.io/football/teams/2445.png",
-                "value": 2
-            },
-            {
-                "rank": 2,
                 "name": "I. Jaya",
                 "photo": "https://media.api-sports.io/football/players/29549.png",
                 "team": "Bali United",
@@ -2691,7 +2736,7 @@ const siteData = {
                 "value": 1
             },
             {
-                "rank": 3,
+                "rank": 2,
                 "name": "T. Yachida",
                 "photo": "https://media.api-sports.io/football/players/199898.png",
                 "team": "Bali United",
@@ -2699,7 +2744,7 @@ const siteData = {
                 "value": 1
             },
             {
-                "rank": 4,
+                "rank": 3,
                 "name": "F. Ramos",
                 "photo": "https://media.api-sports.io/football/players/203417.png",
                 "team": "PSIM Yogyakarta",
@@ -2707,11 +2752,19 @@ const siteData = {
                 "value": 1
             },
             {
-                "rank": 5,
+                "rank": 4,
                 "name": "Pablo Ganet",
                 "photo": "https://media.api-sports.io/football/players/104090.png",
                 "team": "Persita",
                 "teamLogo": "https://media.api-sports.io/football/teams/4244.png",
+                "value": 1
+            },
+            {
+                "rank": 5,
+                "name": "Pedro Monteiro",
+                "photo": "https://media.api-sports.io/football/players/41751.png",
+                "team": "Persepam Madura Utd",
+                "teamLogo": "https://media.api-sports.io/football/teams/2444.png",
                 "value": 1
             },
             {
@@ -2764,7 +2817,7 @@ const siteData = {
                 "photo": "https://media.api-sports.io/football/players/406244.png",
                 "team": "Aston Villa",
                 "teamLogo": "https://media.api-sports.io/football/teams/66.png",
-                "value": 7
+                "value": 8
             },
             {
                 "rank": 2,
@@ -2776,6 +2829,22 @@ const siteData = {
             },
             {
                 "rank": 3,
+                "name": "M. De Cuyper",
+                "photo": "https://media.api-sports.io/football/players/162007.png",
+                "team": "Brighton",
+                "teamLogo": "https://media.api-sports.io/football/teams/51.png",
+                "value": 6
+            },
+            {
+                "rank": 4,
+                "name": "J. Gvardiol",
+                "photo": "https://media.api-sports.io/football/players/129033.png",
+                "team": "Manchester City",
+                "teamLogo": "https://media.api-sports.io/football/teams/50.png",
+                "value": 6
+            },
+            {
+                "rank": 5,
                 "name": "D. Rice",
                 "photo": "https://media.api-sports.io/football/players/2937.png",
                 "team": "Arsenal",
@@ -2783,7 +2852,7 @@ const siteData = {
                 "value": 6
             },
             {
-                "rank": 4,
+                "rank": 6,
                 "name": "Evanilson",
                 "photo": "https://media.api-sports.io/football/players/152856.png",
                 "team": "Bournemouth",
@@ -2791,7 +2860,7 @@ const siteData = {
                 "value": 5
             },
             {
-                "rank": 5,
+                "rank": 7,
                 "name": "Pedro Neto",
                 "photo": "https://media.api-sports.io/football/players/1864.png",
                 "team": "Chelsea",
@@ -2799,27 +2868,11 @@ const siteData = {
                 "value": 5
             },
             {
-                "rank": 6,
-                "name": "M. De Cuyper",
-                "photo": "https://media.api-sports.io/football/players/162007.png",
-                "team": "Brighton",
-                "teamLogo": "https://media.api-sports.io/football/teams/51.png",
-                "value": 5
-            },
-            {
-                "rank": 7,
+                "rank": 8,
                 "name": "J.  McGinn",
                 "photo": "https://media.api-sports.io/football/players/19191.png",
                 "team": "Aston Villa",
                 "teamLogo": "https://media.api-sports.io/football/teams/66.png",
-                "value": 5
-            },
-            {
-                "rank": 8,
-                "name": "J. Gvardiol",
-                "photo": "https://media.api-sports.io/football/players/129033.png",
-                "team": "Manchester City",
-                "teamLogo": "https://media.api-sports.io/football/teams/50.png",
                 "value": 5
             },
             {
