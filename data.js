@@ -1,7 +1,7 @@
 /* =========================================================
    BOLAKILAS — DATA HARIAN
    File ini di-generate OTOMATIS oleh fetch-schedule.js (sumber data:
-   API-Football v3) pada 2026-12-27T17:12:53.264Z.
+   API-Football v3) pada 2026-12-27T21:43:52.927Z.
 
    Field hasil fetch (matches, standings, history, upcoming) akan
    TERTIMPA tiap kali script dijalankan ulang — jangan diedit manual.
@@ -24,7 +24,10 @@ const siteData = {
         "stadium": "Selhurst Park",
         "prediction": "2 - 3",
         "analysis": "Crystal Palace bertemu Arsenal dalam laga Premier League. Analisis API-Football: Double chance : draw or Arsenal.",
-        "statusCode": "NS",
+        "statusCode": "FT",
+        "minuteDisplay": "FT",
+        "homeScore": 1,
+        "awayScore": 1,
         "odds": {
             "home": 10,
             "draw": 45,
@@ -111,7 +114,10 @@ const siteData = {
             "away": "Antwerp",
             "stadium": "Planet Group Arena",
             "round": "Pekan 16",
-            "statusCode": "NS",
+            "statusCode": "FT",
+            "minuteDisplay": "FT",
+            "homeScore": 3,
+            "awayScore": 0,
             "homeLogo": "https://media.api-sports.io/football/teams/631.png",
             "awayLogo": "https://media.api-sports.io/football/teams/740.png",
             "prediction": "1 - 2",
@@ -146,7 +152,38 @@ const siteData = {
                     "home": 40,
                     "away": 60
                 }
-            }
+            },
+            "goals": [
+                {
+                    "minute": "9",
+                    "player": "Josue Vergara",
+                    "team": "home"
+                },
+                {
+                    "minute": "70",
+                    "player": "Tiago Araújo",
+                    "team": "home"
+                },
+                {
+                    "minute": "87",
+                    "player": "Matties Volckaert",
+                    "team": "home"
+                }
+            ],
+            "cards": [
+                {
+                    "minute": "59",
+                    "player": "Carlos Mejia",
+                    "team": "away",
+                    "type": "red"
+                },
+                {
+                    "minute": "82",
+                    "player": "Leonardo Da Silva Lopes",
+                    "team": "home",
+                    "type": "yellow"
+                }
+            ]
         },
         {
             "league": "Jupiler Pro League",
@@ -156,7 +193,10 @@ const siteData = {
             "away": "Zulte Waregem",
             "stadium": "Achter de Kazerne",
             "round": "Pekan 16",
-            "statusCode": "NS",
+            "statusCode": "FT",
+            "minuteDisplay": "FT",
+            "homeScore": 2,
+            "awayScore": 1,
             "homeLogo": "https://media.api-sports.io/football/teams/266.png",
             "awayLogo": "https://media.api-sports.io/football/teams/600.png",
             "prediction": "1 - 3",
@@ -191,7 +231,44 @@ const siteData = {
                     "home": 55,
                     "away": 45
                 }
-            }
+            },
+            "goals": [
+                {
+                    "minute": "51",
+                    "player": "Simion Michez",
+                    "team": "home"
+                },
+                {
+                    "minute": "75",
+                    "player": "Malcolm Bendele Lohunanu-Mbasi",
+                    "team": "home"
+                },
+                {
+                    "minute": "89",
+                    "player": "Hemsley Akpa-Chukwu",
+                    "team": "away"
+                }
+            ],
+            "cards": [
+                {
+                    "minute": "20",
+                    "player": "Laurent Lemoine",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "78",
+                    "player": "Youssoupha Mbodji",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "80",
+                    "player": "Enrique Lofolomo",
+                    "team": "away",
+                    "type": "yellow"
+                }
+            ]
         },
         {
             "league": "Premier League",
@@ -201,7 +278,10 @@ const siteData = {
             "away": "Arsenal",
             "stadium": "Selhurst Park",
             "round": "Pekan 17",
-            "statusCode": "NS",
+            "statusCode": "FT",
+            "minuteDisplay": "FT",
+            "homeScore": 1,
+            "awayScore": 1,
             "homeLogo": "https://media.api-sports.io/football/teams/52.png",
             "awayLogo": "https://media.api-sports.io/football/teams/42.png",
             "prediction": "2 - 3",
@@ -236,7 +316,51 @@ const siteData = {
                     "home": 29,
                     "away": 71
                 }
-            }
+            },
+            "goals": [
+                {
+                    "minute": "71",
+                    "player": "Kai Havertz",
+                    "team": "away"
+                },
+                {
+                    "minute": "80",
+                    "player": "Axel Disasi",
+                    "team": "home"
+                }
+            ],
+            "cards": [
+                {
+                    "minute": "9",
+                    "player": "Chris Richards",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "48",
+                    "player": "Dario Osorio",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "48",
+                    "player": "Ben White",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "50",
+                    "player": "Riccardo Calafiori",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "54",
+                    "player": "Max Dowman",
+                    "team": "away",
+                    "type": "yellow"
+                }
+            ]
         },
         {
             "league": "Liga 1 (Indonesia)",
@@ -460,6 +584,17 @@ const siteData = {
             },
             {
                 "rank": 8,
+                "team": "Chelsea",
+                "logo": "https://media.api-sports.io/football/teams/49.png",
+                "played": 17,
+                "win": 8,
+                "draw": 2,
+                "lose": 7,
+                "gd": 3,
+                "points": 26
+            },
+            {
+                "rank": 9,
                 "team": "Hull City",
                 "logo": "https://media.api-sports.io/football/teams/64.png",
                 "played": 17,
@@ -470,7 +605,7 @@ const siteData = {
                 "points": 25
             },
             {
-                "rank": 9,
+                "rank": 10,
                 "team": "Newcastle",
                 "logo": "https://media.api-sports.io/football/teams/34.png",
                 "played": 17,
@@ -479,17 +614,6 @@ const siteData = {
                 "lose": 6,
                 "gd": 3,
                 "points": 25
-            },
-            {
-                "rank": 10,
-                "team": "Chelsea",
-                "logo": "https://media.api-sports.io/football/teams/49.png",
-                "played": 16,
-                "win": 7,
-                "draw": 2,
-                "lose": 7,
-                "gd": 1,
-                "points": 23
             },
             {
                 "rank": 11,
@@ -517,11 +641,11 @@ const siteData = {
                 "rank": 13,
                 "team": "Nottingham Forest",
                 "logo": "https://media.api-sports.io/football/teams/65.png",
-                "played": 16,
+                "played": 17,
                 "win": 4,
                 "draw": 6,
-                "lose": 6,
-                "gd": -4,
+                "lose": 7,
+                "gd": -6,
                 "points": 18
             },
             {
@@ -550,15 +674,26 @@ const siteData = {
                 "rank": 16,
                 "team": "Coventry",
                 "logo": "https://media.api-sports.io/football/teams/1346.png",
-                "played": 16,
+                "played": 17,
                 "win": 5,
                 "draw": 1,
-                "lose": 10,
-                "gd": -17,
+                "lose": 11,
+                "gd": -19,
                 "points": 16
             },
             {
                 "rank": 17,
+                "team": "Manchester United",
+                "logo": "https://media.api-sports.io/football/teams/33.png",
+                "played": 17,
+                "win": 3,
+                "draw": 5,
+                "lose": 9,
+                "gd": -12,
+                "points": 14
+            },
+            {
+                "rank": 18,
                 "team": "Fulham",
                 "logo": "https://media.api-sports.io/football/teams/36.png",
                 "played": 17,
@@ -569,7 +704,7 @@ const siteData = {
                 "points": 13
             },
             {
-                "rank": 18,
+                "rank": 19,
                 "team": "Ipswich",
                 "logo": "https://media.api-sports.io/football/teams/57.png",
                 "played": 17,
@@ -580,7 +715,7 @@ const siteData = {
                 "points": 13
             },
             {
-                "rank": 19,
+                "rank": 20,
                 "team": "Crystal Palace",
                 "logo": "https://media.api-sports.io/football/teams/52.png",
                 "played": 16,
@@ -589,17 +724,6 @@ const siteData = {
                 "lose": 10,
                 "gd": -16,
                 "points": 12
-            },
-            {
-                "rank": 20,
-                "team": "Manchester United",
-                "logo": "https://media.api-sports.io/football/teams/33.png",
-                "played": 16,
-                "win": 2,
-                "draw": 5,
-                "lose": 9,
-                "gd": -14,
-                "points": 11
             }
         ],
         "LaLiga": [
@@ -1647,7 +1771,7 @@ const siteData = {
             }
         ]
     },
-    "standingsUpdated": "28/12/2026 00:12 WIB",
+    "standingsUpdated": "28/12/2026 04:43 WIB",
     "topScorers": {
         "Premier League": [
             {
@@ -2819,7 +2943,7 @@ const siteData = {
             {
                 "player": "L. Coyle",
                 "photo": "https://media.api-sports.io/football/players/20073.png",
-                "reason": "Head Injury",
+                "reason": "Concussion",
                 "since": "2026-12-29"
             },
             {
@@ -25595,16 +25719,16 @@ const siteData = {
                 "advice": "Double chance : draw or Manchester City",
                 "comparison": {
                     "form": {
-                        "home": 10,
-                        "away": 90
+                        "home": 8,
+                        "away": 92
                     },
                     "att": {
                         "home": 33,
                         "away": 67
                     },
                     "def": {
-                        "home": 41,
-                        "away": 59
+                        "home": 38,
+                        "away": 63
                     },
                     "poisson": {
                         "home": 38,
