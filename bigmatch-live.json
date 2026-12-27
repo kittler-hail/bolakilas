@@ -3,7 +3,7 @@
   "home": "Hull City",
   "away": "Liverpool",
   "statusCode": "FT",
-  "updatedAt": "27/12/2026 09:13 WIB",
+  "updatedAt": "27/12/2026 15:58 WIB",
   "statistics": {
     "home": {
       "possession": 45,
@@ -69,7 +69,7 @@
           "number": 32,
           "name": "N. Mendy",
           "position": "Bek",
-          "rating": "6.0"
+          "rating": "5.9"
         },
         {
           "number": 25,
@@ -143,7 +143,7 @@
           "number": 17,
           "name": "P. McNair",
           "position": "Bek",
-          "rating": "6.7"
+          "rating": "6.0"
         },
         {
           "number": 4,
