@@ -3,7 +3,7 @@
   "home": "Hull City",
   "away": "Liverpool",
   "statusCode": "FT",
-  "updatedAt": "27/12/2026 05:51 WIB",
+  "updatedAt": "27/12/2026 09:13 WIB",
   "statistics": {
     "home": {
       "possession": 45,
@@ -16,8 +16,8 @@
       "redCards": 0,
       "shotsInsidebox": 7,
       "shotsOutsidebox": 4,
-      "passesTotal": 250,
-      "passesAccurate": 167,
+      "passesTotal": 255,
+      "passesAccurate": 170,
       "passesPct": null
     },
     "away": {
@@ -31,8 +31,8 @@
       "redCards": 0,
       "shotsInsidebox": 15,
       "shotsOutsidebox": 6,
-      "passesTotal": 549,
-      "passesAccurate": 454,
+      "passesTotal": 572,
+      "passesAccurate": 470,
       "passesPct": null
     }
   },
@@ -51,7 +51,7 @@
           "number": 18,
           "name": "B. Norton-Cuffy",
           "position": "Bek",
-          "rating": "5.8"
+          "rating": "6.1"
         },
         {
           "number": 6,
@@ -69,13 +69,13 @@
           "number": 32,
           "name": "N. Mendy",
           "position": "Bek",
-          "rating": "6.1"
+          "rating": "6.0"
         },
         {
           "number": 25,
           "name": "M. Crooks",
           "position": "Gelandang",
-          "rating": "5.9"
+          "rating": "6.2"
         },
         {
           "number": 29,
@@ -99,7 +99,7 @@
           "number": 28,
           "name": "Ilyas  Ansah",
           "position": "Penyerang",
-          "rating": "6.2"
+          "rating": "6.3"
         },
         {
           "number": 7,
@@ -113,7 +113,7 @@
           "number": 50,
           "name": "M. Cho",
           "position": "Penyerang",
-          "rating": "6.6"
+          "rating": "6.5"
         },
         {
           "number": 36,
@@ -125,13 +125,13 @@
           "number": 14,
           "name": "J. Hjertø-Dahl",
           "position": "Gelandang",
-          "rating": "6.0"
+          "rating": "5.8"
         },
         {
           "number": 11,
           "name": "J. Gelhardt",
           "position": "Penyerang",
-          "rating": "6.5"
+          "rating": "6.6"
         },
         {
           "number": 22,
@@ -143,7 +143,7 @@
           "number": 17,
           "name": "P. McNair",
           "position": "Bek",
-          "rating": "6.3"
+          "rating": "6.7"
         },
         {
           "number": 4,
@@ -173,7 +173,7 @@
           "number": 1,
           "name": "Alisson Becker",
           "position": "Kiper",
-          "rating": "6.7"
+          "rating": "7.0"
         },
         {
           "number": 30,
@@ -191,7 +191,7 @@
           "number": 5,
           "name": "J. Jacquet",
           "position": "Bek",
-          "rating": "6.7"
+          "rating": "6.8"
         },
         {
           "number": 6,
@@ -209,13 +209,13 @@
           "number": 42,
           "name": "T. Nyoni",
           "position": "Gelandang",
-          "rating": "6.9"
+          "rating": "7.0"
         },
         {
           "number": 10,
           "name": "A. Mac Allister",
           "position": "Gelandang",
-          "rating": "7.3"
+          "rating": "7.1"
         },
         {
           "number": 73,
@@ -233,7 +233,7 @@
           "number": 23,
           "name": "Víctor Muñoz",
           "position": "Penyerang",
-          "rating": "6.5"
+          "rating": "6.2"
         }
       ],
       "substitutes": [
