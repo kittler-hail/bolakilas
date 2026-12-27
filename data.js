@@ -1,7 +1,7 @@
 /* =========================================================
    BOLAKILAS — DATA HARIAN
    File ini di-generate OTOMATIS oleh fetch-schedule.js (sumber data:
-   API-Football v3) pada 2026-12-26T23:15:17.930Z.
+   API-Football v3) pada 2026-12-27T03:39:18.746Z.
 
    Field hasil fetch (matches, standings, history, upcoming) akan
    TERTIMPA tiap kali script dijalankan ulang — jangan diedit manual.
@@ -73,32 +73,32 @@ const siteData = {
         "form": {
             "home": {
                 "results": [
-                    "W",
                     "D",
                     "W",
                     "W",
-                    "L"
+                    "L",
+                    "D"
                 ],
                 "cleanSheets": 6,
                 "failedToScore": 3,
-                "goalsFor": 22,
-                "goalsAgainst": 16,
+                "goalsFor": 23,
+                "goalsAgainst": 17,
                 "winStreak": 2,
                 "attack": 64,
                 "defense": 55
             },
             "away": {
                 "results": [
-                    "D",
                     "W",
                     "L",
                     "D",
-                    "W"
+                    "W",
+                    "D"
                 ],
                 "cleanSheets": 6,
                 "failedToScore": 5,
-                "goalsFor": 23,
-                "goalsAgainst": 16,
+                "goalsFor": 24,
+                "goalsAgainst": 17,
                 "winStreak": 2,
                 "attack": 36,
                 "defense": 45
@@ -628,51 +628,6 @@ const siteData = {
             }
         },
         {
-            "league": "Liga 1 (Indonesia)",
-            "date": "2026-12-27",
-            "time": "19:00",
-            "home": "Persib Bandung",
-            "away": "PSIM Yogyakarta",
-            "stadium": "Gelora Bandung Lautan Api Stadium",
-            "round": "Pekan 17",
-            "statusCode": "NS",
-            "homeLogo": "https://media.api-sports.io/football/teams/2445.png",
-            "awayLogo": "https://media.api-sports.io/football/teams/4235.png",
-            "prediction": "3 - 2",
-            "odds": {
-                "home": 45,
-                "draw": 45,
-                "away": 10
-            },
-            "advice": "Double chance : Persib Bandung or draw",
-            "comparison": {
-                "form": {
-                    "home": 53,
-                    "away": 47
-                },
-                "att": {
-                    "home": 61,
-                    "away": 39
-                },
-                "def": {
-                    "home": 43,
-                    "away": 57
-                },
-                "poisson": {
-                    "home": 80,
-                    "away": 20
-                },
-                "h2h": {
-                    "home": 80,
-                    "away": 20
-                },
-                "goals": {
-                    "home": 67,
-                    "away": 33
-                }
-            }
-        },
-        {
             "league": "Scottish Premiership",
             "date": "2026-12-27",
             "time": "19:00",
@@ -714,6 +669,51 @@ const siteData = {
                 "goals": {
                     "home": 56,
                     "away": 44
+                }
+            }
+        },
+        {
+            "league": "Liga 1 (Indonesia)",
+            "date": "2026-12-27",
+            "time": "19:00",
+            "home": "Persib Bandung",
+            "away": "PSIM Yogyakarta",
+            "stadium": "Gelora Bandung Lautan Api Stadium",
+            "round": "Pekan 17",
+            "statusCode": "NS",
+            "homeLogo": "https://media.api-sports.io/football/teams/2445.png",
+            "awayLogo": "https://media.api-sports.io/football/teams/4235.png",
+            "prediction": "3 - 2",
+            "odds": {
+                "home": 45,
+                "draw": 45,
+                "away": 10
+            },
+            "advice": "Double chance : Persib Bandung or draw",
+            "comparison": {
+                "form": {
+                    "home": 53,
+                    "away": 47
+                },
+                "att": {
+                    "home": 61,
+                    "away": 39
+                },
+                "def": {
+                    "home": 43,
+                    "away": 57
+                },
+                "poisson": {
+                    "home": 80,
+                    "away": 20
+                },
+                "h2h": {
+                    "home": 80,
+                    "away": 20
+                },
+                "goals": {
+                    "home": 67,
+                    "away": 33
                 }
             }
         },
@@ -1008,6 +1008,17 @@ const siteData = {
             },
             {
                 "rank": 2,
+                "team": "Manchester City",
+                "logo": "https://media.api-sports.io/football/teams/50.png",
+                "played": 17,
+                "win": 10,
+                "draw": 4,
+                "lose": 3,
+                "gd": 12,
+                "points": 34
+            },
+            {
+                "rank": 3,
                 "team": "Brighton",
                 "logo": "https://media.api-sports.io/football/teams/51.png",
                 "played": 17,
@@ -1016,17 +1027,6 @@ const siteData = {
                 "lose": 4,
                 "gd": 25,
                 "points": 33
-            },
-            {
-                "rank": 3,
-                "team": "Manchester City",
-                "logo": "https://media.api-sports.io/football/teams/50.png",
-                "played": 16,
-                "win": 9,
-                "draw": 4,
-                "lose": 3,
-                "gd": 11,
-                "points": 31
             },
             {
                 "rank": 4,
@@ -1087,11 +1087,11 @@ const siteData = {
                 "rank": 9,
                 "team": "Newcastle",
                 "logo": "https://media.api-sports.io/football/teams/34.png",
-                "played": 16,
+                "played": 17,
                 "win": 7,
                 "draw": 4,
-                "lose": 5,
-                "gd": 4,
+                "lose": 6,
+                "gd": 3,
                 "points": 25
             },
             {
@@ -2065,125 +2065,136 @@ const siteData = {
                 "rank": 1,
                 "team": "Dewa United",
                 "logo": "https://media.api-sports.io/football/teams/17902.png",
-                "played": 16,
-                "win": 10,
+                "played": 17,
+                "win": 11,
                 "draw": 4,
                 "lose": 2,
-                "gd": 16,
-                "points": 34
+                "gd": 21,
+                "points": 37
             },
             {
                 "rank": 2,
                 "team": "Persija",
                 "logo": "https://media.api-sports.io/football/teams/10134.png",
-                "played": 15,
-                "win": 10,
-                "draw": 2,
+                "played": 17,
+                "win": 11,
+                "draw": 3,
                 "lose": 3,
-                "gd": 18,
-                "points": 32
+                "gd": 21,
+                "points": 36
             },
             {
                 "rank": 3,
                 "team": "Persita",
                 "logo": "https://media.api-sports.io/football/teams/4244.png",
-                "played": 15,
+                "played": 16,
                 "win": 9,
-                "draw": 4,
+                "draw": 5,
                 "lose": 2,
                 "gd": 12,
-                "points": 31
+                "points": 32
             },
             {
                 "rank": 4,
-                "team": "Persib Bandung",
-                "logo": "https://media.api-sports.io/football/teams/2445.png",
-                "played": 14,
+                "team": "Bali United",
+                "logo": "https://media.api-sports.io/football/teams/2448.png",
+                "played": 17,
                 "win": 9,
-                "draw": 1,
-                "lose": 4,
-                "gd": 13,
-                "points": 28
+                "draw": 3,
+                "lose": 5,
+                "gd": 20,
+                "points": 30
             },
             {
                 "rank": 5,
-                "team": "Bali United",
-                "logo": "https://media.api-sports.io/football/teams/2448.png",
-                "played": 16,
-                "win": 8,
-                "draw": 3,
-                "lose": 5,
-                "gd": 16,
-                "points": 27
+                "team": "Persib Bandung",
+                "logo": "https://media.api-sports.io/football/teams/2445.png",
+                "played": 15,
+                "win": 9,
+                "draw": 2,
+                "lose": 4,
+                "gd": 13,
+                "points": 29
             },
             {
                 "rank": 6,
                 "team": "Persepam Madura Utd",
                 "logo": "https://media.api-sports.io/football/teams/2444.png",
-                "played": 15,
+                "played": 16,
                 "win": 7,
-                "draw": 3,
+                "draw": 4,
                 "lose": 5,
                 "gd": 5,
-                "points": 24
+                "points": 25
             },
             {
                 "rank": 7,
                 "team": "Bhayangkara FC",
                 "logo": "https://media.api-sports.io/football/teams/2443.png",
-                "played": 15,
+                "played": 16,
                 "win": 5,
-                "draw": 8,
+                "draw": 9,
                 "lose": 2,
+                "gd": 1,
+                "points": 24
+            },
+            {
+                "rank": 8,
+                "team": "Pusamania Borneo",
+                "logo": "https://media.api-sports.io/football/teams/2442.png",
+                "played": 15,
+                "win": 7,
+                "draw": 2,
+                "lose": 6,
+                "gd": 4,
+                "points": 23
+            },
+            {
+                "rank": 9,
+                "team": "Persik Kediri",
+                "logo": "https://media.api-sports.io/football/teams/4241.png",
+                "played": 16,
+                "win": 7,
+                "draw": 2,
+                "lose": 7,
                 "gd": 1,
                 "points": 23
             },
             {
-                "rank": 8,
-                "team": "Java United",
-                "logo": "https://media.api-sports.io/football/teams/22409.png",
-                "played": 16,
-                "win": 6,
-                "draw": 6,
-                "lose": 4,
-                "gd": 5,
+                "rank": 10,
+                "team": "PSM Makassar",
+                "logo": "https://media.api-sports.io/football/teams/2441.png",
+                "played": 17,
+                "win": 5,
+                "draw": 7,
+                "lose": 5,
+                "gd": -5,
                 "points": 22
             },
             {
-                "rank": 9,
-                "team": "Pusamania Borneo",
-                "logo": "https://media.api-sports.io/football/teams/2442.png",
-                "played": 14,
-                "win": 6,
-                "draw": 2,
-                "lose": 6,
-                "gd": 0,
-                "points": 20
-            },
-            {
-                "rank": 10,
-                "team": "Persik Kediri",
-                "logo": "https://media.api-sports.io/football/teams/4241.png",
-                "played": 15,
-                "win": 6,
-                "draw": 2,
-                "lose": 7,
-                "gd": -1,
-                "points": 20
-            },
-            {
                 "rank": 11,
-                "team": "PSM Makassar",
-                "logo": "https://media.api-sports.io/football/teams/2441.png",
-                "played": 16,
-                "win": 4,
-                "draw": 7,
+                "team": "Java United",
+                "logo": "https://media.api-sports.io/football/teams/22409.png",
+                "played": 17,
+                "win": 6,
+                "draw": 6,
                 "lose": 5,
-                "gd": -6,
-                "points": 19
+                "gd": 0,
+                "points": 22
             },
             {
                 "rank": 12,
+                "team": "Isenmulang Kalteng",
+                "logo": "https://media.api-sports.io/football/teams/24993.png",
+                "played": 17,
+                "win": 6,
+                "draw": 4,
+                "lose": 7,
+                "gd": -10,
+                "points": 20
+            },
+            {
+                "rank": 13,
                 "team": "PSIM Yogyakarta",
                 "logo": "https://media.api-sports.io/football/teams/4235.png",
                 "played": 16,
@@ -2194,74 +2205,63 @@ const siteData = {
                 "points": 18
             },
             {
-                "rank": 13,
+                "rank": 14,
                 "team": "Arema FC",
                 "logo": "https://media.api-sports.io/football/teams/2438.png",
-                "played": 15,
-                "win": 5,
-                "draw": 3,
-                "lose": 7,
-                "gd": -5,
-                "points": 18
-            },
-            {
-                "rank": 14,
-                "team": "Isenmulang Kalteng",
-                "logo": "https://media.api-sports.io/football/teams/24993.png",
                 "played": 16,
                 "win": 5,
-                "draw": 4,
-                "lose": 7,
-                "gd": -11,
-                "points": 17
+                "draw": 3,
+                "lose": 8,
+                "gd": -9,
+                "points": 18
             },
             {
                 "rank": 15,
                 "team": "Garudayaksa",
                 "logo": "https://media.api-sports.io/football/teams/26645.png",
-                "played": 16,
+                "played": 17,
                 "win": 5,
                 "draw": 2,
-                "lose": 9,
-                "gd": -18,
+                "lose": 10,
+                "gd": -19,
                 "points": 17
             },
             {
                 "rank": 16,
                 "team": "Persebaya Surabaya",
                 "logo": "https://media.api-sports.io/football/teams/2446.png",
-                "played": 15,
+                "played": 17,
                 "win": 3,
                 "draw": 5,
-                "lose": 7,
-                "gd": -6,
+                "lose": 9,
+                "gd": -12,
                 "points": 14
             },
             {
                 "rank": 17,
                 "team": "PSS Sleman",
                 "logo": "https://media.api-sports.io/football/teams/3882.png",
-                "played": 16,
+                "played": 17,
                 "win": 3,
-                "draw": 3,
+                "draw": 4,
                 "lose": 10,
                 "gd": -11,
-                "points": 12
+                "points": 13
             },
             {
                 "rank": 18,
                 "team": "Persijap",
                 "logo": "https://media.api-sports.io/football/teams/11132.png",
-                "played": 15,
+                "played": 17,
                 "win": 0,
                 "draw": 2,
-                "lose": 13,
-                "gd": -24,
+                "lose": 15,
+                "gd": -28,
                 "points": 2
             }
         ]
     },
-    "standingsUpdated": "27/12/2026 06:15 WIB",
+    "standingsUpdated": "27/12/2026 10:39 WIB",
     "topScorers": {
         "Premier League": [
             {
@@ -3348,7 +3348,7 @@ const siteData = {
                 "player": "H. Morita",
                 "photo": "https://media.api-sports.io/football/players/32960.png",
                 "reason": "Muscle Injury",
-                "since": "2026-12-26"
+                "since": "2026-12-29"
             },
             {
                 "player": "O. Zambrano",
@@ -3360,7 +3360,7 @@ const siteData = {
                 "player": "T. Iroegbunam",
                 "photo": "https://media.api-sports.io/football/players/284500.png",
                 "reason": "Hamstring Injury",
-                "since": "2026-12-26"
+                "since": "2026-12-29"
             },
             {
                 "player": "P. McNair",
@@ -3371,8 +3371,8 @@ const siteData = {
             {
                 "player": "N. Mendy",
                 "photo": "https://media.api-sports.io/football/players/358431.png",
-                "reason": "Head Injury",
-                "since": "2026-12-05"
+                "reason": "Injury",
+                "since": "2026-12-29"
             },
             {
                 "player": "M. Cho",
@@ -3383,8 +3383,8 @@ const siteData = {
             {
                 "player": "L. Gourna-Douath",
                 "photo": "https://media.api-sports.io/football/players/179843.png",
-                "reason": "Calf Injury",
-                "since": "2026-10-31"
+                "reason": "Yellow Cards",
+                "since": "2026-12-29"
             },
             {
                 "player": "M. Crooks",
@@ -3408,13 +3408,13 @@ const siteData = {
                 "player": "M. Targett",
                 "photo": "https://media.api-sports.io/football/players/18941.png",
                 "reason": "Ankle Injury",
-                "since": "2026-12-26"
+                "since": "2026-12-29"
             },
             {
                 "player": "E. Matazo",
                 "photo": "https://media.api-sports.io/football/players/162991.png",
                 "reason": "Knee Injury",
-                "since": "2026-12-26"
+                "since": "2026-12-29"
             },
             {
                 "player": "R. Vaz",
@@ -3426,31 +3426,31 @@ const siteData = {
                 "player": "O. McBurnie",
                 "photo": "https://media.api-sports.io/football/players/19337.png",
                 "reason": "Thigh Injury",
-                "since": "2026-12-26"
+                "since": "2026-12-29"
             },
             {
                 "player": "L. Coyle",
                 "photo": "https://media.api-sports.io/football/players/20073.png",
                 "reason": "Head Injury",
-                "since": "2026-12-26"
+                "since": "2026-12-29"
             },
             {
                 "player": "R. Giles",
                 "photo": "https://media.api-sports.io/football/players/18747.png",
                 "reason": "Calf Injury",
-                "since": "2026-12-26"
+                "since": "2026-12-29"
             },
             {
                 "player": "B. Norton-Cuffy",
                 "photo": "https://media.api-sports.io/football/players/284570.png",
-                "reason": "Knee Injury",
-                "since": "2026-12-05"
+                "reason": "Yellow Cards",
+                "since": "2026-12-29"
             },
             {
                 "player": "E. Stroud",
                 "photo": "https://media.api-sports.io/football/players/226765.png",
                 "reason": "Calf Injury",
-                "since": "2026-12-26"
+                "since": "2026-12-29"
             }
         ],
         "manchester-united": [
@@ -3672,13 +3672,13 @@ const siteData = {
                 "player": "G. Gudmundsson",
                 "photo": "https://media.api-sports.io/football/players/47969.png",
                 "reason": "Groin Injury",
-                "since": "2026-12-26"
+                "since": "2026-12-29"
             },
             {
                 "player": "M. Joseph",
                 "photo": "https://media.api-sports.io/football/players/313059.png",
                 "reason": "Knee Injury - ACL",
-                "since": "2026-12-26"
+                "since": "2026-12-29"
             },
             {
                 "player": "I. Gruev",
@@ -3714,7 +3714,7 @@ const siteData = {
                 "player": "A. Stach",
                 "photo": "https://media.api-sports.io/football/players/177665.png",
                 "reason": "Rib Injury",
-                "since": "2026-12-26"
+                "since": "2026-12-29"
             },
             {
                 "player": "J. Bogle",
@@ -3726,7 +3726,7 @@ const siteData = {
                 "player": "B. Aaronson",
                 "photo": "https://media.api-sports.io/football/players/50739.png",
                 "reason": "Foot Injury",
-                "since": "2026-12-26"
+                "since": "2026-12-29"
             },
             {
                 "player": "N. Okafor",
@@ -3996,7 +3996,7 @@ const siteData = {
                 "player": "Z. Yohanna",
                 "photo": "https://media.api-sports.io/football/players/524411.png",
                 "reason": "Thigh Injury",
-                "since": "2026-12-26"
+                "since": "2026-12-29"
             },
             {
                 "player": "P. Struijk",
@@ -4032,7 +4032,7 @@ const siteData = {
                 "player": "M. Yalcouye",
                 "photo": "https://media.api-sports.io/football/players/410125.png",
                 "reason": "Knee Injury",
-                "since": "2026-12-26"
+                "since": "2026-12-29"
             },
             {
                 "player": "O. Boscagli",
@@ -4044,7 +4044,7 @@ const siteData = {
                 "player": "L. Dunk",
                 "photo": "https://media.api-sports.io/football/players/18963.png",
                 "reason": "Hip Injury",
-                "since": "2026-12-26"
+                "since": "2026-12-29"
             },
             {
                 "player": "J. Hadjam",
@@ -4314,7 +4314,7 @@ const siteData = {
                 "player": "M. Kovacic",
                 "photo": "https://media.api-sports.io/football/players/2291.png",
                 "reason": "Inactive",
-                "since": "2026-12-26"
+                "since": "2026-12-29"
             }
         ],
         "tottenham": [
@@ -4322,7 +4322,7 @@ const siteData = {
                 "player": "Savio",
                 "photo": "https://media.api-sports.io/football/players/266657.png",
                 "reason": "Muscle Injury",
-                "since": "2026-12-26"
+                "since": "2026-12-29"
             },
             {
                 "player": "M. Kudus",
@@ -4376,13 +4376,13 @@ const siteData = {
                 "player": "T. Adarabioyo",
                 "photo": "https://media.api-sports.io/football/players/19145.png",
                 "reason": "Calf Injury",
-                "since": "2026-12-26"
+                "since": "2026-12-29"
             },
             {
                 "player": "X. Simons",
                 "photo": "https://media.api-sports.io/football/players/162016.png",
                 "reason": "Knee Injury - ACL",
-                "since": "2026-12-26"
+                "since": "2026-12-29"
             },
             {
                 "player": "L. Bergvall",
@@ -4394,13 +4394,13 @@ const siteData = {
                 "player": "W. Odobert",
                 "photo": "https://media.api-sports.io/football/players/336564.png",
                 "reason": "Knee Injury - ACL",
-                "since": "2026-12-26"
+                "since": "2026-12-29"
             },
             {
                 "player": "M. Mudryk",
                 "photo": "https://media.api-sports.io/football/players/63577.png",
                 "reason": "Calf Injury",
-                "since": "2026-12-26"
+                "since": "2026-12-29"
             },
             {
                 "player": "M. Tel",
@@ -4419,6 +4419,12 @@ const siteData = {
                 "photo": "https://media.api-sports.io/football/players/465310.png",
                 "reason": "Rest",
                 "since": "2026-12-19"
+            },
+            {
+                "player": "O. Marmoush",
+                "photo": "https://media.api-sports.io/football/players/81573.png",
+                "reason": "Lacking Match Fitness",
+                "since": "2026-12-29"
             }
         ],
         "bournemouth": [
@@ -4708,7 +4714,7 @@ const siteData = {
                 "player": "C. Norgaard",
                 "photo": "https://media.api-sports.io/football/players/30407.png",
                 "reason": "Achilles Tendon Injury",
-                "since": "2026-12-26"
+                "since": "2026-12-29"
             },
             {
                 "player": "M. Rohl",
@@ -26118,8 +26124,8 @@ const siteData = {
                         "away": 61
                     },
                     "poisson": {
-                        "home": 28,
-                        "away": 72
+                        "home": 29,
+                        "away": 71
                     },
                     "h2h": {
                         "home": 7,
@@ -26229,7 +26235,7 @@ const siteData = {
                 "time": "01:00",
                 "home": "Maritimo",
                 "away": "SC Braga",
-                "stadium": "",
+                "stadium": "Estádio do Marítimo",
                 "round": "Pekan 16",
                 "statusCode": "NS",
                 "homeLogo": "https://media.api-sports.io/football/teams/214.png",
@@ -26274,7 +26280,7 @@ const siteData = {
                 "time": "01:45",
                 "home": "GIL Vicente",
                 "away": "Arouca",
-                "stadium": "",
+                "stadium": "Estadio Cidade de Barcelos",
                 "round": "Pekan 16",
                 "statusCode": "NS",
                 "homeLogo": "https://media.api-sports.io/football/teams/762.png",
@@ -26319,7 +26325,7 @@ const siteData = {
                 "time": "03:45",
                 "home": "FC Porto",
                 "away": "Nacional",
-                "stadium": "",
+                "stadium": "Estádio do Dragão",
                 "round": "Pekan 16",
                 "statusCode": "NS",
                 "homeLogo": "https://media.api-sports.io/football/teams/212.png",
