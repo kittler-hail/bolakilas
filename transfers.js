@@ -1,7 +1,7 @@
 /* =========================================================
    BOLAKILAS — BERITA TRANSFER
    File ini di-generate OTOMATIS oleh fetch-transfers.js (sumber data:
-   API-Football v3) pada 2026-12-21T11:18:29.531Z.
+   API-Football v3) pada 2026-12-28T12:37:14.544Z.
    Jangan diedit manual — akan tertimpa tiap run mingguan.
 
    Berisi transfer 45 hari terakhir (dari tim-tim di liga
@@ -12,6 +12,22 @@
    ========================================================= */
 
 const transferNews = [
+  {
+    "key": "669464|2026-12-10|Motherwell|Queen of the South",
+    "tag": "Transfer",
+    "title": "Jack McConnell pindah dari Queen of the South ke Motherwell",
+    "desc": "Transfer resmi tercatat di API-Football (Return from loan).",
+    "time": "10/12/2026",
+    "logo": "https://media.api-sports.io/football/teams/256.png"
+  },
+  {
+    "key": "697629|2026-12-08|Union St. Gilloise|R. Union SG U19",
+    "tag": "Transfer",
+    "title": "Mathis Roete pindah dari R. Union SG U19 ke Union St. Gilloise",
+    "desc": "Transfer resmi tercatat di API-Football (-).",
+    "time": "08/12/2026",
+    "logo": "https://media.api-sports.io/football/teams/1393.png"
+  },
   {
     "key": "697415|2026-12-08|Rennes|Rennes",
     "tag": "Transfer",
@@ -53,6 +69,14 @@ const transferNews = [
     "logo": "https://media.api-sports.io/football/teams/325.png"
   },
   {
+    "key": "669464|2026-12-03|Queen of the South|Motherwell",
+    "tag": "Transfer",
+    "title": "Jack McConnell pindah dari Motherwell ke Queen of the South",
+    "desc": "Transfer resmi tercatat di API-Football (Loan).",
+    "time": "03/12/2026",
+    "logo": "https://media.api-sports.io/football/teams/1384.png"
+  },
+  {
     "key": "357670|2026-11-30|Flora Tallinn|Kuressaare",
     "tag": "Transfer",
     "title": "G. Rõivassepp pindah dari Kuressaare ke Flora Tallinn",
@@ -67,6 +91,14 @@ const transferNews = [
     "desc": "Transfer resmi tercatat di API-Football (Free agent).",
     "time": "30/11/2026",
     "logo": ""
+  },
+  {
+    "key": "620942|2026-11-30|Panathinaikos|Panathinaikos",
+    "tag": "Transfer",
+    "title": "S. Ioannou pindah dari Panathinaikos ke Panathinaikos",
+    "desc": "Transfer resmi tercatat di API-Football (Raise).",
+    "time": "30/11/2026",
+    "logo": "https://media.api-sports.io/football/teams/617.png"
   },
   {
     "key": "202850|2026-11-29|Lech Poznan|Mjallby AIF",
@@ -157,6 +189,14 @@ const transferNews = [
     "logo": "https://media.api-sports.io/football/teams/27264.png"
   },
   {
+    "key": "540163|2026-11-29|Kauno Žalgiris|Džiugas Telšiai",
+    "tag": "Transfer",
+    "title": "T. Stelmokas pindah dari Džiugas Telšiai ke Kauno Žalgiris",
+    "desc": "Transfer resmi tercatat di API-Football (Return from loan).",
+    "time": "29/11/2026",
+    "logo": "https://media.api-sports.io/football/teams/3872.png"
+  },
+  {
     "key": "239760|2026-11-29|Tromso|Orgryte IS",
     "tag": "Transfer",
     "title": "Viktor Ekblom pindah dari Orgryte IS ke Tromso",
@@ -205,51 +245,11 @@ const transferNews = [
     "logo": "https://media.api-sports.io/football/teams/363.png"
   },
   {
-    "key": "540163|2026-11-29|Kauno Žalgiris|Džiugas Telšiai",
+    "key": "326940|2026-11-29|Hibernian|Shelbourne",
     "tag": "Transfer",
-    "title": "T. Stelmokas pindah dari Džiugas Telšiai ke Kauno Žalgiris",
+    "title": "M. Johnson pindah dari Shelbourne ke Hibernian",
     "desc": "Transfer resmi tercatat di API-Football (Return from loan).",
     "time": "29/11/2026",
-    "logo": "https://media.api-sports.io/football/teams/3872.png"
-  },
-  {
-    "key": "31593|2026-11-27|Borac Banja Luka|Team Altamura",
-    "tag": "Transfer",
-    "title": "A. Curcio pindah dari Team Altamura ke Borac Banja Luka",
-    "desc": "Transfer resmi tercatat di API-Football (Free agent).",
-    "time": "27/11/2026",
-    "logo": "https://media.api-sports.io/football/teams/3364.png"
-  },
-  {
-    "key": "31593|2026-11-26|Borac Banja Luka|Team Altamura",
-    "tag": "Transfer",
-    "title": "A. Curcio pindah dari Team Altamura ke Borac Banja Luka",
-    "desc": "Transfer resmi tercatat di API-Football (Free agent).",
-    "time": "26/11/2026",
-    "logo": "https://media.api-sports.io/football/teams/3364.png"
-  },
-  {
-    "key": "695325|2026-11-24|OFI|OFI",
-    "tag": "Transfer",
-    "title": "Georgios Kozyrakis pindah dari OFI ke OFI",
-    "desc": "Transfer resmi tercatat di API-Football (-).",
-    "time": "24/11/2026",
-    "logo": "https://media.api-sports.io/football/teams/1124.png"
-  },
-  {
-    "key": "2850|2026-11-22|Lech Poznan|Strasbourg",
-    "tag": "Transfer",
-    "title": "K. Johnsson pindah dari Strasbourg ke Lech Poznan",
-    "desc": "Transfer resmi tercatat di API-Football (Free agent).",
-    "time": "22/11/2026",
-    "logo": "https://media.api-sports.io/football/teams/347.png"
-  },
-  {
-    "key": "47446|2026-11-22|Mor Emre|NEC Nijmegen",
-    "tag": "Transfer",
-    "title": "E. Mor pindah dari NEC Nijmegen ke Mor Emre",
-    "desc": "Transfer resmi tercatat di API-Football (Free agent).",
-    "time": "22/11/2026",
-    "logo": ""
+    "logo": "https://media.api-sports.io/football/teams/249.png"
   }
 ];
