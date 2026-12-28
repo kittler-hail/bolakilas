@@ -3,7 +3,7 @@
   "home": "Crystal Palace",
   "away": "Arsenal",
   "statusCode": "FT",
-  "updatedAt": "28/12/2026 07:15 WIB",
+  "updatedAt": "28/12/2026 13:59 WIB",
   "statistics": {
     "home": {
       "possession": 34,
@@ -16,8 +16,8 @@
       "redCards": 0,
       "shotsInsidebox": 4,
       "shotsOutsidebox": 2,
-      "passesTotal": 294,
-      "passesAccurate": 227,
+      "passesTotal": 302,
+      "passesAccurate": 233,
       "passesPct": null
     },
     "away": {
@@ -31,8 +31,8 @@
       "redCards": 0,
       "shotsInsidebox": 7,
       "shotsOutsidebox": 2,
-      "passesTotal": 567,
-      "passesAccurate": 488,
+      "passesTotal": 575,
+      "passesAccurate": 491,
       "passesPct": null
     }
   },
@@ -45,7 +45,7 @@
           "number": 1,
           "name": "D. Henderson",
           "position": "Kiper",
-          "rating": "7.4"
+          "rating": "7.3"
         },
         {
           "number": 26,
@@ -93,13 +93,13 @@
           "number": 24,
           "name": "D. Osorio",
           "position": "Gelandang",
-          "rating": "6.1"
+          "rating": "6.8"
         },
         {
           "number": 10,
           "name": "Yeremy Pino",
           "position": "Gelandang",
-          "rating": "5.9"
+          "rating": "6.1"
         },
         {
           "number": 9,
@@ -125,7 +125,7 @@
           "number": 22,
           "name": "J. Strand Larsen",
           "position": "Penyerang",
-          "rating": "6.7"
+          "rating": "7.0"
         },
         {
           "number": 29,
@@ -173,7 +173,7 @@
           "number": 1,
           "name": "David Raya",
           "position": "Kiper",
-          "rating": "5.9"
+          "rating": "6.6"
         },
         {
           "number": 4,
@@ -215,7 +215,7 @@
           "number": 23,
           "name": "Mikel Merino",
           "position": "Gelandang",
-          "rating": "6.6"
+          "rating": "6.5"
         },
         {
           "number": 56,
@@ -233,7 +233,7 @@
           "number": 17,
           "name": "C. Tzolis",
           "position": "Penyerang",
-          "rating": "6.8"
+          "rating": "6.0"
         }
       ],
       "substitutes": [
@@ -277,7 +277,7 @@
           "number": 20,
           "name": "N. Madueke",
           "position": "Penyerang",
-          "rating": "6.5"
+          "rating": "6.8"
         },
         {
           "number": 30,
