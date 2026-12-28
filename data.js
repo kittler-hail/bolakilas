@@ -1,7 +1,7 @@
 /* =========================================================
    BOLAKILAS — DATA HARIAN
    File ini di-generate OTOMATIS oleh fetch-schedule.js (sumber data:
-   API-Football v3) pada 2026-12-28T01:51:39.384Z.
+   API-Football v3) pada 2026-12-28T09:05:16.663Z.
 
    Field hasil fetch (matches, standings, history, upcoming) akan
    TERTIMPA tiap kali script dijalankan ulang — jangan diedit manual.
@@ -74,15 +74,15 @@ const siteData = {
             "home": {
                 "results": [
                     "L",
-                    "L",
                     "D",
                     "W",
+                    "D",
                     "D"
                 ],
                 "cleanSheets": 1,
                 "failedToScore": 5,
-                "goalsFor": 22,
-                "goalsAgainst": 38,
+                "goalsFor": 23,
+                "goalsAgainst": 39,
                 "winStreak": 1,
                 "attack": 48,
                 "defense": 39
@@ -156,17 +156,17 @@ const siteData = {
             "goals": [
                 {
                     "minute": "9",
-                    "player": "Josue Vergara",
+                    "player": "J. Vergara",
                     "team": "home"
                 },
                 {
                     "minute": "70",
-                    "player": "Tiago Araújo",
+                    "player": "T. Araujo",
                     "team": "home"
                 },
                 {
                     "minute": "87",
-                    "player": "Matties Volckaert",
+                    "player": "M. Volckaert",
                     "team": "home"
                 }
             ],
@@ -179,7 +179,7 @@ const siteData = {
                 },
                 {
                     "minute": "82",
-                    "player": "Leonardo Da Silva Lopes",
+                    "player": "Leonardo Lopes",
                     "team": "home",
                     "type": "yellow"
                 }
@@ -320,12 +320,12 @@ const siteData = {
             "goals": [
                 {
                     "minute": "71",
-                    "player": "Kai Havertz",
+                    "player": "K. Havertz",
                     "team": "away"
                 },
                 {
                     "minute": "80",
-                    "player": "Axel Disasi",
+                    "player": "A. Disasi",
                     "team": "home"
                 }
             ],
@@ -368,9 +368,12 @@ const siteData = {
             "time": "15:30",
             "home": "Arema FC",
             "away": "Persita",
-            "stadium": "Kanjuruhan Stadium",
+            "stadium": "Kanjuruhan",
             "round": "Pekan 17",
-            "statusCode": "NS",
+            "statusCode": "1H",
+            "minuteDisplay": "34'",
+            "homeScore": 0,
+            "awayScore": 0,
             "homeLogo": "https://media.api-sports.io/football/teams/2438.png",
             "awayLogo": "https://media.api-sports.io/football/teams/4244.png",
             "prediction": "1 - 3",
@@ -405,7 +408,15 @@ const siteData = {
                     "home": 53,
                     "away": 47
                 }
-            }
+            },
+            "cards": [
+                {
+                    "minute": "27",
+                    "player": "A. Fikri",
+                    "team": "home",
+                    "type": "yellow"
+                }
+            ]
         },
         {
             "league": "Liga 1 (Indonesia)",
@@ -413,7 +424,7 @@ const siteData = {
             "time": "19:00",
             "home": "Pusamania Borneo",
             "away": "Persepam Madura Utd",
-            "stadium": "Stadion Batakan",
+            "stadium": "Stadion Segiri",
             "round": "Pekan 17",
             "statusCode": "NS",
             "homeLogo": "https://media.api-sports.io/football/teams/2442.png",
@@ -1771,7 +1782,7 @@ const siteData = {
             }
         ]
     },
-    "standingsUpdated": "28/12/2026 08:51 WIB",
+    "standingsUpdated": "28/12/2026 16:05 WIB",
     "topScorers": {
         "Premier League": [
             {
@@ -1800,6 +1811,14 @@ const siteData = {
             },
             {
                 "rank": 4,
+                "name": "João Pedro",
+                "photo": "https://media.api-sports.io/football/players/10329.png",
+                "team": "Chelsea",
+                "teamLogo": "https://media.api-sports.io/football/teams/49.png",
+                "value": 8
+            },
+            {
+                "rank": 5,
                 "name": "Alysson Edward",
                 "photo": "https://media.api-sports.io/football/players/464004.png",
                 "team": "Aston Villa",
@@ -1807,7 +1826,7 @@ const siteData = {
                 "value": 8
             },
             {
-                "rank": 5,
+                "rank": 6,
                 "name": "H. Barnes",
                 "photo": "https://media.api-sports.io/football/players/18778.png",
                 "team": "Newcastle",
@@ -1815,7 +1834,7 @@ const siteData = {
                 "value": 8
             },
             {
-                "rank": 6,
+                "rank": 7,
                 "name": "T. Barry",
                 "photo": "https://media.api-sports.io/football/players/343684.png",
                 "team": "Everton",
@@ -1823,7 +1842,7 @@ const siteData = {
                 "value": 7
             },
             {
-                "rank": 7,
+                "rank": 8,
                 "name": "A. Isak",
                 "photo": "https://media.api-sports.io/football/players/2864.png",
                 "team": "Liverpool",
@@ -1831,28 +1850,20 @@ const siteData = {
                 "value": 7
             },
             {
-                "rank": 8,
+                "rank": 9,
+                "name": "K. Havertz",
+                "photo": "https://media.api-sports.io/football/players/978.png",
+                "team": "Arsenal",
+                "teamLogo": "https://media.api-sports.io/football/teams/42.png",
+                "value": 7
+            },
+            {
+                "rank": 10,
                 "name": "Bruno Fernandes",
                 "photo": "https://media.api-sports.io/football/players/1485.png",
                 "team": "Manchester United",
                 "teamLogo": "https://media.api-sports.io/football/teams/33.png",
                 "value": 7
-            },
-            {
-                "rank": 9,
-                "name": "O. McBurnie",
-                "photo": "https://media.api-sports.io/football/players/19337.png",
-                "team": "Hull City",
-                "teamLogo": "https://media.api-sports.io/football/teams/64.png",
-                "value": 7
-            },
-            {
-                "rank": 10,
-                "name": "Evanilson",
-                "photo": "https://media.api-sports.io/football/players/152856.png",
-                "team": "Bournemouth",
-                "teamLogo": "https://media.api-sports.io/football/teams/35.png",
-                "value": 6
             }
         ],
         "LaLiga": [
@@ -2310,6 +2321,14 @@ const siteData = {
             },
             {
                 "rank": 6,
+                "name": "Bruno Fernandes",
+                "photo": "https://media.api-sports.io/football/players/1485.png",
+                "team": "Manchester United",
+                "teamLogo": "https://media.api-sports.io/football/teams/33.png",
+                "value": 5
+            },
+            {
+                "rank": 7,
                 "name": "Evanilson",
                 "photo": "https://media.api-sports.io/football/players/152856.png",
                 "team": "Bournemouth",
@@ -2317,7 +2336,7 @@ const siteData = {
                 "value": 5
             },
             {
-                "rank": 7,
+                "rank": 8,
                 "name": "Pedro Neto",
                 "photo": "https://media.api-sports.io/football/players/1864.png",
                 "team": "Chelsea",
@@ -2325,7 +2344,7 @@ const siteData = {
                 "value": 5
             },
             {
-                "rank": 8,
+                "rank": 9,
                 "name": "J.  McGinn",
                 "photo": "https://media.api-sports.io/football/players/19191.png",
                 "team": "Aston Villa",
@@ -2333,19 +2352,11 @@ const siteData = {
                 "value": 5
             },
             {
-                "rank": 9,
+                "rank": 10,
                 "name": "B. Barcola",
                 "photo": "https://media.api-sports.io/football/players/161904.png",
                 "team": "Liverpool",
                 "teamLogo": "https://media.api-sports.io/football/teams/40.png",
-                "value": 5
-            },
-            {
-                "rank": 10,
-                "name": "B. White",
-                "photo": "https://media.api-sports.io/football/players/19959.png",
-                "team": "Arsenal",
-                "teamLogo": "https://media.api-sports.io/football/teams/42.png",
                 "value": 5
             }
         ],
@@ -2889,7 +2900,7 @@ const siteData = {
             {
                 "player": "N. Mendy",
                 "photo": "https://media.api-sports.io/football/players/358431.png",
-                "reason": "Injury",
+                "reason": "Hamstring Injury",
                 "since": "2026-12-29"
             },
             {
