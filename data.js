@@ -1,7 +1,7 @@
 /* =========================================================
    BOLAKILAS — DATA HARIAN
    File ini di-generate OTOMATIS oleh fetch-schedule.js (sumber data:
-   API-Football v3) pada 2026-12-29T03:21:35.617Z.
+   API-Football v3) pada 2026-12-29T11:52:41.083Z.
 
    Field hasil fetch (matches, standings, history, upcoming) akan
    TERTIMPA tiap kali script dijalankan ulang — jangan diedit manual.
@@ -258,6 +258,12 @@ const siteData = {
                 }
             ],
             "cards": [
+                {
+                    "minute": "39",
+                    "player": "Luís Miguel Correia Pinto",
+                    "team": "home",
+                    "type": "yellow"
+                },
                 {
                     "minute": "48",
                     "player": "Walace França",
@@ -1681,7 +1687,7 @@ const siteData = {
             }
         ]
     },
-    "standingsUpdated": "29/12/2026 10:21 WIB",
+    "standingsUpdated": "29/12/2026 18:52 WIB",
     "topScorers": {
         "Premier League": [
             {
@@ -2120,6 +2126,14 @@ const siteData = {
             },
             {
                 "rank": 4,
+                "name": "Careca",
+                "photo": "https://media.api-sports.io/football/players/532276.png",
+                "team": "Arema FC",
+                "teamLogo": "https://media.api-sports.io/football/teams/2438.png",
+                "value": 1
+            },
+            {
+                "rank": 5,
                 "name": "Pablo Ganet",
                 "photo": "https://media.api-sports.io/football/players/104090.png",
                 "team": "Persita",
@@ -2127,7 +2141,7 @@ const siteData = {
                 "value": 1
             },
             {
-                "rank": 5,
+                "rank": 6,
                 "name": "Pedro Monteiro",
                 "photo": "https://media.api-sports.io/football/players/41751.png",
                 "team": "Persepam Madura Utd",
@@ -2135,7 +2149,7 @@ const siteData = {
                 "value": 1
             },
             {
-                "rank": 6,
+                "rank": 7,
                 "name": "Luquinhas",
                 "photo": "https://media.api-sports.io/football/players/564187.png",
                 "team": "Persita",
@@ -2143,23 +2157,7 @@ const siteData = {
                 "value": 1
             },
             {
-                "rank": 7,
-                "name": "R. Arjuna",
-                "photo": "https://media.api-sports.io/football/players/402429.png",
-                "team": "Bali United",
-                "teamLogo": "https://media.api-sports.io/football/teams/2448.png",
-                "value": 1
-            },
-            {
                 "rank": 8,
-                "name": "Vasko Kalezić",
-                "photo": "https://media.api-sports.io/football/players/92923.png",
-                "team": "Persijap",
-                "teamLogo": "https://media.api-sports.io/football/teams/11132.png",
-                "value": 1
-            },
-            {
-                "rank": 9,
                 "name": "Adrián Dalmau",
                 "photo": "https://media.api-sports.io/football/players/37268.png",
                 "team": "PSIM Yogyakarta",
@@ -2167,11 +2165,19 @@ const siteData = {
                 "value": 1
             },
             {
+                "rank": 9,
+                "name": "R. Arjuna",
+                "photo": "https://media.api-sports.io/football/players/402429.png",
+                "team": "Bali United",
+                "teamLogo": "https://media.api-sports.io/football/teams/2448.png",
+                "value": 1
+            },
+            {
                 "rank": 10,
-                "name": "Ciro",
-                "photo": "https://media.api-sports.io/football/players/564141.png",
-                "team": "Java United",
-                "teamLogo": "https://media.api-sports.io/football/teams/22409.png",
+                "name": "Vasko Kalezić",
+                "photo": "https://media.api-sports.io/football/players/92923.png",
+                "team": "Persijap",
+                "teamLogo": "https://media.api-sports.io/football/teams/11132.png",
                 "value": 1
             }
         ]
