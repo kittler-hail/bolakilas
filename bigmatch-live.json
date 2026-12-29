@@ -3,7 +3,7 @@
   "home": "Maritimo",
   "away": "SC Braga",
   "statusCode": "FT",
-  "updatedAt": "29/12/2026 15:28 WIB",
+  "updatedAt": "29/12/2026 23:44 WIB",
   "statistics": {
     "home": {
       "possession": 41,
@@ -87,25 +87,25 @@
           "number": 11,
           "name": "M. Diouri",
           "position": "Gelandang",
-          "rating": "6.2"
+          "rating": "6.3"
         },
         {
           "number": 10,
           "name": "Martín Tejón",
           "position": "Gelandang",
-          "rating": "6.5"
+          "rating": "6.0"
         },
         {
           "number": 27,
           "name": "S. Bamba",
           "position": "Gelandang",
-          "rating": "6.5"
+          "rating": "6.4"
         },
         {
           "number": 17,
           "name": "Adrián Butzke",
           "position": "Penyerang",
-          "rating": "6.4"
+          "rating": "6.5"
         }
       ],
       "substitutes": [
@@ -203,7 +203,7 @@
           "number": 22,
           "name": "Sergio Barcia",
           "position": "Bek",
-          "rating": "6.8"
+          "rating": "6.9"
         },
         {
           "number": 44,
@@ -215,7 +215,7 @@
           "number": 7,
           "name": "Diogo Travassos",
           "position": "Bek",
-          "rating": "6.3"
+          "rating": "6.5"
         },
         {
           "number": 8,
@@ -245,7 +245,7 @@
           "number": 77,
           "name": "Gabri Martínez",
           "position": "Gelandang",
-          "rating": "6.5"
+          "rating": "6.3"
         },
         {
           "number": 10,
