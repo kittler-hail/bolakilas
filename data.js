@@ -1,7 +1,7 @@
 /* =========================================================
    BOLAKILAS — DATA HARIAN
    File ini di-generate OTOMATIS oleh fetch-schedule.js (sumber data:
-   API-Football v3) pada 2026-12-28T20:29:27.327Z.
+   API-Football v3) pada 2026-12-29T03:21:35.617Z.
 
    Field hasil fetch (matches, standings, history, upcoming) akan
    TERTIMPA tiap kali script dijalankan ulang — jangan diedit manual.
@@ -76,28 +76,28 @@ const siteData = {
                     "L",
                     "L",
                     "L",
-                    "L",
-                    "D"
+                    "D",
+                    "L"
                 ],
                 "cleanSheets": 1,
-                "failedToScore": 3,
+                "failedToScore": 4,
                 "goalsFor": 14,
-                "goalsAgainst": 29,
+                "goalsAgainst": 31,
                 "winStreak": 2,
                 "attack": 33,
                 "defense": 44
             },
             "away": {
                 "results": [
-                    "W",
                     "D",
                     "W",
                     "L",
+                    "W",
                     "W"
                 ],
-                "cleanSheets": 5,
+                "cleanSheets": 6,
                 "failedToScore": 2,
-                "goalsFor": 22,
+                "goalsFor": 24,
                 "goalsAgainst": 19,
                 "winStreak": 2,
                 "attack": 67,
@@ -206,8 +206,8 @@ const siteData = {
             "away": "Arouca",
             "stadium": "Estadio Cidade de Barcelos",
             "round": "Pekan 16",
-            "statusCode": "2H",
-            "minuteDisplay": "84'",
+            "statusCode": "FT",
+            "minuteDisplay": "FT",
             "homeScore": 1,
             "awayScore": 1,
             "homeLogo": "https://media.api-sports.io/football/teams/762.png",
@@ -292,7 +292,10 @@ const siteData = {
             "away": "Nacional",
             "stadium": "Estádio do Dragão",
             "round": "Pekan 16",
-            "statusCode": "NS",
+            "statusCode": "FT",
+            "minuteDisplay": "FT",
+            "homeScore": 3,
+            "awayScore": 1,
             "homeLogo": "https://media.api-sports.io/football/teams/212.png",
             "awayLogo": "https://media.api-sports.io/football/teams/225.png",
             "prediction": "2 - 1",
@@ -327,7 +330,37 @@ const siteData = {
                     "home": 75,
                     "away": 25
                 }
-            }
+            },
+            "goals": [
+                {
+                    "minute": "12",
+                    "player": "Samuel Aghehowa",
+                    "team": "home"
+                },
+                {
+                    "minute": "20",
+                    "player": "Njoya Abdel",
+                    "team": "away"
+                },
+                {
+                    "minute": "33",
+                    "player": "Borja Sainz",
+                    "team": "home"
+                },
+                {
+                    "minute": "49",
+                    "player": "Jan Bednarek",
+                    "team": "home"
+                }
+            ],
+            "cards": [
+                {
+                    "minute": "70",
+                    "player": "Song Min-kyu",
+                    "team": "away",
+                    "type": "yellow"
+                }
+            ]
         }
     ],
     "news": [
@@ -1648,7 +1681,7 @@ const siteData = {
             }
         ]
     },
-    "standingsUpdated": "29/12/2026 03:29 WIB",
+    "standingsUpdated": "29/12/2026 10:21 WIB",
     "topScorers": {
         "Premier League": [
             {
@@ -2638,8 +2671,8 @@ const siteData = {
             {
                 "player": "J. Timber",
                 "photo": "https://media.api-sports.io/football/players/38746.png",
-                "reason": "Ankle Injury",
-                "since": "2026-09-06"
+                "reason": "Injury",
+                "since": "2026-12-30"
             },
             {
                 "player": "Gabriel Jesus",
@@ -3022,8 +3055,8 @@ const siteData = {
             {
                 "player": "X. Schlager",
                 "photo": "https://media.api-sports.io/football/players/1095.png",
-                "reason": "Muscle Injury",
-                "since": "2026-11-21"
+                "reason": "Knee Injury",
+                "since": "2026-12-30"
             },
             {
                 "player": "N. Williams",
@@ -3059,6 +3092,12 @@ const siteData = {
                 "player": "Cunha",
                 "photo": "https://media.api-sports.io/football/players/362711.png",
                 "reason": "Knock",
+                "since": "2026-12-30"
+            },
+            {
+                "player": "D. Munoz",
+                "photo": "https://media.api-sports.io/football/players/13736.png",
+                "reason": "Knee Injury",
                 "since": "2026-12-30"
             }
         ],
@@ -3824,20 +3863,14 @@ const siteData = {
             {
                 "player": "M. Dubravka",
                 "photo": "https://media.api-sports.io/football/players/18886.png",
-                "reason": "Knee Injury",
-                "since": "2026-11-21"
+                "reason": "Injury",
+                "since": "2026-12-29"
             },
             {
                 "player": "L. Williams-Barnett",
                 "photo": "https://media.api-sports.io/football/players/465310.png",
                 "reason": "Rest",
                 "since": "2026-12-19"
-            },
-            {
-                "player": "O. Marmoush",
-                "photo": "https://media.api-sports.io/football/players/81573.png",
-                "reason": "Lacking Match Fitness",
-                "since": "2026-12-29"
             }
         ],
         "bournemouth": [
