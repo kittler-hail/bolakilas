@@ -1,340 +1,304 @@
 {
-  "fixtureId": 1575586,
-  "home": "Maritimo",
-  "away": "SC Braga",
+  "fixtureId": 1557546,
+  "home": "Tottenham",
+  "away": "Brighton",
   "statusCode": "FT",
-  "updatedAt": "29/12/2026 23:44 WIB",
+  "updatedAt": "30/12/2026 05:27 WIB",
   "statistics": {
     "home": {
-      "possession": 41,
-      "shotsTotal": 17,
-      "shotsOnTarget": 4,
-      "corners": 4,
-      "fouls": 13,
-      "offsides": 3,
+      "possession": 54,
+      "shotsTotal": 11,
+      "shotsOnTarget": 3,
+      "corners": 3,
+      "fouls": 8,
+      "offsides": 2,
       "yellowCards": 4,
       "redCards": 0,
       "shotsInsidebox": 8,
-      "shotsOutsidebox": 9,
-      "passesTotal": 384,
-      "passesAccurate": 299,
+      "shotsOutsidebox": 3,
+      "passesTotal": 492,
+      "passesAccurate": 399,
       "passesPct": null
     },
     "away": {
-      "possession": 59,
-      "shotsTotal": 18,
+      "possession": 46,
+      "shotsTotal": 15,
       "shotsOnTarget": 5,
-      "corners": 3,
-      "fouls": 12,
-      "offsides": 2,
-      "yellowCards": 1,
+      "corners": 4,
+      "fouls": 17,
+      "offsides": 1,
+      "yellowCards": 4,
       "redCards": 0,
       "shotsInsidebox": 8,
-      "shotsOutsidebox": 10,
-      "passesTotal": 471,
-      "passesAccurate": 385,
+      "shotsOutsidebox": 7,
+      "passesTotal": 416,
+      "passesAccurate": 321,
       "passesPct": null
     }
   },
   "lineups": {
     "home": {
       "formation": "4-2-3-1",
-      "coach": "M. van der Gaag",
+      "coach": "R. De Zerbi",
       "startXI": [
         {
-          "number": 1,
-          "name": "Gonçalo Tabuaço",
+          "number": 31,
+          "name": "A. Kinský",
           "position": "Kiper",
-          "rating": "5.9"
-        },
-        {
-          "number": 2,
-          "name": "Igor Julião",
-          "position": "Bek",
-          "rating": "5.6"
-        },
-        {
-          "number": 4,
-          "name": "Rafael Fernandes",
-          "position": "Bek",
-          "rating": "6.6"
-        },
-        {
-          "number": 44,
-          "name": "Romain Correia",
-          "position": "Bek",
-          "rating": "6.0"
-        },
-        {
-          "number": 23,
-          "name": "Paulo Henrique",
-          "position": "Bek",
-          "rating": "5.8"
-        },
-        {
-          "number": 8,
-          "name": "M. Dominguez",
-          "position": "Gelandang",
-          "rating": "6.1"
-        },
-        {
-          "number": 18,
-          "name": "V. Danilović",
-          "position": "Gelandang",
-          "rating": "6.7"
-        },
-        {
-          "number": 11,
-          "name": "M. Diouri",
-          "position": "Gelandang",
-          "rating": "6.3"
-        },
-        {
-          "number": 10,
-          "name": "Martín Tejón",
-          "position": "Gelandang",
-          "rating": "6.0"
-        },
-        {
-          "number": 27,
-          "name": "S. Bamba",
-          "position": "Gelandang",
-          "rating": "6.4"
-        },
-        {
-          "number": 17,
-          "name": "Adrián Butzke",
-          "position": "Penyerang",
-          "rating": "6.5"
-        }
-      ],
-      "substitutes": [
-        {
-          "number": 35,
-          "name": "B. Limbombe",
-          "position": "Penyerang",
-          "rating": "0.0"
+          "rating": "7.3"
         },
         {
           "number": 14,
-          "name": "Raphael Guzzo",
-          "position": "Gelandang",
-          "rating": "5.8"
+          "name": "A. Gray",
+          "position": "Bek",
+          "rating": "6.3"
+        },
+        {
+          "number": 6,
+          "name": "J. van Hecke",
+          "position": "Bek",
+          "rating": "6.7"
+        },
+        {
+          "number": 37,
+          "name": "M. van de Ven",
+          "position": "Bek",
+          "rating": "6.9"
         },
         {
           "number": 3,
-          "name": "N. Ogbeta",
+          "name": "A. Robertson",
           "position": "Bek",
           "rating": "6.2"
         },
         {
-          "number": 13,
-          "name": "Alfonso Pastor",
+          "number": 8,
+          "name": "C. Gallagher",
+          "position": "Gelandang",
+          "rating": "6.0"
+        },
+        {
+          "number": 18,
+          "name": "Mateus Fernandes",
+          "position": "Gelandang",
+          "rating": "6.8"
+        },
+        {
+          "number": 23,
+          "name": "Pedro Porro",
+          "position": "Gelandang",
+          "rating": "6.1"
+        },
+        {
+          "number": 15,
+          "name": "L. Bergvall",
+          "position": "Gelandang",
+          "rating": "6.4"
+        },
+        {
+          "number": 11,
+          "name": "M. Tel",
+          "position": "Gelandang",
+          "rating": "7.0"
+        },
+        {
+          "number": 22,
+          "name": "Omar Marmoush",
+          "position": "Penyerang",
+          "rating": "6.9"
+        }
+      ],
+      "substitutes": [
+        {
+          "number": 68,
+          "name": "L. Williams-Barnett",
+          "position": "Gelandang",
+          "rating": "6.0"
+        },
+        {
+          "number": 19,
+          "name": "D. Solanke",
+          "position": "Penyerang",
+          "rating": "6.4"
+        },
+        {
+          "number": 46,
+          "name": "Luca Gunter",
           "position": "Kiper",
           "rating": "0.0"
         },
         {
-          "number": 6,
-          "name": "Rodrigo Andrade",
-          "position": "Gelandang",
-          "rating": "0.0"
-        },
-        {
-          "number": 22,
-          "name": "G. Szalai",
-          "position": "Bek",
-          "rating": "0.0"
-        },
-        {
           "number": 5,
-          "name": "Nilton Varela",
+          "name": "M. Senesi",
+          "position": "Bek",
+          "rating": "6.3"
+        },
+        {
+          "number": 13,
+          "name": "D. Udogie",
           "position": "Bek",
           "rating": "0.0"
         },
         {
-          "number": 66,
-          "name": "I. Ayuma",
+          "number": 33,
+          "name": "B. Davies",
+          "position": "Bek",
+          "rating": "0.0"
+        },
+        {
+          "number": 10,
+          "name": "J. Maddison",
+          "position": "Gelandang",
+          "rating": "5.8"
+        },
+        {
+          "number": 21,
+          "name": "D. Kulusevski",
           "position": "Gelandang",
           "rating": "0.0"
         },
         {
           "number": 30,
-          "name": "Fran Vieites",
-          "position": "Kiper",
-          "rating": "0.0"
-        },
-        {
-          "number": 12,
-          "name": "M. Bassouamina",
-          "position": "Penyerang",
-          "rating": "6.3"
-        },
-        {
-          "number": 90,
-          "name": "Maurice Osei Boakye",
-          "position": "Penyerang",
-          "rating": "6.3"
-        },
-        {
-          "number": 15,
-          "name": "Tomás Tavares",
-          "position": "Bek",
-          "rating": "6.1"
+          "name": "R. Bentancur",
+          "position": "Gelandang",
+          "rating": "6.6"
         }
       ]
     },
     "away": {
       "formation": "4-2-3-1",
-      "coach": "Franclim Carvalho",
+      "coach": "F. Hürzeler",
       "startXI": [
         {
-          "number": 31,
-          "name": "Bernardo Fontes",
+          "number": 1,
+          "name": "B. Verbruggen",
           "position": "Kiper",
-          "rating": "7.4"
+          "rating": "5.9"
         },
         {
-          "number": 2,
-          "name": "Víctor Gómez",
-          "position": "Bek",
-          "rating": "6.0"
-        },
-        {
-          "number": 22,
-          "name": "Sergio Barcia",
-          "position": "Bek",
-          "rating": "6.9"
-        },
-        {
-          "number": 44,
-          "name": "A. Bajrami",
-          "position": "Bek",
-          "rating": "7.3"
-        },
-        {
-          "number": 7,
-          "name": "Diogo Travassos",
+          "number": 24,
+          "name": "F. Kadıoğlu",
           "position": "Bek",
           "rating": "6.5"
         },
         {
-          "number": 8,
-          "name": "João Moutinho",
-          "position": "Gelandang",
+          "number": 44,
+          "name": "L. Vušković",
+          "position": "Bek",
+          "rating": "6.9"
+        },
+        {
+          "number": 4,
+          "name": "P. Struijk",
+          "position": "Bek",
+          "rating": "6.6"
+        },
+        {
+          "number": 3,
+          "name": "J. Hadjam",
+          "position": "Bek",
           "rating": "7.2"
         },
         {
-          "number": 29,
-          "name": "J. Gorby",
+          "number": 13,
+          "name": "P. Groß",
           "position": "Gelandang",
-          "rating": "7.1"
+          "rating": "7.5"
         },
         {
-          "number": 11,
-          "name": "Gabriel Silva",
-          "position": "Gelandang",
-          "rating": "9.3"
-        },
-        {
-          "number": 21,
-          "name": "Ricardo Horta",
-          "position": "Gelandang",
-          "rating": "6.4"
-        },
-        {
-          "number": 77,
-          "name": "Gabri Martínez",
+          "number": 14,
+          "name": "José María Andrés Baixauli",
           "position": "Gelandang",
           "rating": "6.3"
         },
         {
-          "number": 10,
-          "name": "Pau Victor",
+          "number": 25,
+          "name": "D. Gómez",
+          "position": "Gelandang",
+          "rating": "6.2"
+        },
+        {
+          "number": 8,
+          "name": "J. Hinshelwood",
+          "position": "Gelandang",
+          "rating": "6.2"
+        },
+        {
+          "number": 29,
+          "name": "M. De Cuyper",
+          "position": "Gelandang",
+          "rating": "6.0"
+        },
+        {
+          "number": 19,
+          "name": "C. Kostoulas",
           "position": "Penyerang",
-          "rating": "6.6"
+          "rating": "7.5"
         }
       ],
       "substitutes": [
         {
-          "number": 20,
-          "name": "M. Dorgeles",
-          "position": "Gelandang",
-          "rating": "7.0"
+          "number": 10,
+          "name": "G. Rutter",
+          "position": "Penyerang",
+          "rating": "6.3"
         },
         {
-          "number": 23,
-          "name": "D. Huseinbašić",
-          "position": "Gelandang",
-          "rating": "0.0"
-        },
-        {
-          "number": 14,
-          "name": "G. Lagerbielke",
-          "position": "Bek",
-          "rating": "0.0"
-        },
-        {
-          "number": 17,
-          "name": "J. Milošević",
+          "number": 15,
+          "name": "I. Osman",
           "position": "Penyerang",
           "rating": "0.0"
         },
         {
-          "number": 9,
-          "name": "Fran Navarro",
+          "number": 11,
+          "name": "Y. Minteh",
           "position": "Penyerang",
-          "rating": "6.7"
+          "rating": "6.6"
         },
         {
-          "number": 50,
-          "name": "Diego Rodrigues",
-          "position": "Gelandang",
-          "rating": "6.8"
-        },
-        {
-          "number": 12,
-          "name": "Tiago Sá",
-          "position": "Kiper",
-          "rating": "0.0"
-        },
-        {
-          "number": 96,
-          "name": "Afonso sousa",
-          "position": "Bek",
-          "rating": "0.0"
-        },
-        {
-          "number": 34,
-          "name": "E. Tıknaz",
-          "position": "Gelandang",
-          "rating": "6.9"
-        },
-        {
-          "number": 6,
-          "name": "Vitor Carvalho",
+          "number": 33,
+          "name": "M. O&apos;Riley",
           "position": "Gelandang",
           "rating": "0.0"
         },
         {
           "number": 26,
-          "name": "B. Arrey-Mbi",
+          "name": "Y. Ayari",
+          "position": "Gelandang",
+          "rating": "5.8"
+        },
+        {
+          "number": 27,
+          "name": "M. Wieffer",
+          "position": "Gelandang",
+          "rating": "6.4"
+        },
+        {
+          "number": 30,
+          "name": "M. Svoboda",
           "position": "Bek",
           "rating": "0.0"
         },
         {
-          "number": 98,
-          "name": "Flinto Augusto Patrão Da Costa",
-          "position": "Penyerang",
+          "number": 20,
+          "name": "Costinha",
+          "position": "Bek",
           "rating": "6.7"
+        },
+        {
+          "number": 23,
+          "name": "J. Steele",
+          "position": "Kiper",
+          "rating": "0.0"
         }
       ]
     }
   },
   "venue": {
-    "name": "Estádio do Marítimo",
-    "city": "Funchal (Ilha da Madeira)",
-    "capacity": 10932,
-    "image": "https://media.api-sports.io/football/venues/21117.png"
+    "name": "Tottenham Hotspur Stadium",
+    "city": "London",
+    "capacity": 62850,
+    "image": "https://media.api-sports.io/football/venues/593.png"
   },
   "odds": null,
   "liveOdds": null
