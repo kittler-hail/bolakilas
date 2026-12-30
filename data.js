@@ -1,7 +1,7 @@
 /* =========================================================
    BOLAKILAS — DATA HARIAN
    File ini di-generate OTOMATIS oleh fetch-schedule.js (sumber data:
-   API-Football v3) pada 2026-12-30T08:51:08.401Z.
+   API-Football v3) pada 2026-12-30T16:43:14.438Z.
 
    Field hasil fetch (matches, standings, history, upcoming) akan
    TERTIMPA tiap kali script dijalankan ulang — jangan diedit manual.
@@ -276,7 +276,7 @@ const siteData = {
                 },
                 {
                     "minute": "52",
-                    "player": "Diego Gomez",
+                    "player": "Diego Gómez",
                     "team": "away",
                     "type": "yellow"
                 },
@@ -1896,7 +1896,7 @@ const siteData = {
             }
         ]
     },
-    "standingsUpdated": "30/12/2026 15:51 WIB",
+    "standingsUpdated": "30/12/2026 23:43 WIB",
     "topScorers": {
         "Premier League": [
             {
@@ -7171,7 +7171,7 @@ const siteData = {
                 "player": "L. Colombo",
                 "photo": "https://media.api-sports.io/football/players/263481.png",
                 "reason": "Knee Injury - ACL",
-                "since": "2026-12-20"
+                "since": "2027-01-02"
             },
             {
                 "player": "F. Meichtry",
@@ -7206,8 +7206,8 @@ const siteData = {
             {
                 "player": "J. Nuredini",
                 "photo": "https://media.api-sports.io/football/players/592741.png",
-                "reason": "Injury",
-                "since": "2026-12-20"
+                "reason": "Surgery",
+                "since": "2027-01-02"
             }
         ],
         "parma": [
@@ -7307,13 +7307,13 @@ const siteData = {
                 "player": "K. Carlos",
                 "photo": "https://media.api-sports.io/football/players/188319.png",
                 "reason": "Thigh Injury",
-                "since": "2026-12-20"
+                "since": "2027-01-02"
             },
             {
                 "player": "Y. Mina",
                 "photo": "https://media.api-sports.io/football/players/2484.png",
-                "reason": "Thigh Injury",
-                "since": "2026-12-12"
+                "reason": "Calf Injury",
+                "since": "2027-01-02"
             },
             {
                 "player": "Y. Sugawara",
@@ -7343,7 +7343,7 @@ const siteData = {
                 "player": "M. Felici",
                 "photo": "https://media.api-sports.io/football/players/31734.png",
                 "reason": "Knee Injury - ACL",
-                "since": "2026-12-20"
+                "since": "2027-01-02"
             },
             {
                 "player": "H. Winks",
@@ -7355,13 +7355,13 @@ const siteData = {
                 "player": "J. Liteta",
                 "photo": "https://media.api-sports.io/football/players/417892.png",
                 "reason": "Knee Injury",
-                "since": "2026-12-20"
+                "since": "2027-01-02"
             },
             {
                 "player": "R. Kofler",
                 "photo": "https://media.api-sports.io/football/players/377118.png",
                 "reason": "Knee Injury",
-                "since": "2026-12-20"
+                "since": "2027-01-02"
             },
             {
                 "player": "A. Deiola",
@@ -23214,8 +23214,8 @@ const siteData = {
                         "away": 61
                     },
                     "poisson": {
-                        "home": 39,
-                        "away": 61
+                        "home": 38,
+                        "away": 62
                     },
                     "h2h": {
                         "home": 36,
