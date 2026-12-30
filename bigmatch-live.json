@@ -3,7 +3,7 @@
   "home": "Tottenham",
   "away": "Brighton",
   "statusCode": "FT",
-  "updatedAt": "30/12/2026 09:57 WIB",
+  "updatedAt": "30/12/2026 17:31 WIB",
   "statistics": {
     "home": {
       "possession": 54,
@@ -13,12 +13,12 @@
       "fouls": 8,
       "offsides": 2,
       "yellowCards": 4,
-      "redCards": 0,
+      "redCards": null,
       "shotsInsidebox": 8,
       "shotsOutsidebox": 3,
-      "passesTotal": 492,
-      "passesAccurate": 398,
-      "passesPct": null
+      "passesTotal": 506,
+      "passesAccurate": 410,
+      "passesPct": 81
     },
     "away": {
       "possession": 46,
@@ -28,12 +28,12 @@
       "fouls": 17,
       "offsides": 1,
       "yellowCards": 4,
-      "redCards": 0,
+      "redCards": null,
       "shotsInsidebox": 8,
       "shotsOutsidebox": 7,
-      "passesTotal": 416,
-      "passesAccurate": 321,
-      "passesPct": null
+      "passesTotal": 427,
+      "passesAccurate": 330,
+      "passesPct": 77
     }
   },
   "lineups": {
@@ -44,124 +44,107 @@
         {
           "number": 31,
           "name": "A. Kinský",
-          "position": "Kiper",
-          "rating": "7.3"
+          "position": "Kiper"
         },
         {
           "number": 14,
           "name": "A. Gray",
-          "position": "Bek",
-          "rating": "6.3"
+          "position": "Bek"
         },
         {
           "number": 6,
           "name": "J. van Hecke",
-          "position": "Bek",
-          "rating": "6.7"
+          "position": "Bek"
         },
         {
           "number": 37,
           "name": "M. van de Ven",
-          "position": "Bek",
-          "rating": "6.9"
+          "position": "Bek"
         },
         {
           "number": 3,
           "name": "A. Robertson",
-          "position": "Bek",
-          "rating": "6.2"
+          "position": "Bek"
         },
         {
           "number": 8,
           "name": "C. Gallagher",
-          "position": "Gelandang",
-          "rating": "6.0"
+          "position": "Gelandang"
         },
         {
           "number": 18,
           "name": "Mateus Fernandes",
           "position": "Gelandang",
-          "rating": "6.1"
+          "rating": "6.6"
         },
         {
           "number": 23,
           "name": "Pedro Porro",
           "position": "Gelandang",
-          "rating": "6.5"
+          "rating": "6.6"
         },
         {
           "number": 15,
           "name": "L. Bergvall",
-          "position": "Gelandang",
-          "rating": "6.4"
+          "position": "Gelandang"
         },
         {
           "number": 11,
           "name": "M. Tel",
-          "position": "Gelandang",
-          "rating": "7.0"
+          "position": "Gelandang"
         },
         {
           "number": 22,
           "name": "Omar Marmoush",
           "position": "Penyerang",
-          "rating": "6.8"
+          "rating": "7.2"
         }
       ],
       "substitutes": [
         {
           "number": 68,
           "name": "L. Williams-Barnett",
-          "position": "Gelandang",
-          "rating": "6.0"
+          "position": "Gelandang"
         },
         {
           "number": 19,
           "name": "D. Solanke",
-          "position": "Penyerang",
-          "rating": "6.4"
+          "position": "Penyerang"
         },
         {
           "number": 46,
           "name": "Luca Gunter",
-          "position": "Kiper",
-          "rating": "0.0"
+          "position": "Kiper"
         },
         {
           "number": 5,
           "name": "M. Senesi",
-          "position": "Bek",
-          "rating": "6.3"
+          "position": "Bek"
         },
         {
           "number": 13,
           "name": "D. Udogie",
-          "position": "Bek",
-          "rating": "0.0"
+          "position": "Bek"
         },
         {
           "number": 33,
           "name": "B. Davies",
-          "position": "Bek",
-          "rating": "0.0"
+          "position": "Bek"
         },
         {
           "number": 10,
           "name": "J. Maddison",
-          "position": "Gelandang",
-          "rating": "5.6"
+          "position": "Gelandang"
         },
         {
           "number": 21,
           "name": "D. Kulusevski",
-          "position": "Gelandang",
-          "rating": "0.0"
+          "position": "Gelandang"
         },
         {
           "number": 30,
           "name": "R. Bentancur",
-          "position": "Gelandang",
-          "rating": "6.6"
+          "position": "Gelandang"
         }
       ]
     },
@@ -172,124 +155,105 @@
         {
           "number": 1,
           "name": "B. Verbruggen",
-          "position": "Kiper",
-          "rating": "5.9"
+          "position": "Kiper"
         },
         {
           "number": 24,
           "name": "F. Kadıoğlu",
-          "position": "Bek",
-          "rating": "6.5"
+          "position": "Bek"
         },
         {
           "number": 44,
           "name": "L. Vušković",
-          "position": "Bek",
-          "rating": "6.9"
+          "position": "Bek"
         },
         {
           "number": 4,
           "name": "P. Struijk",
-          "position": "Bek",
-          "rating": "6.6"
+          "position": "Bek"
         },
         {
           "number": 3,
           "name": "J. Hadjam",
-          "position": "Bek",
-          "rating": "7.5"
+          "position": "Bek"
         },
         {
           "number": 13,
           "name": "P. Groß",
-          "position": "Gelandang",
-          "rating": "7.4"
+          "position": "Gelandang"
         },
         {
           "number": 14,
           "name": "José María Andrés Baixauli",
-          "position": "Gelandang",
-          "rating": "6.3"
+          "position": "Gelandang"
         },
         {
           "number": 25,
           "name": "D. Gómez",
-          "position": "Gelandang",
-          "rating": "6.2"
+          "position": "Gelandang"
         },
         {
           "number": 8,
           "name": "J. Hinshelwood",
-          "position": "Gelandang",
-          "rating": "6.2"
+          "position": "Gelandang"
         },
         {
           "number": 29,
           "name": "M. De Cuyper",
-          "position": "Gelandang",
-          "rating": "6.4"
+          "position": "Gelandang"
         },
         {
           "number": 19,
           "name": "C. Kostoulas",
-          "position": "Penyerang",
-          "rating": "7.5"
+          "position": "Penyerang"
         }
       ],
       "substitutes": [
         {
           "number": 10,
           "name": "G. Rutter",
-          "position": "Penyerang",
-          "rating": "6.3"
+          "position": "Penyerang"
         },
         {
           "number": 15,
           "name": "I. Osman",
-          "position": "Penyerang",
-          "rating": "0.0"
+          "position": "Penyerang"
         },
         {
           "number": 11,
           "name": "Y. Minteh",
-          "position": "Penyerang",
-          "rating": "6.6"
+          "position": "Penyerang"
         },
         {
           "number": 33,
           "name": "M. O&apos;Riley",
-          "position": "Gelandang",
-          "rating": "0.0"
+          "position": "Gelandang"
         },
         {
           "number": 26,
           "name": "Y. Ayari",
-          "position": "Gelandang",
-          "rating": "6.0"
+          "position": "Gelandang"
         },
         {
           "number": 27,
           "name": "M. Wieffer",
-          "position": "Gelandang",
-          "rating": "5.8"
+          "position": "Gelandang"
         },
         {
           "number": 30,
           "name": "M. Svoboda",
-          "position": "Bek",
-          "rating": "0.0"
+          "position": "Bek"
         },
         {
           "number": 20,
           "name": "Costinha",
           "position": "Bek",
-          "rating": "6.1"
+          "rating": "6.9"
         },
         {
           "number": 23,
           "name": "J. Steele",
-          "position": "Kiper",
-          "rating": "0.0"
+          "position": "Kiper"
         }
       ]
     }
