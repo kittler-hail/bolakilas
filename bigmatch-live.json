@@ -3,7 +3,7 @@
   "home": "Tottenham",
   "away": "Brighton",
   "statusCode": "FT",
-  "updatedAt": "30/12/2026 05:27 WIB",
+  "updatedAt": "30/12/2026 09:57 WIB",
   "statistics": {
     "home": {
       "possession": 54,
@@ -17,7 +17,7 @@
       "shotsInsidebox": 8,
       "shotsOutsidebox": 3,
       "passesTotal": 492,
-      "passesAccurate": 399,
+      "passesAccurate": 398,
       "passesPct": null
     },
     "away": {
@@ -81,13 +81,13 @@
           "number": 18,
           "name": "Mateus Fernandes",
           "position": "Gelandang",
-          "rating": "6.8"
+          "rating": "6.1"
         },
         {
           "number": 23,
           "name": "Pedro Porro",
           "position": "Gelandang",
-          "rating": "6.1"
+          "rating": "6.5"
         },
         {
           "number": 15,
@@ -105,7 +105,7 @@
           "number": 22,
           "name": "Omar Marmoush",
           "position": "Penyerang",
-          "rating": "6.9"
+          "rating": "6.8"
         }
       ],
       "substitutes": [
@@ -149,7 +149,7 @@
           "number": 10,
           "name": "J. Maddison",
           "position": "Gelandang",
-          "rating": "5.8"
+          "rating": "5.6"
         },
         {
           "number": 21,
@@ -197,13 +197,13 @@
           "number": 3,
           "name": "J. Hadjam",
           "position": "Bek",
-          "rating": "7.2"
+          "rating": "7.5"
         },
         {
           "number": 13,
           "name": "P. Groß",
           "position": "Gelandang",
-          "rating": "7.5"
+          "rating": "7.4"
         },
         {
           "number": 14,
@@ -227,7 +227,7 @@
           "number": 29,
           "name": "M. De Cuyper",
           "position": "Gelandang",
-          "rating": "6.0"
+          "rating": "6.4"
         },
         {
           "number": 19,
@@ -265,13 +265,13 @@
           "number": 26,
           "name": "Y. Ayari",
           "position": "Gelandang",
-          "rating": "5.8"
+          "rating": "6.0"
         },
         {
           "number": 27,
           "name": "M. Wieffer",
           "position": "Gelandang",
-          "rating": "6.4"
+          "rating": "5.8"
         },
         {
           "number": 30,
@@ -283,7 +283,7 @@
           "number": 20,
           "name": "Costinha",
           "position": "Bek",
-          "rating": "6.7"
+          "rating": "6.1"
         },
         {
           "number": 23,
