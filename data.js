@@ -1,7 +1,7 @@
 /* =========================================================
    BOLAKILAS — DATA HARIAN
    File ini di-generate OTOMATIS oleh fetch-schedule.js (sumber data:
-   API-Football v3) pada 2026-12-30T01:02:00.480Z.
+   API-Football v3) pada 2026-12-30T08:51:08.401Z.
 
    Field hasil fetch (matches, standings, history, upcoming) akan
    TERTIMPA tiap kali script dijalankan ulang — jangan diedit manual.
@@ -74,15 +74,15 @@ const siteData = {
             "home": {
                 "results": [
                     "D",
-                    "D",
                     "L",
                     "L",
-                    "W"
+                    "W",
+                    "D"
                 ],
                 "cleanSheets": 7,
                 "failedToScore": 6,
-                "goalsFor": 18,
-                "goalsAgainst": 17,
+                "goalsFor": 19,
+                "goalsAgainst": 18,
                 "winStreak": 3,
                 "attack": 29,
                 "defense": 14
@@ -445,7 +445,7 @@ const siteData = {
             "cards": [
                 {
                     "minute": "23",
-                    "player": "Jeremy Doku",
+                    "player": "Jérémy Doku",
                     "team": "away",
                     "type": "yellow"
                 },
@@ -1896,7 +1896,7 @@ const siteData = {
             }
         ]
     },
-    "standingsUpdated": "30/12/2026 08:01 WIB",
+    "standingsUpdated": "30/12/2026 15:51 WIB",
     "topScorers": {
         "Premier League": [
             {
@@ -1909,18 +1909,18 @@ const siteData = {
             },
             {
                 "rank": 2,
-                "name": "N. Jackson",
-                "photo": "https://media.api-sports.io/football/players/283058.png",
-                "team": "Aston Villa",
-                "teamLogo": "https://media.api-sports.io/football/teams/66.png",
-                "value": 10
-            },
-            {
-                "rank": 3,
                 "name": "D. Calvert-Lewin",
                 "photo": "https://media.api-sports.io/football/players/18766.png",
                 "team": "Leeds",
                 "teamLogo": "https://media.api-sports.io/football/teams/63.png",
+                "value": 11
+            },
+            {
+                "rank": 3,
+                "name": "N. Jackson",
+                "photo": "https://media.api-sports.io/football/players/283058.png",
+                "team": "Aston Villa",
+                "teamLogo": "https://media.api-sports.io/football/teams/66.png",
                 "value": 10
             },
             {
@@ -2451,6 +2451,14 @@ const siteData = {
             },
             {
                 "rank": 8,
+                "name": "P. Groß",
+                "photo": "https://media.api-sports.io/football/players/18970.png",
+                "team": "Brighton",
+                "teamLogo": "https://media.api-sports.io/football/teams/51.png",
+                "value": 5
+            },
+            {
+                "rank": 9,
                 "name": "Pedro Neto",
                 "photo": "https://media.api-sports.io/football/players/1864.png",
                 "team": "Chelsea",
@@ -2458,19 +2466,11 @@ const siteData = {
                 "value": 5
             },
             {
-                "rank": 9,
+                "rank": 10,
                 "name": "J.  McGinn",
                 "photo": "https://media.api-sports.io/football/players/19191.png",
                 "team": "Aston Villa",
                 "teamLogo": "https://media.api-sports.io/football/teams/66.png",
-                "value": 5
-            },
-            {
-                "rank": 10,
-                "name": "B. Barcola",
-                "photo": "https://media.api-sports.io/football/players/161904.png",
-                "team": "Liverpool",
-                "teamLogo": "https://media.api-sports.io/football/teams/40.png",
                 "value": 5
             }
         ],
@@ -3114,8 +3114,8 @@ const siteData = {
             {
                 "player": "M. Mount",
                 "photo": "https://media.api-sports.io/football/players/19220.png",
-                "reason": "Foot Injury",
-                "since": "2026-08-30"
+                "reason": "Injury",
+                "since": "2026-12-30"
             },
             {
                 "player": "M. de Ligt",
@@ -3144,8 +3144,8 @@ const siteData = {
             {
                 "player": "P. Dorgu",
                 "photo": "https://media.api-sports.io/football/players/382452.png",
-                "reason": "Injury",
-                "since": "2026-12-30"
+                "reason": "Hamstring Injury",
+                "since": "2026-10-31"
             },
             {
                 "player": "N. Mazraoui",
@@ -3169,7 +3169,7 @@ const siteData = {
                 "player": "L. Martinez",
                 "photo": "https://media.api-sports.io/football/players/2467.png",
                 "reason": "Injury",
-                "since": "2026-12-30"
+                "since": "2026-12-27"
             },
             {
                 "player": "M. Rashford",
@@ -3224,6 +3224,12 @@ const siteData = {
                 "photo": "https://media.api-sports.io/football/players/1165.png",
                 "reason": "Illness",
                 "since": "2026-12-30"
+            },
+            {
+                "player": "J. Zirkzee",
+                "photo": "https://media.api-sports.io/football/players/70100.png",
+                "reason": "Illness",
+                "since": "2026-12-30"
             }
         ],
         "nottingham-forest": [
@@ -3261,7 +3267,7 @@ const siteData = {
                 "player": "N. Dominguez",
                 "photo": "https://media.api-sports.io/football/players/6056.png",
                 "reason": "Muscle Injury",
-                "since": "2026-12-30"
+                "since": "2026-12-20"
             },
             {
                 "player": "N. Savona",
@@ -3341,7 +3347,7 @@ const siteData = {
                 "player": "M. Joseph",
                 "photo": "https://media.api-sports.io/football/players/313059.png",
                 "reason": "Knee Injury - ACL",
-                "since": "2026-12-29"
+                "since": "2027-01-01"
             },
             {
                 "player": "I. Gruev",
@@ -3389,7 +3395,7 @@ const siteData = {
                 "player": "B. Aaronson",
                 "photo": "https://media.api-sports.io/football/players/50739.png",
                 "reason": "Foot Injury",
-                "since": "2026-12-29"
+                "since": "2027-01-01"
             },
             {
                 "player": "N. Okafor",
@@ -3908,13 +3914,13 @@ const siteData = {
             {
                 "player": "M. Palestra",
                 "photo": "https://media.api-sports.io/football/players/383018.png",
-                "reason": "Thigh Injury",
-                "since": "2026-09-18"
+                "reason": "Injury",
+                "since": "2026-12-30"
             },
             {
                 "player": "Joao Pedro",
                 "photo": "https://media.api-sports.io/football/players/10329.png",
-                "reason": "Injury",
+                "reason": "Knee Injury",
                 "since": "2026-12-30"
             },
             {
@@ -4186,8 +4192,8 @@ const siteData = {
             {
                 "player": "M. Jensen",
                 "photo": "https://media.api-sports.io/football/players/47438.png",
-                "reason": "Muscle Injury",
-                "since": "2026-09-18"
+                "reason": "Injury",
+                "since": "2026-12-30"
             },
             {
                 "player": "N. Collins",
@@ -4389,7 +4395,7 @@ const siteData = {
                 "player": "C. Norgaard",
                 "photo": "https://media.api-sports.io/football/players/30407.png",
                 "reason": "Achilles Tendon Injury",
-                "since": "2026-12-29"
+                "since": "2027-01-01"
             },
             {
                 "player": "M. Rohl",
@@ -4480,12 +4486,6 @@ const siteData = {
             {
                 "player": "D. Furlong",
                 "photo": "https://media.api-sports.io/football/players/19577.png",
-                "reason": "Knee Injury",
-                "since": "2026-12-30"
-            },
-            {
-                "player": "Emersonn",
-                "photo": "https://media.api-sports.io/football/players/321648.png",
                 "reason": "Knee Injury",
                 "since": "2026-12-30"
             }
@@ -22629,8 +22629,8 @@ const siteData = {
                         "away": 57
                     },
                     "poisson": {
-                        "home": 53,
-                        "away": 47
+                        "home": 54,
+                        "away": 46
                     },
                     "h2h": {
                         "home": 71,
