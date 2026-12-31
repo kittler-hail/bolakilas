@@ -1,7 +1,7 @@
 /* =========================================================
    BOLAKILAS — DATA HARIAN
    File ini di-generate OTOMATIS oleh fetch-schedule.js (sumber data:
-   API-Football v3) pada 2026-12-31T03:16:44.545Z.
+   API-Football v3) pada 2026-12-31T11:47:06.162Z.
 
    Field hasil fetch (matches, standings, history, upcoming) akan
    TERTIMPA tiap kali script dijalankan ulang — jangan diedit manual.
@@ -89,16 +89,16 @@ const siteData = {
             },
             "away": {
                 "results": [
-                    "L",
                     "W",
                     "D",
                     "D",
-                    "W"
+                    "W",
+                    "L"
                 ],
                 "cleanSheets": 6,
-                "failedToScore": 6,
+                "failedToScore": 7,
                 "goalsFor": 16,
-                "goalsAgainst": 25,
+                "goalsAgainst": 27,
                 "winStreak": 1,
                 "attack": 47,
                 "defense": 57
@@ -156,12 +156,12 @@ const siteData = {
             "goals": [
                 {
                     "minute": "2",
-                    "player": "Marcus Rashford",
+                    "player": "M. Rashford",
                     "team": "home"
                 },
                 {
                     "minute": "67",
-                    "player": "Bruno Fernandes",
+                    "player": "B. Fernandes",
                     "team": "home"
                 }
             ],
@@ -174,7 +174,7 @@ const siteData = {
                 },
                 {
                     "minute": "32",
-                    "player": "Djiamgone Jocelin Ta Bi",
+                    "player": "Jocelin Ta Bi",
                     "team": "away",
                     "type": "yellow"
                 },
@@ -260,22 +260,22 @@ const siteData = {
             "goals": [
                 {
                     "minute": "10",
-                    "player": "Harvey Barnes",
+                    "player": "H. Barnes",
                     "team": "home"
                 },
                 {
                     "minute": "20",
-                    "player": "Harvey Barnes",
+                    "player": "H. Barnes",
                     "team": "home"
                 },
                 {
                     "minute": "49",
-                    "player": "Liam Delap",
+                    "player": "L. Delap",
                     "team": "away"
                 },
                 {
                     "minute": "62",
-                    "player": "Morgan Gibbs-White",
+                    "player": "M. Gibbs-White",
                     "team": "away"
                 }
             ],
@@ -362,17 +362,17 @@ const siteData = {
             "goals": [
                 {
                     "minute": "12",
-                    "player": "Calvin Bassey",
+                    "player": "C. Bassey",
                     "team": "home"
                 },
                 {
                     "minute": "20",
-                    "player": "Piero Hincapié",
+                    "player": "P. Hincapie",
                     "team": "away"
                 },
                 {
                     "minute": "41",
-                    "player": "Christos Tzolis",
+                    "player": "C. Tzolis",
                     "team": "away"
                 }
             ],
@@ -441,12 +441,12 @@ const siteData = {
             "goals": [
                 {
                     "minute": "72",
-                    "player": "David Brooks",
+                    "player": "D. Brooks",
                     "team": "away"
                 },
                 {
-                    "minute": "90+2",
-                    "player": "Justin Kluivert",
+                    "minute": "90",
+                    "player": "J. Kluivert",
                     "team": "away"
                 }
             ],
@@ -539,28 +539,34 @@ const siteData = {
             "goals": [
                 {
                     "minute": "5",
-                    "player": "Jaidon Anthony",
+                    "player": "J. Anthony",
                     "team": "away"
                 },
                 {
                     "minute": "27",
-                    "player": "Jack Rudoni",
+                    "player": "J. Rudoni",
                     "team": "home"
                 },
                 {
                     "minute": "45",
-                    "player": "Igor Thiago",
+                    "player": "I. Thiago",
                     "team": "away"
                 },
                 {
                     "minute": "87",
-                    "player": "Fabio Carvalho",
+                    "player": "F. Carvalho",
                     "team": "away"
                 }
             ],
             "cards": [
                 {
                     "minute": "10",
+                    "player": "Frank Onyeka",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "66",
                     "player": "Frank Onyeka",
                     "team": "home",
                     "type": "yellow"
@@ -635,7 +641,7 @@ const siteData = {
             "goals": [
                 {
                     "minute": "10",
-                    "player": "Thibault Klidjé",
+                    "player": "T. Klidje",
                     "team": "home"
                 }
             ],
@@ -704,17 +710,17 @@ const siteData = {
             "goals": [
                 {
                     "minute": "22",
-                    "player": "Joe Hugill",
+                    "player": "J. Hugill",
                     "team": "home"
                 },
                 {
-                    "minute": "45+3",
-                    "player": "Joe Hugill",
+                    "minute": "45",
+                    "player": "J. Hugill",
                     "team": "home"
                 },
                 {
                     "minute": "83",
-                    "player": "Ben Parkinson",
+                    "player": "B. Parkinson",
                     "team": "away"
                 }
             ],
@@ -801,12 +807,12 @@ const siteData = {
             "goals": [
                 {
                     "minute": "8",
-                    "player": "Lukas Fadinger",
+                    "player": "L. Fadinger",
                     "team": "away"
                 },
                 {
                     "minute": "21",
-                    "player": "Kevin Nisbet",
+                    "player": "K. Nisbet",
                     "team": "home"
                 }
             ],
@@ -881,17 +887,17 @@ const siteData = {
             "goals": [
                 {
                     "minute": "15",
-                    "player": "Min-su Kim",
+                    "player": "M. Kim",
                     "team": "home"
                 },
                 {
                     "minute": "28",
-                    "player": "Min-su Kim",
+                    "player": "M. Kim",
                     "team": "home"
                 },
                 {
                     "minute": "71",
-                    "player": "James Penrice",
+                    "player": "J. Penrice",
                     "team": "home"
                 }
             ],
@@ -1046,17 +1052,17 @@ const siteData = {
             "goals": [
                 {
                     "minute": "19",
-                    "player": "Camilo Duran",
+                    "player": "C. Duran",
                     "team": "away"
                 },
                 {
                     "minute": "42",
-                    "player": "Bert Esselink",
+                    "player": "B. Esselink",
                     "team": "home"
                 },
                 {
                     "minute": "61",
-                    "player": "Camilo Duran",
+                    "player": "C. Duran",
                     "team": "away"
                 }
             ],
@@ -1131,22 +1137,22 @@ const siteData = {
             "goals": [
                 {
                     "minute": "37",
-                    "player": "Moises Caicedo",
+                    "player": "M. Caicedo",
                     "team": "away"
                 },
                 {
                     "minute": "50",
-                    "player": "Moises Caicedo",
+                    "player": "M. Caicedo",
                     "team": "away"
                 },
                 {
                     "minute": "78",
-                    "player": "Morgan Rogers",
+                    "player": "M. Rogers",
                     "team": "away"
                 },
                 {
                     "minute": "83",
-                    "player": "João Pedro",
+                    "player": "Joao Pedro",
                     "team": "away"
                 }
             ],
@@ -1227,37 +1233,37 @@ const siteData = {
             "goals": [
                 {
                     "minute": "21",
-                    "player": "Pau Torres",
+                    "player": "P. Torres",
                     "team": "home"
                 },
                 {
                     "minute": "26",
-                    "player": "John McGinn",
+                    "player": "J. McGinn",
                     "team": "home"
                 },
                 {
-                    "minute": "45+8",
-                    "player": "Treymaurice Nyoni",
+                    "minute": "45",
+                    "player": "T. Nyoni",
                     "team": "away"
                 },
                 {
                     "minute": "62",
-                    "player": "Alexis Mac Allister",
+                    "player": "A. Mac Allister",
                     "team": "away"
                 },
                 {
                     "minute": "71",
-                    "player": "Federico Chiesa",
+                    "player": "F. Chiesa",
                     "team": "away"
                 },
                 {
                     "minute": "87",
-                    "player": "Lewis Koumas",
+                    "player": "L. Koumas",
                     "team": "away"
                 },
                 {
                     "minute": "89",
-                    "player": "Florian Wirtz",
+                    "player": "F. Wirtz",
                     "team": "away"
                 }
             ],
@@ -1276,7 +1282,7 @@ const siteData = {
                 },
                 {
                     "minute": "56",
-                    "player": "Ronald Araujo",
+                    "player": "Ronald Araújo",
                     "team": "away",
                     "type": "yellow"
                 },
@@ -1344,12 +1350,12 @@ const siteData = {
             "goals": [
                 {
                     "minute": "3",
-                    "player": "Yanis Begraoui",
+                    "player": "Y. Begraoui",
                     "team": "home"
                 },
                 {
                     "minute": "60",
-                    "player": "Steven Baseya",
+                    "player": "S. Baseya",
                     "team": "away"
                 }
             ],
@@ -2687,7 +2693,7 @@ const siteData = {
             }
         ]
     },
-    "standingsUpdated": "31/12/2026 10:16 WIB",
+    "standingsUpdated": "31/12/2026 18:47 WIB",
     "topScorers": {
         "Premier League": [
             {
@@ -2716,14 +2722,22 @@ const siteData = {
             },
             {
                 "rank": 4,
+                "name": "H. Barnes",
+                "photo": "https://media.api-sports.io/football/players/18778.png",
+                "team": "Newcastle",
+                "teamLogo": "https://media.api-sports.io/football/teams/34.png",
+                "value": 10
+            },
+            {
+                "rank": 5,
                 "name": "João Pedro",
                 "photo": "https://media.api-sports.io/football/players/10329.png",
                 "team": "Chelsea",
                 "teamLogo": "https://media.api-sports.io/football/teams/49.png",
-                "value": 8
+                "value": 9
             },
             {
-                "rank": 5,
+                "rank": 6,
                 "name": "Alysson Edward",
                 "photo": "https://media.api-sports.io/football/players/464004.png",
                 "team": "Aston Villa",
@@ -2731,15 +2745,23 @@ const siteData = {
                 "value": 8
             },
             {
-                "rank": 6,
-                "name": "H. Barnes",
-                "photo": "https://media.api-sports.io/football/players/18778.png",
-                "team": "Newcastle",
-                "teamLogo": "https://media.api-sports.io/football/teams/34.png",
+                "rank": 7,
+                "name": "Bruno Fernandes",
+                "photo": "https://media.api-sports.io/football/players/1485.png",
+                "team": "Manchester United",
+                "teamLogo": "https://media.api-sports.io/football/teams/33.png",
                 "value": 8
             },
             {
-                "rank": 7,
+                "rank": 8,
+                "name": "M. Rogers",
+                "photo": "https://media.api-sports.io/football/players/19170.png",
+                "team": "Chelsea",
+                "teamLogo": "https://media.api-sports.io/football/teams/49.png",
+                "value": 7
+            },
+            {
+                "rank": 9,
                 "name": "T. Barry",
                 "photo": "https://media.api-sports.io/football/players/343684.png",
                 "team": "Everton",
@@ -2747,27 +2769,11 @@ const siteData = {
                 "value": 7
             },
             {
-                "rank": 8,
+                "rank": 10,
                 "name": "A. Isak",
                 "photo": "https://media.api-sports.io/football/players/2864.png",
                 "team": "Liverpool",
                 "teamLogo": "https://media.api-sports.io/football/teams/40.png",
-                "value": 7
-            },
-            {
-                "rank": 9,
-                "name": "K. Havertz",
-                "photo": "https://media.api-sports.io/football/players/978.png",
-                "team": "Arsenal",
-                "teamLogo": "https://media.api-sports.io/football/teams/42.png",
-                "value": 7
-            },
-            {
-                "rank": 10,
-                "name": "Bruno Fernandes",
-                "photo": "https://media.api-sports.io/football/players/1485.png",
-                "team": "Manchester United",
-                "teamLogo": "https://media.api-sports.io/football/teams/33.png",
                 "value": 7
             }
         ],
@@ -3186,19 +3192,19 @@ const siteData = {
         "Premier League": [
             {
                 "rank": 1,
+                "name": "F. Wirtz",
+                "photo": "https://media.api-sports.io/football/players/203224.png",
+                "team": "Liverpool",
+                "teamLogo": "https://media.api-sports.io/football/teams/40.png",
+                "value": 8
+            },
+            {
+                "rank": 2,
                 "name": "J. Manzambi",
                 "photo": "https://media.api-sports.io/football/players/406244.png",
                 "team": "Aston Villa",
                 "teamLogo": "https://media.api-sports.io/football/teams/66.png",
                 "value": 8
-            },
-            {
-                "rank": 2,
-                "name": "F. Wirtz",
-                "photo": "https://media.api-sports.io/football/players/203224.png",
-                "team": "Liverpool",
-                "teamLogo": "https://media.api-sports.io/football/teams/40.png",
-                "value": 6
             },
             {
                 "rank": 3,
@@ -7504,7 +7510,7 @@ const siteData = {
                 "player": "Lamine Yamal",
                 "photo": "https://media.api-sports.io/football/players/386828.png",
                 "reason": "Hamstring Injury",
-                "since": "2027-01-02"
+                "since": "2026-12-19"
             },
             {
                 "player": "Pedri",
@@ -23512,7 +23518,7 @@ const siteData = {
                 "time": "19:30",
                 "home": "Brighton",
                 "away": "Manchester United",
-                "stadium": "American Express Stadium",
+                "stadium": "Amex Stadium",
                 "round": "Pekan 19",
                 "statusCode": "NS",
                 "homeLogo": "https://media.api-sports.io/football/teams/51.png",
@@ -23692,7 +23698,7 @@ const siteData = {
                 "time": "21:00",
                 "home": "Torino",
                 "away": "Venezia",
-                "stadium": "Stadio Olimpico Grande Torino",
+                "stadium": "Stadio Olimpico di Torino",
                 "round": "Pekan 17",
                 "statusCode": "NS",
                 "homeLogo": "https://media.api-sports.io/football/teams/503.png",
@@ -23969,27 +23975,27 @@ const siteData = {
                 "awayLogo": "https://media.api-sports.io/football/teams/250.png",
                 "prediction": "2 - 1",
                 "odds": {
-                    "home": 50,
-                    "draw": 50,
-                    "away": 33
+                    "home": 45,
+                    "draw": 45,
+                    "away": 10
                 },
-                "advice": "Winner : Heart Of Midlothian",
+                "advice": "Double chance : Heart Of Midlothian or draw",
                 "comparison": {
                     "form": {
-                        "home": 67,
-                        "away": 33
+                        "home": 53,
+                        "away": 47
                     },
                     "att": {
-                        "home": 70,
-                        "away": 30
+                        "home": 59,
+                        "away": 41
                     },
                     "def": {
-                        "home": 62,
-                        "away": 38
+                        "home": 64,
+                        "away": 36
                     },
                     "poisson": {
-                        "home": 79,
-                        "away": 21
+                        "home": 78,
+                        "away": 22
                     },
                     "h2h": {
                         "home": 62,
@@ -24012,29 +24018,29 @@ const siteData = {
                 "statusCode": "NS",
                 "homeLogo": "https://media.api-sports.io/football/teams/256.png",
                 "awayLogo": "https://media.api-sports.io/football/teams/258.png",
-                "prediction": "2 - 2",
+                "prediction": "2 - 1",
                 "odds": {
-                    "home": 35,
-                    "draw": 35,
-                    "away": 30
+                    "home": 45,
+                    "draw": 45,
+                    "away": 10
                 },
                 "advice": "Double chance : Motherwell or draw",
                 "comparison": {
                     "form": {
-                        "home": 56,
-                        "away": 44
+                        "home": 71,
+                        "away": 29
                     },
                     "att": {
-                        "home": 24,
-                        "away": 76
+                        "home": 40,
+                        "away": 60
                     },
                     "def": {
-                        "home": 73,
-                        "away": 27
+                        "home": 70,
+                        "away": 30
                     },
                     "poisson": {
-                        "home": 55,
-                        "away": 45
+                        "home": 54,
+                        "away": 46
                     },
                     "h2h": {
                         "home": 50,
@@ -24057,29 +24063,29 @@ const siteData = {
                 "statusCode": "NS",
                 "homeLogo": "https://media.api-sports.io/football/teams/1389.png",
                 "awayLogo": "https://media.api-sports.io/football/teams/249.png",
-                "prediction": "1 - 1",
+                "prediction": "1 - 2",
                 "odds": {
-                    "home": 35,
-                    "draw": 35,
-                    "away": 30
+                    "home": 10,
+                    "draw": 45,
+                    "away": 45
                 },
-                "advice": "Double chance : Falkirk or draw",
+                "advice": "Double chance : draw or Hibernian",
                 "comparison": {
                     "form": {
-                        "home": 43,
-                        "away": 57
+                        "home": 22,
+                        "away": 78
                     },
                     "att": {
-                        "home": 38,
-                        "away": 63
+                        "home": 33,
+                        "away": 67
                     },
                     "def": {
-                        "home": 64,
-                        "away": 36
+                        "home": 50,
+                        "away": 50
                     },
                     "poisson": {
-                        "home": 53,
-                        "away": 47
+                        "home": 52,
+                        "away": 48
                     },
                     "h2h": {
                         "home": 50,
