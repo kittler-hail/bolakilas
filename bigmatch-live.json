@@ -3,7 +3,7 @@
   "home": "Manchester United",
   "away": "Sunderland",
   "statusCode": "FT",
-  "updatedAt": "31/12/2026 06:29 WIB",
+  "updatedAt": "31/12/2026 10:50 WIB",
   "statistics": {
     "home": {
       "possession": 59,
@@ -16,8 +16,8 @@
       "redCards": 0,
       "shotsInsidebox": 7,
       "shotsOutsidebox": 2,
-      "passesTotal": 532,
-      "passesAccurate": 457,
+      "passesTotal": 530,
+      "passesAccurate": 455,
       "passesPct": null
     },
     "away": {
@@ -31,7 +31,7 @@
       "redCards": 0,
       "shotsInsidebox": 4,
       "shotsOutsidebox": 2,
-      "passesTotal": 357,
+      "passesTotal": 355,
       "passesAccurate": 284,
       "passesPct": null
     }
@@ -191,7 +191,7 @@
           "number": 13,
           "name": "L. O&apos;Nien",
           "position": "Bek",
-          "rating": "6.1"
+          "rating": "6.4"
         },
         {
           "number": 32,
@@ -259,7 +259,7 @@
           "number": 28,
           "name": "E. Le Fée",
           "position": "Gelandang",
-          "rating": "6.3"
+          "rating": "6.1"
         },
         {
           "number": 77,
