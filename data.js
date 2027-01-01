@@ -1,7 +1,7 @@
 /* =========================================================
    BOLAKILAS — DATA HARIAN
    File ini di-generate OTOMATIS oleh fetch-schedule.js (sumber data:
-   API-Football v3) pada 2027-01-01T17:50:53.034Z.
+   API-Football v3) pada 2027-01-01T23:02:54.403Z.
 
    Field hasil fetch (matches, standings, history, upcoming) akan
    TERTIMPA tiap kali script dijalankan ulang — jangan diedit manual.
@@ -24,7 +24,10 @@ const siteData = {
         "stadium": "Elland Road",
         "prediction": "2 - 1",
         "analysis": "Leeds bertemu Everton dalam laga Premier League. Analisis API-Football: Winner : Leeds.",
-        "statusCode": "NS",
+        "statusCode": "FT",
+        "minuteDisplay": "FT",
+        "homeScore": 3,
+        "awayScore": 1,
         "odds": {
             "home": 45,
             "draw": 45,
@@ -42,6 +45,11 @@ const siteData = {
         "awayLogo": "https://media.api-sports.io/football/teams/45.png",
         "h2h": [
             {
+                "home": "Leeds",
+                "away": "Everton",
+                "score": "3-1"
+            },
+            {
                 "home": "Everton",
                 "away": "Leeds",
                 "score": "1-1"
@@ -60,26 +68,21 @@ const siteData = {
                 "home": "Leeds",
                 "away": "Everton",
                 "score": "1-1"
-            },
-            {
-                "home": "Everton",
-                "away": "Leeds",
-                "score": "3-0"
             }
         ],
         "form": {
             "home": {
                 "results": [
-                    "W",
                     "D",
                     "W",
                     "L",
+                    "W",
                     "W"
                 ],
                 "cleanSheets": 8,
                 "failedToScore": 6,
-                "goalsFor": 27,
-                "goalsAgainst": 14,
+                "goalsFor": 30,
+                "goalsAgainst": 15,
                 "winStreak": 3,
                 "attack": 71,
                 "defense": 73
@@ -111,7 +114,10 @@ const siteData = {
             "away": "Everton",
             "stadium": "Elland Road",
             "round": "Pekan 19",
-            "statusCode": "NS",
+            "statusCode": "FT",
+            "minuteDisplay": "FT",
+            "homeScore": 3,
+            "awayScore": 1,
             "homeLogo": "https://media.api-sports.io/football/teams/63.png",
             "awayLogo": "https://media.api-sports.io/football/teams/45.png",
             "prediction": "2 - 1",
@@ -146,7 +152,55 @@ const siteData = {
                     "home": 33,
                     "away": 67
                 }
-            }
+            },
+            "goals": [
+                {
+                    "minute": "9",
+                    "player": "Noah Okafor",
+                    "team": "home"
+                },
+                {
+                    "minute": "24",
+                    "player": "Sean Longstaff",
+                    "team": "home"
+                },
+                {
+                    "minute": "45",
+                    "player": "Dominic Calvert-Lewin",
+                    "team": "home"
+                },
+                {
+                    "minute": "80",
+                    "player": "Charly Alcaraz",
+                    "team": "away"
+                }
+            ],
+            "cards": [
+                {
+                    "minute": "46",
+                    "player": "Vitaliy Mykolenko",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "76",
+                    "player": "Jayden Bogle",
+                    "team": "home",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "88",
+                    "player": "Harrison Armstrong",
+                    "team": "away",
+                    "type": "yellow"
+                },
+                {
+                    "minute": "90",
+                    "player": "James Garner",
+                    "team": "away",
+                    "type": "yellow"
+                }
+            ]
         },
         {
             "league": "Serie A",
@@ -956,6 +1010,17 @@ const siteData = {
             },
             {
                 "rank": 4,
+                "team": "Leeds",
+                "logo": "https://media.api-sports.io/football/teams/63.png",
+                "played": 19,
+                "win": 9,
+                "draw": 6,
+                "lose": 4,
+                "gd": 15,
+                "points": 33
+            },
+            {
+                "rank": 5,
                 "team": "Liverpool",
                 "logo": "https://media.api-sports.io/football/teams/40.png",
                 "played": 18,
@@ -964,17 +1029,6 @@ const siteData = {
                 "lose": 3,
                 "gd": 10,
                 "points": 33
-            },
-            {
-                "rank": 5,
-                "team": "Leeds",
-                "logo": "https://media.api-sports.io/football/teams/63.png",
-                "played": 18,
-                "win": 8,
-                "draw": 6,
-                "lose": 4,
-                "gd": 13,
-                "points": 30
             },
             {
                 "rank": 6,
@@ -1068,11 +1122,11 @@ const siteData = {
                 "rank": 14,
                 "team": "Everton",
                 "logo": "https://media.api-sports.io/football/teams/45.png",
-                "played": 18,
+                "played": 19,
                 "win": 4,
                 "draw": 7,
-                "lose": 7,
-                "gd": -7,
+                "lose": 8,
+                "gd": -9,
                 "points": 19
             },
             {
@@ -2187,7 +2241,7 @@ const siteData = {
             }
         ]
     },
-    "standingsUpdated": "02/01/2027 00:50 WIB",
+    "standingsUpdated": "02/01/2027 06:02 WIB",
     "topScorers": {
         "Premier League": [
             {
@@ -3412,7 +3466,7 @@ const siteData = {
                 "player": "M. de Ligt",
                 "photo": "https://media.api-sports.io/football/players/532.png",
                 "reason": "Injury",
-                "since": "2027-01-02"
+                "since": "2026-12-30"
             },
             {
                 "player": "C. Baleba",
@@ -3893,8 +3947,8 @@ const siteData = {
             {
                 "player": "B. Barcola",
                 "photo": "https://media.api-sports.io/football/players/161904.png",
-                "reason": "Leg Injury",
-                "since": "2027-01-02"
+                "reason": "Injury",
+                "since": "2026-12-30"
             },
             {
                 "player": "A. Mac Allister",
@@ -4930,7 +4984,7 @@ const siteData = {
                 "player": "C. Rigg",
                 "photo": "https://media.api-sports.io/football/players/339201.png",
                 "reason": "Injury",
-                "since": "2027-01-02"
+                "since": "2026-12-30"
             },
             {
                 "player": "N. Angulo",
@@ -5311,6 +5365,12 @@ const siteData = {
                 "photo": "https://media.api-sports.io/football/players/47264.png",
                 "reason": "Red Card",
                 "since": "2026-12-19"
+            },
+            {
+                "player": "A. Danjuma",
+                "photo": "https://media.api-sports.io/football/players/83.png",
+                "reason": "Foot Injury",
+                "since": "2027-01-02"
             }
         ],
         "alaves": [
@@ -5701,7 +5761,7 @@ const siteData = {
             {
                 "player": "F. Lejeune",
                 "photo": "https://media.api-sports.io/football/players/18895.png",
-                "reason": "Injury",
+                "reason": "Muscle Injury",
                 "since": "2027-01-02"
             }
         ],
@@ -5920,7 +5980,7 @@ const siteData = {
                 "player": "K. Garcia",
                 "photo": "https://media.api-sports.io/football/players/47396.png",
                 "reason": "Hamstring Injury",
-                "since": "2027-01-02"
+                "since": "2026-12-19"
             },
             {
                 "player": "J. Puado",
@@ -6042,13 +6102,13 @@ const siteData = {
                 "player": "J. Toljan",
                 "photo": "https://media.api-sports.io/football/players/1118.png",
                 "reason": "Hamstring Injury",
-                "since": "2027-01-02"
+                "since": "2026-12-20"
             },
             {
                 "player": "O. Rey",
                 "photo": "https://media.api-sports.io/football/players/106727.png",
                 "reason": "Groin Injury",
-                "since": "2027-01-02"
+                "since": "2026-12-20"
             },
             {
                 "player": "D. Requena",
@@ -6080,7 +6140,7 @@ const siteData = {
                 "player": "A. Sorloth",
                 "photo": "https://media.api-sports.io/football/players/8492.png",
                 "reason": "Calf Injury",
-                "since": "2027-01-02"
+                "since": "2026-12-20"
             },
             {
                 "player": "O. Vargas",
@@ -6489,8 +6549,8 @@ const siteData = {
             {
                 "player": "J. Gorrotxategi",
                 "photo": "https://media.api-sports.io/football/players/287654.png",
-                "reason": "Broken Nose",
-                "since": "2027-01-02"
+                "reason": "Groin Injury",
+                "since": "2026-08-26"
             },
             {
                 "player": "G. Guedes",
@@ -6586,6 +6646,12 @@ const siteData = {
                 "player": "J. Ochieng",
                 "photo": "https://media.api-sports.io/football/players/387139.png",
                 "reason": "Ankle Injury",
+                "since": "2027-01-02"
+            },
+            {
+                "player": "C. Soler",
+                "photo": "https://media.api-sports.io/football/players/930.png",
+                "reason": "Muscle Injury",
                 "since": "2027-01-02"
             }
         ],
@@ -7084,7 +7150,7 @@ const siteData = {
                 "player": "A. Zanoli",
                 "photo": "https://media.api-sports.io/football/players/162907.png",
                 "reason": "Thigh Injury",
-                "since": "2027-01-03"
+                "since": "2026-12-20"
             },
             {
                 "player": "N. Zaniolo",
@@ -7286,7 +7352,7 @@ const siteData = {
                 "player": "C. Augusto",
                 "photo": "https://media.api-sports.io/football/players/10238.png",
                 "reason": "Calf Injury",
-                "since": "2027-01-03"
+                "since": "2026-12-18"
             },
             {
                 "player": "A. Diouf",
@@ -7428,7 +7494,7 @@ const siteData = {
                 "player": "B. Franjic",
                 "photo": "https://media.api-sports.io/football/players/14704.png",
                 "reason": "Shoulder Injury",
-                "since": "2027-01-02"
+                "since": "2026-12-20"
             },
             {
                 "player": "A. Adorante",
@@ -7473,21 +7539,9 @@ const siteData = {
                 "since": "2027-01-02"
             },
             {
-                "player": "K. Perez",
-                "photo": "https://media.api-sports.io/football/players/107153.png",
-                "reason": "Illness",
-                "since": "2027-01-02"
-            },
-            {
                 "player": "S. Sohm",
                 "photo": "https://media.api-sports.io/football/players/1014.png",
                 "reason": "Muscle Injury",
-                "since": "2027-01-02"
-            },
-            {
-                "player": "J. Yeboah",
-                "photo": "https://media.api-sports.io/football/players/25414.png",
-                "reason": "Illness",
                 "since": "2027-01-02"
             }
         ],
@@ -7765,8 +7819,8 @@ const siteData = {
             {
                 "player": "M. Nzola",
                 "photo": "https://media.api-sports.io/football/players/31318.png",
-                "reason": "Lacking Match Fitness",
-                "since": "2026-09-19"
+                "reason": "Inactive",
+                "since": "2027-01-02"
             },
             {
                 "player": "Y. Trepy",
@@ -8010,7 +8064,7 @@ const siteData = {
                 "player": "P. Estupinan",
                 "photo": "https://media.api-sports.io/football/players/46731.png",
                 "reason": "Knee Injury",
-                "since": "2027-01-02"
+                "since": "2026-12-19"
             }
         ],
         "rb-leipzig": [
@@ -8282,7 +8336,7 @@ const siteData = {
                 "player": "R. Orsolini",
                 "photo": "https://media.api-sports.io/football/players/30488.png",
                 "reason": "Chest Injury",
-                "since": "2027-01-03"
+                "since": "2026-12-20"
             },
             {
                 "player": "A. Dovbyk",
@@ -8397,7 +8451,7 @@ const siteData = {
             {
                 "player": "N. Rovella",
                 "photo": "https://media.api-sports.io/football/players/30784.png",
-                "reason": "Inactive",
+                "reason": "Muscle Injury",
                 "since": "2027-01-02"
             },
             {
@@ -8571,12 +8625,6 @@ const siteData = {
                 "since": "2027-01-02"
             },
             {
-                "player": "P. Gollini",
-                "photo": "https://media.api-sports.io/football/players/30418.png",
-                "reason": "Personal Reasons",
-                "since": "2027-01-02"
-            },
-            {
                 "player": "M. Hermoso",
                 "photo": "https://media.api-sports.io/football/players/2669.png",
                 "reason": "Leg Injury",
@@ -8629,8 +8677,14 @@ const siteData = {
             {
                 "player": "I. Monterisi",
                 "photo": "https://media.api-sports.io/football/players/180586.png",
-                "reason": "Yellow Cards",
-                "since": "2026-12-18"
+                "reason": "Back Injury",
+                "since": "2027-01-02"
+            },
+            {
+                "player": "A. Oyono",
+                "photo": "https://media.api-sports.io/football/players/191417.png",
+                "reason": "Ankle Injury",
+                "since": "2027-01-02"
             }
         ],
         "napoli": [
@@ -10686,7 +10740,7 @@ const siteData = {
                 "player": "F. Balde",
                 "photo": "https://media.api-sports.io/football/players/380939.png",
                 "reason": "Leg Injury",
-                "since": "2027-01-03"
+                "since": "2026-12-12"
             },
             {
                 "player": "J. Panichelli",
@@ -10903,6 +10957,12 @@ const siteData = {
                 "photo": "https://media.api-sports.io/football/players/394740.png",
                 "reason": "Inactive",
                 "since": "2027-01-02"
+            },
+            {
+                "player": "S. Hidalgo",
+                "photo": "https://media.api-sports.io/football/players/362741.png",
+                "reason": "Injury",
+                "since": "2027-01-02"
             }
         ],
         "lyon": [
@@ -11068,7 +11128,7 @@ const siteData = {
                 "player": "P. Gozzi",
                 "photo": "https://media.api-sports.io/football/players/859.png",
                 "reason": "Hamstring Injury",
-                "since": "2027-01-02"
+                "since": "2026-12-12"
             },
             {
                 "player": "M. Ifnaoui",
@@ -11115,8 +11175,8 @@ const siteData = {
             {
                 "player": "R. Ripart",
                 "photo": "https://media.api-sports.io/football/players/21451.png",
-                "reason": "Muscle Injury",
-                "since": "2027-01-02"
+                "reason": "Injury",
+                "since": "2026-12-12"
             }
         ],
         "paris-fc": [
@@ -11363,8 +11423,8 @@ const siteData = {
             {
                 "player": "J. Lefort",
                 "photo": "https://media.api-sports.io/football/players/21381.png",
-                "reason": "Groin Injury",
-                "since": "2026-12-05"
+                "reason": "Hip Injury",
+                "since": "2027-01-02"
             },
             {
                 "player": "A. El Ouazzani",
@@ -11530,7 +11590,7 @@ const siteData = {
                 "player": "D. Mosengo",
                 "photo": "https://media.api-sports.io/football/players/460805.png",
                 "reason": "Ankle Injury",
-                "since": "2027-01-03"
+                "since": "2026-12-12"
             },
             {
                 "player": "E. Koffi",
@@ -11678,7 +11738,7 @@ const siteData = {
                 "player": "M. Camara",
                 "photo": "https://media.api-sports.io/football/players/24147.png",
                 "reason": "Ankle Injury",
-                "since": "2027-01-02"
+                "since": "2026-12-13"
             },
             {
                 "player": "S. Fofana",
@@ -25303,8 +25363,8 @@ const siteData = {
                         "away": 50
                     },
                     "poisson": {
-                        "home": 68,
-                        "away": 32
+                        "home": 67,
+                        "away": 33
                     },
                     "h2h": {
                         "home": 29,
