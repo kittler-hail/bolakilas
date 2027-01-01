@@ -1,7 +1,7 @@
 /* =========================================================
    BOLAKILAS — DATA HARIAN
    File ini di-generate OTOMATIS oleh fetch-schedule.js (sumber data:
-   API-Football v3) pada 2026-12-31T11:47:06.162Z.
+   API-Football v3) pada 2027-01-01T17:50:53.034Z.
 
    Field hasil fetch (matches, standings, history, upcoming) akan
    TERTIMPA tiap kali script dijalankan ulang — jangan diedit manual.
@@ -14,20 +14,17 @@
    ========================================================= */
 
 const siteData = {
-    "date": "2026-12-31",
+    "date": "2027-01-02",
     "bigMatch": {
         "league": "Premier League",
-        "date": "2026-12-31",
-        "time": "02:30",
-        "home": "Manchester United",
-        "away": "Sunderland",
-        "stadium": "Old Trafford",
-        "prediction": "3 - 2",
-        "analysis": "Manchester United bertemu Sunderland dalam laga Premier League. Analisis API-Football: Double chance : Manchester United or draw.",
-        "statusCode": "FT",
-        "minuteDisplay": "FT",
-        "homeScore": 2,
-        "awayScore": 0,
+        "date": "2027-01-02",
+        "time": "03:00",
+        "home": "Leeds",
+        "away": "Everton",
+        "stadium": "Elland Road",
+        "prediction": "2 - 1",
+        "analysis": "Leeds bertemu Everton dalam laga Premier League. Analisis API-Football: Winner : Leeds.",
+        "statusCode": "NS",
         "odds": {
             "home": 45,
             "draw": 45,
@@ -38,1341 +35,838 @@ const siteData = {
             "draw": 45,
             "away": 10
         },
-        "apiFixtureId": 1557544,
-        "homeTeamId": 33,
-        "awayTeamId": 746,
-        "homeLogo": "https://media.api-sports.io/football/teams/33.png",
-        "awayLogo": "https://media.api-sports.io/football/teams/746.png",
+        "apiFixtureId": 1557552,
+        "homeTeamId": 63,
+        "awayTeamId": 45,
+        "homeLogo": "https://media.api-sports.io/football/teams/63.png",
+        "awayLogo": "https://media.api-sports.io/football/teams/45.png",
         "h2h": [
             {
-                "home": "Manchester United",
-                "away": "Sunderland",
-                "score": "2-0"
+                "home": "Everton",
+                "away": "Leeds",
+                "score": "1-1"
             },
             {
-                "home": "Sunderland",
-                "away": "Manchester United",
-                "score": "0-0"
+                "home": "Leeds",
+                "away": "Everton",
+                "score": "1-0"
             },
             {
-                "home": "Manchester United",
-                "away": "Sunderland",
-                "score": "2-0"
+                "home": "Everton",
+                "away": "Leeds",
+                "score": "1-0"
             },
             {
-                "home": "Sunderland",
-                "away": "Manchester United",
-                "score": "0-3"
+                "home": "Leeds",
+                "away": "Everton",
+                "score": "1-1"
             },
             {
-                "home": "Manchester United",
-                "away": "Sunderland",
-                "score": "3-1"
+                "home": "Everton",
+                "away": "Leeds",
+                "score": "3-0"
             }
         ],
         "form": {
             "home": {
                 "results": [
                     "W",
-                    "L",
-                    "L",
+                    "D",
                     "W",
+                    "L",
                     "W"
                 ],
-                "cleanSheets": 2,
+                "cleanSheets": 8,
                 "failedToScore": 6,
-                "goalsFor": 25,
-                "goalsAgainst": 35,
-                "winStreak": 1,
-                "attack": 53,
-                "defense": 43
+                "goalsFor": 27,
+                "goalsAgainst": 14,
+                "winStreak": 3,
+                "attack": 71,
+                "defense": 73
             },
             "away": {
                 "results": [
-                    "W",
                     "D",
-                    "D",
-                    "W",
-                    "L"
+                    "L",
+                    "L",
+                    "L",
+                    "D"
                 ],
-                "cleanSheets": 6,
-                "failedToScore": 7,
-                "goalsFor": 16,
-                "goalsAgainst": 27,
-                "winStreak": 1,
-                "attack": 47,
-                "defense": 57
+                "cleanSheets": 5,
+                "failedToScore": 6,
+                "goalsFor": 18,
+                "goalsAgainst": 25,
+                "winStreak": 2,
+                "attack": 29,
+                "defense": 27
             }
         }
     },
     "matches": [
         {
             "league": "Premier League",
-            "date": "2026-12-31",
-            "time": "02:30",
-            "home": "Manchester United",
-            "away": "Sunderland",
-            "stadium": "Old Trafford",
-            "round": "Pekan 18",
-            "statusCode": "FT",
-            "minuteDisplay": "FT",
-            "homeScore": 2,
-            "awayScore": 0,
-            "homeLogo": "https://media.api-sports.io/football/teams/33.png",
-            "awayLogo": "https://media.api-sports.io/football/teams/746.png",
-            "prediction": "3 - 2",
+            "date": "2027-01-02",
+            "time": "03:00",
+            "home": "Leeds",
+            "away": "Everton",
+            "stadium": "Elland Road",
+            "round": "Pekan 19",
+            "statusCode": "NS",
+            "homeLogo": "https://media.api-sports.io/football/teams/63.png",
+            "awayLogo": "https://media.api-sports.io/football/teams/45.png",
+            "prediction": "2 - 1",
             "odds": {
                 "home": 45,
                 "draw": 45,
                 "away": 10
             },
-            "advice": "Double chance : Manchester United or draw",
+            "advice": "Winner : Leeds",
             "comparison": {
                 "form": {
-                    "home": 43,
-                    "away": 57
+                    "home": 83,
+                    "away": 17
                 },
                 "att": {
+                    "home": 71,
+                    "away": 29
+                },
+                "def": {
+                    "home": 73,
+                    "away": 27
+                },
+                "poisson": {
+                    "home": 88,
+                    "away": 12
+                },
+                "h2h": {
+                    "home": 38,
+                    "away": 62
+                },
+                "goals": {
+                    "home": 33,
+                    "away": 67
+                }
+            }
+        },
+        {
+            "league": "Serie A",
+            "date": "2027-01-02",
+            "time": "18:30",
+            "home": "Cagliari",
+            "away": "Genoa",
+            "stadium": "Unipol Domus",
+            "round": "Pekan 17",
+            "statusCode": "NS",
+            "homeLogo": "https://media.api-sports.io/football/teams/490.png",
+            "awayLogo": "https://media.api-sports.io/football/teams/495.png",
+            "prediction": "1 - 2",
+            "odds": {
+                "home": 10,
+                "draw": 45,
+                "away": 45
+            },
+            "advice": "Combo Double chance : draw or Genoa and -3.5 goals",
+            "comparison": {
+                "form": {
+                    "home": 20,
+                    "away": 80
+                },
+                "att": {
+                    "home": 20,
+                    "away": 80
+                },
+                "def": {
+                    "home": 61,
+                    "away": 39
+                },
+                "poisson": {
+                    "home": 58,
+                    "away": 42
+                },
+                "h2h": {
+                    "home": 25,
+                    "away": 75
+                },
+                "goals": {
+                    "home": 33,
+                    "away": 67
+                }
+            }
+        },
+        {
+            "league": "Premier League",
+            "date": "2027-01-02",
+            "time": "19:30",
+            "home": "Brighton",
+            "away": "Manchester United",
+            "stadium": "American Express Stadium",
+            "round": "Pekan 19",
+            "statusCode": "NS",
+            "homeLogo": "https://media.api-sports.io/football/teams/51.png",
+            "awayLogo": "https://media.api-sports.io/football/teams/33.png",
+            "prediction": "2 - 1",
+            "odds": {
+                "home": 45,
+                "draw": 45,
+                "away": 10
+            },
+            "advice": "Double chance : Brighton or draw",
+            "comparison": {
+                "form": {
+                    "home": 55,
+                    "away": 45
+                },
+                "att": {
+                    "home": 52,
+                    "away": 48
+                },
+                "def": {
+                    "home": 75,
+                    "away": 25
+                },
+                "poisson": {
+                    "home": 94,
+                    "away": 6
+                },
+                "h2h": {
+                    "home": 60,
+                    "away": 40
+                },
+                "goals": {
+                    "home": 48,
+                    "away": 52
+                }
+            }
+        },
+        {
+            "league": "Scottish Premiership",
+            "date": "2027-01-02",
+            "time": "19:30",
+            "home": "Dundee",
+            "away": "Dundee Utd",
+            "stadium": "Dens Park",
+            "round": "Pekan 22",
+            "statusCode": "NS",
+            "homeLogo": "https://media.api-sports.io/football/teams/253.png",
+            "awayLogo": "https://media.api-sports.io/football/teams/1386.png",
+            "prediction": "1 - 2",
+            "odds": {
+                "home": 10,
+                "draw": 45,
+                "away": 45
+            },
+            "advice": "Double chance : draw or Dundee Utd",
+            "comparison": {
+                "form": {
+                    "home": 40,
+                    "away": 60
+                },
+                "att": {
+                    "home": 50,
+                    "away": 50
+                },
+                "def": {
+                    "home": 33,
+                    "away": 67
+                },
+                "poisson": {
+                    "home": 39,
+                    "away": 61
+                },
+                "h2h": {
+                    "home": 50,
+                    "away": 50
+                },
+                "goals": {
+                    "home": 42,
+                    "away": 58
+                }
+            }
+        },
+        {
+            "league": "LaLiga",
+            "date": "2027-01-02",
+            "time": "20:00",
+            "home": "Rayo Vallecano",
+            "away": "Atletico Madrid",
+            "stadium": "Estadio de Vallecas",
+            "round": "Pekan 18",
+            "statusCode": "NS",
+            "homeLogo": "https://media.api-sports.io/football/teams/728.png",
+            "awayLogo": "https://media.api-sports.io/football/teams/530.png",
+            "prediction": "2 - 3",
+            "odds": {
+                "home": 10,
+                "draw": 45,
+                "away": 45
+            },
+            "advice": "Combo Double chance : draw or Atletico Madrid and +1.5 goals",
+            "comparison": {
+                "form": {
+                    "home": 56,
+                    "away": 44
+                },
+                "att": {
+                    "home": 32,
+                    "away": 68
+                },
+                "def": {
+                    "home": 55,
+                    "away": 45
+                },
+                "poisson": {
+                    "home": 26,
+                    "away": 74
+                },
+                "h2h": {
+                    "home": 29,
+                    "away": 71
+                },
+                "goals": {
+                    "home": 44,
+                    "away": 56
+                }
+            }
+        },
+        {
+            "league": "Serie A",
+            "date": "2027-01-02",
+            "time": "21:00",
+            "home": "Fiorentina",
+            "away": "Lazio",
+            "stadium": "Stadio Artemio Franchi",
+            "round": "Pekan 17",
+            "statusCode": "NS",
+            "homeLogo": "https://media.api-sports.io/football/teams/502.png",
+            "awayLogo": "https://media.api-sports.io/football/teams/487.png",
+            "prediction": "1 - 2",
+            "odds": {
+                "home": 10,
+                "draw": 45,
+                "away": 45
+            },
+            "advice": "Combo Winner : Lazio and +1.5 goals",
+            "comparison": {
+                "form": {
+                    "home": 19,
+                    "away": 81
+                },
+                "att": {
+                    "home": 21,
+                    "away": 79
+                },
+                "def": {
+                    "home": 40,
+                    "away": 60
+                },
+                "poisson": {
+                    "home": 15,
+                    "away": 85
+                },
+                "h2h": {
+                    "home": 93,
+                    "away": 7
+                },
+                "goals": {
+                    "home": 64,
+                    "away": 36
+                }
+            }
+        },
+        {
+            "league": "Serie A",
+            "date": "2027-01-02",
+            "time": "21:00",
+            "home": "Torino",
+            "away": "Venezia",
+            "stadium": "Stadio Olimpico Grande Torino",
+            "round": "Pekan 17",
+            "statusCode": "NS",
+            "homeLogo": "https://media.api-sports.io/football/teams/503.png",
+            "awayLogo": "https://media.api-sports.io/football/teams/517.png",
+            "prediction": "2 - 1",
+            "odds": {
+                "home": 45,
+                "draw": 45,
+                "away": 10
+            },
+            "advice": "Double chance : Torino or draw",
+            "comparison": {
+                "form": {
+                    "home": 50,
+                    "away": 50
+                },
+                "att": {
+                    "home": 70,
+                    "away": 30
+                },
+                "def": {
+                    "home": 47,
+                    "away": 53
+                },
+                "poisson": {
+                    "home": 76,
+                    "away": 24
+                },
+                "h2h": {
+                    "home": 50,
+                    "away": 50
+                },
+                "goals": {
+                    "home": 50,
+                    "away": 50
+                }
+            }
+        },
+        {
+            "league": "Premier League",
+            "date": "2027-01-02",
+            "time": "22:00",
+            "home": "Liverpool",
+            "away": "Coventry",
+            "stadium": "Anfield",
+            "round": "Pekan 19",
+            "statusCode": "NS",
+            "homeLogo": "https://media.api-sports.io/football/teams/40.png",
+            "awayLogo": "https://media.api-sports.io/football/teams/1346.png",
+            "prediction": "2 - 1",
+            "odds": {
+                "home": 50,
+                "draw": 50,
+                "away": 33
+            },
+            "advice": "Double chance : Liverpool or draw",
+            "comparison": {
+                "form": {
+                    "home": 89,
+                    "away": 11
+                },
+                "att": {
+                    "home": 67,
+                    "away": 33
+                },
+                "def": {
+                    "home": 70,
+                    "away": 30
+                },
+                "poisson": {
+                    "home": 82,
+                    "away": 18
+                },
+                "h2h": {
+                    "home": 0,
+                    "away": 0
+                },
+                "goals": {
+                    "home": 0,
+                    "away": 0
+                }
+            }
+        },
+        {
+            "league": "Premier League",
+            "date": "2027-01-02",
+            "time": "22:00",
+            "home": "Arsenal",
+            "away": "Ipswich",
+            "stadium": "Emirates Stadium",
+            "round": "Pekan 19",
+            "statusCode": "NS",
+            "homeLogo": "https://media.api-sports.io/football/teams/42.png",
+            "awayLogo": "https://media.api-sports.io/football/teams/57.png",
+            "prediction": "2 - 1",
+            "odds": {
+                "home": 50,
+                "draw": 50,
+                "away": 33
+            },
+            "advice": "Winner : Arsenal",
+            "comparison": {
+                "form": {
+                    "home": 92,
+                    "away": 8
+                },
+                "att": {
+                    "home": 92,
+                    "away": 8
+                },
+                "def": {
+                    "home": 68,
+                    "away": 32
+                },
+                "poisson": {
+                    "home": 85,
+                    "away": 15
+                },
+                "h2h": {
+                    "home": 100,
+                    "away": 0
+                },
+                "goals": {
+                    "home": 82,
+                    "away": 18
+                }
+            }
+        },
+        {
+            "league": "Premier League",
+            "date": "2027-01-02",
+            "time": "22:00",
+            "home": "Brentford",
+            "away": "Crystal Palace",
+            "stadium": "Gtech Community Stadium",
+            "round": "Pekan 19",
+            "statusCode": "NS",
+            "homeLogo": "https://media.api-sports.io/football/teams/55.png",
+            "awayLogo": "https://media.api-sports.io/football/teams/52.png",
+            "prediction": "2 - 1",
+            "odds": {
+                "home": 45,
+                "draw": 45,
+                "away": 10
+            },
+            "advice": "Double chance : Brentford or draw",
+            "comparison": {
+                "form": {
+                    "home": 57,
+                    "away": 43
+                },
+                "att": {
+                    "home": 47,
+                    "away": 53
+                },
+                "def": {
+                    "home": 60,
+                    "away": 40
+                },
+                "poisson": {
+                    "home": 76,
+                    "away": 24
+                },
+                "h2h": {
+                    "home": 50,
+                    "away": 50
+                },
+                "goals": {
+                    "home": 44,
+                    "away": 56
+                }
+            }
+        },
+        {
+            "league": "Premier League",
+            "date": "2027-01-02",
+            "time": "22:00",
+            "home": "Nottingham Forest",
+            "away": "Fulham",
+            "stadium": "City Ground",
+            "round": "Pekan 19",
+            "statusCode": "NS",
+            "homeLogo": "https://media.api-sports.io/football/teams/65.png",
+            "awayLogo": "https://media.api-sports.io/football/teams/36.png",
+            "prediction": "2 - 1",
+            "odds": {
+                "home": 45,
+                "draw": 45,
+                "away": 10
+            },
+            "advice": "Double chance : Nottingham Forest or draw",
+            "comparison": {
+                "form": {
+                    "home": 86,
+                    "away": 14
+                },
+                "att": {
+                    "home": 67,
+                    "away": 33
+                },
+                "def": {
+                    "home": 65,
+                    "away": 35
+                },
+                "poisson": {
+                    "home": 61,
+                    "away": 39
+                },
+                "h2h": {
+                    "home": 7,
+                    "away": 93
+                },
+                "goals": {
+                    "home": 22,
+                    "away": 78
+                }
+            }
+        },
+        {
+            "league": "Premier League",
+            "date": "2027-01-02",
+            "time": "22:00",
+            "home": "Sunderland",
+            "away": "Hull City",
+            "stadium": "Stadium of Light",
+            "round": "Pekan 19",
+            "statusCode": "NS",
+            "homeLogo": "https://media.api-sports.io/football/teams/746.png",
+            "awayLogo": "https://media.api-sports.io/football/teams/64.png",
+            "prediction": "2 - 1",
+            "odds": {
+                "home": 45,
+                "draw": 45,
+                "away": 10
+            },
+            "advice": "Double chance : Sunderland or draw",
+            "comparison": {
+                "form": {
                     "home": 53,
                     "away": 47
                 },
+                "att": {
+                    "home": 54,
+                    "away": 46
+                },
                 "def": {
-                    "home": 43,
-                    "away": 57
+                    "home": 57,
+                    "away": 43
+                },
+                "poisson": {
+                    "home": 34,
+                    "away": 66
+                },
+                "h2h": {
+                    "home": 60,
+                    "away": 40
+                },
+                "goals": {
+                    "home": 60,
+                    "away": 40
+                }
+            }
+        },
+        {
+            "league": "Scottish Premiership",
+            "date": "2027-01-02",
+            "time": "22:00",
+            "home": "Heart Of Midlothian",
+            "away": "Kilmarnock",
+            "stadium": "Tynecastle Park",
+            "round": "Pekan 22",
+            "statusCode": "NS",
+            "homeLogo": "https://media.api-sports.io/football/teams/254.png",
+            "awayLogo": "https://media.api-sports.io/football/teams/250.png",
+            "prediction": "2 - 1",
+            "odds": {
+                "home": 45,
+                "draw": 45,
+                "away": 10
+            },
+            "advice": "Double chance : Heart Of Midlothian or draw",
+            "comparison": {
+                "form": {
+                    "home": 53,
+                    "away": 47
+                },
+                "att": {
+                    "home": 59,
+                    "away": 41
+                },
+                "def": {
+                    "home": 64,
+                    "away": 36
+                },
+                "poisson": {
+                    "home": 78,
+                    "away": 22
+                },
+                "h2h": {
+                    "home": 62,
+                    "away": 38
+                },
+                "goals": {
+                    "home": 67,
+                    "away": 33
+                }
+            }
+        },
+        {
+            "league": "Scottish Premiership",
+            "date": "2027-01-02",
+            "time": "22:00",
+            "home": "Motherwell",
+            "away": "ST Johnstone",
+            "stadium": "Fir Park",
+            "round": "Pekan 22",
+            "statusCode": "NS",
+            "homeLogo": "https://media.api-sports.io/football/teams/256.png",
+            "awayLogo": "https://media.api-sports.io/football/teams/258.png",
+            "prediction": "2 - 1",
+            "odds": {
+                "home": 45,
+                "draw": 45,
+                "away": 10
+            },
+            "advice": "Double chance : Motherwell or draw",
+            "comparison": {
+                "form": {
+                    "home": 71,
+                    "away": 29
+                },
+                "att": {
+                    "home": 40,
+                    "away": 60
+                },
+                "def": {
+                    "home": 70,
+                    "away": 30
                 },
                 "poisson": {
                     "home": 54,
                     "away": 46
                 },
                 "h2h": {
-                    "home": 71,
-                    "away": 29
-                },
-                "goals": {
-                    "home": 75,
-                    "away": 25
-                }
-            },
-            "goals": [
-                {
-                    "minute": "2",
-                    "player": "M. Rashford",
-                    "team": "home"
-                },
-                {
-                    "minute": "67",
-                    "player": "B. Fernandes",
-                    "team": "home"
-                }
-            ],
-            "cards": [
-                {
-                    "minute": "26",
-                    "player": "Bryan Mbeumo",
-                    "team": "home",
-                    "type": "yellow"
-                },
-                {
-                    "minute": "32",
-                    "player": "Jocelin Ta Bi",
-                    "team": "away",
-                    "type": "yellow"
-                },
-                {
-                    "minute": "34",
-                    "player": "Luke Shaw",
-                    "team": "home",
-                    "type": "yellow"
-                },
-                {
-                    "minute": "58",
-                    "player": "Andrey Santos",
-                    "team": "home",
-                    "type": "yellow"
-                },
-                {
-                    "minute": "64",
-                    "player": "Luke O'Nien",
-                    "team": "away",
-                    "type": "yellow"
-                },
-                {
-                    "minute": "67",
-                    "player": "Amad Diallo",
-                    "team": "home",
-                    "type": "yellow"
-                },
-                {
-                    "minute": "83",
-                    "player": "Patrick Dorgu",
-                    "team": "home",
-                    "type": "yellow"
-                }
-            ]
-        },
-        {
-            "league": "Premier League",
-            "date": "2026-12-31",
-            "time": "02:30",
-            "home": "Newcastle",
-            "away": "Nottingham Forest",
-            "stadium": "St James' Park",
-            "round": "Pekan 18",
-            "statusCode": "FT",
-            "minuteDisplay": "FT",
-            "homeScore": 2,
-            "awayScore": 2,
-            "homeLogo": "https://media.api-sports.io/football/teams/34.png",
-            "awayLogo": "https://media.api-sports.io/football/teams/65.png",
-            "prediction": "2 - 1",
-            "odds": {
-                "home": 45,
-                "draw": 45,
-                "away": 10
-            },
-            "advice": "Double chance : Newcastle or draw",
-            "comparison": {
-                "form": {
-                    "home": 60,
-                    "away": 40
-                },
-                "att": {
-                    "home": 67,
-                    "away": 33
-                },
-                "def": {
-                    "home": 55,
-                    "away": 45
-                },
-                "poisson": {
-                    "home": 56,
-                    "away": 44
-                },
-                "h2h": {
-                    "home": 85,
-                    "away": 15
-                },
-                "goals": {
-                    "home": 65,
-                    "away": 35
-                }
-            },
-            "goals": [
-                {
-                    "minute": "10",
-                    "player": "H. Barnes",
-                    "team": "home"
-                },
-                {
-                    "minute": "20",
-                    "player": "H. Barnes",
-                    "team": "home"
-                },
-                {
-                    "minute": "49",
-                    "player": "L. Delap",
-                    "team": "away"
-                },
-                {
-                    "minute": "62",
-                    "player": "M. Gibbs-White",
-                    "team": "away"
-                }
-            ],
-            "cards": [
-                {
-                    "minute": "23",
-                    "player": "Liam Delap",
-                    "team": "away",
-                    "type": "yellow"
-                },
-                {
-                    "minute": "39",
-                    "player": "Malick Thiaw",
-                    "team": "home",
-                    "type": "yellow"
-                },
-                {
-                    "minute": "72",
-                    "player": "Nikola Milenković",
-                    "team": "away",
-                    "type": "yellow"
-                },
-                {
-                    "minute": "90+3",
-                    "player": "Dan Burn",
-                    "team": "home",
-                    "type": "red"
-                },
-                {
-                    "minute": "90+3",
-                    "player": "Joelinton",
-                    "team": "home",
-                    "type": "yellow"
-                }
-            ]
-        },
-        {
-            "league": "Premier League",
-            "date": "2026-12-31",
-            "time": "02:30",
-            "home": "Fulham",
-            "away": "Arsenal",
-            "stadium": "Craven Cottage",
-            "round": "Pekan 18",
-            "statusCode": "FT",
-            "minuteDisplay": "FT",
-            "homeScore": 1,
-            "awayScore": 2,
-            "homeLogo": "https://media.api-sports.io/football/teams/36.png",
-            "awayLogo": "https://media.api-sports.io/football/teams/42.png",
-            "prediction": "1 - 2",
-            "odds": {
-                "home": 34,
-                "draw": 50,
-                "away": 50
-            },
-            "advice": "Double chance : draw or Arsenal",
-            "comparison": {
-                "form": {
-                    "home": 18,
-                    "away": 82
-                },
-                "att": {
-                    "home": 23,
-                    "away": 77
-                },
-                "def": {
-                    "home": 33,
-                    "away": 67
-                },
-                "poisson": {
-                    "home": 25,
-                    "away": 75
-                },
-                "h2h": {
-                    "home": 29,
-                    "away": 71
-                },
-                "goals": {
-                    "home": 33,
-                    "away": 67
-                }
-            },
-            "goals": [
-                {
-                    "minute": "12",
-                    "player": "C. Bassey",
-                    "team": "home"
-                },
-                {
-                    "minute": "20",
-                    "player": "P. Hincapie",
-                    "team": "away"
-                },
-                {
-                    "minute": "41",
-                    "player": "C. Tzolis",
-                    "team": "away"
-                }
-            ],
-            "cards": [
-                {
-                    "minute": "83",
-                    "player": "Antonee Robinson",
-                    "team": "home",
-                    "type": "yellow"
-                },
-                {
-                    "minute": "86",
-                    "player": "Jurriën Timber",
-                    "team": "away",
-                    "type": "yellow"
-                }
-            ]
-        },
-        {
-            "league": "Premier League",
-            "date": "2026-12-31",
-            "time": "02:30",
-            "home": "Crystal Palace",
-            "away": "Bournemouth",
-            "stadium": "Selhurst Park",
-            "round": "Pekan 18",
-            "statusCode": "FT",
-            "minuteDisplay": "FT",
-            "homeScore": 0,
-            "awayScore": 2,
-            "homeLogo": "https://media.api-sports.io/football/teams/52.png",
-            "awayLogo": "https://media.api-sports.io/football/teams/35.png",
-            "prediction": "2 - 1",
-            "odds": {
-                "home": 35,
-                "draw": 35,
-                "away": 30
-            },
-            "advice": "Double chance : Crystal Palace or draw",
-            "comparison": {
-                "form": {
-                    "home": 75,
-                    "away": 25
-                },
-                "att": {
-                    "home": 82,
-                    "away": 18
-                },
-                "def": {
-                    "home": 47,
-                    "away": 53
-                },
-                "poisson": {
-                    "home": 43,
-                    "away": 57
-                },
-                "h2h": {
-                    "home": 25,
-                    "away": 75
-                },
-                "goals": {
-                    "home": 30,
-                    "away": 70
-                }
-            },
-            "goals": [
-                {
-                    "minute": "72",
-                    "player": "D. Brooks",
-                    "team": "away"
-                },
-                {
-                    "minute": "90",
-                    "player": "J. Kluivert",
-                    "team": "away"
-                }
-            ],
-            "cards": [
-                {
-                    "minute": "5",
-                    "player": "James Hill",
-                    "team": "away",
-                    "type": "yellow"
-                },
-                {
-                    "minute": "13",
-                    "player": "Axel Disasi",
-                    "team": "home",
-                    "type": "yellow"
-                },
-                {
-                    "minute": "26",
-                    "player": "Daichi Kamada",
-                    "team": "home",
-                    "type": "yellow"
-                },
-                {
-                    "minute": "45+4",
-                    "player": "Ryan Christie",
-                    "team": "away",
-                    "type": "yellow"
-                },
-                {
-                    "minute": "90+3",
-                    "player": "Dean Henderson",
-                    "team": "home",
-                    "type": "yellow"
-                },
-                {
-                    "minute": "90+5",
-                    "player": "Chris Richards",
-                    "team": "home",
-                    "type": "yellow"
-                }
-            ]
-        },
-        {
-            "league": "Premier League",
-            "date": "2026-12-31",
-            "time": "02:30",
-            "home": "Coventry",
-            "away": "Brentford",
-            "stadium": "Coventry Building Society Arena",
-            "round": "Pekan 18",
-            "statusCode": "FT",
-            "minuteDisplay": "FT",
-            "homeScore": 1,
-            "awayScore": 3,
-            "homeLogo": "https://media.api-sports.io/football/teams/1346.png",
-            "awayLogo": "https://media.api-sports.io/football/teams/55.png",
-            "prediction": "1 - 2",
-            "odds": {
-                "home": 10,
-                "draw": 45,
-                "away": 45
-            },
-            "advice": "Double chance : draw or Brentford",
-            "comparison": {
-                "form": {
-                    "home": 40,
-                    "away": 60
-                },
-                "att": {
                     "home": 50,
                     "away": 50
                 },
-                "def": {
-                    "home": 32,
-                    "away": 68
-                },
-                "poisson": {
-                    "home": 27,
-                    "away": 73
-                },
-                "h2h": {
-                    "home": 29,
-                    "away": 71
-                },
                 "goals": {
-                    "home": 33,
-                    "away": 67
+                    "home": 50,
+                    "away": 50
                 }
-            },
-            "goals": [
-                {
-                    "minute": "5",
-                    "player": "J. Anthony",
-                    "team": "away"
-                },
-                {
-                    "minute": "27",
-                    "player": "J. Rudoni",
-                    "team": "home"
-                },
-                {
-                    "minute": "45",
-                    "player": "I. Thiago",
-                    "team": "away"
-                },
-                {
-                    "minute": "87",
-                    "player": "F. Carvalho",
-                    "team": "away"
-                }
-            ],
-            "cards": [
-                {
-                    "minute": "10",
-                    "player": "Frank Onyeka",
-                    "team": "home",
-                    "type": "yellow"
-                },
-                {
-                    "minute": "66",
-                    "player": "Frank Onyeka",
-                    "team": "home",
-                    "type": "yellow"
-                },
-                {
-                    "minute": "66",
-                    "player": "Frank Onyeka",
-                    "team": "home",
-                    "type": "red"
-                },
-                {
-                    "minute": "76",
-                    "player": "Stephen Mfuni",
-                    "team": "home",
-                    "type": "yellow"
-                },
-                {
-                    "minute": "83",
-                    "player": "Michael Kayode",
-                    "team": "away",
-                    "type": "yellow"
-                }
-            ]
+            }
         },
         {
             "league": "Scottish Premiership",
-            "date": "2026-12-31",
-            "time": "02:45",
-            "home": "Hibernian",
-            "away": "ST Mirren",
-            "stadium": "Easter Road",
-            "round": "Pekan 21",
-            "statusCode": "FT",
-            "minuteDisplay": "FT",
-            "homeScore": 1,
-            "awayScore": 0,
-            "homeLogo": "https://media.api-sports.io/football/teams/249.png",
-            "awayLogo": "https://media.api-sports.io/football/teams/251.png",
-            "prediction": "2 - 3",
-            "odds": {
-                "home": 10,
-                "draw": 45,
-                "away": 45
-            },
-            "advice": "Double chance : draw or ST Mirren",
-            "comparison": {
-                "form": {
-                    "home": 36,
-                    "away": 64
-                },
-                "att": {
-                    "home": 33,
-                    "away": 67
-                },
-                "def": {
-                    "home": 55,
-                    "away": 45
-                },
-                "poisson": {
-                    "home": 41,
-                    "away": 59
-                },
-                "h2h": {
-                    "home": 75,
-                    "away": 25
-                },
-                "goals": {
-                    "home": 69,
-                    "away": 31
-                }
-            },
-            "goals": [
-                {
-                    "minute": "10",
-                    "player": "T. Klidje",
-                    "team": "home"
-                }
-            ],
-            "cards": [
-                {
-                    "minute": "79",
-                    "player": "Henry Fieldson",
-                    "team": "away",
-                    "type": "yellow"
-                },
-                {
-                    "minute": "88",
-                    "player": "Alexander Gogić",
-                    "team": "away",
-                    "type": "yellow"
-                }
-            ]
-        },
-        {
-            "league": "Scottish Premiership",
-            "date": "2026-12-31",
-            "time": "02:45",
-            "home": "Kilmarnock",
-            "away": "Falkirk",
-            "stadium": "The BBSP Stadium Rugby Park",
-            "round": "Pekan 21",
-            "statusCode": "FT",
-            "minuteDisplay": "FT",
-            "homeScore": 2,
-            "awayScore": 1,
-            "homeLogo": "https://media.api-sports.io/football/teams/250.png",
-            "awayLogo": "https://media.api-sports.io/football/teams/1389.png",
+            "date": "2027-01-02",
+            "time": "22:00",
+            "home": "Falkirk",
+            "away": "Hibernian",
+            "stadium": "Falkirk Stadium",
+            "round": "Pekan 22",
+            "statusCode": "NS",
+            "homeLogo": "https://media.api-sports.io/football/teams/1389.png",
+            "awayLogo": "https://media.api-sports.io/football/teams/249.png",
             "prediction": "1 - 2",
             "odds": {
                 "home": 10,
                 "draw": 45,
                 "away": 45
             },
-            "advice": "Double chance : draw or Falkirk",
+            "advice": "Double chance : draw or Hibernian",
             "comparison": {
                 "form": {
-                    "home": 67,
-                    "away": 33
+                    "home": 22,
+                    "away": 78
                 },
                 "att": {
-                    "home": 67,
-                    "away": 33
+                    "home": 33,
+                    "away": 67
                 },
                 "def": {
-                    "home": 38,
-                    "away": 62
+                    "home": 50,
+                    "away": 50
                 },
                 "poisson": {
-                    "home": 32,
-                    "away": 68
+                    "home": 52,
+                    "away": 48
                 },
                 "h2h": {
+                    "home": 50,
+                    "away": 50
+                },
+                "goals": {
+                    "home": 47,
+                    "away": 53
+                }
+            }
+        },
+        {
+            "league": "LaLiga",
+            "date": "2027-01-02",
+            "time": "22:15",
+            "home": "Levante",
+            "away": "Valencia",
+            "stadium": "Estadio Ciudad de Valencia",
+            "round": "Pekan 18",
+            "statusCode": "NS",
+            "homeLogo": "https://media.api-sports.io/football/teams/539.png",
+            "awayLogo": "https://media.api-sports.io/football/teams/532.png",
+            "prediction": "1 - 2",
+            "odds": {
+                "home": 10,
+                "draw": 45,
+                "away": 45
+            },
+            "advice": "Double chance : draw or Valencia",
+            "comparison": {
+                "form": {
                     "home": 20,
                     "away": 80
                 },
-                "goals": {
-                    "home": 32,
-                    "away": 68
-                }
-            },
-            "goals": [
-                {
-                    "minute": "22",
-                    "player": "J. Hugill",
-                    "team": "home"
-                },
-                {
-                    "minute": "45",
-                    "player": "J. Hugill",
-                    "team": "home"
-                },
-                {
-                    "minute": "83",
-                    "player": "B. Parkinson",
-                    "team": "away"
-                }
-            ],
-            "cards": [
-                {
-                    "minute": "27",
-                    "player": "Tom Lowery",
-                    "team": "home",
-                    "type": "yellow"
-                },
-                {
-                    "minute": "43",
-                    "player": "Cathal McCarthy",
-                    "team": "home",
-                    "type": "yellow"
-                },
-                {
-                    "minute": "43",
-                    "player": "Jacob Murrell",
-                    "team": "away",
-                    "type": "yellow"
-                },
-                {
-                    "minute": "76",
-                    "player": "Rory McKenzie",
-                    "team": "home",
-                    "type": "yellow"
-                },
-                {
-                    "minute": "82",
-                    "player": "Mark O'Hara",
-                    "team": "home",
-                    "type": "yellow"
-                }
-            ]
-        },
-        {
-            "league": "Scottish Premiership",
-            "date": "2026-12-31",
-            "time": "02:45",
-            "home": "Aberdeen",
-            "away": "Motherwell",
-            "stadium": "Pittodrie Stadium",
-            "round": "Pekan 21",
-            "statusCode": "FT",
-            "minuteDisplay": "FT",
-            "homeScore": 1,
-            "awayScore": 1,
-            "homeLogo": "https://media.api-sports.io/football/teams/252.png",
-            "awayLogo": "https://media.api-sports.io/football/teams/256.png",
-            "prediction": "1 - 2",
-            "odds": {
-                "home": 10,
-                "draw": 45,
-                "away": 45
-            },
-            "advice": "Double chance : draw or Motherwell",
-            "comparison": {
-                "form": {
-                    "home": 44,
-                    "away": 56
-                },
                 "att": {
-                    "home": 56,
-                    "away": 44
+                    "home": 46,
+                    "away": 54
                 },
                 "def": {
-                    "home": 35,
-                    "away": 65
+                    "home": 33,
+                    "away": 67
                 },
                 "poisson": {
-                    "home": 44,
-                    "away": 56
+                    "home": 38,
+                    "away": 62
                 },
                 "h2h": {
-                    "home": 50,
-                    "away": 50
-                },
-                "goals": {
-                    "home": 58,
-                    "away": 42
-                }
-            },
-            "goals": [
-                {
-                    "minute": "8",
-                    "player": "L. Fadinger",
-                    "team": "away"
-                },
-                {
-                    "minute": "21",
-                    "player": "K. Nisbet",
-                    "team": "home"
-                }
-            ],
-            "cards": [
-                {
-                    "minute": "20",
-                    "player": "Lukas Fadinger",
-                    "team": "away",
-                    "type": "red"
-                },
-                {
-                    "minute": "39",
-                    "player": "Jack Milne",
-                    "team": "home",
-                    "type": "yellow"
-                },
-                {
-                    "minute": "43",
-                    "player": "Regan Charles-Cook",
-                    "team": "away",
-                    "type": "yellow"
-                }
-            ]
-        },
-        {
-            "league": "Scottish Premiership",
-            "date": "2026-12-31",
-            "time": "02:45",
-            "home": "Rangers",
-            "away": "Dundee",
-            "stadium": "Ibrox Stadium",
-            "round": "Pekan 21",
-            "statusCode": "FT",
-            "minuteDisplay": "FT",
-            "homeScore": 3,
-            "awayScore": 0,
-            "homeLogo": "https://media.api-sports.io/football/teams/257.png",
-            "awayLogo": "https://media.api-sports.io/football/teams/253.png",
-            "prediction": "3 - 1",
-            "odds": {
-                "home": 50,
-                "draw": 50,
-                "away": 33
-            },
-            "advice": "Winner : Rangers",
-            "comparison": {
-                "form": {
-                    "home": 71,
-                    "away": 29
-                },
-                "att": {
-                    "home": 71,
-                    "away": 29
-                },
-                "def": {
-                    "home": 71,
-                    "away": 29
-                },
-                "poisson": {
-                    "home": 86,
-                    "away": 14
-                },
-                "h2h": {
-                    "home": 85,
-                    "away": 15
-                },
-                "goals": {
-                    "home": 68,
-                    "away": 32
-                }
-            },
-            "goals": [
-                {
-                    "minute": "15",
-                    "player": "M. Kim",
-                    "team": "home"
-                },
-                {
-                    "minute": "28",
-                    "player": "M. Kim",
-                    "team": "home"
-                },
-                {
-                    "minute": "71",
-                    "player": "J. Penrice",
-                    "team": "home"
-                }
-            ],
-            "cards": [
-                {
-                    "minute": "11",
-                    "player": "Owen Goodman",
-                    "team": "away",
-                    "type": "red"
-                },
-                {
-                    "minute": "22",
-                    "player": "Emmanuel Fernandez",
-                    "team": "home",
-                    "type": "yellow"
-                },
-                {
-                    "minute": "62",
-                    "player": "James Penrice",
-                    "team": "home",
-                    "type": "yellow"
-                },
-                {
-                    "minute": "64",
-                    "player": "Joe Wright",
-                    "team": "away",
-                    "type": "yellow"
-                },
-                {
-                    "minute": "89",
-                    "player": "Drey Wright",
-                    "team": "away",
-                    "type": "yellow"
-                }
-            ]
-        },
-        {
-            "league": "Scottish Premiership",
-            "date": "2026-12-31",
-            "time": "02:45",
-            "home": "ST Johnstone",
-            "away": "Heart Of Midlothian",
-            "stadium": "McDiarmid Park",
-            "round": "Pekan 21",
-            "statusCode": "FT",
-            "minuteDisplay": "FT",
-            "homeScore": 0,
-            "awayScore": 0,
-            "homeLogo": "https://media.api-sports.io/football/teams/258.png",
-            "awayLogo": "https://media.api-sports.io/football/teams/254.png",
-            "prediction": "2 - 3",
-            "odds": {
-                "home": 10,
-                "draw": 45,
-                "away": 45
-            },
-            "advice": "Combo Double chance : draw or Heart Of Midlothian and +1.5 goals",
-            "comparison": {
-                "form": {
-                    "home": 25,
-                    "away": 75
-                },
-                "att": {
-                    "home": 48,
-                    "away": 52
-                },
-                "def": {
-                    "home": 24,
-                    "away": 76
-                },
-                "poisson": {
-                    "home": 40,
-                    "away": 60
-                },
-                "h2h": {
-                    "home": 0,
-                    "away": 100
+                    "home": 15,
+                    "away": 85
                 },
                 "goals": {
                     "home": 33,
                     "away": 67
                 }
-            },
-            "cards": [
-                {
-                    "minute": "5",
-                    "player": "Cheick Diabate",
-                    "team": "home",
-                    "type": "yellow"
-                },
-                {
-                    "minute": "59",
-                    "player": "Pierre Landry Kabore",
-                    "team": "away",
-                    "type": "yellow"
-                },
-                {
-                    "minute": "60",
-                    "player": "Josh Fowler",
-                    "team": "home",
-                    "type": "yellow"
-                }
-            ]
+            }
         },
         {
-            "league": "Scottish Premiership",
-            "date": "2026-12-31",
-            "time": "02:45",
-            "home": "Dundee Utd",
-            "away": "Celtic",
-            "stadium": "CalForth Construction Arena",
-            "round": "Pekan 21",
-            "statusCode": "FT",
-            "minuteDisplay": "FT",
-            "homeScore": 1,
-            "awayScore": 2,
-            "homeLogo": "https://media.api-sports.io/football/teams/1386.png",
-            "awayLogo": "https://media.api-sports.io/football/teams/247.png",
+            "league": "Ligue 1",
+            "date": "2027-01-02",
+            "time": "23:00",
+            "home": "Stade Brestois 29",
+            "away": "Marseille",
+            "stadium": "Stade Francis-Le-Blé",
+            "round": "Pekan 15",
+            "statusCode": "NS",
+            "homeLogo": "https://media.api-sports.io/football/teams/106.png",
+            "awayLogo": "https://media.api-sports.io/football/teams/81.png",
             "prediction": "1 - 2",
             "odds": {
                 "home": 10,
                 "draw": 45,
                 "away": 45
             },
-            "advice": "Winner : Celtic",
+            "advice": "Double chance : draw or Marseille",
             "comparison": {
                 "form": {
-                    "home": 47,
-                    "away": 53
+                    "home": 43,
+                    "away": 57
                 },
                 "att": {
-                    "home": 24,
-                    "away": 76
+                    "home": 44,
+                    "away": 56
                 },
                 "def": {
                     "home": 50,
                     "away": 50
-                },
-                "poisson": {
-                    "home": 23,
-                    "away": 77
-                },
-                "h2h": {
-                    "home": 50,
-                    "away": 50
-                },
-                "goals": {
-                    "home": 35,
-                    "away": 65
-                }
-            },
-            "goals": [
-                {
-                    "minute": "19",
-                    "player": "C. Duran",
-                    "team": "away"
-                },
-                {
-                    "minute": "42",
-                    "player": "B. Esselink",
-                    "team": "home"
-                },
-                {
-                    "minute": "61",
-                    "player": "C. Duran",
-                    "team": "away"
-                }
-            ],
-            "cards": [
-                {
-                    "minute": "62",
-                    "player": "Dylan Tait",
-                    "team": "home",
-                    "type": "yellow"
-                },
-                {
-                    "minute": "86",
-                    "player": "Luke McCowan",
-                    "team": "away",
-                    "type": "yellow"
-                },
-                {
-                    "minute": "87",
-                    "player": "Joel van den Berg",
-                    "team": "away",
-                    "type": "yellow"
-                }
-            ]
-        },
-        {
-            "league": "Premier League",
-            "date": "2026-12-31",
-            "time": "03:15",
-            "home": "Ipswich",
-            "away": "Chelsea",
-            "stadium": "Portman Road Stadium",
-            "round": "Pekan 18",
-            "statusCode": "FT",
-            "minuteDisplay": "FT",
-            "homeScore": 0,
-            "awayScore": 4,
-            "homeLogo": "https://media.api-sports.io/football/teams/57.png",
-            "awayLogo": "https://media.api-sports.io/football/teams/49.png",
-            "prediction": "1 - 2",
-            "odds": {
-                "home": 10,
-                "draw": 45,
-                "away": 45
-            },
-            "advice": "Winner : Chelsea",
-            "comparison": {
-                "form": {
-                    "home": 9,
-                    "away": 91
-                },
-                "att": {
-                    "home": 8,
-                    "away": 92
-                },
-                "def": {
-                    "home": 39,
-                    "away": 61
-                },
-                "poisson": {
-                    "home": 37,
-                    "away": 63
-                },
-                "h2h": {
-                    "home": 80,
-                    "away": 20
-                },
-                "goals": {
-                    "home": 67,
-                    "away": 33
-                }
-            },
-            "goals": [
-                {
-                    "minute": "37",
-                    "player": "M. Caicedo",
-                    "team": "away"
-                },
-                {
-                    "minute": "50",
-                    "player": "M. Caicedo",
-                    "team": "away"
-                },
-                {
-                    "minute": "78",
-                    "player": "M. Rogers",
-                    "team": "away"
-                },
-                {
-                    "minute": "83",
-                    "player": "Joao Pedro",
-                    "team": "away"
-                }
-            ],
-            "cards": [
-                {
-                    "minute": "31",
-                    "player": "Pep Chavarria",
-                    "team": "away",
-                    "type": "yellow"
-                },
-                {
-                    "minute": "53",
-                    "player": "Moises Caicedo",
-                    "team": "away",
-                    "type": "yellow"
-                },
-                {
-                    "minute": "82",
-                    "player": "Abdul Fatawu Issahaku",
-                    "team": "home",
-                    "type": "yellow"
-                },
-                {
-                    "minute": "90",
-                    "player": "Marcelino Núñez",
-                    "team": "home",
-                    "type": "yellow"
-                }
-            ]
-        },
-        {
-            "league": "Premier League",
-            "date": "2026-12-31",
-            "time": "03:15",
-            "home": "Aston Villa",
-            "away": "Liverpool",
-            "stadium": "Villa Park",
-            "round": "Pekan 18",
-            "statusCode": "FT",
-            "minuteDisplay": "FT",
-            "homeScore": 2,
-            "awayScore": 5,
-            "homeLogo": "https://media.api-sports.io/football/teams/66.png",
-            "awayLogo": "https://media.api-sports.io/football/teams/40.png",
-            "prediction": "2 - 1",
-            "odds": {
-                "home": 45,
-                "draw": 45,
-                "away": 10
-            },
-            "advice": "Double chance : Aston Villa or draw",
-            "comparison": {
-                "form": {
-                    "home": 62,
-                    "away": 38
-                },
-                "att": {
-                    "home": 75,
-                    "away": 25
-                },
-                "def": {
-                    "home": 60,
-                    "away": 40
                 },
                 "poisson": {
                     "home": 42,
                     "away": 58
                 },
                 "h2h": {
-                    "home": 38,
-                    "away": 62
+                    "home": 40,
+                    "away": 60
                 },
                 "goals": {
-                    "home": 45,
-                    "away": 55
+                    "home": 29,
+                    "away": 71
                 }
-            },
-            "goals": [
-                {
-                    "minute": "21",
-                    "player": "P. Torres",
-                    "team": "home"
-                },
-                {
-                    "minute": "26",
-                    "player": "J. McGinn",
-                    "team": "home"
-                },
-                {
-                    "minute": "45",
-                    "player": "T. Nyoni",
-                    "team": "away"
-                },
-                {
-                    "minute": "62",
-                    "player": "A. Mac Allister",
-                    "team": "away"
-                },
-                {
-                    "minute": "71",
-                    "player": "F. Chiesa",
-                    "team": "away"
-                },
-                {
-                    "minute": "87",
-                    "player": "L. Koumas",
-                    "team": "away"
-                },
-                {
-                    "minute": "89",
-                    "player": "F. Wirtz",
-                    "team": "away"
-                }
-            ],
-            "cards": [
-                {
-                    "minute": "40",
-                    "player": "Tyrone Mings",
-                    "team": "home",
-                    "type": "red"
-                },
-                {
-                    "minute": "45+5",
-                    "player": "Johan Manzambi",
-                    "team": "home",
-                    "type": "yellow"
-                },
-                {
-                    "minute": "56",
-                    "player": "Ronald Araújo",
-                    "team": "away",
-                    "type": "yellow"
-                },
-                {
-                    "minute": "71",
-                    "player": "Alexis Mac Allister",
-                    "team": "away",
-                    "type": "yellow"
-                },
-                {
-                    "minute": "85",
-                    "player": "Taylor Harwood-Bellis",
-                    "team": "home",
-                    "type": "yellow"
-                }
-            ]
-        },
-        {
-            "league": "Primeira Liga",
-            "date": "2026-12-31",
-            "time": "03:15",
-            "home": "Estoril",
-            "away": "Alverca",
-            "stadium": "Estádio António Coimbra da Mota",
-            "round": "Pekan 16",
-            "statusCode": "FT",
-            "minuteDisplay": "FT",
-            "homeScore": 1,
-            "awayScore": 1,
-            "homeLogo": "https://media.api-sports.io/football/teams/230.png",
-            "awayLogo": "https://media.api-sports.io/football/teams/4724.png",
-            "prediction": "1 - 2",
-            "odds": {
-                "home": 10,
-                "draw": 45,
-                "away": 45
-            },
-            "advice": "Double chance : draw or Alverca",
-            "comparison": {
-                "form": {
-                    "home": 36,
-                    "away": 64
-                },
-                "att": {
-                    "home": 33,
-                    "away": 67
-                },
-                "def": {
-                    "home": 39,
-                    "away": 61
-                },
-                "poisson": {
-                    "home": 38,
-                    "away": 62
-                },
-                "h2h": {
-                    "home": 36,
-                    "away": 64
-                },
-                "goals": {
-                    "home": 50,
-                    "away": 50
-                }
-            },
-            "goals": [
-                {
-                    "minute": "3",
-                    "player": "Y. Begraoui",
-                    "team": "home"
-                },
-                {
-                    "minute": "60",
-                    "player": "S. Baseya",
-                    "team": "away"
-                }
-            ],
-            "cards": [
-                {
-                    "minute": "10",
-                    "player": "Antef Tsoungui",
-                    "team": "home",
-                    "type": "yellow"
-                },
-                {
-                    "minute": "25",
-                    "player": "Ian Luccas",
-                    "team": "away",
-                    "type": "yellow"
-                }
-            ]
+            }
         }
     ],
     "news": [
@@ -2693,7 +2187,7 @@ const siteData = {
             }
         ]
     },
-    "standingsUpdated": "31/12/2026 18:47 WIB",
+    "standingsUpdated": "02/01/2027 00:50 WIB",
     "topScorers": {
         "Premier League": [
             {
@@ -3880,7 +3374,7 @@ const siteData = {
                 "player": "L. Coyle",
                 "photo": "https://media.api-sports.io/football/players/20073.png",
                 "reason": "Concussion",
-                "since": "2027-01-02"
+                "since": "2026-12-29"
             },
             {
                 "player": "R. Giles",
@@ -4141,7 +3635,7 @@ const siteData = {
             {
                 "player": "D. Ndoye",
                 "photo": "https://media.api-sports.io/football/players/48648.png",
-                "reason": "Muscle Injury",
+                "reason": "Hip Injury",
                 "since": "2027-01-02"
             }
         ],
@@ -4242,13 +3736,13 @@ const siteData = {
                 "player": "V. Livramento",
                 "photo": "https://media.api-sports.io/football/players/158694.png",
                 "reason": "Hamstring Injury",
-                "since": "2026-12-30"
+                "since": "2027-01-03"
             },
             {
                 "player": "D. Burn",
                 "photo": "https://media.api-sports.io/football/players/18961.png",
-                "reason": "Ankle Injury",
-                "since": "2026-09-19"
+                "reason": "Red Card",
+                "since": "2027-01-03"
             },
             {
                 "player": "W. Osula",
@@ -4266,7 +3760,7 @@ const siteData = {
                 "player": "E. Jaouen",
                 "photo": "https://media.api-sports.io/football/players/329640.png",
                 "reason": "Muscle Injury",
-                "since": "2026-12-30"
+                "since": "2027-01-03"
             },
             {
                 "player": "A. Dedic",
@@ -4399,7 +3893,7 @@ const siteData = {
             {
                 "player": "B. Barcola",
                 "photo": "https://media.api-sports.io/football/players/161904.png",
-                "reason": "Injury",
+                "reason": "Leg Injury",
                 "since": "2027-01-02"
             },
             {
@@ -4681,6 +4175,12 @@ const siteData = {
                 "photo": "https://media.api-sports.io/football/players/19179.png",
                 "reason": "Red Card",
                 "since": "2027-01-02"
+            },
+            {
+                "player": "L. Lynch",
+                "photo": "https://media.api-sports.io/football/players/357247.png",
+                "reason": "Inactive",
+                "since": "2027-01-02"
             }
         ],
         "chelsea": [
@@ -4694,7 +4194,7 @@ const siteData = {
                 "player": "A. Anselmino",
                 "photo": "https://media.api-sports.io/football/players/422780.png",
                 "reason": "Thigh Injury",
-                "since": "2026-12-30"
+                "since": "2027-01-03"
             },
             {
                 "player": "M. Caicedo",
@@ -4706,7 +4206,7 @@ const siteData = {
                 "player": "E. Emegha",
                 "photo": "https://media.api-sports.io/football/players/203762.png",
                 "reason": "Hamstring Injury",
-                "since": "2026-12-30"
+                "since": "2027-01-03"
             },
             {
                 "player": "W. Fofana",
@@ -4736,7 +4236,7 @@ const siteData = {
                 "player": "M. Palestra",
                 "photo": "https://media.api-sports.io/football/players/383018.png",
                 "reason": "Injury",
-                "since": "2026-12-30"
+                "since": "2027-01-03"
             },
             {
                 "player": "Joao Pedro",
@@ -4754,7 +4254,7 @@ const siteData = {
                 "player": "J. Hato",
                 "photo": "https://media.api-sports.io/football/players/341642.png",
                 "reason": "Back Injury",
-                "since": "2026-12-30"
+                "since": "2027-01-03"
             },
             {
                 "player": "M. Lacroix",
@@ -4766,7 +4266,7 @@ const siteData = {
                 "player": "R. James",
                 "photo": "https://media.api-sports.io/football/players/19545.png",
                 "reason": "Knee Injury",
-                "since": "2026-12-30"
+                "since": "2027-01-03"
             },
             {
                 "player": "J. Gittens",
@@ -4779,6 +4279,12 @@ const siteData = {
                 "photo": "https://media.api-sports.io/football/players/152953.png",
                 "reason": "Yellow Cards",
                 "since": "2026-12-27"
+            },
+            {
+                "player": "D. Welbeck",
+                "photo": "https://media.api-sports.io/football/players/1469.png",
+                "reason": "Injury",
+                "since": "2027-01-03"
             }
         ],
         "manchester-city": [
@@ -4816,7 +4322,7 @@ const siteData = {
                 "player": "M. Kovacic",
                 "photo": "https://media.api-sports.io/football/players/2291.png",
                 "reason": "Inactive",
-                "since": "2026-12-29"
+                "since": "2027-01-03"
             }
         ],
         "tottenham": [
@@ -4824,7 +4330,7 @@ const siteData = {
                 "player": "Savio",
                 "photo": "https://media.api-sports.io/football/players/266657.png",
                 "reason": "Muscle Injury",
-                "since": "2026-12-29"
+                "since": "2027-01-03"
             },
             {
                 "player": "M. Kudus",
@@ -4878,13 +4384,13 @@ const siteData = {
                 "player": "T. Adarabioyo",
                 "photo": "https://media.api-sports.io/football/players/19145.png",
                 "reason": "Calf Injury",
-                "since": "2026-12-29"
+                "since": "2027-01-03"
             },
             {
                 "player": "X. Simons",
                 "photo": "https://media.api-sports.io/football/players/162016.png",
                 "reason": "Knee Injury - ACL",
-                "since": "2026-12-29"
+                "since": "2027-01-03"
             },
             {
                 "player": "L. Bergvall",
@@ -4896,13 +4402,13 @@ const siteData = {
                 "player": "W. Odobert",
                 "photo": "https://media.api-sports.io/football/players/336564.png",
                 "reason": "Knee Injury - ACL",
-                "since": "2026-12-29"
+                "since": "2027-01-03"
             },
             {
                 "player": "M. Mudryk",
                 "photo": "https://media.api-sports.io/football/players/63577.png",
                 "reason": "Calf Injury",
-                "since": "2026-12-29"
+                "since": "2027-01-03"
             },
             {
                 "player": "M. Tel",
@@ -4914,7 +4420,7 @@ const siteData = {
                 "player": "M. Dubravka",
                 "photo": "https://media.api-sports.io/football/players/18886.png",
                 "reason": "Injury",
-                "since": "2026-12-29"
+                "since": "2027-01-03"
             },
             {
                 "player": "L. Williams-Barnett",
@@ -4927,7 +4433,7 @@ const siteData = {
             {
                 "player": "A. Adli",
                 "photo": "https://media.api-sports.io/football/players/129682.png",
-                "reason": "Injury",
+                "reason": "Illness",
                 "since": "2027-01-02"
             },
             {
@@ -4987,8 +4493,8 @@ const siteData = {
             {
                 "player": "B. Gannon-Doak",
                 "photo": "https://media.api-sports.io/football/players/343576.png",
-                "reason": "Illness",
-                "since": "2026-12-02"
+                "reason": "Concussion",
+                "since": "2027-01-02"
             },
             {
                 "player": "A. Truffert",
@@ -5148,7 +4654,7 @@ const siteData = {
                 "player": "A. Milik",
                 "photo": "https://media.api-sports.io/football/players/333.png",
                 "reason": "Inactive",
-                "since": "2026-12-19"
+                "since": "2027-01-03"
             },
             {
                 "player": "K. Yildiz",
@@ -5160,19 +4666,19 @@ const siteData = {
                 "player": "J. Cabal",
                 "photo": "https://media.api-sports.io/football/players/125674.png",
                 "reason": "Thigh Injury",
-                "since": "2026-12-19"
+                "since": "2027-01-03"
             },
             {
                 "player": "K. Thuram",
                 "photo": "https://media.api-sports.io/football/players/116.png",
                 "reason": "Knee Injury",
-                "since": "2026-12-19"
+                "since": "2027-01-03"
             },
             {
                 "player": "M. Locatelli",
                 "photo": "https://media.api-sports.io/football/players/30533.png",
                 "reason": "Knee Injury",
-                "since": "2026-12-19"
+                "since": "2027-01-03"
             },
             {
                 "player": "J. Boga",
@@ -5184,7 +4690,7 @@ const siteData = {
                 "player": "K. Grabara",
                 "photo": "https://media.api-sports.io/football/players/15573.png",
                 "reason": "Knee Injury - ACL",
-                "since": "2026-12-19"
+                "since": "2027-01-03"
             },
             {
                 "player": "Z. Celik",
@@ -5301,7 +4807,7 @@ const siteData = {
             {
                 "player": "S. Lukic",
                 "photo": "https://media.api-sports.io/football/players/2823.png",
-                "reason": "Injury",
+                "reason": "Hamstring Injury",
                 "since": "2027-01-02"
             },
             {
@@ -5327,8 +4833,8 @@ const siteData = {
             {
                 "player": "D. Methalie",
                 "photo": "https://media.api-sports.io/football/players/452697.png",
-                "reason": "Illness",
-                "since": "2026-11-29"
+                "reason": "Injury",
+                "since": "2027-01-02"
             },
             {
                 "player": "H. Diarra",
@@ -5886,25 +5392,25 @@ const siteData = {
                 "player": "Juanmi",
                 "photo": "https://media.api-sports.io/football/players/47320.png",
                 "reason": "Knee Injury",
-                "since": "2026-12-20"
+                "since": "2027-01-03"
             },
             {
                 "player": "C. Uche",
                 "photo": "https://media.api-sports.io/football/players/403554.png",
                 "reason": "Knee Injury",
-                "since": "2026-12-20"
+                "since": "2027-01-03"
             },
             {
                 "player": "K. Femenia",
                 "photo": "https://media.api-sports.io/football/players/18794.png",
                 "reason": "Groin Injury",
-                "since": "2026-12-13"
+                "since": "2027-01-03"
             },
             {
                 "player": "M. Martin",
                 "photo": "https://media.api-sports.io/football/players/343205.png",
-                "reason": "Red Card",
-                "since": "2026-11-01"
+                "reason": "Injury",
+                "since": "2027-01-03"
             },
             {
                 "player": "A. Abqar",
@@ -5939,8 +5445,8 @@ const siteData = {
             {
                 "player": "R. Terrats",
                 "photo": "https://media.api-sports.io/football/players/187987.png",
-                "reason": "Muscle Injury",
-                "since": "2026-12-20"
+                "reason": "Yellow Cards",
+                "since": "2027-01-03"
             },
             {
                 "player": "I. Azon",
@@ -5952,7 +5458,7 @@ const siteData = {
                 "player": "O. Mangala",
                 "photo": "https://media.api-sports.io/football/players/24882.png",
                 "reason": "Muscle Injury",
-                "since": "2026-12-20"
+                "since": "2027-01-03"
             },
             {
                 "player": "J. Mojica",
@@ -5996,13 +5502,13 @@ const siteData = {
                 "player": "A. Gonzalez",
                 "photo": "https://media.api-sports.io/football/players/119213.png",
                 "reason": "Knee Injury - ACL",
-                "since": "2026-12-19"
+                "since": "2027-01-03"
             },
             {
                 "player": "Marcao",
                 "photo": "https://media.api-sports.io/football/players/433.png",
-                "reason": "Muscle Injury",
-                "since": "2026-12-19"
+                "reason": "Thigh Injury",
+                "since": "2027-01-03"
             },
             {
                 "player": "K. Salas",
@@ -6031,8 +5537,8 @@ const siteData = {
             {
                 "player": "N. Guillen",
                 "photo": "https://media.api-sports.io/football/players/546882.png",
-                "reason": "Inactive",
-                "since": "2026-12-19"
+                "reason": "Coach's Decision",
+                "since": "2027-01-03"
             },
             {
                 "player": "I. Munoz",
@@ -6062,7 +5568,7 @@ const siteData = {
                 "player": "M. Sierra",
                 "photo": "https://media.api-sports.io/football/players/438263.png",
                 "reason": "Shoulder Injury",
-                "since": "2026-12-19"
+                "since": "2027-01-03"
             },
             {
                 "player": "M. Bueno",
@@ -6074,19 +5580,25 @@ const siteData = {
                 "player": "P. Fernandez",
                 "photo": "https://media.api-sports.io/football/players/162126.png",
                 "reason": "Knee Injury - ACL",
-                "since": "2026-12-19"
+                "since": "2027-01-03"
             },
             {
                 "player": "J. Carmona",
                 "photo": "https://media.api-sports.io/football/players/195923.png",
                 "reason": "Broken Leg",
-                "since": "2026-12-19"
+                "since": "2027-01-03"
             },
             {
                 "player": "F. Cardoso",
                 "photo": "https://media.api-sports.io/football/players/41208.png",
-                "reason": "Inactive",
-                "since": "2026-12-19"
+                "reason": "Coach's Decision",
+                "since": "2027-01-03"
+            },
+            {
+                "player": "L. Agoume",
+                "photo": "https://media.api-sports.io/football/players/21004.png",
+                "reason": "Yellow Cards",
+                "since": "2027-01-03"
             }
         ],
         "rayo-vallecano": [
@@ -6135,8 +5647,8 @@ const siteData = {
             {
                 "player": "F. Perez",
                 "photo": "https://media.api-sports.io/football/players/162931.png",
-                "reason": "Red Card",
-                "since": "2026-09-12"
+                "reason": "Illness",
+                "since": "2027-01-02"
             },
             {
                 "player": "J. de Frutos",
@@ -6189,7 +5701,7 @@ const siteData = {
             {
                 "player": "F. Lejeune",
                 "photo": "https://media.api-sports.io/football/players/18895.png",
-                "reason": "Muscle Injury",
+                "reason": "Injury",
                 "since": "2027-01-02"
             }
         ],
@@ -6215,8 +5727,8 @@ const siteData = {
             {
                 "player": "A. Martin",
                 "photo": "https://media.api-sports.io/football/players/47209.png",
-                "reason": "Muscle Injury",
-                "since": "2026-12-19"
+                "reason": "Hamstring Injury",
+                "since": "2027-01-03"
             },
             {
                 "player": "S. Eriksson",
@@ -6239,26 +5751,32 @@ const siteData = {
             {
                 "player": "M. Gueye",
                 "photo": "https://media.api-sports.io/football/players/334014.png",
-                "reason": "Muscle Injury",
-                "since": "2026-12-19"
+                "reason": "Hamstring Injury",
+                "since": "2027-01-03"
             },
             {
                 "player": "A. Mantilla",
                 "photo": "https://media.api-sports.io/football/players/181685.png",
                 "reason": "Knee Injury - ACL",
-                "since": "2026-12-19"
+                "since": "2027-01-03"
             },
             {
                 "player": "P. Garcia",
                 "photo": "https://media.api-sports.io/football/players/443163.png",
                 "reason": "Muscle Injury",
-                "since": "2026-12-19"
+                "since": "2027-01-03"
             },
             {
                 "player": "P. Ramon",
                 "photo": "https://media.api-sports.io/football/players/46734.png",
                 "reason": "Muscle Injury",
-                "since": "2026-12-19"
+                "since": "2027-01-03"
+            },
+            {
+                "player": "I. Vicente",
+                "photo": "https://media.api-sports.io/football/players/47293.png",
+                "reason": "Yellow Cards",
+                "since": "2027-01-03"
             }
         ],
         "deportivo-la-coruna": [
@@ -6266,7 +5784,7 @@ const siteData = {
                 "player": "N. Carrillo",
                 "photo": "https://media.api-sports.io/football/players/628615.png",
                 "reason": "Thigh Injury",
-                "since": "2026-12-20"
+                "since": "2027-01-03"
             },
             {
                 "player": "Y. Hernandez",
@@ -6307,8 +5825,8 @@ const siteData = {
             {
                 "player": "Z. Eddahchouri",
                 "photo": "https://media.api-sports.io/football/players/37616.png",
-                "reason": "Muscle Injury",
-                "since": "2026-12-20"
+                "reason": "Hamstring Injury",
+                "since": "2027-01-03"
             },
             {
                 "player": "L. Amatucci",
@@ -6320,13 +5838,19 @@ const siteData = {
                 "player": "B. Ede",
                 "photo": "https://media.api-sports.io/football/players/497393.png",
                 "reason": "Hamstring Injury",
-                "since": "2026-12-20"
+                "since": "2027-01-03"
             },
             {
                 "player": "J. Gimenez",
                 "photo": "https://media.api-sports.io/football/players/31.png",
                 "reason": "Yellow Cards",
                 "since": "2026-12-20"
+            },
+            {
+                "player": "D. Mella",
+                "photo": "https://media.api-sports.io/football/players/335720.png",
+                "reason": "Leg Injury",
+                "since": "2027-01-03"
             }
         ],
         "elche": [
@@ -6352,13 +5876,13 @@ const siteData = {
                 "player": "Y. Santiago",
                 "photo": "https://media.api-sports.io/football/players/284415.png",
                 "reason": "Knee Injury",
-                "since": "2026-12-20"
+                "since": "2027-01-03"
             },
             {
                 "player": "T. Lemar",
                 "photo": "https://media.api-sports.io/football/players/45.png",
                 "reason": "Muscle Injury",
-                "since": "2026-12-20"
+                "since": "2027-01-03"
             },
             {
                 "player": "F. Redondo Solari",
@@ -6383,6 +5907,12 @@ const siteData = {
                 "photo": "https://media.api-sports.io/football/players/311334.png",
                 "reason": "Suspended",
                 "since": "2026-12-20"
+            },
+            {
+                "player": "P. Bigas",
+                "photo": "https://media.api-sports.io/football/players/47378.png",
+                "reason": "Injury",
+                "since": "2027-01-03"
             }
         ],
         "espanyol": [
@@ -6611,12 +6141,6 @@ const siteData = {
                 "photo": "https://media.api-sports.io/football/players/7712.png",
                 "reason": "Thigh Injury",
                 "since": "2027-01-02"
-            },
-            {
-                "player": "D. Hancko",
-                "photo": "https://media.api-sports.io/football/players/30399.png",
-                "reason": "Injury",
-                "since": "2027-01-02"
             }
         ],
         "malaga": [
@@ -6654,13 +6178,13 @@ const siteData = {
                 "player": "A. Ochoa",
                 "photo": "https://media.api-sports.io/football/players/444451.png",
                 "reason": "Knee Injury",
-                "since": "2026-12-20"
+                "since": "2027-01-03"
             },
             {
                 "player": "J. Lobete",
                 "photo": "https://media.api-sports.io/football/players/182602.png",
                 "reason": "Knee Injury - ACL",
-                "since": "2026-12-20"
+                "since": "2027-01-03"
             },
             {
                 "player": "A. Aznou",
@@ -6671,8 +6195,8 @@ const siteData = {
             {
                 "player": "C. Dotor",
                 "photo": "https://media.api-sports.io/football/players/162034.png",
-                "reason": "Muscle Injury",
-                "since": "2026-12-20"
+                "reason": "Hamstring Injury",
+                "since": "2027-01-03"
             },
             {
                 "player": "A. Pastor",
@@ -6690,7 +6214,7 @@ const siteData = {
                 "player": "H. Abaida",
                 "photo": "https://media.api-sports.io/football/players/296695.png",
                 "reason": "Inactive",
-                "since": "2026-12-20"
+                "since": "2027-01-03"
             },
             {
                 "player": "J. Cruz",
@@ -6702,7 +6226,7 @@ const siteData = {
                 "player": "J. Salinas",
                 "photo": "https://media.api-sports.io/football/players/184407.png",
                 "reason": "Broken Nose",
-                "since": "2026-12-20"
+                "since": "2027-01-03"
             },
             {
                 "player": "P. Martinez",
@@ -6726,7 +6250,7 @@ const siteData = {
                 "player": "R. Garrido",
                 "photo": "https://media.api-sports.io/football/players/551403.png",
                 "reason": "Hamstring Injury",
-                "since": "2026-12-20"
+                "since": "2027-01-03"
             },
             {
                 "player": "Juani",
@@ -6738,13 +6262,19 @@ const siteData = {
                 "player": "D. Lorenzo",
                 "photo": "https://media.api-sports.io/football/players/337523.png",
                 "reason": "Calf Injury",
-                "since": "2026-12-20"
+                "since": "2027-01-03"
             },
             {
                 "player": "C. Puga",
                 "photo": "https://media.api-sports.io/football/players/185096.png",
                 "reason": "Yellow Cards",
                 "since": "2026-12-20"
+            },
+            {
+                "player": "R. Enriquez",
+                "photo": "https://media.api-sports.io/football/players/129056.png",
+                "reason": "Knee Injury",
+                "since": "2027-01-03"
             }
         ],
         "athletic-club": [
@@ -6752,13 +6282,13 @@ const siteData = {
                 "player": "U. Egiluz",
                 "photo": "https://media.api-sports.io/football/players/332305.png",
                 "reason": "Knee Injury",
-                "since": "2026-12-21"
+                "since": "2027-01-03"
             },
             {
                 "player": "B. Prados Diaz",
                 "photo": "https://media.api-sports.io/football/players/182617.png",
-                "reason": "Thigh Injury",
-                "since": "2026-08-30"
+                "reason": "Knee Injury - ACL",
+                "since": "2027-01-03"
             },
             {
                 "player": "N. Serrano",
@@ -6794,7 +6324,7 @@ const siteData = {
                 "player": "G. Guruzeta",
                 "photo": "https://media.api-sports.io/football/players/47291.png",
                 "reason": "Knee Injury - ACL",
-                "since": "2026-12-21"
+                "since": "2027-01-03"
             },
             {
                 "player": "O. Sancet",
@@ -6811,14 +6341,14 @@ const siteData = {
             {
                 "player": "I. Ruiz de Galarreta",
                 "photo": "https://media.api-sports.io/football/players/47007.png",
-                "reason": "Yellow Cards",
-                "since": "2026-12-06"
+                "reason": "Hamstring Injury",
+                "since": "2027-01-03"
             },
             {
                 "player": "A. Laporte",
                 "photo": "https://media.api-sports.io/football/players/622.png",
-                "reason": "Red Card",
-                "since": "2026-10-25"
+                "reason": "Knee Injury",
+                "since": "2027-01-03"
             },
             {
                 "player": "M. Sannadi",
@@ -6829,14 +6359,26 @@ const siteData = {
             {
                 "player": "B. Gerenabarrena",
                 "photo": "https://media.api-sports.io/football/players/332307.png",
-                "reason": "Yellow Cards",
-                "since": "2026-12-13"
+                "reason": "Knee Injury",
+                "since": "2027-01-03"
             },
             {
                 "player": "Y. Alvarez",
                 "photo": "https://media.api-sports.io/football/players/47271.png",
                 "reason": "Calf Injury",
-                "since": "2026-12-21"
+                "since": "2027-01-03"
+            },
+            {
+                "player": "A. Berenguer",
+                "photo": "https://media.api-sports.io/football/players/30510.png",
+                "reason": "Calf Injury",
+                "since": "2027-01-03"
+            },
+            {
+                "player": "I. Williams",
+                "photo": "https://media.api-sports.io/football/players/47294.png",
+                "reason": "Red Card",
+                "since": "2027-01-03"
             }
         ],
         "real-betis": [
@@ -7045,12 +6587,6 @@ const siteData = {
                 "photo": "https://media.api-sports.io/football/players/387139.png",
                 "reason": "Ankle Injury",
                 "since": "2027-01-02"
-            },
-            {
-                "player": "C. Soler",
-                "photo": "https://media.api-sports.io/football/players/930.png",
-                "reason": "Muscle Injury",
-                "since": "2027-01-02"
             }
         ],
         "real-madrid": [
@@ -7058,7 +6594,7 @@ const siteData = {
                 "player": "R. Asencio",
                 "photo": "https://media.api-sports.io/football/players/341640.png",
                 "reason": "Broken Leg",
-                "since": "2026-12-20"
+                "since": "2027-01-03"
             },
             {
                 "player": "Eder Militao",
@@ -7069,8 +6605,8 @@ const siteData = {
             {
                 "player": "Endrick",
                 "photo": "https://media.api-sports.io/football/players/377122.png",
-                "reason": "Groin Injury",
-                "since": "2026-12-02"
+                "reason": "Foot Injury",
+                "since": "2027-01-03"
             },
             {
                 "player": "F. Mendy",
@@ -7088,7 +6624,7 @@ const siteData = {
                 "player": "Rodrygo",
                 "photo": "https://media.api-sports.io/football/players/10009.png",
                 "reason": "Knee Injury - ACL",
-                "since": "2026-12-20"
+                "since": "2027-01-03"
             },
             {
                 "player": "A. Tchouameni",
@@ -7100,7 +6636,7 @@ const siteData = {
                 "player": "D. Huijsen",
                 "photo": "https://media.api-sports.io/football/players/361497.png",
                 "reason": "Knee Injury",
-                "since": "2026-12-20"
+                "since": "2027-01-03"
             },
             {
                 "player": "Vinicius Junior",
@@ -7117,14 +6653,14 @@ const siteData = {
             {
                 "player": "T. Courtois",
                 "photo": "https://media.api-sports.io/football/players/730.png",
-                "reason": "Illness",
-                "since": "2026-10-25"
+                "reason": "Ankle Injury",
+                "since": "2027-01-03"
             },
             {
                 "player": "T. Alexander-Arnold",
                 "photo": "https://media.api-sports.io/football/players/283.png",
-                "reason": "Illness",
-                "since": "2026-11-28"
+                "reason": "Muscle Injury",
+                "since": "2027-01-03"
             },
             {
                 "player": "J. Bellingham",
@@ -7156,7 +6692,7 @@ const siteData = {
                 "player": "B. Iglesias",
                 "photo": "https://media.api-sports.io/football/players/47348.png",
                 "reason": "Injury",
-                "since": "2026-12-20"
+                "since": "2027-01-03"
             },
             {
                 "player": "A. Febas",
@@ -7185,8 +6721,8 @@ const siteData = {
             {
                 "player": "I. Aspas",
                 "photo": "https://media.api-sports.io/football/players/47445.png",
-                "reason": "Muscle Injury",
-                "since": "2026-12-20"
+                "reason": "Hamstring Injury",
+                "since": "2027-01-03"
             },
             {
                 "player": "M. Roman",
@@ -7197,8 +6733,8 @@ const siteData = {
             {
                 "player": "C. Starfelt",
                 "photo": "https://media.api-sports.io/football/players/47988.png",
-                "reason": "Muscle Injury",
-                "since": "2026-11-21"
+                "reason": "Hamstring Injury",
+                "since": "2027-01-03"
             },
             {
                 "player": "P. Duran",
@@ -7240,15 +6776,15 @@ const siteData = {
                 "player": "S. Caceres",
                 "photo": "https://media.api-sports.io/football/players/51535.png",
                 "reason": "Hamstring Injury",
-                "since": "2026-12-20"
+                "since": "2027-01-03"
             }
         ],
         "villarreal": [
             {
                 "player": "A. Diatta",
                 "photo": "https://media.api-sports.io/football/players/463280.png",
-                "reason": "Muscle Injury",
-                "since": "2026-12-19"
+                "reason": "Hamstring Injury",
+                "since": "2027-01-03"
             },
             {
                 "player": "W. Kambwala",
@@ -7265,14 +6801,14 @@ const siteData = {
             {
                 "player": "S. Comesana",
                 "photo": "https://media.api-sports.io/football/players/47541.png",
-                "reason": "Injury",
-                "since": "2026-09-20"
+                "reason": "Yellow Cards",
+                "since": "2027-01-03"
             },
             {
                 "player": "T. Buchanan",
                 "photo": "https://media.api-sports.io/football/players/51016.png",
                 "reason": "Hamstring Injury",
-                "since": "2026-12-19"
+                "since": "2027-01-03"
             },
             {
                 "player": "N. Pepe",
@@ -7296,7 +6832,7 @@ const siteData = {
                 "player": "N. Saliba",
                 "photo": "https://media.api-sports.io/football/players/294824.png",
                 "reason": "Ankle Injury",
-                "since": "2026-12-19"
+                "since": "2027-01-03"
             },
             {
                 "player": "C. Romero",
@@ -7320,7 +6856,7 @@ const siteData = {
                 "player": "R. Veiga",
                 "photo": "https://media.api-sports.io/football/players/336671.png",
                 "reason": "Knee Injury",
-                "since": "2026-12-19"
+                "since": "2027-01-03"
             }
         ],
         "osasuna": [
@@ -7548,7 +7084,7 @@ const siteData = {
                 "player": "A. Zanoli",
                 "photo": "https://media.api-sports.io/football/players/162907.png",
                 "reason": "Thigh Injury",
-                "since": "2026-12-20"
+                "since": "2027-01-03"
             },
             {
                 "player": "N. Zaniolo",
@@ -7608,7 +7144,7 @@ const siteData = {
                 "player": "K. Davis",
                 "photo": "https://media.api-sports.io/football/players/19185.png",
                 "reason": "Hamstring Injury",
-                "since": "2026-12-20"
+                "since": "2027-01-03"
             },
             {
                 "player": "E. Ebosse",
@@ -7622,13 +7158,13 @@ const siteData = {
                 "player": "J. Addai",
                 "photo": "https://media.api-sports.io/football/players/354533.png",
                 "reason": "Muscle Injury",
-                "since": "2026-12-19"
+                "since": "2027-01-03"
             },
             {
                 "player": "M. Kean",
                 "photo": "https://media.api-sports.io/football/players/877.png",
                 "reason": "Leg Injury",
-                "since": "2026-12-19"
+                "since": "2027-01-03"
             },
             {
                 "player": "A. Diao",
@@ -7652,7 +7188,7 @@ const siteData = {
                 "player": "J. Rodriguez",
                 "photo": "https://media.api-sports.io/football/players/443162.png",
                 "reason": "Muscle Injury",
-                "since": "2026-12-19"
+                "since": "2027-01-03"
             },
             {
                 "player": "L. Milla",
@@ -7750,13 +7286,19 @@ const siteData = {
                 "player": "C. Augusto",
                 "photo": "https://media.api-sports.io/football/players/10238.png",
                 "reason": "Calf Injury",
-                "since": "2026-12-18"
+                "since": "2027-01-03"
             },
             {
                 "player": "A. Diouf",
                 "photo": "https://media.api-sports.io/football/players/270509.png",
                 "reason": "Muscle Injury",
                 "since": "2026-12-18"
+            },
+            {
+                "player": "F. Dimarco",
+                "photo": "https://media.api-sports.io/football/players/31010.png",
+                "reason": "Thigh Injury",
+                "since": "2027-01-03"
             }
         ],
         "monza": [
@@ -7960,7 +7502,7 @@ const siteData = {
                 "player": "M. Berisha",
                 "photo": "https://media.api-sports.io/football/players/335071.png",
                 "reason": "Thigh Injury",
-                "since": "2026-12-18"
+                "since": "2027-01-03"
             },
             {
                 "player": "W. Geubbels",
@@ -7972,7 +7514,7 @@ const siteData = {
                 "player": "O. Gandelman",
                 "photo": "https://media.api-sports.io/football/players/126974.png",
                 "reason": "Back Injury",
-                "since": "2026-12-18"
+                "since": "2027-01-03"
             },
             {
                 "player": "T. Oliveira",
@@ -7990,7 +7532,7 @@ const siteData = {
                 "player": "I. Ilic",
                 "photo": "https://media.api-sports.io/football/players/46170.png",
                 "reason": "Thigh Injury",
-                "since": "2026-12-18"
+                "since": "2027-01-03"
             },
             {
                 "player": "L. Coulibaly",
@@ -8002,7 +7544,7 @@ const siteData = {
                 "player": "S. Pierotti",
                 "photo": "https://media.api-sports.io/football/players/6662.png",
                 "reason": "Ankle Injury",
-                "since": "2026-12-18"
+                "since": "2027-01-03"
             },
             {
                 "player": "K. Gaspar",
@@ -8114,7 +7656,7 @@ const siteData = {
                 "player": "S. Britschgi",
                 "photo": "https://media.api-sports.io/football/players/499380.png",
                 "reason": "Inactive",
-                "since": "2026-12-19"
+                "since": "2027-01-03"
             },
             {
                 "player": "A. Joujou",
@@ -8138,7 +7680,7 @@ const siteData = {
                 "player": "L. Valenti",
                 "photo": "https://media.api-sports.io/football/players/6221.png",
                 "reason": "Coach's Decision",
-                "since": "2026-12-19"
+                "since": "2027-01-03"
             },
             {
                 "player": "H. Nicolussi Caviglia",
@@ -8149,8 +7691,8 @@ const siteData = {
             {
                 "player": "P. Almqvist",
                 "photo": "https://media.api-sports.io/football/players/48193.png",
-                "reason": "Calf Injury",
-                "since": "2026-10-24"
+                "reason": "Thigh Injury",
+                "since": "2027-01-03"
             },
             {
                 "player": "A. Ndiaye",
@@ -8180,7 +7722,7 @@ const siteData = {
                 "player": "Diego Carlos",
                 "photo": "https://media.api-sports.io/football/players/21090.png",
                 "reason": "Muscle Injury",
-                "since": "2026-12-19"
+                "since": "2027-01-03"
             },
             {
                 "player": "G. Fabbian",
@@ -8562,7 +8104,7 @@ const siteData = {
                 "player": "I. Hien",
                 "photo": "https://media.api-sports.io/football/players/137976.png",
                 "reason": "Muscle Injury",
-                "since": "2026-12-20"
+                "since": "2027-01-03"
             },
             {
                 "player": "G. Gaetano",
@@ -8622,15 +8164,15 @@ const siteData = {
                 "player": "M. Carnesecchi",
                 "photo": "https://media.api-sports.io/football/players/30417.png",
                 "reason": "Knee Injury",
-                "since": "2026-12-20"
+                "since": "2027-01-03"
             }
         ],
         "sassuolo": [
             {
                 "player": "D. Berardi",
                 "photo": "https://media.api-sports.io/football/players/30537.png",
-                "reason": "Ankle Injury",
-                "since": "2026-08-23"
+                "reason": "Yellow Cards",
+                "since": "2027-01-03"
             },
             {
                 "player": "A. Pinamonti",
@@ -8642,7 +8184,7 @@ const siteData = {
                 "player": "I. Kone",
                 "photo": "https://media.api-sports.io/football/players/328046.png",
                 "reason": "Broken Leg",
-                "since": "2026-12-19"
+                "since": "2027-01-03"
             },
             {
                 "player": "C. Volpato",
@@ -8690,7 +8232,7 @@ const siteData = {
                 "player": "F. Leysen",
                 "photo": "https://media.api-sports.io/football/players/290546.png",
                 "reason": "Knee Injury - ACL",
-                "since": "2026-12-19"
+                "since": "2027-01-03"
             },
             {
                 "player": "K. Thorstvedt",
@@ -8702,7 +8244,7 @@ const siteData = {
                 "player": "V. Adzic",
                 "photo": "https://media.api-sports.io/football/players/339872.png",
                 "reason": "Knee Injury",
-                "since": "2026-12-19"
+                "since": "2027-01-03"
             },
             {
                 "player": "S. Turati",
@@ -8740,13 +8282,13 @@ const siteData = {
                 "player": "R. Orsolini",
                 "photo": "https://media.api-sports.io/football/players/30488.png",
                 "reason": "Chest Injury",
-                "since": "2026-12-20"
+                "since": "2027-01-03"
             },
             {
                 "player": "A. Dovbyk",
                 "photo": "https://media.api-sports.io/football/players/15811.png",
                 "reason": "Muscle Injury",
-                "since": "2026-12-20"
+                "since": "2027-01-03"
             },
             {
                 "player": "N. Zortea",
@@ -8758,7 +8300,7 @@ const siteData = {
                 "player": "E. Holm",
                 "photo": "https://media.api-sports.io/football/players/47985.png",
                 "reason": "Thigh Injury",
-                "since": "2026-12-20"
+                "since": "2027-01-03"
             },
             {
                 "player": "S. Mbangula",
@@ -8788,7 +8330,7 @@ const siteData = {
                 "player": "J. Enem",
                 "photo": "https://media.api-sports.io/football/players/349185.png",
                 "reason": "Achilles Tendon Injury",
-                "since": "2026-12-20"
+                "since": "2027-01-03"
             },
             {
                 "player": "T. Heggem",
@@ -8818,19 +8360,25 @@ const siteData = {
                 "player": "R. Alhassane",
                 "photo": "https://media.api-sports.io/football/players/295223.png",
                 "reason": "Illness",
-                "since": "2026-12-20"
+                "since": "2027-01-03"
             },
             {
                 "player": "L. Ferguson",
                 "photo": "https://media.api-sports.io/football/players/44814.png",
-                "reason": "Muscle Injury",
-                "since": "2026-12-20"
+                "reason": "Thigh Injury",
+                "since": "2027-01-03"
             },
             {
                 "player": "T. Pobega",
                 "photo": "https://media.api-sports.io/football/players/31273.png",
                 "reason": "Yellow Cards",
                 "since": "2026-12-20"
+            },
+            {
+                "player": "T. Gillier",
+                "photo": "https://media.api-sports.io/football/players/311291.png",
+                "reason": "Upper-Body Injury",
+                "since": "2027-01-03"
             }
         ],
         "lazio": [
@@ -9095,8 +8643,8 @@ const siteData = {
             {
                 "player": "Giovane",
                 "photo": "https://media.api-sports.io/football/players/312615.png",
-                "reason": "Muscle Injury",
-                "since": "2026-12-20"
+                "reason": "Thigh Injury",
+                "since": "2027-01-03"
             },
             {
                 "player": "L. Marianucci",
@@ -9108,7 +8656,7 @@ const siteData = {
                 "player": "A. Buongiorno",
                 "photo": "https://media.api-sports.io/football/players/31226.png",
                 "reason": "Knee Injury",
-                "since": "2026-12-20"
+                "since": "2027-01-03"
             },
             {
                 "player": "Alisson Santos",
@@ -9126,7 +8674,7 @@ const siteData = {
                 "player": "A. Meret",
                 "photo": "https://media.api-sports.io/football/players/312.png",
                 "reason": "Back Injury",
-                "since": "2026-12-20"
+                "since": "2027-01-03"
             },
             {
                 "player": "L. Spinazzola",
@@ -9149,8 +8697,8 @@ const siteData = {
             {
                 "player": "A. Vergara",
                 "photo": "https://media.api-sports.io/football/players/347395.png",
-                "reason": "Injury",
-                "since": "2026-12-20"
+                "reason": "Muscle Injury",
+                "since": "2027-01-03"
             },
             {
                 "player": "David Neres",
@@ -9192,13 +8740,13 @@ const siteData = {
                 "player": "K. De Bruyne",
                 "photo": "https://media.api-sports.io/football/players/629.png",
                 "reason": "Ankle Injury",
-                "since": "2026-12-20"
+                "since": "2027-01-03"
             },
             {
                 "player": "S. Beukema",
                 "photo": "https://media.api-sports.io/football/players/37604.png",
-                "reason": "Muscle Injury",
-                "since": "2026-12-20"
+                "reason": "Thigh Injury",
+                "since": "2027-01-03"
             },
             {
                 "player": "L. Lucca",
@@ -9210,7 +8758,7 @@ const siteData = {
                 "player": "A. Rrahmani",
                 "photo": "https://media.api-sports.io/football/players/1314.png",
                 "reason": "Inactive",
-                "since": "2026-12-20"
+                "since": "2027-01-03"
             }
         ],
         "fiorentina": [
@@ -10832,7 +10380,7 @@ const siteData = {
                 "player": "O. Edouard",
                 "photo": "https://media.api-sports.io/football/players/1135.png",
                 "reason": "Groin Injury",
-                "since": "2026-12-12"
+                "since": "2027-01-03"
             },
             {
                 "player": "S. Sagnan",
@@ -10850,7 +10398,7 @@ const siteData = {
                 "player": "T. Hazard",
                 "photo": "https://media.api-sports.io/football/players/2929.png",
                 "reason": "Inactive",
-                "since": "2026-12-12"
+                "since": "2027-01-03"
             },
             {
                 "player": "J. Todibo",
@@ -10879,7 +10427,7 @@ const siteData = {
             {
                 "player": "M. Nawrocki",
                 "photo": "https://media.api-sports.io/football/players/178708.png",
-                "reason": "Jumpers Knee",
+                "reason": "Knee Injury - ACL",
                 "since": "2027-01-03"
             },
             {
@@ -10904,7 +10452,7 @@ const siteData = {
                 "player": "J. Kadile",
                 "photo": "https://media.api-sports.io/football/players/161620.png",
                 "reason": "Inactive",
-                "since": "2026-12-12"
+                "since": "2027-01-03"
             }
         ],
         "auxerre": [
@@ -11021,6 +10569,12 @@ const siteData = {
                 "photo": "https://media.api-sports.io/football/players/84082.png",
                 "reason": "Hamstring Injury",
                 "since": "2026-12-11"
+            },
+            {
+                "player": "S. Diomande",
+                "photo": "https://media.api-sports.io/football/players/162466.png",
+                "reason": "Hamstring Injury",
+                "since": "2027-01-02"
             }
         ],
         "marseille": [
@@ -11083,6 +10637,12 @@ const siteData = {
                 "photo": "https://media.api-sports.io/football/players/2284.png",
                 "reason": "Knee Injury",
                 "since": "2026-12-13"
+            },
+            {
+                "player": "U. Garcia",
+                "photo": "https://media.api-sports.io/football/players/943.png",
+                "reason": "Groin Injury",
+                "since": "2027-01-02"
             }
         ],
         "strasbourg": [
@@ -11090,7 +10650,7 @@ const siteData = {
                 "player": "I. Doukoure",
                 "photo": "https://media.api-sports.io/football/players/271542.png",
                 "reason": "Ankle Injury",
-                "since": "2026-12-12"
+                "since": "2027-01-03"
             },
             {
                 "player": "M. Godo",
@@ -11126,7 +10686,7 @@ const siteData = {
                 "player": "F. Balde",
                 "photo": "https://media.api-sports.io/football/players/380939.png",
                 "reason": "Leg Injury",
-                "since": "2026-12-12"
+                "since": "2027-01-03"
             },
             {
                 "player": "J. Panichelli",
@@ -11150,7 +10710,7 @@ const siteData = {
                 "player": "D. Essugo",
                 "photo": "https://media.api-sports.io/football/players/308678.png",
                 "reason": "Knee Injury",
-                "since": "2026-12-12"
+                "since": "2027-01-03"
             },
             {
                 "player": "J. Mitchell",
@@ -11162,7 +10722,7 @@ const siteData = {
                 "player": "G. Antwi",
                 "photo": "https://media.api-sports.io/football/players/398000.png",
                 "reason": "Muscle Injury",
-                "since": "2026-12-12"
+                "since": "2027-01-03"
             }
         ],
         "nice": [
@@ -11391,8 +10951,8 @@ const siteData = {
             {
                 "player": "A. Gomes Rodriguez",
                 "photo": "https://media.api-sports.io/football/players/409794.png",
-                "reason": "Muscle Injury",
-                "since": "2026-12-13"
+                "reason": "Thigh Injury",
+                "since": "2027-01-03"
             },
             {
                 "player": "A. Hamdani",
@@ -11416,7 +10976,7 @@ const siteData = {
                 "player": "M. Ouedraogo",
                 "photo": "https://media.api-sports.io/football/players/412049.png",
                 "reason": "Knee Injury - ACL",
-                "since": "2026-12-13"
+                "since": "2027-01-03"
             },
             {
                 "player": "M. de Carvalho",
@@ -11440,37 +11000,49 @@ const siteData = {
                 "player": "T. Morton",
                 "photo": "https://media.api-sports.io/football/players/162590.png",
                 "reason": "Groin Injury",
-                "since": "2026-12-13"
+                "since": "2027-01-03"
             },
             {
                 "player": "L. Openda",
                 "photo": "https://media.api-sports.io/football/players/86.png",
                 "reason": "Leg Injury",
-                "since": "2026-12-13"
+                "since": "2027-01-03"
             },
             {
                 "player": "P. Sulc",
                 "photo": "https://media.api-sports.io/football/players/66387.png",
                 "reason": "Knee Injury",
-                "since": "2026-12-13"
+                "since": "2027-01-03"
             },
             {
                 "player": "C. Mata",
                 "photo": "https://media.api-sports.io/football/players/68.png",
                 "reason": "Muscle Injury",
-                "since": "2026-12-13"
+                "since": "2027-01-03"
             },
             {
                 "player": "M. Bidstrup",
                 "photo": "https://media.api-sports.io/football/players/162189.png",
                 "reason": "Foot Injury",
-                "since": "2026-12-13"
+                "since": "2027-01-03"
             },
             {
                 "player": "L. Diarra",
                 "photo": "https://media.api-sports.io/football/players/392671.png",
                 "reason": "Injury",
-                "since": "2026-12-13"
+                "since": "2027-01-03"
+            },
+            {
+                "player": "R. Descamps",
+                "photo": "https://media.api-sports.io/football/players/20762.png",
+                "reason": "Injury",
+                "since": "2027-01-03"
+            },
+            {
+                "player": "E. Nuamah",
+                "photo": "https://media.api-sports.io/football/players/350856.png",
+                "reason": "Ankle Injury",
+                "since": "2027-01-03"
             }
         ],
         "estac-troyes": [
@@ -11587,28 +11159,28 @@ const siteData = {
             {
                 "player": "A. Camara",
                 "photo": "https://media.api-sports.io/football/players/84218.png",
-                "reason": "Hamstring Injury",
-                "since": "2026-11-07"
+                "reason": "Shoulder Injury",
+                "since": "2027-01-03"
             },
             {
                 "player": "S. Chergui",
                 "photo": "https://media.api-sports.io/football/players/20869.png",
                 "reason": "Thigh Injury",
-                "since": "2026-12-12"
+                "since": "2027-01-03"
             },
             {
                 "player": "N. Sangui",
                 "photo": "https://media.api-sports.io/football/players/389322.png",
-                "reason": "Muscle Bruise",
-                "since": "2027-01-02"
+                "reason": "Muscle Injury",
+                "since": "2026-12-05"
             }
         ],
         "le-mans": [
             {
                 "player": "H. Voyer",
                 "photo": "https://media.api-sports.io/football/players/174605.png",
-                "reason": "Thigh Injury",
-                "since": "2026-10-25"
+                "reason": "Foot Injury",
+                "since": "2027-01-03"
             },
             {
                 "player": "R. Bamba",
@@ -11656,13 +11228,13 @@ const siteData = {
                 "player": "E. Quarshie",
                 "photo": "https://media.api-sports.io/football/players/24259.png",
                 "reason": "Coach's Decision",
-                "since": "2026-12-12"
+                "since": "2027-01-03"
             },
             {
                 "player": "D. Sidibe",
                 "photo": "https://media.api-sports.io/football/players/102.png",
                 "reason": "Foot Injury",
-                "since": "2026-12-12"
+                "since": "2027-01-03"
             },
             {
                 "player": "L. Buades",
@@ -11680,13 +11252,13 @@ const siteData = {
                 "player": "A. Bourabaa",
                 "photo": "https://media.api-sports.io/football/players/608142.png",
                 "reason": "Ankle Injury",
-                "since": "2026-12-12"
+                "since": "2027-01-03"
             },
             {
                 "player": "B. Brahimi",
                 "photo": "https://media.api-sports.io/football/players/19250.png",
                 "reason": "Coach's Decision",
-                "since": "2026-12-12"
+                "since": "2027-01-03"
             },
             {
                 "player": "H. Diallo",
@@ -11698,7 +11270,7 @@ const siteData = {
                 "player": "R. Torrente",
                 "photo": "https://media.api-sports.io/football/players/290215.png",
                 "reason": "Knee Injury",
-                "since": "2026-12-12"
+                "since": "2027-01-03"
             }
         ],
         "stade-brestois-29": [
@@ -11842,7 +11414,7 @@ const siteData = {
                 "player": "T. Nianzou",
                 "photo": "https://media.api-sports.io/football/players/133110.png",
                 "reason": "Leg Injury",
-                "since": "2026-12-13"
+                "since": "2027-01-03"
             },
             {
                 "player": "L. Srdanovic",
@@ -11866,13 +11438,19 @@ const siteData = {
                 "player": "T. Santos",
                 "photo": "https://media.api-sports.io/football/players/379329.png",
                 "reason": "Knee Injury - ACL",
-                "since": "2026-12-13"
+                "since": "2027-01-03"
             },
             {
                 "player": "H. Igamane",
                 "photo": "https://media.api-sports.io/football/players/306979.png",
                 "reason": "Jumpers Knee",
                 "since": "2027-05-29"
+            },
+            {
+                "player": "N. Mukau",
+                "photo": "https://media.api-sports.io/football/players/375598.png",
+                "reason": "Red Card",
+                "since": "2027-01-03"
             }
         ],
         "le-havre": [
@@ -11928,7 +11506,7 @@ const siteData = {
                 "player": "L. Mpasi-Nzau",
                 "photo": "https://media.api-sports.io/football/players/24012.png",
                 "reason": "Achilles Tendon Injury",
-                "since": "2026-12-12"
+                "since": "2027-01-03"
             },
             {
                 "player": "F. Mambimbi",
@@ -11945,14 +11523,14 @@ const siteData = {
             {
                 "player": "T. Pembele",
                 "photo": "https://media.api-sports.io/football/players/162067.png",
-                "reason": "Muscle Injury",
-                "since": "2026-12-12"
+                "reason": "Groin Injury",
+                "since": "2027-01-03"
             },
             {
                 "player": "D. Mosengo",
                 "photo": "https://media.api-sports.io/football/players/460805.png",
                 "reason": "Ankle Injury",
-                "since": "2026-12-12"
+                "since": "2027-01-03"
             },
             {
                 "player": "E. Koffi",
@@ -11977,6 +11555,18 @@ const siteData = {
                 "photo": "https://media.api-sports.io/football/players/364093.png",
                 "reason": "Ankle Injury",
                 "since": "2026-12-05"
+            },
+            {
+                "player": "G. Gallon",
+                "photo": "https://media.api-sports.io/football/players/20706.png",
+                "reason": "Illness",
+                "since": "2027-01-03"
+            },
+            {
+                "player": "A. Touba",
+                "photo": "https://media.api-sports.io/football/players/8777.png",
+                "reason": "Abdominal Strain",
+                "since": "2027-01-03"
             }
         ],
         "monaco": [
@@ -12228,7 +11818,7 @@ const siteData = {
                 "player": "A. Longoni",
                 "photo": "https://media.api-sports.io/football/players/606062.png",
                 "reason": "Thigh Injury",
-                "since": "2026-12-12"
+                "since": "2027-01-03"
             },
             {
                 "player": "Marquinhos",
@@ -12246,13 +11836,13 @@ const siteData = {
                 "player": "K. Kvaratskhelia",
                 "photo": "https://media.api-sports.io/football/players/483.png",
                 "reason": "Knee Injury - ACL",
-                "since": "2026-12-12"
+                "since": "2027-01-03"
             },
             {
                 "player": "D. Doue",
                 "photo": "https://media.api-sports.io/football/players/343027.png",
                 "reason": "Knee Injury - ACL",
-                "since": "2026-12-12"
+                "since": "2027-01-03"
             },
             {
                 "player": "F. Ruiz",
@@ -12263,7 +11853,6 @@ const siteData = {
         ]
     },
     "history": {
-        "2026-12-16": [],
         "2026-12-17": [
             {
                 "league": "Liga 1 (Indonesia)",
@@ -23418,183 +23007,1363 @@ const siteData = {
                     }
                 ]
             }
-        ]
-    },
-    "upcoming": {
-        "2027-01-02": [
+        ],
+        "2026-12-31": [
             {
                 "league": "Premier League",
-                "date": "2027-01-02",
-                "time": "03:00",
-                "home": "Leeds",
-                "away": "Everton",
-                "stadium": "Elland Road",
-                "round": "Pekan 19",
-                "statusCode": "NS",
-                "homeLogo": "https://media.api-sports.io/football/teams/63.png",
-                "awayLogo": "https://media.api-sports.io/football/teams/45.png",
+                "date": "2026-12-31",
+                "time": "02:30",
+                "home": "Manchester United",
+                "away": "Sunderland",
+                "stadium": "Old Trafford",
+                "round": "Pekan 18",
+                "statusCode": "FT",
+                "minuteDisplay": "FT",
+                "homeScore": 2,
+                "awayScore": 0,
+                "homeLogo": "https://media.api-sports.io/football/teams/33.png",
+                "awayLogo": "https://media.api-sports.io/football/teams/746.png",
+                "prediction": "3 - 2",
+                "odds": {
+                    "home": 45,
+                    "draw": 45,
+                    "away": 10
+                },
+                "advice": "Double chance : Manchester United or draw",
+                "comparison": {
+                    "form": {
+                        "home": 43,
+                        "away": 57
+                    },
+                    "att": {
+                        "home": 53,
+                        "away": 47
+                    },
+                    "def": {
+                        "home": 43,
+                        "away": 57
+                    },
+                    "poisson": {
+                        "home": 54,
+                        "away": 46
+                    },
+                    "h2h": {
+                        "home": 71,
+                        "away": 29
+                    },
+                    "goals": {
+                        "home": 75,
+                        "away": 25
+                    }
+                },
+                "goals": [
+                    {
+                        "minute": "2",
+                        "player": "M. Rashford",
+                        "team": "home"
+                    },
+                    {
+                        "minute": "67",
+                        "player": "B. Fernandes",
+                        "team": "home"
+                    }
+                ],
+                "cards": [
+                    {
+                        "minute": "26",
+                        "player": "Bryan Mbeumo",
+                        "team": "home",
+                        "type": "yellow"
+                    },
+                    {
+                        "minute": "32",
+                        "player": "Jocelin Ta Bi",
+                        "team": "away",
+                        "type": "yellow"
+                    },
+                    {
+                        "minute": "34",
+                        "player": "Luke Shaw",
+                        "team": "home",
+                        "type": "yellow"
+                    },
+                    {
+                        "minute": "58",
+                        "player": "Andrey Santos",
+                        "team": "home",
+                        "type": "yellow"
+                    },
+                    {
+                        "minute": "64",
+                        "player": "Luke O'Nien",
+                        "team": "away",
+                        "type": "yellow"
+                    },
+                    {
+                        "minute": "67",
+                        "player": "Amad Diallo",
+                        "team": "home",
+                        "type": "yellow"
+                    },
+                    {
+                        "minute": "83",
+                        "player": "Patrick Dorgu",
+                        "team": "home",
+                        "type": "yellow"
+                    }
+                ]
+            },
+            {
+                "league": "Premier League",
+                "date": "2026-12-31",
+                "time": "02:30",
+                "home": "Newcastle",
+                "away": "Nottingham Forest",
+                "stadium": "St James' Park",
+                "round": "Pekan 18",
+                "statusCode": "FT",
+                "minuteDisplay": "FT",
+                "homeScore": 2,
+                "awayScore": 2,
+                "homeLogo": "https://media.api-sports.io/football/teams/34.png",
+                "awayLogo": "https://media.api-sports.io/football/teams/65.png",
                 "prediction": "2 - 1",
                 "odds": {
                     "home": 45,
                     "draw": 45,
                     "away": 10
                 },
-                "advice": "Winner : Leeds",
+                "advice": "Double chance : Newcastle or draw",
                 "comparison": {
                     "form": {
-                        "home": 83,
-                        "away": 17
+                        "home": 60,
+                        "away": 40
                     },
                     "att": {
-                        "home": 71,
-                        "away": 29
+                        "home": 67,
+                        "away": 33
                     },
                     "def": {
-                        "home": 73,
-                        "away": 27
+                        "home": 55,
+                        "away": 45
                     },
                     "poisson": {
-                        "home": 87,
-                        "away": 13
+                        "home": 56,
+                        "away": 44
                     },
                     "h2h": {
-                        "home": 38,
-                        "away": 62
+                        "home": 85,
+                        "away": 15
+                    },
+                    "goals": {
+                        "home": 65,
+                        "away": 35
+                    }
+                },
+                "goals": [
+                    {
+                        "minute": "10",
+                        "player": "H. Barnes",
+                        "team": "home"
+                    },
+                    {
+                        "minute": "20",
+                        "player": "H. Barnes",
+                        "team": "home"
+                    },
+                    {
+                        "minute": "49",
+                        "player": "L. Delap",
+                        "team": "away"
+                    },
+                    {
+                        "minute": "62",
+                        "player": "M. Gibbs-White",
+                        "team": "away"
+                    }
+                ],
+                "cards": [
+                    {
+                        "minute": "23",
+                        "player": "Liam Delap",
+                        "team": "away",
+                        "type": "yellow"
+                    },
+                    {
+                        "minute": "39",
+                        "player": "Malick Thiaw",
+                        "team": "home",
+                        "type": "yellow"
+                    },
+                    {
+                        "minute": "72",
+                        "player": "Nikola Milenković",
+                        "team": "away",
+                        "type": "yellow"
+                    },
+                    {
+                        "minute": "90+3",
+                        "player": "Dan Burn",
+                        "team": "home",
+                        "type": "red"
+                    },
+                    {
+                        "minute": "90+3",
+                        "player": "Joelinton",
+                        "team": "home",
+                        "type": "yellow"
+                    }
+                ]
+            },
+            {
+                "league": "Premier League",
+                "date": "2026-12-31",
+                "time": "02:30",
+                "home": "Fulham",
+                "away": "Arsenal",
+                "stadium": "Craven Cottage",
+                "round": "Pekan 18",
+                "statusCode": "FT",
+                "minuteDisplay": "FT",
+                "homeScore": 1,
+                "awayScore": 2,
+                "homeLogo": "https://media.api-sports.io/football/teams/36.png",
+                "awayLogo": "https://media.api-sports.io/football/teams/42.png",
+                "prediction": "1 - 2",
+                "odds": {
+                    "home": 34,
+                    "draw": 50,
+                    "away": 50
+                },
+                "advice": "Double chance : draw or Arsenal",
+                "comparison": {
+                    "form": {
+                        "home": 18,
+                        "away": 82
+                    },
+                    "att": {
+                        "home": 23,
+                        "away": 77
+                    },
+                    "def": {
+                        "home": 33,
+                        "away": 67
+                    },
+                    "poisson": {
+                        "home": 25,
+                        "away": 75
+                    },
+                    "h2h": {
+                        "home": 29,
+                        "away": 71
                     },
                     "goals": {
                         "home": 33,
                         "away": 67
                     }
-                }
+                },
+                "goals": [
+                    {
+                        "minute": "12",
+                        "player": "C. Bassey",
+                        "team": "home"
+                    },
+                    {
+                        "minute": "20",
+                        "player": "P. Hincapie",
+                        "team": "away"
+                    },
+                    {
+                        "minute": "41",
+                        "player": "C. Tzolis",
+                        "team": "away"
+                    }
+                ],
+                "cards": [
+                    {
+                        "minute": "83",
+                        "player": "Antonee Robinson",
+                        "team": "home",
+                        "type": "yellow"
+                    },
+                    {
+                        "minute": "86",
+                        "player": "Jurriën Timber",
+                        "team": "away",
+                        "type": "yellow"
+                    }
+                ]
             },
             {
-                "league": "Serie A",
-                "date": "2027-01-02",
-                "time": "18:30",
-                "home": "Cagliari",
-                "away": "Genoa",
-                "stadium": "Unipol Domus",
-                "round": "Pekan 17",
-                "statusCode": "NS",
-                "homeLogo": "https://media.api-sports.io/football/teams/490.png",
-                "awayLogo": "https://media.api-sports.io/football/teams/495.png",
-                "prediction": "1 - 2",
+                "league": "Premier League",
+                "date": "2026-12-31",
+                "time": "02:30",
+                "home": "Crystal Palace",
+                "away": "Bournemouth",
+                "stadium": "Selhurst Park",
+                "round": "Pekan 18",
+                "statusCode": "FT",
+                "minuteDisplay": "FT",
+                "homeScore": 0,
+                "awayScore": 2,
+                "homeLogo": "https://media.api-sports.io/football/teams/52.png",
+                "awayLogo": "https://media.api-sports.io/football/teams/35.png",
+                "prediction": "2 - 1",
                 "odds": {
-                    "home": 10,
-                    "draw": 45,
-                    "away": 45
+                    "home": 35,
+                    "draw": 35,
+                    "away": 30
                 },
-                "advice": "Combo Double chance : draw or Genoa and -3.5 goals",
+                "advice": "Double chance : Crystal Palace or draw",
                 "comparison": {
                     "form": {
-                        "home": 20,
-                        "away": 80
+                        "home": 75,
+                        "away": 25
                     },
                     "att": {
-                        "home": 20,
-                        "away": 80
+                        "home": 82,
+                        "away": 18
                     },
                     "def": {
-                        "home": 61,
-                        "away": 39
+                        "home": 47,
+                        "away": 53
                     },
                     "poisson": {
-                        "home": 58,
-                        "away": 42
+                        "home": 43,
+                        "away": 57
                     },
                     "h2h": {
                         "home": 25,
                         "away": 75
                     },
                     "goals": {
-                        "home": 33,
-                        "away": 67
+                        "home": 30,
+                        "away": 70
                     }
-                }
+                },
+                "goals": [
+                    {
+                        "minute": "72",
+                        "player": "D. Brooks",
+                        "team": "away"
+                    },
+                    {
+                        "minute": "90",
+                        "player": "J. Kluivert",
+                        "team": "away"
+                    }
+                ],
+                "cards": [
+                    {
+                        "minute": "5",
+                        "player": "James Hill",
+                        "team": "away",
+                        "type": "yellow"
+                    },
+                    {
+                        "minute": "13",
+                        "player": "Axel Disasi",
+                        "team": "home",
+                        "type": "yellow"
+                    },
+                    {
+                        "minute": "26",
+                        "player": "Daichi Kamada",
+                        "team": "home",
+                        "type": "yellow"
+                    },
+                    {
+                        "minute": "45+4",
+                        "player": "Ryan Christie",
+                        "team": "away",
+                        "type": "yellow"
+                    },
+                    {
+                        "minute": "90+3",
+                        "player": "Dean Henderson",
+                        "team": "home",
+                        "type": "yellow"
+                    },
+                    {
+                        "minute": "90+5",
+                        "player": "Chris Richards",
+                        "team": "home",
+                        "type": "yellow"
+                    }
+                ]
             },
             {
                 "league": "Premier League",
-                "date": "2027-01-02",
-                "time": "19:30",
-                "home": "Brighton",
-                "away": "Manchester United",
-                "stadium": "Amex Stadium",
-                "round": "Pekan 19",
-                "statusCode": "NS",
-                "homeLogo": "https://media.api-sports.io/football/teams/51.png",
-                "awayLogo": "https://media.api-sports.io/football/teams/33.png",
-                "prediction": "2 - 1",
-                "odds": {
-                    "home": 45,
-                    "draw": 45,
-                    "away": 10
-                },
-                "advice": "Double chance : Brighton or draw",
-                "comparison": {
-                    "form": {
-                        "home": 65,
-                        "away": 35
-                    },
-                    "att": {
-                        "home": 55,
-                        "away": 45
-                    },
-                    "def": {
-                        "home": 80,
-                        "away": 20
-                    },
-                    "poisson": {
-                        "home": 93,
-                        "away": 7
-                    },
-                    "h2h": {
-                        "home": 60,
-                        "away": 40
-                    },
-                    "goals": {
-                        "home": 48,
-                        "away": 52
-                    }
-                }
-            },
-            {
-                "league": "Scottish Premiership",
-                "date": "2027-01-02",
-                "time": "19:30",
-                "home": "Dundee",
-                "away": "Dundee Utd",
-                "stadium": "Dens Park",
-                "round": "Pekan 22",
-                "statusCode": "NS",
-                "homeLogo": "https://media.api-sports.io/football/teams/253.png",
-                "awayLogo": "https://media.api-sports.io/football/teams/1386.png",
+                "date": "2026-12-31",
+                "time": "02:30",
+                "home": "Coventry",
+                "away": "Brentford",
+                "stadium": "Coventry Building Society Arena",
+                "round": "Pekan 18",
+                "statusCode": "FT",
+                "minuteDisplay": "FT",
+                "homeScore": 1,
+                "awayScore": 3,
+                "homeLogo": "https://media.api-sports.io/football/teams/1346.png",
+                "awayLogo": "https://media.api-sports.io/football/teams/55.png",
                 "prediction": "1 - 2",
                 "odds": {
                     "home": 10,
                     "draw": 45,
                     "away": 45
                 },
-                "advice": "Double chance : draw or Dundee Utd",
+                "advice": "Double chance : draw or Brentford",
                 "comparison": {
                     "form": {
                         "home": 40,
                         "away": 60
                     },
                     "att": {
-                        "home": 60,
-                        "away": 40
+                        "home": 50,
+                        "away": 50
+                    },
+                    "def": {
+                        "home": 32,
+                        "away": 68
+                    },
+                    "poisson": {
+                        "home": 27,
+                        "away": 73
+                    },
+                    "h2h": {
+                        "home": 29,
+                        "away": 71
+                    },
+                    "goals": {
+                        "home": 33,
+                        "away": 67
+                    }
+                },
+                "goals": [
+                    {
+                        "minute": "5",
+                        "player": "J. Anthony",
+                        "team": "away"
+                    },
+                    {
+                        "minute": "27",
+                        "player": "J. Rudoni",
+                        "team": "home"
+                    },
+                    {
+                        "minute": "45",
+                        "player": "I. Thiago",
+                        "team": "away"
+                    },
+                    {
+                        "minute": "87",
+                        "player": "F. Carvalho",
+                        "team": "away"
+                    }
+                ],
+                "cards": [
+                    {
+                        "minute": "10",
+                        "player": "Frank Onyeka",
+                        "team": "home",
+                        "type": "yellow"
+                    },
+                    {
+                        "minute": "66",
+                        "player": "Frank Onyeka",
+                        "team": "home",
+                        "type": "yellow"
+                    },
+                    {
+                        "minute": "66",
+                        "player": "Frank Onyeka",
+                        "team": "home",
+                        "type": "red"
+                    },
+                    {
+                        "minute": "76",
+                        "player": "Stephen Mfuni",
+                        "team": "home",
+                        "type": "yellow"
+                    },
+                    {
+                        "minute": "83",
+                        "player": "Michael Kayode",
+                        "team": "away",
+                        "type": "yellow"
+                    }
+                ]
+            },
+            {
+                "league": "Scottish Premiership",
+                "date": "2026-12-31",
+                "time": "02:45",
+                "home": "Hibernian",
+                "away": "ST Mirren",
+                "stadium": "Easter Road",
+                "round": "Pekan 21",
+                "statusCode": "FT",
+                "minuteDisplay": "FT",
+                "homeScore": 1,
+                "awayScore": 0,
+                "homeLogo": "https://media.api-sports.io/football/teams/249.png",
+                "awayLogo": "https://media.api-sports.io/football/teams/251.png",
+                "prediction": "2 - 3",
+                "odds": {
+                    "home": 10,
+                    "draw": 45,
+                    "away": 45
+                },
+                "advice": "Double chance : draw or ST Mirren",
+                "comparison": {
+                    "form": {
+                        "home": 36,
+                        "away": 64
+                    },
+                    "att": {
+                        "home": 33,
+                        "away": 67
+                    },
+                    "def": {
+                        "home": 55,
+                        "away": 45
+                    },
+                    "poisson": {
+                        "home": 41,
+                        "away": 59
+                    },
+                    "h2h": {
+                        "home": 75,
+                        "away": 25
+                    },
+                    "goals": {
+                        "home": 69,
+                        "away": 31
+                    }
+                },
+                "goals": [
+                    {
+                        "minute": "10",
+                        "player": "T. Klidje",
+                        "team": "home"
+                    }
+                ],
+                "cards": [
+                    {
+                        "minute": "79",
+                        "player": "Henry Fieldson",
+                        "team": "away",
+                        "type": "yellow"
+                    },
+                    {
+                        "minute": "88",
+                        "player": "Alexander Gogić",
+                        "team": "away",
+                        "type": "yellow"
+                    }
+                ]
+            },
+            {
+                "league": "Scottish Premiership",
+                "date": "2026-12-31",
+                "time": "02:45",
+                "home": "Kilmarnock",
+                "away": "Falkirk",
+                "stadium": "The BBSP Stadium Rugby Park",
+                "round": "Pekan 21",
+                "statusCode": "FT",
+                "minuteDisplay": "FT",
+                "homeScore": 2,
+                "awayScore": 1,
+                "homeLogo": "https://media.api-sports.io/football/teams/250.png",
+                "awayLogo": "https://media.api-sports.io/football/teams/1389.png",
+                "prediction": "1 - 2",
+                "odds": {
+                    "home": 10,
+                    "draw": 45,
+                    "away": 45
+                },
+                "advice": "Double chance : draw or Falkirk",
+                "comparison": {
+                    "form": {
+                        "home": 67,
+                        "away": 33
+                    },
+                    "att": {
+                        "home": 67,
+                        "away": 33
                     },
                     "def": {
                         "home": 38,
-                        "away": 63
+                        "away": 62
+                    },
+                    "poisson": {
+                        "home": 32,
+                        "away": 68
+                    },
+                    "h2h": {
+                        "home": 20,
+                        "away": 80
+                    },
+                    "goals": {
+                        "home": 32,
+                        "away": 68
+                    }
+                },
+                "goals": [
+                    {
+                        "minute": "22",
+                        "player": "J. Hugill",
+                        "team": "home"
+                    },
+                    {
+                        "minute": "45",
+                        "player": "J. Hugill",
+                        "team": "home"
+                    },
+                    {
+                        "minute": "83",
+                        "player": "B. Parkinson",
+                        "team": "away"
+                    }
+                ],
+                "cards": [
+                    {
+                        "minute": "27",
+                        "player": "Tom Lowery",
+                        "team": "home",
+                        "type": "yellow"
+                    },
+                    {
+                        "minute": "43",
+                        "player": "Cathal McCarthy",
+                        "team": "home",
+                        "type": "yellow"
+                    },
+                    {
+                        "minute": "43",
+                        "player": "Jacob Murrell",
+                        "team": "away",
+                        "type": "yellow"
+                    },
+                    {
+                        "minute": "76",
+                        "player": "Rory McKenzie",
+                        "team": "home",
+                        "type": "yellow"
+                    },
+                    {
+                        "minute": "82",
+                        "player": "Mark O'Hara",
+                        "team": "home",
+                        "type": "yellow"
+                    }
+                ]
+            },
+            {
+                "league": "Scottish Premiership",
+                "date": "2026-12-31",
+                "time": "02:45",
+                "home": "Aberdeen",
+                "away": "Motherwell",
+                "stadium": "Pittodrie Stadium",
+                "round": "Pekan 21",
+                "statusCode": "FT",
+                "minuteDisplay": "FT",
+                "homeScore": 1,
+                "awayScore": 1,
+                "homeLogo": "https://media.api-sports.io/football/teams/252.png",
+                "awayLogo": "https://media.api-sports.io/football/teams/256.png",
+                "prediction": "1 - 2",
+                "odds": {
+                    "home": 10,
+                    "draw": 45,
+                    "away": 45
+                },
+                "advice": "Double chance : draw or Motherwell",
+                "comparison": {
+                    "form": {
+                        "home": 44,
+                        "away": 56
+                    },
+                    "att": {
+                        "home": 56,
+                        "away": 44
+                    },
+                    "def": {
+                        "home": 35,
+                        "away": 65
+                    },
+                    "poisson": {
+                        "home": 44,
+                        "away": 56
+                    },
+                    "h2h": {
+                        "home": 50,
+                        "away": 50
+                    },
+                    "goals": {
+                        "home": 58,
+                        "away": 42
+                    }
+                },
+                "goals": [
+                    {
+                        "minute": "8",
+                        "player": "L. Fadinger",
+                        "team": "away"
+                    },
+                    {
+                        "minute": "21",
+                        "player": "K. Nisbet",
+                        "team": "home"
+                    }
+                ],
+                "cards": [
+                    {
+                        "minute": "20",
+                        "player": "Lukas Fadinger",
+                        "team": "away",
+                        "type": "red"
+                    },
+                    {
+                        "minute": "39",
+                        "player": "Jack Milne",
+                        "team": "home",
+                        "type": "yellow"
+                    },
+                    {
+                        "minute": "43",
+                        "player": "Regan Charles-Cook",
+                        "team": "away",
+                        "type": "yellow"
+                    }
+                ]
+            },
+            {
+                "league": "Scottish Premiership",
+                "date": "2026-12-31",
+                "time": "02:45",
+                "home": "Rangers",
+                "away": "Dundee",
+                "stadium": "Ibrox Stadium",
+                "round": "Pekan 21",
+                "statusCode": "FT",
+                "minuteDisplay": "FT",
+                "homeScore": 3,
+                "awayScore": 0,
+                "homeLogo": "https://media.api-sports.io/football/teams/257.png",
+                "awayLogo": "https://media.api-sports.io/football/teams/253.png",
+                "prediction": "3 - 1",
+                "odds": {
+                    "home": 50,
+                    "draw": 50,
+                    "away": 33
+                },
+                "advice": "Winner : Rangers",
+                "comparison": {
+                    "form": {
+                        "home": 71,
+                        "away": 29
+                    },
+                    "att": {
+                        "home": 71,
+                        "away": 29
+                    },
+                    "def": {
+                        "home": 71,
+                        "away": 29
+                    },
+                    "poisson": {
+                        "home": 86,
+                        "away": 14
+                    },
+                    "h2h": {
+                        "home": 85,
+                        "away": 15
+                    },
+                    "goals": {
+                        "home": 68,
+                        "away": 32
+                    }
+                },
+                "goals": [
+                    {
+                        "minute": "15",
+                        "player": "M. Kim",
+                        "team": "home"
+                    },
+                    {
+                        "minute": "28",
+                        "player": "M. Kim",
+                        "team": "home"
+                    },
+                    {
+                        "minute": "71",
+                        "player": "J. Penrice",
+                        "team": "home"
+                    }
+                ],
+                "cards": [
+                    {
+                        "minute": "11",
+                        "player": "Owen Goodman",
+                        "team": "away",
+                        "type": "red"
+                    },
+                    {
+                        "minute": "22",
+                        "player": "Emmanuel Fernandez",
+                        "team": "home",
+                        "type": "yellow"
+                    },
+                    {
+                        "minute": "62",
+                        "player": "James Penrice",
+                        "team": "home",
+                        "type": "yellow"
+                    },
+                    {
+                        "minute": "64",
+                        "player": "Joe Wright",
+                        "team": "away",
+                        "type": "yellow"
+                    },
+                    {
+                        "minute": "89",
+                        "player": "Drey Wright",
+                        "team": "away",
+                        "type": "yellow"
+                    }
+                ]
+            },
+            {
+                "league": "Scottish Premiership",
+                "date": "2026-12-31",
+                "time": "02:45",
+                "home": "ST Johnstone",
+                "away": "Heart Of Midlothian",
+                "stadium": "McDiarmid Park",
+                "round": "Pekan 21",
+                "statusCode": "FT",
+                "minuteDisplay": "FT",
+                "homeScore": 0,
+                "awayScore": 0,
+                "homeLogo": "https://media.api-sports.io/football/teams/258.png",
+                "awayLogo": "https://media.api-sports.io/football/teams/254.png",
+                "prediction": "2 - 3",
+                "odds": {
+                    "home": 10,
+                    "draw": 45,
+                    "away": 45
+                },
+                "advice": "Combo Double chance : draw or Heart Of Midlothian and +1.5 goals",
+                "comparison": {
+                    "form": {
+                        "home": 25,
+                        "away": 75
+                    },
+                    "att": {
+                        "home": 48,
+                        "away": 52
+                    },
+                    "def": {
+                        "home": 24,
+                        "away": 76
                     },
                     "poisson": {
                         "home": 40,
                         "away": 60
                     },
                     "h2h": {
+                        "home": 0,
+                        "away": 100
+                    },
+                    "goals": {
+                        "home": 33,
+                        "away": 67
+                    }
+                },
+                "cards": [
+                    {
+                        "minute": "5",
+                        "player": "Cheick Diabate",
+                        "team": "home",
+                        "type": "yellow"
+                    },
+                    {
+                        "minute": "59",
+                        "player": "Pierre Landry Kabore",
+                        "team": "away",
+                        "type": "yellow"
+                    },
+                    {
+                        "minute": "60",
+                        "player": "Josh Fowler",
+                        "team": "home",
+                        "type": "yellow"
+                    }
+                ]
+            },
+            {
+                "league": "Scottish Premiership",
+                "date": "2026-12-31",
+                "time": "02:45",
+                "home": "Dundee Utd",
+                "away": "Celtic",
+                "stadium": "CalForth Construction Arena",
+                "round": "Pekan 21",
+                "statusCode": "FT",
+                "minuteDisplay": "FT",
+                "homeScore": 1,
+                "awayScore": 2,
+                "homeLogo": "https://media.api-sports.io/football/teams/1386.png",
+                "awayLogo": "https://media.api-sports.io/football/teams/247.png",
+                "prediction": "1 - 2",
+                "odds": {
+                    "home": 10,
+                    "draw": 45,
+                    "away": 45
+                },
+                "advice": "Winner : Celtic",
+                "comparison": {
+                    "form": {
+                        "home": 47,
+                        "away": 53
+                    },
+                    "att": {
+                        "home": 24,
+                        "away": 76
+                    },
+                    "def": {
                         "home": 50,
                         "away": 50
+                    },
+                    "poisson": {
+                        "home": 23,
+                        "away": 77
+                    },
+                    "h2h": {
+                        "home": 50,
+                        "away": 50
+                    },
+                    "goals": {
+                        "home": 35,
+                        "away": 65
+                    }
+                },
+                "goals": [
+                    {
+                        "minute": "19",
+                        "player": "C. Duran",
+                        "team": "away"
+                    },
+                    {
+                        "minute": "42",
+                        "player": "B. Esselink",
+                        "team": "home"
+                    },
+                    {
+                        "minute": "61",
+                        "player": "C. Duran",
+                        "team": "away"
+                    }
+                ],
+                "cards": [
+                    {
+                        "minute": "62",
+                        "player": "Dylan Tait",
+                        "team": "home",
+                        "type": "yellow"
+                    },
+                    {
+                        "minute": "86",
+                        "player": "Luke McCowan",
+                        "team": "away",
+                        "type": "yellow"
+                    },
+                    {
+                        "minute": "87",
+                        "player": "Joel van den Berg",
+                        "team": "away",
+                        "type": "yellow"
+                    }
+                ]
+            },
+            {
+                "league": "Premier League",
+                "date": "2026-12-31",
+                "time": "03:15",
+                "home": "Ipswich",
+                "away": "Chelsea",
+                "stadium": "Portman Road Stadium",
+                "round": "Pekan 18",
+                "statusCode": "FT",
+                "minuteDisplay": "FT",
+                "homeScore": 0,
+                "awayScore": 4,
+                "homeLogo": "https://media.api-sports.io/football/teams/57.png",
+                "awayLogo": "https://media.api-sports.io/football/teams/49.png",
+                "prediction": "1 - 2",
+                "odds": {
+                    "home": 10,
+                    "draw": 45,
+                    "away": 45
+                },
+                "advice": "Winner : Chelsea",
+                "comparison": {
+                    "form": {
+                        "home": 9,
+                        "away": 91
+                    },
+                    "att": {
+                        "home": 8,
+                        "away": 92
+                    },
+                    "def": {
+                        "home": 39,
+                        "away": 61
+                    },
+                    "poisson": {
+                        "home": 37,
+                        "away": 63
+                    },
+                    "h2h": {
+                        "home": 80,
+                        "away": 20
+                    },
+                    "goals": {
+                        "home": 67,
+                        "away": 33
+                    }
+                },
+                "goals": [
+                    {
+                        "minute": "37",
+                        "player": "M. Caicedo",
+                        "team": "away"
+                    },
+                    {
+                        "minute": "50",
+                        "player": "M. Caicedo",
+                        "team": "away"
+                    },
+                    {
+                        "minute": "78",
+                        "player": "M. Rogers",
+                        "team": "away"
+                    },
+                    {
+                        "minute": "83",
+                        "player": "Joao Pedro",
+                        "team": "away"
+                    }
+                ],
+                "cards": [
+                    {
+                        "minute": "31",
+                        "player": "Pep Chavarria",
+                        "team": "away",
+                        "type": "yellow"
+                    },
+                    {
+                        "minute": "53",
+                        "player": "Moises Caicedo",
+                        "team": "away",
+                        "type": "yellow"
+                    },
+                    {
+                        "minute": "82",
+                        "player": "Abdul Fatawu Issahaku",
+                        "team": "home",
+                        "type": "yellow"
+                    },
+                    {
+                        "minute": "90",
+                        "player": "Marcelino Núñez",
+                        "team": "home",
+                        "type": "yellow"
+                    }
+                ]
+            },
+            {
+                "league": "Premier League",
+                "date": "2026-12-31",
+                "time": "03:15",
+                "home": "Aston Villa",
+                "away": "Liverpool",
+                "stadium": "Villa Park",
+                "round": "Pekan 18",
+                "statusCode": "FT",
+                "minuteDisplay": "FT",
+                "homeScore": 2,
+                "awayScore": 5,
+                "homeLogo": "https://media.api-sports.io/football/teams/66.png",
+                "awayLogo": "https://media.api-sports.io/football/teams/40.png",
+                "prediction": "2 - 1",
+                "odds": {
+                    "home": 45,
+                    "draw": 45,
+                    "away": 10
+                },
+                "advice": "Double chance : Aston Villa or draw",
+                "comparison": {
+                    "form": {
+                        "home": 62,
+                        "away": 38
+                    },
+                    "att": {
+                        "home": 75,
+                        "away": 25
+                    },
+                    "def": {
+                        "home": 60,
+                        "away": 40
+                    },
+                    "poisson": {
+                        "home": 42,
+                        "away": 58
+                    },
+                    "h2h": {
+                        "home": 38,
+                        "away": 62
+                    },
+                    "goals": {
+                        "home": 45,
+                        "away": 55
+                    }
+                },
+                "goals": [
+                    {
+                        "minute": "21",
+                        "player": "P. Torres",
+                        "team": "home"
+                    },
+                    {
+                        "minute": "26",
+                        "player": "J. McGinn",
+                        "team": "home"
+                    },
+                    {
+                        "minute": "45",
+                        "player": "T. Nyoni",
+                        "team": "away"
+                    },
+                    {
+                        "minute": "62",
+                        "player": "A. Mac Allister",
+                        "team": "away"
+                    },
+                    {
+                        "minute": "71",
+                        "player": "F. Chiesa",
+                        "team": "away"
+                    },
+                    {
+                        "minute": "87",
+                        "player": "L. Koumas",
+                        "team": "away"
+                    },
+                    {
+                        "minute": "89",
+                        "player": "F. Wirtz",
+                        "team": "away"
+                    }
+                ],
+                "cards": [
+                    {
+                        "minute": "40",
+                        "player": "Tyrone Mings",
+                        "team": "home",
+                        "type": "red"
+                    },
+                    {
+                        "minute": "45+5",
+                        "player": "Johan Manzambi",
+                        "team": "home",
+                        "type": "yellow"
+                    },
+                    {
+                        "minute": "56",
+                        "player": "Ronald Araújo",
+                        "team": "away",
+                        "type": "yellow"
+                    },
+                    {
+                        "minute": "71",
+                        "player": "Alexis Mac Allister",
+                        "team": "away",
+                        "type": "yellow"
+                    },
+                    {
+                        "minute": "85",
+                        "player": "Taylor Harwood-Bellis",
+                        "team": "home",
+                        "type": "yellow"
+                    }
+                ]
+            },
+            {
+                "league": "Primeira Liga",
+                "date": "2026-12-31",
+                "time": "03:15",
+                "home": "Estoril",
+                "away": "Alverca",
+                "stadium": "Estádio António Coimbra da Mota",
+                "round": "Pekan 16",
+                "statusCode": "FT",
+                "minuteDisplay": "FT",
+                "homeScore": 1,
+                "awayScore": 1,
+                "homeLogo": "https://media.api-sports.io/football/teams/230.png",
+                "awayLogo": "https://media.api-sports.io/football/teams/4724.png",
+                "prediction": "1 - 2",
+                "odds": {
+                    "home": 10,
+                    "draw": 45,
+                    "away": 45
+                },
+                "advice": "Double chance : draw or Alverca",
+                "comparison": {
+                    "form": {
+                        "home": 36,
+                        "away": 64
+                    },
+                    "att": {
+                        "home": 33,
+                        "away": 67
+                    },
+                    "def": {
+                        "home": 39,
+                        "away": 61
+                    },
+                    "poisson": {
+                        "home": 38,
+                        "away": 62
+                    },
+                    "h2h": {
+                        "home": 36,
+                        "away": 64
+                    },
+                    "goals": {
+                        "home": 50,
+                        "away": 50
+                    }
+                },
+                "goals": [
+                    {
+                        "minute": "3",
+                        "player": "Y. Begraoui",
+                        "team": "home"
+                    },
+                    {
+                        "minute": "60",
+                        "player": "S. Baseya",
+                        "team": "away"
+                    }
+                ],
+                "cards": [
+                    {
+                        "minute": "10",
+                        "player": "Antef Tsoungui",
+                        "team": "home",
+                        "type": "yellow"
+                    },
+                    {
+                        "minute": "25",
+                        "player": "Ian Luccas",
+                        "team": "away",
+                        "type": "yellow"
+                    }
+                ]
+            }
+        ]
+    },
+    "upcoming": {
+        "2027-01-03": [
+            {
+                "league": "Serie A",
+                "date": "2027-01-03",
+                "time": "00:00",
+                "home": "AS Roma",
+                "away": "Frosinone",
+                "stadium": "Stadio Olimpico",
+                "round": "Pekan 17",
+                "statusCode": "NS",
+                "homeLogo": "https://media.api-sports.io/football/teams/497.png",
+                "awayLogo": "https://media.api-sports.io/football/teams/512.png",
+                "prediction": "3 - 2",
+                "odds": {
+                    "home": 45,
+                    "draw": 45,
+                    "away": 10
+                },
+                "advice": "Combo Double chance : AS Roma or draw and +1.5 goals",
+                "comparison": {
+                    "form": {
+                        "home": 46,
+                        "away": 54
+                    },
+                    "att": {
+                        "home": 43,
+                        "away": 57
+                    },
+                    "def": {
+                        "home": 71,
+                        "away": 29
+                    },
+                    "poisson": {
+                        "home": 75,
+                        "away": 25
+                    },
+                    "h2h": {
+                        "home": 100,
+                        "away": 0
+                    },
+                    "goals": {
+                        "home": 83,
+                        "away": 17
+                    }
+                }
+            },
+            {
+                "league": "Premier League",
+                "date": "2027-01-03",
+                "time": "00:30",
+                "home": "Bournemouth",
+                "away": "Aston Villa",
+                "stadium": "Vitality Stadium",
+                "round": "Pekan 19",
+                "statusCode": "NS",
+                "homeLogo": "https://media.api-sports.io/football/teams/35.png",
+                "awayLogo": "https://media.api-sports.io/football/teams/66.png",
+                "prediction": "1 - 2",
+                "odds": {
+                    "home": 10,
+                    "draw": 45,
+                    "away": 45
+                },
+                "advice": "Winner : Aston Villa",
+                "comparison": {
+                    "form": {
+                        "home": 29,
+                        "away": 71
+                    },
+                    "att": {
+                        "home": 21,
+                        "away": 79
+                    },
+                    "def": {
+                        "home": 50,
+                        "away": 50
+                    },
+                    "poisson": {
+                        "home": 45,
+                        "away": 55
+                    },
+                    "h2h": {
+                        "home": 38,
+                        "away": 62
                     },
                     "goals": {
                         "home": 42,
@@ -23604,34 +24373,1026 @@ const siteData = {
             },
             {
                 "league": "LaLiga",
-                "date": "2027-01-02",
-                "time": "20:00",
-                "home": "Rayo Vallecano",
-                "away": "Atletico Madrid",
-                "stadium": "Estadio de Vallecas",
+                "date": "2027-01-03",
+                "time": "00:30",
+                "home": "Real Sociedad",
+                "away": "Osasuna",
+                "stadium": "Anoeta Stadium",
                 "round": "Pekan 18",
                 "statusCode": "NS",
-                "homeLogo": "https://media.api-sports.io/football/teams/728.png",
-                "awayLogo": "https://media.api-sports.io/football/teams/530.png",
+                "homeLogo": "https://media.api-sports.io/football/teams/548.png",
+                "awayLogo": "https://media.api-sports.io/football/teams/727.png",
+                "prediction": "1 - 2",
+                "odds": {
+                    "home": 45,
+                    "draw": 45,
+                    "away": 10
+                },
+                "advice": "Double chance : Real Sociedad or draw",
+                "comparison": {
+                    "form": {
+                        "home": 30,
+                        "away": 70
+                    },
+                    "att": {
+                        "home": 50,
+                        "away": 50
+                    },
+                    "def": {
+                        "home": 39,
+                        "away": 61
+                    },
+                    "poisson": {
+                        "home": 69,
+                        "away": 31
+                    },
+                    "h2h": {
+                        "home": 100,
+                        "away": 0
+                    },
+                    "goals": {
+                        "home": 76,
+                        "away": 24
+                    }
+                }
+            },
+            {
+                "league": "Serie A",
+                "date": "2027-01-03",
+                "time": "02:45",
+                "home": "Monza",
+                "away": "AC Milan",
+                "stadium": "Stadio Brianteo",
+                "round": "Pekan 17",
+                "statusCode": "NS",
+                "homeLogo": "https://media.api-sports.io/football/teams/1579.png",
+                "awayLogo": "https://media.api-sports.io/football/teams/489.png",
+                "prediction": "1 - 2",
+                "odds": {
+                    "home": 10,
+                    "draw": 45,
+                    "away": 45
+                },
+                "advice": "Double chance : draw or AC Milan",
+                "comparison": {
+                    "form": {
+                        "home": 52,
+                        "away": 48
+                    },
+                    "att": {
+                        "home": 50,
+                        "away": 50
+                    },
+                    "def": {
+                        "home": 33,
+                        "away": 67
+                    },
+                    "poisson": {
+                        "home": 44,
+                        "away": 56
+                    },
+                    "h2h": {
+                        "home": 20,
+                        "away": 80
+                    },
+                    "goals": {
+                        "home": 31,
+                        "away": 69
+                    }
+                }
+            },
+            {
+                "league": "LaLiga",
+                "date": "2027-01-03",
+                "time": "03:00",
+                "home": "Espanyol",
+                "away": "Barcelona",
+                "stadium": "RCDE Stadium",
+                "round": "Pekan 18",
+                "statusCode": "NS",
+                "homeLogo": "https://media.api-sports.io/football/teams/540.png",
+                "awayLogo": "https://media.api-sports.io/football/teams/529.png",
+                "prediction": "1 - 2",
+                "odds": {
+                    "home": 10,
+                    "draw": 45,
+                    "away": 45
+                },
+                "advice": "Winner : Barcelona",
+                "comparison": {
+                    "form": {
+                        "home": 38,
+                        "away": 63
+                    },
+                    "att": {
+                        "home": 23,
+                        "away": 77
+                    },
+                    "def": {
+                        "home": 50,
+                        "away": 50
+                    },
+                    "poisson": {
+                        "home": 13,
+                        "away": 87
+                    },
+                    "h2h": {
+                        "home": 0,
+                        "away": 100
+                    },
+                    "goals": {
+                        "home": 21,
+                        "away": 79
+                    }
+                }
+            },
+            {
+                "league": "Ligue 1",
+                "date": "2027-01-03",
+                "time": "03:00",
+                "home": "Monaco",
+                "away": "Nice",
+                "stadium": "Stade Louis II",
+                "round": "Pekan 15",
+                "statusCode": "NS",
+                "homeLogo": "https://media.api-sports.io/football/teams/91.png",
+                "awayLogo": "https://media.api-sports.io/football/teams/84.png",
+                "prediction": "3 - 2",
+                "odds": {
+                    "home": 45,
+                    "draw": 45,
+                    "away": 10
+                },
+                "advice": "Double chance : Monaco or draw",
+                "comparison": {
+                    "form": {
+                        "home": 57,
+                        "away": 43
+                    },
+                    "att": {
+                        "home": 50,
+                        "away": 50
+                    },
+                    "def": {
+                        "home": 47,
+                        "away": 53
+                    },
+                    "poisson": {
+                        "home": 69,
+                        "away": 31
+                    },
+                    "h2h": {
+                        "home": 62,
+                        "away": 38
+                    },
+                    "goals": {
+                        "home": 53,
+                        "away": 47
+                    }
+                }
+            },
+            {
+                "league": "Ligue 1",
+                "date": "2027-01-03",
+                "time": "03:00",
+                "home": "Toulouse",
+                "away": "Angers",
+                "stadium": "Stadium Municipal",
+                "round": "Pekan 15",
+                "statusCode": "NS",
+                "homeLogo": "https://media.api-sports.io/football/teams/96.png",
+                "awayLogo": "https://media.api-sports.io/football/teams/77.png",
+                "prediction": "2 - 1",
+                "odds": {
+                    "home": 45,
+                    "draw": 45,
+                    "away": 10
+                },
+                "advice": "Double chance : Toulouse or draw",
+                "comparison": {
+                    "form": {
+                        "home": 73,
+                        "away": 27
+                    },
+                    "att": {
+                        "home": 67,
+                        "away": 33
+                    },
+                    "def": {
+                        "home": 65,
+                        "away": 35
+                    },
+                    "poisson": {
+                        "home": 68,
+                        "away": 32
+                    },
+                    "h2h": {
+                        "home": 50,
+                        "away": 50
+                    },
+                    "goals": {
+                        "home": 64,
+                        "away": 36
+                    }
+                }
+            },
+            {
+                "league": "Ligue 1",
+                "date": "2027-01-03",
+                "time": "03:00",
+                "home": "Lorient",
+                "away": "Auxerre",
+                "stadium": "Stade du Moustoir",
+                "round": "Pekan 15",
+                "statusCode": "NS",
+                "homeLogo": "https://media.api-sports.io/football/teams/97.png",
+                "awayLogo": "https://media.api-sports.io/football/teams/108.png",
+                "prediction": "2 - 1",
+                "odds": {
+                    "home": 45,
+                    "draw": 45,
+                    "away": 10
+                },
+                "advice": "Double chance : Lorient or draw",
+                "comparison": {
+                    "form": {
+                        "home": 77,
+                        "away": 23
+                    },
+                    "att": {
+                        "home": 70,
+                        "away": 30
+                    },
+                    "def": {
+                        "home": 67,
+                        "away": 33
+                    },
+                    "poisson": {
+                        "home": 66,
+                        "away": 34
+                    },
+                    "h2h": {
+                        "home": 38,
+                        "away": 62
+                    },
+                    "goals": {
+                        "home": 50,
+                        "away": 50
+                    }
+                }
+            },
+            {
+                "league": "Ligue 1",
+                "date": "2027-01-03",
+                "time": "03:00",
+                "home": "Estac Troyes",
+                "away": "Rennes",
+                "stadium": "Stade de l'Aube",
+                "round": "Pekan 15",
+                "statusCode": "NS",
+                "homeLogo": "https://media.api-sports.io/football/teams/110.png",
+                "awayLogo": "https://media.api-sports.io/football/teams/94.png",
                 "prediction": "2 - 3",
                 "odds": {
                     "home": 10,
                     "draw": 45,
                     "away": 45
                 },
-                "advice": "Combo Double chance : draw or Atletico Madrid and +1.5 goals",
+                "advice": "Combo Double chance : draw or Rennes and +1.5 goals",
+                "comparison": {
+                    "form": {
+                        "home": 46,
+                        "away": 54
+                    },
+                    "att": {
+                        "home": 33,
+                        "away": 67
+                    },
+                    "def": {
+                        "home": 58,
+                        "away": 42
+                    },
+                    "poisson": {
+                        "home": 49,
+                        "away": 51
+                    },
+                    "h2h": {
+                        "home": 38,
+                        "away": 62
+                    },
+                    "goals": {
+                        "home": 31,
+                        "away": 69
+                    }
+                }
+            },
+            {
+                "league": "Primeira Liga",
+                "date": "2027-01-03",
+                "time": "03:30",
+                "home": "Sporting CP",
+                "away": "Santa Clara",
+                "stadium": "Estádio José Alvalade",
+                "round": "Pekan 17",
+                "statusCode": "NS",
+                "homeLogo": "https://media.api-sports.io/football/teams/228.png",
+                "awayLogo": "https://media.api-sports.io/football/teams/227.png",
+                "prediction": "3 - 2",
+                "odds": {
+                    "home": 45,
+                    "draw": 45,
+                    "away": 10
+                },
+                "advice": "Double chance : Sporting CP or draw",
+                "comparison": {
+                    "form": {
+                        "home": 53,
+                        "away": 47
+                    },
+                    "att": {
+                        "home": 55,
+                        "away": 45
+                    },
+                    "def": {
+                        "home": 38,
+                        "away": 62
+                    },
+                    "poisson": {
+                        "home": 44,
+                        "away": 56
+                    },
+                    "h2h": {
+                        "home": 100,
+                        "away": 0
+                    },
+                    "goals": {
+                        "home": 67,
+                        "away": 33
+                    }
+                }
+            },
+            {
+                "league": "Serie A",
+                "date": "2027-01-03",
+                "time": "18:30",
+                "home": "Inter",
+                "away": "Sassuolo",
+                "stadium": "San Siro/Giuseppe Meazza",
+                "round": "Pekan 17",
+                "statusCode": "NS",
+                "homeLogo": "https://media.api-sports.io/football/teams/505.png",
+                "awayLogo": "https://media.api-sports.io/football/teams/488.png",
+                "prediction": "3 - 2",
+                "odds": {
+                    "home": 45,
+                    "draw": 45,
+                    "away": 10
+                },
+                "advice": "Combo Winner : Inter and +1.5 goals",
                 "comparison": {
                     "form": {
                         "home": 56,
                         "away": 44
                     },
                     "att": {
+                        "home": 77,
+                        "away": 23
+                    },
+                    "def": {
+                        "home": 29,
+                        "away": 71
+                    },
+                    "poisson": {
+                        "home": 83,
+                        "away": 17
+                    },
+                    "h2h": {
+                        "home": 60,
+                        "away": 40
+                    },
+                    "goals": {
+                        "home": 67,
+                        "away": 33
+                    }
+                }
+            },
+            {
+                "league": "Scottish Premiership",
+                "date": "2027-01-03",
+                "time": "19:00",
+                "home": "Rangers",
+                "away": "Celtic",
+                "stadium": "Ibrox Stadium",
+                "round": "Pekan 22",
+                "statusCode": "NS",
+                "homeLogo": "https://media.api-sports.io/football/teams/257.png",
+                "awayLogo": "https://media.api-sports.io/football/teams/247.png",
+                "prediction": "3 - 2",
+                "odds": {
+                    "home": 45,
+                    "draw": 45,
+                    "away": 10
+                },
+                "advice": "Double chance : Rangers or draw",
+                "comparison": {
+                    "form": {
+                        "home": 54,
+                        "away": 46
+                    },
+                    "att": {
+                        "home": 53,
+                        "away": 47
+                    },
+                    "def": {
+                        "home": 57,
+                        "away": 43
+                    },
+                    "poisson": {
+                        "home": 63,
+                        "away": 37
+                    },
+                    "h2h": {
+                        "home": 50,
+                        "away": 50
+                    },
+                    "goals": {
+                        "home": 54,
+                        "away": 46
+                    }
+                }
+            },
+            {
+                "league": "LaLiga",
+                "date": "2027-01-03",
+                "time": "20:00",
+                "home": "Villarreal",
+                "away": "Sevilla",
+                "stadium": "Estadio de la Cerámica",
+                "round": "Pekan 18",
+                "statusCode": "NS",
+                "homeLogo": "https://media.api-sports.io/football/teams/533.png",
+                "awayLogo": "https://media.api-sports.io/football/teams/536.png",
+                "prediction": "3 - 2",
+                "odds": {
+                    "home": 45,
+                    "draw": 45,
+                    "away": 10
+                },
+                "advice": "Double chance : Villarreal or draw",
+                "comparison": {
+                    "form": {
+                        "home": 52,
+                        "away": 48
+                    },
+                    "att": {
+                        "home": 44,
+                        "away": 56
+                    },
+                    "def": {
+                        "home": 40,
+                        "away": 60
+                    },
+                    "poisson": {
+                        "home": 59,
+                        "away": 41
+                    },
+                    "h2h": {
+                        "home": 80,
+                        "away": 20
+                    },
+                    "goals": {
+                        "home": 59,
+                        "away": 41
+                    }
+                }
+            },
+            {
+                "league": "Premier League",
+                "date": "2027-01-03",
+                "time": "21:00",
+                "home": "Chelsea",
+                "away": "Newcastle",
+                "stadium": "Stamford Bridge",
+                "round": "Pekan 19",
+                "statusCode": "NS",
+                "homeLogo": "https://media.api-sports.io/football/teams/49.png",
+                "awayLogo": "https://media.api-sports.io/football/teams/34.png",
+                "prediction": "2 - 3",
+                "odds": {
+                    "home": 10,
+                    "draw": 45,
+                    "away": 45
+                },
+                "advice": "Double chance : draw or Newcastle",
+                "comparison": {
+                    "form": {
+                        "home": 59,
+                        "away": 41
+                    },
+                    "att": {
+                        "home": 57,
+                        "away": 43
+                    },
+                    "def": {
+                        "home": 50,
+                        "away": 50
+                    },
+                    "poisson": {
+                        "home": 42,
+                        "away": 58
+                    },
+                    "h2h": {
+                        "home": 29,
+                        "away": 71
+                    },
+                    "goals": {
+                        "home": 33,
+                        "away": 67
+                    }
+                }
+            },
+            {
+                "league": "Serie A",
+                "date": "2027-01-03",
+                "time": "21:00",
+                "home": "Udinese",
+                "away": "Atalanta",
+                "stadium": "Bluenergy Stadium",
+                "round": "Pekan 17",
+                "statusCode": "NS",
+                "homeLogo": "https://media.api-sports.io/football/teams/494.png",
+                "awayLogo": "https://media.api-sports.io/football/teams/499.png",
+                "prediction": "2 - 3",
+                "odds": {
+                    "home": 10,
+                    "draw": 45,
+                    "away": 45
+                },
+                "advice": "Double chance : draw or Atalanta",
+                "comparison": {
+                    "form": {
+                        "home": 44,
+                        "away": 56
+                    },
+                    "att": {
                         "home": 32,
                         "away": 68
                     },
                     "def": {
+                        "home": 53,
+                        "away": 47
+                    },
+                    "poisson": {
+                        "home": 30,
+                        "away": 70
+                    },
+                    "h2h": {
+                        "home": 38,
+                        "away": 62
+                    },
+                    "goals": {
+                        "home": 40,
+                        "away": 60
+                    }
+                }
+            },
+            {
+                "league": "Serie A",
+                "date": "2027-01-03",
+                "time": "21:00",
+                "home": "Como",
+                "away": "Lecce",
+                "stadium": "Stadio Giuseppe Sinigaglia",
+                "round": "Pekan 17",
+                "statusCode": "NS",
+                "homeLogo": "https://media.api-sports.io/football/teams/895.png",
+                "awayLogo": "https://media.api-sports.io/football/teams/867.png",
+                "prediction": "2 - 1",
+                "odds": {
+                    "home": 50,
+                    "draw": 50,
+                    "away": 33
+                },
+                "advice": "Double chance : Como or draw",
+                "comparison": {
+                    "form": {
+                        "home": 77,
+                        "away": 23
+                    },
+                    "att": {
+                        "home": 73,
+                        "away": 27
+                    },
+                    "def": {
+                        "home": 73,
+                        "away": 27
+                    },
+                    "poisson": {
+                        "home": 89,
+                        "away": 11
+                    },
+                    "h2h": {
+                        "home": 80,
+                        "away": 20
+                    },
+                    "goals": {
+                        "home": 85,
+                        "away": 15
+                    }
+                }
+            },
+            {
+                "league": "Ligue 1",
+                "date": "2027-01-03",
+                "time": "21:00",
+                "home": "Le Mans",
+                "away": "Lyon",
+                "stadium": "MMArena",
+                "round": "Pekan 15",
+                "statusCode": "NS",
+                "homeLogo": "https://media.api-sports.io/football/teams/1298.png",
+                "awayLogo": "https://media.api-sports.io/football/teams/80.png",
+                "prediction": "1 - 1",
+                "odds": {
+                    "home": 33,
+                    "draw": 33,
+                    "away": 33
+                },
+                "advice": "No predictions available",
+                "comparison": {
+                    "form": {
+                        "home": 57,
+                        "away": 43
+                    },
+                    "att": {
                         "home": 55,
                         "away": 45
+                    },
+                    "def": {
+                        "home": 57,
+                        "away": 43
+                    },
+                    "poisson": {
+                        "home": 47,
+                        "away": 53
+                    },
+                    "h2h": {
+                        "home": 0,
+                        "away": 0
+                    },
+                    "goals": {
+                        "home": 0,
+                        "away": 0
+                    }
+                }
+            },
+            {
+                "league": "Scottish Premiership",
+                "date": "2027-01-03",
+                "time": "21:30",
+                "home": "ST Mirren",
+                "away": "Aberdeen",
+                "stadium": "The SMiSA Stadium",
+                "round": "Pekan 22",
+                "statusCode": "NS",
+                "homeLogo": "https://media.api-sports.io/football/teams/251.png",
+                "awayLogo": "https://media.api-sports.io/football/teams/252.png",
+                "prediction": "1 - 2",
+                "odds": {
+                    "home": 10,
+                    "draw": 45,
+                    "away": 45
+                },
+                "advice": "Double chance : draw or Aberdeen",
+                "comparison": {
+                    "form": {
+                        "home": 44,
+                        "away": 56
+                    },
+                    "att": {
+                        "home": 55,
+                        "away": 45
+                    },
+                    "def": {
+                        "home": 42,
+                        "away": 58
+                    },
+                    "poisson": {
+                        "home": 36,
+                        "away": 64
+                    },
+                    "h2h": {
+                        "home": 50,
+                        "away": 50
+                    },
+                    "goals": {
+                        "home": 53,
+                        "away": 47
+                    }
+                }
+            },
+            {
+                "league": "LaLiga",
+                "date": "2027-01-03",
+                "time": "22:15",
+                "home": "Real Madrid",
+                "away": "Getafe",
+                "stadium": "Santiago Bernabéu Stadium",
+                "round": "Pekan 18",
+                "statusCode": "NS",
+                "homeLogo": "https://media.api-sports.io/football/teams/541.png",
+                "awayLogo": "https://media.api-sports.io/football/teams/546.png",
+                "prediction": "2 - 0",
+                "odds": {
+                    "home": 50,
+                    "draw": 50,
+                    "away": 33
+                },
+                "advice": "Winner : Real Madrid",
+                "comparison": {
+                    "form": {
+                        "home": 71,
+                        "away": 29
+                    },
+                    "att": {
+                        "home": 93,
+                        "away": 7
+                    },
+                    "def": {
+                        "home": 73,
+                        "away": 27
+                    },
+                    "poisson": {
+                        "home": 100,
+                        "away": 0
+                    },
+                    "h2h": {
+                        "home": 80,
+                        "away": 20
+                    },
+                    "goals": {
+                        "home": 86,
+                        "away": 14
+                    }
+                }
+            },
+            {
+                "league": "Primeira Liga",
+                "date": "2027-01-03",
+                "time": "22:30",
+                "home": "Moreirense",
+                "away": "Academico Viseu",
+                "stadium": "Parque Joaquim Almeida Freitas",
+                "round": "Pekan 16",
+                "statusCode": "NS",
+                "homeLogo": "https://media.api-sports.io/football/teams/215.png",
+                "awayLogo": "https://media.api-sports.io/football/teams/238.png",
+                "prediction": "3 - 2",
+                "odds": {
+                    "home": 45,
+                    "draw": 45,
+                    "away": 10
+                },
+                "advice": "Double chance : Moreirense or draw",
+                "comparison": {
+                    "form": {
+                        "home": 67,
+                        "away": 33
+                    },
+                    "att": {
+                        "home": 50,
+                        "away": 50
+                    },
+                    "def": {
+                        "home": 50,
+                        "away": 50
+                    },
+                    "poisson": {
+                        "home": 41,
+                        "away": 59
+                    },
+                    "h2h": {
+                        "home": 88,
+                        "away": 13
+                    },
+                    "goals": {
+                        "home": 80,
+                        "away": 20
+                    }
+                }
+            },
+            {
+                "league": "Ligue 1",
+                "date": "2027-01-03",
+                "time": "23:15",
+                "home": "Lille",
+                "away": "Strasbourg",
+                "stadium": "Stade Pierre-Mauroy",
+                "round": "Pekan 15",
+                "statusCode": "NS",
+                "homeLogo": "https://media.api-sports.io/football/teams/79.png",
+                "awayLogo": "https://media.api-sports.io/football/teams/95.png",
+                "prediction": "1 - 2",
+                "odds": {
+                    "home": 10,
+                    "draw": 45,
+                    "away": 45
+                },
+                "advice": "Double chance : draw or Strasbourg",
+                "comparison": {
+                    "form": {
+                        "home": 57,
+                        "away": 43
+                    },
+                    "att": {
+                        "home": 50,
+                        "away": 50
+                    },
+                    "def": {
+                        "home": 53,
+                        "away": 47
+                    },
+                    "poisson": {
+                        "home": 67,
+                        "away": 33
+                    },
+                    "h2h": {
+                        "home": 29,
+                        "away": 71
+                    },
+                    "goals": {
+                        "home": 35,
+                        "away": 65
+                    }
+                }
+            },
+            {
+                "league": "Ligue 1",
+                "date": "2027-01-03",
+                "time": "23:15",
+                "home": "Paris FC",
+                "away": "Le Havre",
+                "stadium": "Stade Jean-Bouin",
+                "round": "Pekan 15",
+                "statusCode": "NS",
+                "homeLogo": "https://media.api-sports.io/football/teams/114.png",
+                "awayLogo": "https://media.api-sports.io/football/teams/111.png",
+                "prediction": "2 - 1",
+                "odds": {
+                    "home": 45,
+                    "draw": 45,
+                    "away": 10
+                },
+                "advice": "Double chance : Paris FC or draw",
+                "comparison": {
+                    "form": {
+                        "home": 54,
+                        "away": 46
+                    },
+                    "att": {
+                        "home": 50,
+                        "away": 50
+                    },
+                    "def": {
+                        "home": 73,
+                        "away": 27
+                    },
+                    "poisson": {
+                        "home": 80,
+                        "away": 20
+                    },
+                    "h2h": {
+                        "home": 64,
+                        "away": 36
+                    },
+                    "goals": {
+                        "home": 57,
+                        "away": 43
+                    }
+                }
+            },
+            {
+                "league": "Premier League",
+                "date": "2027-01-03",
+                "time": "23:30",
+                "home": "Manchester City",
+                "away": "Tottenham",
+                "stadium": "Etihad Stadium",
+                "round": "Pekan 19",
+                "statusCode": "NS",
+                "homeLogo": "https://media.api-sports.io/football/teams/50.png",
+                "awayLogo": "https://media.api-sports.io/football/teams/47.png",
+                "prediction": "2 - 1",
+                "odds": {
+                    "home": 45,
+                    "draw": 45,
+                    "away": 10
+                },
+                "advice": "Double chance : Manchester City or draw",
+                "comparison": {
+                    "form": {
+                        "home": 64,
+                        "away": 36
+                    },
+                    "att": {
+                        "home": 67,
+                        "away": 33
+                    },
+                    "def": {
+                        "home": 50,
+                        "away": 50
+                    },
+                    "poisson": {
+                        "home": 68,
+                        "away": 32
+                    },
+                    "h2h": {
+                        "home": 29,
+                        "away": 71
+                    },
+                    "goals": {
+                        "home": 29,
+                        "away": 71
+                    }
+                }
+            }
+        ],
+        "2027-01-04": [
+            {
+                "league": "Serie A",
+                "date": "2027-01-04",
+                "time": "00:00",
+                "home": "Parma",
+                "away": "Napoli",
+                "stadium": "Ennio Tardini",
+                "round": "Pekan 17",
+                "statusCode": "NS",
+                "homeLogo": "https://media.api-sports.io/football/teams/523.png",
+                "awayLogo": "https://media.api-sports.io/football/teams/492.png",
+                "prediction": "1 - 2",
+                "odds": {
+                    "home": 10,
+                    "draw": 45,
+                    "away": 45
+                },
+                "advice": "Double chance : draw or Napoli",
+                "comparison": {
+                    "form": {
+                        "home": 33,
+                        "away": 67
+                    },
+                    "att": {
+                        "home": 43,
+                        "away": 57
+                    },
+                    "def": {
+                        "home": 24,
+                        "away": 76
+                    },
+                    "poisson": {
+                        "home": 27,
+                        "away": 73
+                    },
+                    "h2h": {
+                        "home": 25,
+                        "away": 75
+                    },
+                    "goals": {
+                        "home": 29,
+                        "away": 71
+                    }
+                }
+            },
+            {
+                "league": "LaLiga",
+                "date": "2027-01-04",
+                "time": "00:30",
+                "home": "Malaga",
+                "away": "Elche",
+                "stadium": "La Rosaleda",
+                "round": "Pekan 18",
+                "statusCode": "NS",
+                "homeLogo": "https://media.api-sports.io/football/teams/535.png",
+                "awayLogo": "https://media.api-sports.io/football/teams/797.png",
+                "prediction": "1 - 2",
+                "odds": {
+                    "home": 10,
+                    "draw": 45,
+                    "away": 45
+                },
+                "advice": "Double chance : draw or Elche",
+                "comparison": {
+                    "form": {
+                        "home": 0,
+                        "away": 100
+                    },
+                    "att": {
+                        "home": 67,
+                        "away": 33
+                    },
+                    "def": {
+                        "home": 29,
+                        "away": 71
                     },
                     "poisson": {
                         "home": 26,
@@ -23642,565 +25403,348 @@ const siteData = {
                         "away": 71
                     },
                     "goals": {
-                        "home": 44,
-                        "away": 56
-                    }
-                }
-            },
-            {
-                "league": "Serie A",
-                "date": "2027-01-02",
-                "time": "21:00",
-                "home": "Fiorentina",
-                "away": "Lazio",
-                "stadium": "Stadio Artemio Franchi",
-                "round": "Pekan 17",
-                "statusCode": "NS",
-                "homeLogo": "https://media.api-sports.io/football/teams/502.png",
-                "awayLogo": "https://media.api-sports.io/football/teams/487.png",
-                "prediction": "1 - 2",
-                "odds": {
-                    "home": 10,
-                    "draw": 45,
-                    "away": 45
-                },
-                "advice": "Combo Winner : Lazio and +1.5 goals",
-                "comparison": {
-                    "form": {
-                        "home": 19,
-                        "away": 81
-                    },
-                    "att": {
-                        "home": 21,
-                        "away": 79
-                    },
-                    "def": {
-                        "home": 40,
-                        "away": 60
-                    },
-                    "poisson": {
-                        "home": 15,
-                        "away": 85
-                    },
-                    "h2h": {
-                        "home": 93,
-                        "away": 7
-                    },
-                    "goals": {
-                        "home": 64,
-                        "away": 36
-                    }
-                }
-            },
-            {
-                "league": "Serie A",
-                "date": "2027-01-02",
-                "time": "21:00",
-                "home": "Torino",
-                "away": "Venezia",
-                "stadium": "Stadio Olimpico di Torino",
-                "round": "Pekan 17",
-                "statusCode": "NS",
-                "homeLogo": "https://media.api-sports.io/football/teams/503.png",
-                "awayLogo": "https://media.api-sports.io/football/teams/517.png",
-                "prediction": "2 - 1",
-                "odds": {
-                    "home": 45,
-                    "draw": 45,
-                    "away": 10
-                },
-                "advice": "Double chance : Torino or draw",
-                "comparison": {
-                    "form": {
-                        "home": 50,
-                        "away": 50
-                    },
-                    "att": {
-                        "home": 70,
-                        "away": 30
-                    },
-                    "def": {
-                        "home": 47,
-                        "away": 53
-                    },
-                    "poisson": {
-                        "home": 76,
-                        "away": 24
-                    },
-                    "h2h": {
-                        "home": 50,
-                        "away": 50
-                    },
-                    "goals": {
-                        "home": 50,
-                        "away": 50
-                    }
-                }
-            },
-            {
-                "league": "Premier League",
-                "date": "2027-01-02",
-                "time": "22:00",
-                "home": "Liverpool",
-                "away": "Coventry",
-                "stadium": "Anfield",
-                "round": "Pekan 19",
-                "statusCode": "NS",
-                "homeLogo": "https://media.api-sports.io/football/teams/40.png",
-                "awayLogo": "https://media.api-sports.io/football/teams/1346.png",
-                "prediction": "2 - 1",
-                "odds": {
-                    "home": 45,
-                    "draw": 45,
-                    "away": 10
-                },
-                "advice": "Double chance : Liverpool or draw",
-                "comparison": {
-                    "form": {
-                        "home": 67,
-                        "away": 33
-                    },
-                    "att": {
-                        "home": 50,
-                        "away": 50
-                    },
-                    "def": {
-                        "home": 68,
-                        "away": 32
-                    },
-                    "poisson": {
-                        "home": 81,
-                        "away": 19
-                    },
-                    "h2h": {
-                        "home": 0,
-                        "away": 0
-                    },
-                    "goals": {
-                        "home": 0,
-                        "away": 0
-                    }
-                }
-            },
-            {
-                "league": "Premier League",
-                "date": "2027-01-02",
-                "time": "22:00",
-                "home": "Arsenal",
-                "away": "Ipswich",
-                "stadium": "Emirates Stadium",
-                "round": "Pekan 19",
-                "statusCode": "NS",
-                "homeLogo": "https://media.api-sports.io/football/teams/42.png",
-                "awayLogo": "https://media.api-sports.io/football/teams/57.png",
-                "prediction": "2 - 1",
-                "odds": {
-                    "home": 50,
-                    "draw": 50,
-                    "away": 33
-                },
-                "advice": "Winner : Arsenal",
-                "comparison": {
-                    "form": {
-                        "home": 90,
-                        "away": 10
-                    },
-                    "att": {
-                        "home": 91,
-                        "away": 9
-                    },
-                    "def": {
-                        "home": 65,
-                        "away": 35
-                    },
-                    "poisson": {
-                        "home": 84,
-                        "away": 16
-                    },
-                    "h2h": {
-                        "home": 100,
-                        "away": 0
-                    },
-                    "goals": {
-                        "home": 82,
-                        "away": 18
-                    }
-                }
-            },
-            {
-                "league": "Premier League",
-                "date": "2027-01-02",
-                "time": "22:00",
-                "home": "Brentford",
-                "away": "Crystal Palace",
-                "stadium": "Gtech Community Stadium",
-                "round": "Pekan 19",
-                "statusCode": "NS",
-                "homeLogo": "https://media.api-sports.io/football/teams/55.png",
-                "awayLogo": "https://media.api-sports.io/football/teams/52.png",
-                "prediction": "1 - 2",
-                "odds": {
-                    "home": 45,
-                    "draw": 45,
-                    "away": 10
-                },
-                "advice": "Double chance : Brentford or draw",
-                "comparison": {
-                    "form": {
-                        "home": 50,
-                        "away": 50
-                    },
-                    "att": {
-                        "home": 36,
-                        "away": 64
-                    },
-                    "def": {
-                        "home": 60,
-                        "away": 40
-                    },
-                    "poisson": {
-                        "home": 75,
-                        "away": 25
-                    },
-                    "h2h": {
-                        "home": 50,
-                        "away": 50
-                    },
-                    "goals": {
-                        "home": 44,
-                        "away": 56
-                    }
-                }
-            },
-            {
-                "league": "Premier League",
-                "date": "2027-01-02",
-                "time": "22:00",
-                "home": "Nottingham Forest",
-                "away": "Fulham",
-                "stadium": "City Ground",
-                "round": "Pekan 19",
-                "statusCode": "NS",
-                "homeLogo": "https://media.api-sports.io/football/teams/65.png",
-                "awayLogo": "https://media.api-sports.io/football/teams/36.png",
-                "prediction": "2 - 1",
-                "odds": {
-                    "home": 45,
-                    "draw": 45,
-                    "away": 10
-                },
-                "advice": "Double chance : Nottingham Forest or draw",
-                "comparison": {
-                    "form": {
-                        "home": 75,
-                        "away": 25
-                    },
-                    "att": {
-                        "home": 63,
-                        "away": 38
-                    },
-                    "def": {
-                        "home": 67,
-                        "away": 33
-                    },
-                    "poisson": {
-                        "home": 60,
-                        "away": 40
-                    },
-                    "h2h": {
-                        "home": 7,
-                        "away": 93
-                    },
-                    "goals": {
-                        "home": 22,
-                        "away": 78
-                    }
-                }
-            },
-            {
-                "league": "Premier League",
-                "date": "2027-01-02",
-                "time": "22:00",
-                "home": "Sunderland",
-                "away": "Hull City",
-                "stadium": "Stadium of Light",
-                "round": "Pekan 19",
-                "statusCode": "NS",
-                "homeLogo": "https://media.api-sports.io/football/teams/746.png",
-                "awayLogo": "https://media.api-sports.io/football/teams/64.png",
-                "prediction": "2 - 1",
-                "odds": {
-                    "home": 45,
-                    "draw": 45,
-                    "away": 10
-                },
-                "advice": "Double chance : Sunderland or draw",
-                "comparison": {
-                    "form": {
-                        "home": 53,
-                        "away": 47
-                    },
-                    "att": {
-                        "home": 57,
-                        "away": 43
-                    },
-                    "def": {
-                        "home": 57,
-                        "away": 43
-                    },
-                    "poisson": {
-                        "home": 33,
-                        "away": 67
-                    },
-                    "h2h": {
-                        "home": 60,
-                        "away": 40
-                    },
-                    "goals": {
-                        "home": 60,
-                        "away": 40
-                    }
-                }
-            },
-            {
-                "league": "Scottish Premiership",
-                "date": "2027-01-02",
-                "time": "22:00",
-                "home": "Heart Of Midlothian",
-                "away": "Kilmarnock",
-                "stadium": "Tynecastle Park",
-                "round": "Pekan 22",
-                "statusCode": "NS",
-                "homeLogo": "https://media.api-sports.io/football/teams/254.png",
-                "awayLogo": "https://media.api-sports.io/football/teams/250.png",
-                "prediction": "2 - 1",
-                "odds": {
-                    "home": 45,
-                    "draw": 45,
-                    "away": 10
-                },
-                "advice": "Double chance : Heart Of Midlothian or draw",
-                "comparison": {
-                    "form": {
-                        "home": 53,
-                        "away": 47
-                    },
-                    "att": {
-                        "home": 59,
-                        "away": 41
-                    },
-                    "def": {
-                        "home": 64,
-                        "away": 36
-                    },
-                    "poisson": {
-                        "home": 78,
-                        "away": 22
-                    },
-                    "h2h": {
-                        "home": 62,
-                        "away": 38
-                    },
-                    "goals": {
-                        "home": 67,
-                        "away": 33
-                    }
-                }
-            },
-            {
-                "league": "Scottish Premiership",
-                "date": "2027-01-02",
-                "time": "22:00",
-                "home": "Motherwell",
-                "away": "ST Johnstone",
-                "stadium": "Fir Park",
-                "round": "Pekan 22",
-                "statusCode": "NS",
-                "homeLogo": "https://media.api-sports.io/football/teams/256.png",
-                "awayLogo": "https://media.api-sports.io/football/teams/258.png",
-                "prediction": "2 - 1",
-                "odds": {
-                    "home": 45,
-                    "draw": 45,
-                    "away": 10
-                },
-                "advice": "Double chance : Motherwell or draw",
-                "comparison": {
-                    "form": {
-                        "home": 71,
-                        "away": 29
-                    },
-                    "att": {
-                        "home": 40,
-                        "away": 60
-                    },
-                    "def": {
-                        "home": 70,
-                        "away": 30
-                    },
-                    "poisson": {
-                        "home": 54,
-                        "away": 46
-                    },
-                    "h2h": {
-                        "home": 50,
-                        "away": 50
-                    },
-                    "goals": {
-                        "home": 50,
-                        "away": 50
-                    }
-                }
-            },
-            {
-                "league": "Scottish Premiership",
-                "date": "2027-01-02",
-                "time": "22:00",
-                "home": "Falkirk",
-                "away": "Hibernian",
-                "stadium": "Falkirk Stadium",
-                "round": "Pekan 22",
-                "statusCode": "NS",
-                "homeLogo": "https://media.api-sports.io/football/teams/1389.png",
-                "awayLogo": "https://media.api-sports.io/football/teams/249.png",
-                "prediction": "1 - 2",
-                "odds": {
-                    "home": 10,
-                    "draw": 45,
-                    "away": 45
-                },
-                "advice": "Double chance : draw or Hibernian",
-                "comparison": {
-                    "form": {
-                        "home": 22,
-                        "away": 78
-                    },
-                    "att": {
-                        "home": 33,
-                        "away": 67
-                    },
-                    "def": {
-                        "home": 50,
-                        "away": 50
-                    },
-                    "poisson": {
-                        "home": 52,
-                        "away": 48
-                    },
-                    "h2h": {
-                        "home": 50,
-                        "away": 50
-                    },
-                    "goals": {
-                        "home": 47,
-                        "away": 53
+                        "home": 38,
+                        "away": 63
                     }
                 }
             },
             {
                 "league": "LaLiga",
-                "date": "2027-01-02",
-                "time": "22:15",
-                "home": "Levante",
-                "away": "Valencia",
-                "stadium": "Estadio Ciudad de Valencia",
+                "date": "2027-01-04",
+                "time": "00:30",
+                "home": "Racing Santander",
+                "away": "Athletic Club",
+                "stadium": "El Sardinero",
                 "round": "Pekan 18",
                 "statusCode": "NS",
-                "homeLogo": "https://media.api-sports.io/football/teams/539.png",
-                "awayLogo": "https://media.api-sports.io/football/teams/532.png",
+                "homeLogo": "https://media.api-sports.io/football/teams/4665.png",
+                "awayLogo": "https://media.api-sports.io/football/teams/531.png",
+                "prediction": "1 - 2",
+                "odds": {
+                    "home": 34,
+                    "draw": 50,
+                    "away": 50
+                },
+                "advice": "Double chance : draw or Athletic Club",
+                "comparison": {
+                    "form": {
+                        "home": 39,
+                        "away": 61
+                    },
+                    "att": {
+                        "home": 38,
+                        "away": 62
+                    },
+                    "def": {
+                        "home": 38,
+                        "away": 63
+                    },
+                    "poisson": {
+                        "home": 39,
+                        "away": 61
+                    },
+                    "h2h": {
+                        "home": 15,
+                        "away": 85
+                    },
+                    "goals": {
+                        "home": 22,
+                        "away": 78
+                    }
+                }
+            },
+            {
+                "league": "Serie A",
+                "date": "2027-01-04",
+                "time": "02:45",
+                "home": "Bologna",
+                "away": "Juventus",
+                "stadium": "Stadio Renato Dall'Ara",
+                "round": "Pekan 17",
+                "statusCode": "NS",
+                "homeLogo": "https://media.api-sports.io/football/teams/500.png",
+                "awayLogo": "https://media.api-sports.io/football/teams/496.png",
                 "prediction": "1 - 2",
                 "odds": {
                     "home": 10,
                     "draw": 45,
                     "away": 45
                 },
-                "advice": "Double chance : draw or Valencia",
+                "advice": "Double chance : draw or Juventus",
+                "comparison": {
+                    "form": {
+                        "home": 47,
+                        "away": 53
+                    },
+                    "att": {
+                        "home": 33,
+                        "away": 67
+                    },
+                    "def": {
+                        "home": 56,
+                        "away": 44
+                    },
+                    "poisson": {
+                        "home": 44,
+                        "away": 56
+                    },
+                    "h2h": {
+                        "home": 25,
+                        "away": 75
+                    },
+                    "goals": {
+                        "home": 40,
+                        "away": 60
+                    }
+                }
+            },
+            {
+                "league": "Ligue 1",
+                "date": "2027-01-04",
+                "time": "02:45",
+                "home": "Lens",
+                "away": "Paris Saint Germain",
+                "stadium": "Stade Bollaert-Delelis",
+                "round": "Pekan 15",
+                "statusCode": "NS",
+                "homeLogo": "https://media.api-sports.io/football/teams/116.png",
+                "awayLogo": "https://media.api-sports.io/football/teams/85.png",
+                "prediction": "1 - 2",
+                "odds": {
+                    "home": 10,
+                    "draw": 45,
+                    "away": 45
+                },
+                "advice": "Double chance : draw or Paris Saint Germain",
+                "comparison": {
+                    "form": {
+                        "home": 32,
+                        "away": 68
+                    },
+                    "att": {
+                        "home": 47,
+                        "away": 53
+                    },
+                    "def": {
+                        "home": 22,
+                        "away": 78
+                    },
+                    "poisson": {
+                        "home": 32,
+                        "away": 68
+                    },
+                    "h2h": {
+                        "home": 29,
+                        "away": 71
+                    },
+                    "goals": {
+                        "home": 30,
+                        "away": 70
+                    }
+                }
+            },
+            {
+                "league": "LaLiga",
+                "date": "2027-01-04",
+                "time": "03:00",
+                "home": "Celta Vigo",
+                "away": "Deportivo La Coruna",
+                "stadium": "Municipal de Balaídos",
+                "round": "Pekan 18",
+                "statusCode": "NS",
+                "homeLogo": "https://media.api-sports.io/football/teams/538.png",
+                "awayLogo": "https://media.api-sports.io/football/teams/544.png",
+                "prediction": "3 - 2",
+                "odds": {
+                    "home": 45,
+                    "draw": 45,
+                    "away": 10
+                },
+                "advice": "Double chance : Celta Vigo or draw",
                 "comparison": {
                     "form": {
                         "home": 20,
                         "away": 80
                     },
                     "att": {
-                        "home": 46,
-                        "away": 54
-                    },
-                    "def": {
-                        "home": 33,
-                        "away": 67
-                    },
-                    "poisson": {
-                        "home": 38,
-                        "away": 62
-                    },
-                    "h2h": {
-                        "home": 15,
-                        "away": 85
-                    },
-                    "goals": {
-                        "home": 33,
-                        "away": 67
-                    }
-                }
-            },
-            {
-                "league": "Ligue 1",
-                "date": "2027-01-02",
-                "time": "23:00",
-                "home": "Stade Brestois 29",
-                "away": "Marseille",
-                "stadium": "Stade Francis-Le-Blé",
-                "round": "Pekan 15",
-                "statusCode": "NS",
-                "homeLogo": "https://media.api-sports.io/football/teams/106.png",
-                "awayLogo": "https://media.api-sports.io/football/teams/81.png",
-                "prediction": "1 - 2",
-                "odds": {
-                    "home": 10,
-                    "draw": 45,
-                    "away": 45
-                },
-                "advice": "Double chance : draw or Marseille",
-                "comparison": {
-                    "form": {
-                        "home": 43,
-                        "away": 57
-                    },
-                    "att": {
                         "home": 44,
                         "away": 56
                     },
                     "def": {
-                        "home": 50,
-                        "away": 50
+                        "home": 54,
+                        "away": 46
                     },
                     "poisson": {
-                        "home": 42,
-                        "away": 58
+                        "home": 51,
+                        "away": 49
                     },
                     "h2h": {
-                        "home": 40,
-                        "away": 60
+                        "home": 85,
+                        "away": 15
                     },
                     "goals": {
-                        "home": 29,
-                        "away": 71
+                        "home": 71,
+                        "away": 29
+                    }
+                }
+            },
+            {
+                "league": "Primeira Liga",
+                "date": "2027-01-04",
+                "time": "03:30",
+                "home": "Vitória SC",
+                "away": "Rio Ave",
+                "stadium": "Estádio D. Afonso Henriques",
+                "round": "Pekan 16",
+                "statusCode": "NS",
+                "homeLogo": "https://media.api-sports.io/football/teams/224.png",
+                "awayLogo": "https://media.api-sports.io/football/teams/226.png",
+                "prediction": "2 - 1",
+                "odds": {
+                    "home": 45,
+                    "draw": 45,
+                    "away": 10
+                },
+                "advice": "Double chance : Vitória SC or draw",
+                "comparison": {
+                    "form": {
+                        "home": 55,
+                        "away": 45
+                    },
+                    "att": {
+                        "home": 45,
+                        "away": 55
+                    },
+                    "def": {
+                        "home": 64,
+                        "away": 36
+                    },
+                    "poisson": {
+                        "home": 77,
+                        "away": 23
+                    },
+                    "h2h": {
+                        "home": 85,
+                        "away": 15
+                    },
+                    "goals": {
+                        "home": 80,
+                        "away": 20
                     }
                 }
             }
         ]
     },
     "predictionStats": {
-        "thisMonth": 347,
-        "correctScore": 180,
-        "correctWinner": 989,
+        "thisMonth": 14,
+        "correctScore": 182,
+        "correctWinner": 995,
         "winnerAccuracy": 44,
         "ouAccuracy": 56,
-        "month": "2026-12",
-        "totalEvaluated": 2234,
-        "ouEvaluated": 2234,
-        "ouCorrect": 1244
+        "month": "2027-01",
+        "totalEvaluated": 2248,
+        "ouEvaluated": 2248,
+        "ouCorrect": 1252
     },
     "recentPredictions": [
+        {
+            "key": "Estoril|Alverca|03:15",
+            "match": "Estoril vs Alverca",
+            "predicted": "1 - 2",
+            "result": "1 - 1",
+            "correct": false
+        },
+        {
+            "key": "Aston Villa|Liverpool|03:15",
+            "match": "Aston Villa vs Liverpool",
+            "predicted": "2 - 1",
+            "result": "2 - 5",
+            "correct": false
+        },
+        {
+            "key": "Ipswich|Chelsea|03:15",
+            "match": "Ipswich vs Chelsea",
+            "predicted": "1 - 2",
+            "result": "0 - 4",
+            "correct": true
+        },
+        {
+            "key": "Dundee Utd|Celtic|02:45",
+            "match": "Dundee Utd vs Celtic",
+            "predicted": "1 - 2",
+            "result": "1 - 2",
+            "correct": true
+        },
+        {
+            "key": "ST Johnstone|Heart Of Midlothian|02:45",
+            "match": "ST Johnstone vs Heart Of Midlothian",
+            "predicted": "2 - 3",
+            "result": "0 - 0",
+            "correct": false
+        },
+        {
+            "key": "Rangers|Dundee|02:45",
+            "match": "Rangers vs Dundee",
+            "predicted": "3 - 1",
+            "result": "3 - 0",
+            "correct": true
+        },
+        {
+            "key": "Aberdeen|Motherwell|02:45",
+            "match": "Aberdeen vs Motherwell",
+            "predicted": "1 - 2",
+            "result": "1 - 1",
+            "correct": false
+        },
+        {
+            "key": "Kilmarnock|Falkirk|02:45",
+            "match": "Kilmarnock vs Falkirk",
+            "predicted": "1 - 2",
+            "result": "2 - 1",
+            "correct": false
+        },
+        {
+            "key": "Hibernian|ST Mirren|02:45",
+            "match": "Hibernian vs ST Mirren",
+            "predicted": "2 - 3",
+            "result": "1 - 0",
+            "correct": false
+        },
+        {
+            "key": "Coventry|Brentford|02:30",
+            "match": "Coventry vs Brentford",
+            "predicted": "1 - 2",
+            "result": "1 - 3",
+            "correct": true
+        },
+        {
+            "key": "Crystal Palace|Bournemouth|02:30",
+            "match": "Crystal Palace vs Bournemouth",
+            "predicted": "2 - 1",
+            "result": "0 - 2",
+            "correct": false
+        },
+        {
+            "key": "Fulham|Arsenal|02:30",
+            "match": "Fulham vs Arsenal",
+            "predicted": "1 - 2",
+            "result": "1 - 2",
+            "correct": true
+        },
+        {
+            "key": "Newcastle|Nottingham Forest|02:30",
+            "match": "Newcastle vs Nottingham Forest",
+            "predicted": "2 - 1",
+            "result": "2 - 2",
+            "correct": false
+        },
+        {
+            "key": "Manchester United|Sunderland|02:30",
+            "match": "Manchester United vs Sunderland",
+            "predicted": "3 - 2",
+            "result": "2 - 0",
+            "correct": true
+        },
         {
             "key": "Benfica|Sporting CP|03:45",
             "match": "Benfica vs Sporting CP",
@@ -24242,104 +25786,6 @@ const siteData = {
             "predicted": "2 - 1",
             "result": "3 - 1",
             "correct": true
-        },
-        {
-            "key": "GIL Vicente|Arouca|01:45",
-            "match": "GIL Vicente vs Arouca",
-            "predicted": "2 - 1",
-            "result": "1 - 1",
-            "correct": false
-        },
-        {
-            "key": "Maritimo|SC Braga|01:00",
-            "match": "Maritimo vs SC Braga",
-            "predicted": "1 - 2",
-            "result": "0 - 2",
-            "correct": true
-        },
-        {
-            "key": "Arema FC|Persita|15:30",
-            "match": "Arema FC vs Persita",
-            "predicted": "1 - 3",
-            "result": "0 - 0",
-            "correct": false
-        },
-        {
-            "key": "Crystal Palace|Arsenal|02:00",
-            "match": "Crystal Palace vs Arsenal",
-            "predicted": "2 - 3",
-            "result": "1 - 1",
-            "correct": false
-        },
-        {
-            "key": "KV Mechelen|Zulte Waregem|01:15",
-            "match": "KV Mechelen vs Zulte Waregem",
-            "predicted": "1 - 3",
-            "result": "2 - 1",
-            "correct": false
-        },
-        {
-            "key": "Gent|Antwerp|00:30",
-            "match": "Gent vs Antwerp",
-            "predicted": "1 - 2",
-            "result": "3 - 0",
-            "correct": false
-        },
-        {
-            "key": "Bhayangkara FC|Persik Kediri|15:30",
-            "match": "Bhayangkara FC vs Persik Kediri",
-            "predicted": "2 - 1",
-            "result": "2 - 0",
-            "correct": true
-        },
-        {
-            "key": "Newcastle|Manchester City|03:00",
-            "match": "Newcastle vs Manchester City",
-            "predicted": "2 - 1",
-            "result": "1 - 2",
-            "correct": false
-        },
-        {
-            "key": "RAAL La Louvière|SK Beveren|02:45",
-            "match": "RAAL La Louvière vs SK Beveren",
-            "predicted": "2 - 1",
-            "result": "0 - 1",
-            "correct": false
-        },
-        {
-            "key": "Standard Liege|Union St. Gilloise|02:45",
-            "match": "Standard Liege vs Union St. Gilloise",
-            "predicted": "1 - 2",
-            "result": "0 - 3",
-            "correct": true
-        },
-        {
-            "key": "Kilmarnock|Rangers|00:45",
-            "match": "Kilmarnock vs Rangers",
-            "predicted": "1 - 2",
-            "result": "1 - 4",
-            "correct": true
-        },
-        {
-            "key": "Hull City|Liverpool|00:30",
-            "match": "Hull City vs Liverpool",
-            "predicted": "2 - 1",
-            "result": "1 - 1",
-            "correct": false
-        },
-        {
-            "key": "OH Leuven|KVC Westerlo|00:15",
-            "match": "OH Leuven vs KVC Westerlo",
-            "predicted": "2 - 1",
-            "result": "0 - 0",
-            "correct": false
-        },
-        {
-            "key": "Falkirk|Dundee Utd|22:00",
-            "match": "Falkirk vs Dundee Utd",
-            "predicted": "2 - 1",
-            "result": "0 - 0",
-            "correct": false
         }
     ]
 };
