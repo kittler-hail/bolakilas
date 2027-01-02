@@ -1,7 +1,7 @@
 /* =========================================================
    BOLAKILAS — DATA HARIAN
    File ini di-generate OTOMATIS oleh fetch-schedule.js (sumber data:
-   API-Football v3) pada 2027-01-02T04:14:16.229Z.
+   API-Football v3) pada 2027-01-02T11:51:57.196Z.
 
    Field hasil fetch (matches, standings, history, upcoming) akan
    TERTIMPA tiap kali script dijalankan ulang — jangan diedit manual.
@@ -210,7 +210,10 @@ const siteData = {
             "away": "Genoa",
             "stadium": "Unipol Domus",
             "round": "Pekan 17",
-            "statusCode": "NS",
+            "statusCode": "1H",
+            "minuteDisplay": "21'",
+            "homeScore": 0,
+            "awayScore": 0,
             "homeLogo": "https://media.api-sports.io/football/teams/490.png",
             "awayLogo": "https://media.api-sports.io/football/teams/495.png",
             "prediction": "1 - 2",
@@ -2241,7 +2244,7 @@ const siteData = {
             }
         ]
     },
-    "standingsUpdated": "02/01/2027 11:14 WIB",
+    "standingsUpdated": "02/01/2027 18:51 WIB",
     "topScorers": {
         "Premier League": [
             {
@@ -2258,7 +2261,7 @@ const siteData = {
                 "photo": "https://media.api-sports.io/football/players/18766.png",
                 "team": "Leeds",
                 "teamLogo": "https://media.api-sports.io/football/teams/63.png",
-                "value": 11
+                "value": 12
             },
             {
                 "rank": 3,
@@ -24960,6 +24963,51 @@ const siteData = {
                 }
             },
             {
+                "league": "Ligue 1",
+                "date": "2027-01-03",
+                "time": "21:00",
+                "home": "Le Mans",
+                "away": "Lyon",
+                "stadium": "MMArena",
+                "round": "Pekan 15",
+                "statusCode": "NS",
+                "homeLogo": "https://media.api-sports.io/football/teams/1298.png",
+                "awayLogo": "https://media.api-sports.io/football/teams/80.png",
+                "prediction": "1 - 1",
+                "odds": {
+                    "home": 33,
+                    "draw": 33,
+                    "away": 33
+                },
+                "advice": "No predictions available",
+                "comparison": {
+                    "form": {
+                        "home": 57,
+                        "away": 43
+                    },
+                    "att": {
+                        "home": 55,
+                        "away": 45
+                    },
+                    "def": {
+                        "home": 57,
+                        "away": 43
+                    },
+                    "poisson": {
+                        "home": 47,
+                        "away": 53
+                    },
+                    "h2h": {
+                        "home": 0,
+                        "away": 0
+                    },
+                    "goals": {
+                        "home": 0,
+                        "away": 0
+                    }
+                }
+            },
+            {
                 "league": "Serie A",
                 "date": "2027-01-03",
                 "time": "21:00",
@@ -25046,51 +25094,6 @@ const siteData = {
                     "goals": {
                         "home": 85,
                         "away": 15
-                    }
-                }
-            },
-            {
-                "league": "Ligue 1",
-                "date": "2027-01-03",
-                "time": "21:00",
-                "home": "Le Mans",
-                "away": "Lyon",
-                "stadium": "MMArena",
-                "round": "Pekan 15",
-                "statusCode": "NS",
-                "homeLogo": "https://media.api-sports.io/football/teams/1298.png",
-                "awayLogo": "https://media.api-sports.io/football/teams/80.png",
-                "prediction": "1 - 1",
-                "odds": {
-                    "home": 33,
-                    "draw": 33,
-                    "away": 33
-                },
-                "advice": "No predictions available",
-                "comparison": {
-                    "form": {
-                        "home": 57,
-                        "away": 43
-                    },
-                    "att": {
-                        "home": 55,
-                        "away": 45
-                    },
-                    "def": {
-                        "home": 57,
-                        "away": 43
-                    },
-                    "poisson": {
-                        "home": 47,
-                        "away": 53
-                    },
-                    "h2h": {
-                        "home": 0,
-                        "away": 0
-                    },
-                    "goals": {
-                        "home": 0,
-                        "away": 0
                     }
                 }
             },
@@ -25502,51 +25505,6 @@ const siteData = {
                 }
             },
             {
-                "league": "Serie A",
-                "date": "2027-01-04",
-                "time": "02:45",
-                "home": "Bologna",
-                "away": "Juventus",
-                "stadium": "Stadio Renato Dall'Ara",
-                "round": "Pekan 17",
-                "statusCode": "NS",
-                "homeLogo": "https://media.api-sports.io/football/teams/500.png",
-                "awayLogo": "https://media.api-sports.io/football/teams/496.png",
-                "prediction": "1 - 2",
-                "odds": {
-                    "home": 10,
-                    "draw": 45,
-                    "away": 45
-                },
-                "advice": "Double chance : draw or Juventus",
-                "comparison": {
-                    "form": {
-                        "home": 47,
-                        "away": 53
-                    },
-                    "att": {
-                        "home": 33,
-                        "away": 67
-                    },
-                    "def": {
-                        "home": 56,
-                        "away": 44
-                    },
-                    "poisson": {
-                        "home": 44,
-                        "away": 56
-                    },
-                    "h2h": {
-                        "home": 25,
-                        "away": 75
-                    },
-                    "goals": {
-                        "home": 40,
-                        "away": 60
-                    }
-                }
-            },
-            {
                 "league": "Ligue 1",
                 "date": "2027-01-04",
                 "time": "02:45",
@@ -25588,6 +25546,51 @@ const siteData = {
                     "goals": {
                         "home": 30,
                         "away": 70
+                    }
+                }
+            },
+            {
+                "league": "Serie A",
+                "date": "2027-01-04",
+                "time": "02:45",
+                "home": "Bologna",
+                "away": "Juventus",
+                "stadium": "Stadio Renato Dall'Ara",
+                "round": "Pekan 17",
+                "statusCode": "NS",
+                "homeLogo": "https://media.api-sports.io/football/teams/500.png",
+                "awayLogo": "https://media.api-sports.io/football/teams/496.png",
+                "prediction": "1 - 2",
+                "odds": {
+                    "home": 10,
+                    "draw": 45,
+                    "away": 45
+                },
+                "advice": "Double chance : draw or Juventus",
+                "comparison": {
+                    "form": {
+                        "home": 47,
+                        "away": 53
+                    },
+                    "att": {
+                        "home": 33,
+                        "away": 67
+                    },
+                    "def": {
+                        "home": 56,
+                        "away": 44
+                    },
+                    "poisson": {
+                        "home": 44,
+                        "away": 56
+                    },
+                    "h2h": {
+                        "home": 25,
+                        "away": 75
+                    },
+                    "goals": {
+                        "home": 40,
+                        "away": 60
                     }
                 }
             },
