@@ -1,7 +1,7 @@
 /* =========================================================
    BOLAKILAS — DATA HARIAN
    File ini di-generate OTOMATIS oleh fetch-schedule.js (sumber data:
-   API-Football v3) pada 2027-01-01T23:02:54.403Z.
+   API-Football v3) pada 2027-01-02T04:14:16.229Z.
 
    Field hasil fetch (matches, standings, history, upcoming) akan
    TERTIMPA tiap kali script dijalankan ulang — jangan diedit manual.
@@ -89,16 +89,16 @@ const siteData = {
             },
             "away": {
                 "results": [
+                    "L",
+                    "L",
+                    "L",
                     "D",
-                    "L",
-                    "L",
-                    "L",
-                    "D"
+                    "L"
                 ],
                 "cleanSheets": 5,
                 "failedToScore": 6,
-                "goalsFor": 18,
-                "goalsAgainst": 25,
+                "goalsFor": 19,
+                "goalsAgainst": 28,
                 "winStreak": 2,
                 "attack": 29,
                 "defense": 27
@@ -1861,7 +1861,7 @@ const siteData = {
                 "draw": 0,
                 "lose": 5,
                 "gd": 11,
-                "points": 27
+                "points": 26
             },
             {
                 "rank": 3,
@@ -2241,7 +2241,7 @@ const siteData = {
             }
         ]
     },
-    "standingsUpdated": "02/01/2027 06:02 WIB",
+    "standingsUpdated": "02/01/2027 11:14 WIB",
     "topScorers": {
         "Premier League": [
             {
@@ -5315,8 +5315,8 @@ const siteData = {
             {
                 "player": "M. Diakhaby",
                 "photo": "https://media.api-sports.io/football/players/916.png",
-                "reason": "Muscle Injury",
-                "since": "2026-09-20"
+                "reason": "Illness",
+                "since": "2027-01-02"
             },
             {
                 "player": "C. Tarrega",
@@ -5378,7 +5378,7 @@ const siteData = {
                 "player": "F. Garces",
                 "photo": "https://media.api-sports.io/football/players/6638.png",
                 "reason": "Knee Injury - ACL",
-                "since": "2026-12-20"
+                "since": "2027-01-04"
             },
             {
                 "player": "T. Mendes",
@@ -5402,7 +5402,7 @@ const siteData = {
                 "player": "M. Rodriguez",
                 "photo": "https://media.api-sports.io/football/players/332645.png",
                 "reason": "Knee Injury - ACL",
-                "since": "2026-12-20"
+                "since": "2027-01-04"
             },
             {
                 "player": "A. Manas",
@@ -5420,7 +5420,7 @@ const siteData = {
                 "player": "H. Novoa",
                 "photo": "https://media.api-sports.io/football/players/162170.png",
                 "reason": "Knee Injury",
-                "since": "2026-12-20"
+                "since": "2027-01-04"
             },
             {
                 "player": "C. Protesoni",
@@ -5438,13 +5438,19 @@ const siteData = {
                 "player": "A. Guevara",
                 "photo": "https://media.api-sports.io/football/players/47309.png",
                 "reason": "Face Injury",
-                "since": "2026-12-20"
+                "since": "2027-01-04"
             },
             {
                 "player": "A. Sivera",
                 "photo": "https://media.api-sports.io/football/players/47353.png",
                 "reason": "Red Card",
                 "since": "2026-12-20"
+            },
+            {
+                "player": "A. Rebbach",
+                "photo": "https://media.api-sports.io/football/players/183751.png",
+                "reason": "Yellow Cards",
+                "since": "2027-01-04"
             }
         ],
         "getafe": [
@@ -6458,7 +6464,7 @@ const siteData = {
                 "player": "G. Lo Celso",
                 "photo": "https://media.api-sports.io/football/players/1578.png",
                 "reason": "Knee Injury",
-                "since": "2026-12-21"
+                "since": "2027-01-04"
             },
             {
                 "player": "J. Morante",
@@ -6488,7 +6494,7 @@ const siteData = {
                 "player": "D. Ceballos",
                 "photo": "https://media.api-sports.io/football/players/748.png",
                 "reason": "Muscle Injury",
-                "since": "2026-12-21"
+                "since": "2027-01-04"
             },
             {
                 "player": "D. Llorente",
@@ -6524,7 +6530,7 @@ const siteData = {
                 "player": "Antony",
                 "photo": "https://media.api-sports.io/football/players/9971.png",
                 "reason": "Muscle Injury",
-                "since": "2026-12-21"
+                "since": "2027-01-04"
             },
             {
                 "player": "P. Fornals",
@@ -7371,8 +7377,8 @@ const siteData = {
             {
                 "player": "E. Akinsanmiro",
                 "photo": "https://media.api-sports.io/football/players/408635.png",
-                "reason": "Leg Injury",
-                "since": "2027-01-02"
+                "reason": "Injury",
+                "since": "2026-12-05"
             },
             {
                 "player": "L. Colombo",
@@ -7438,7 +7444,7 @@ const siteData = {
                 "player": "L. Lucchesi",
                 "photo": "https://media.api-sports.io/football/players/342018.png",
                 "reason": "Knee Injury",
-                "since": "2026-12-14"
+                "since": "2027-01-02"
             },
             {
                 "player": "Y. Maye",
@@ -8494,7 +8500,7 @@ const siteData = {
                 "player": "M. Cancellieri",
                 "photo": "https://media.api-sports.io/football/players/286474.png",
                 "reason": "Leg Injury",
-                "since": "2027-01-02"
+                "since": "2026-10-18"
             },
             {
                 "player": "A. Gudmundsson",
@@ -8531,12 +8537,6 @@ const siteData = {
                 "photo": "https://media.api-sports.io/football/players/1702.png",
                 "reason": "Muscle Injury",
                 "since": "2026-12-18"
-            },
-            {
-                "player": "A. Przyborek",
-                "photo": "https://media.api-sports.io/football/players/405241.png",
-                "reason": "Inactive",
-                "since": "2027-01-02"
             }
         ],
         "as-roma": [
@@ -8677,8 +8677,8 @@ const siteData = {
             {
                 "player": "I. Monterisi",
                 "photo": "https://media.api-sports.io/football/players/180586.png",
-                "reason": "Back Injury",
-                "since": "2027-01-02"
+                "reason": "Yellow Cards",
+                "since": "2026-12-18"
             },
             {
                 "player": "A. Oyono",
@@ -8874,12 +8874,6 @@ const siteData = {
                 "player": "P. Goncalves",
                 "photo": "https://media.api-sports.io/football/players/18748.png",
                 "reason": "Ankle Injury",
-                "since": "2027-01-02"
-            },
-            {
-                "player": "Joao Mario",
-                "photo": "https://media.api-sports.io/football/players/41734.png",
-                "reason": "Injury",
                 "since": "2027-01-02"
             }
         ],
@@ -10616,19 +10610,13 @@ const siteData = {
                 "player": "K. Danois",
                 "photo": "https://media.api-sports.io/football/players/323625.png",
                 "reason": "Hip Injury",
-                "since": "2027-01-02"
+                "since": "2026-12-11"
             },
             {
                 "player": "R. Faivre",
                 "photo": "https://media.api-sports.io/football/players/84082.png",
                 "reason": "Hamstring Injury",
                 "since": "2026-12-11"
-            },
-            {
-                "player": "S. Diomande",
-                "photo": "https://media.api-sports.io/football/players/162466.png",
-                "reason": "Hamstring Injury",
-                "since": "2027-01-02"
             }
         ],
         "marseille": [
@@ -11140,7 +11128,7 @@ const siteData = {
                 "player": "A. Phliponeau",
                 "photo": "https://media.api-sports.io/football/players/1913.png",
                 "reason": "Hip Injury",
-                "since": "2027-01-02"
+                "since": "2026-12-12"
             },
             {
                 "player": "A. Ouzenadji",
